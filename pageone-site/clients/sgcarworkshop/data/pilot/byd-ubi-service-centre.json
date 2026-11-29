@@ -1,0 +1,39 @@
+{
+ "lede": "BYD Ubi Service Centre is the BYD dealer's aftersales service centre at 7 Ubi Close.",
+ "chips": [
+  "BYD",
+  "EV servicing"
+ ],
+ "services": [
+  "BYD servicing and maintenance",
+  "Online service booking"
+ ],
+ "themes": "Customers on Google Maps mention a clean and comfortable waiting area with food and drinks, clear explanations from the service advisors and smooth scheduled servicing for BYD cars.",
+ "faqs": [
+  [
+   "What does BYD Ubi Service Centre do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "the dealer's aftersales page and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Car servicing"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From the dealer's aftersales page and its Google Maps listing. Ask the service centre for its full list.",
+ "specialties": [
+  "BYD cars"
+ ],
+ "makes": [
+  "BYD"
+ ],
+ "makes_note": "Named on the dealer's aftersales page.",
+ "good_to_know": [
+  "Service visits can be booked online on the dealer's aftersales page."
+ ]
+}

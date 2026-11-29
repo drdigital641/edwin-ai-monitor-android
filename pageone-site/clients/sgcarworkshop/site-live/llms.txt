@@ -2,7 +2,7 @@
 
 > A directory of car workshops and car services in Singapore, run by Page One Singapore. Entries use details from the business or its public listing. Estate pages rank workshops only where there are at least 8 with 20 or more Google ratings, by rating and number of ratings together; paid Featured workshops are never ranked. No rating or review markup.
 
-Last updated: 2026-11-28
+Last updated: 2026-11-29
 
 ## Services
 - [Spray painting and bodywork](https://sgcarworkshop.sg/services/spray-painting-bodywork/): Respray, colour change and body kit work in a spray booth.
@@ -36,16 +36,16 @@ Last updated: 2026-11-28
 
 ## Estates and industrial areas
 - [Ang Mo Kio Industrial Park 2](https://sgcarworkshop.sg/areas/amk-industrial-park-2/): Ang Mo Kio Industrial Park 2 is an industrial estate in Ang Mo Kio, including the AMK AutoPoint motor building, with workshops serving the north-east. 38 listings.
-- [Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/): Kaki Bukit is an industrial estate in the East region, around Kaki Bukit Avenue 4 and 6 and Kaki Bukit Road 2 and 4, with many workshops, trade units and parts suppliers. 151 listings.
+- [Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/): Kaki Bukit is an industrial estate in the East region, around Kaki Bukit Avenue 4 and 6 and Kaki Bukit Road 2 and 4, with many workshops, trade units and parts suppliers. 152 listings.
 - [Sin Ming Industrial Estate](https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/): Sin Ming Industrial Estate, including Sin Ming Drive and the Sin Ming AutoCity and Autocare buildings, is in the middle of Singapore near Bishan. 43 listings.
 - [Upper Thomson Road](https://sgcarworkshop.sg/areas/upper-thomson-road/): Upper Thomson Road runs north through Thomson past Sin Ming towards Lower Peirce, with car service centres at its petrol stations. 2 listings.
 - [Toh Guan Road East and Enterprise Hub](https://sgcarworkshop.sg/areas/toh-guan-enterprise-hub/): Toh Guan Road East and the Enterprise Hub industrial building are in the West region, near Jurong East. 40 listings.
 - [Corporation Drive, Jurong East](https://sgcarworkshop.sg/areas/corporation-drive-jurong-east/): Corporation Drive is an industrial road in Jurong East, in the West region. 15 listings.
-- [Paya Ubi Industrial Park](https://sgcarworkshop.sg/areas/paya-ubi-industrial-park/): Paya Ubi Industrial Park is around Ubi Avenue 1, near Paya Lebar in the Geylang planning area (Central region), with motor workshops mixed in among light industry. 16 listings.
-- [Ubi Road 1](https://sgcarworkshop.sg/areas/ubi-road-1/): Ubi Road 1 is an industrial road in the Ubi area, near Paya Lebar in the Geylang planning area (Central region). 14 listings.
+- [Paya Ubi Industrial Park](https://sgcarworkshop.sg/areas/paya-ubi-industrial-park/): Paya Ubi Industrial Park is around Ubi Avenue 1, near Paya Lebar in the Geylang planning area (Central region), with motor workshops mixed in among light industry. 17 listings.
+- [Ubi Road 1](https://sgcarworkshop.sg/areas/ubi-road-1/): Ubi Road 1 is an industrial road in the Ubi area, near Paya Lebar in the Geylang planning area (Central region). 15 listings.
 - [Bedok Industrial Park E](https://sgcarworkshop.sg/areas/bedok-industrial-park-e/): Bedok Industrial Park E is a block of trade units along Bedok North Avenue 4 in the East region, near Bedok Reservoir and Tampines. 5 listings.
 - [Tampines Industrial Park A](https://sgcarworkshop.sg/areas/tampines-industrial-park-a/): Tampines Industrial Park A is a light industrial estate along Tampines Street 92 and 93 in the East region. 4 listings.
-- [Woodlands Industrial Park E9](https://sgcarworkshop.sg/areas/woodlands-industrial-park-e9/): Woodlands Industrial Park E9 is the main industrial park in the north-west, close to the Causeway. 8 listings.
+- [Woodlands Industrial Park E9](https://sgcarworkshop.sg/areas/woodlands-industrial-park-e9/): Woodlands Industrial Park E9 is the main industrial park in the north-west, close to the Causeway. 9 listings.
 - [Jalan Lam Huat and Carros Centre](https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/): Jalan Lam Huat, where Carros Centre stands, is an industrial road in the north-west of Singapore. 42 listings.
 - [Woodlands Avenue 12 (Polaris@Woodlands)](https://sgcarworkshop.sg/areas/woodlands-avenue-12/): Woodlands Avenue 12 and the Polaris@Woodlands industrial building are in the Woodlands area in the north. 6 listings.
 - [Yishun Industrial Park A](https://sgcarworkshop.sg/areas/yishun-industrial-park-a/): Yishun Industrial Park A is one of the two main motor trade clusters in Yishun, in the North region. 11 listings.
@@ -72,6 +72,7 @@ Last updated: 2026-11-28
 - [Commonwealth](https://sgcarworkshop.sg/areas/commonwealth/): Commonwealth, around Commonwealth Avenue and One Commonwealth on Commonwealth Lane, is in Queenstown in the middle-west of Singapore. 2 listings.
 - [Geylang Road](https://sgcarworkshop.sg/areas/geylang-road/): Geylang Road runs east from Kallang through Geylang towards Paya Lebar, with small car service shops along it. 1 listing.
 - [Penhas Road, Kallang](https://sgcarworkshop.sg/areas/penhas-road-kallang/): Penhas Road is a short street of light industrial buildings in Kallang, off Kallang Bahru and close to Lavender. 1 listing.
+- [Tiong Bahru](https://sgcarworkshop.sg/areas/tiong-bahru/): Tiong Bahru, around Boon Tiong Road and Tiong Bahru Road, is an older estate just west of the city centre. 1 listing.
 - [Tagore Lane and Tagore Industrial Avenue](https://sgcarworkshop.sg/areas/tagore-lane/): Tagore Lane and Tagore Industrial Avenue form a small light industrial area off Yio Chu Kang Road, north of Ang Mo Kio. 2 listings.
 - [Choa Chu Kang](https://sgcarworkshop.sg/areas/choa-chu-kang/): Choa Chu Kang is a residential town in the west of Singapore, around Choa Chu Kang Avenue and Loop. 2 listings.
 - [Bukit Batok West](https://sgcarworkshop.sg/areas/bukit-batok-west/): Bukit Batok West covers the housing estates around Bukit Batok West Avenue and Bukit Batok Street 31 to 34, in the west of Singapore. 1 listing.
@@ -188,6 +189,7 @@ Last updated: 2026-11-28
 - [Braveries Garage](https://sgcarworkshop.sg/workshops/braveries-garage/): General servicing and repair, Basic listing, Sin Ming and Bishan
 - [BTM Performance SG](https://sgcarworkshop.sg/workshops/btm-performance-sg/): General servicing and repair, Basic listing, Kaki Bukit
 - [BVO Automotive](https://sgcarworkshop.sg/workshops/bvo-automotive/): General servicing and repair, Basic listing, Sin Ming and Bishan
+- [BYD Ubi Service Centre](https://sgcarworkshop.sg/workshops/byd-ubi-service-centre/): General servicing and repair, Basic listing, Ubi
 - [Caltex Havoline autoPro Car Workshop Bukit Merah By Motoserv](https://sgcarworkshop.sg/workshops/caltex-havoline-autopro-car-workshop-bukit-merah-by-motoserv/): General servicing and repair, Basic listing, Alexandra and Bukit Merah
 - [Caltex Havoline autoPro Workshop Yishun By Motoserv](https://sgcarworkshop.sg/workshops/caltex-havoline-autopro-workshop-yishun-by-motoserv/): General servicing and repair, Basic listing, Yishun
 - [Calvin Auto Services](https://sgcarworkshop.sg/workshops/calvin-auto-services/): General servicing and repair, Basic listing, Ubi
@@ -305,6 +307,7 @@ Last updated: 2026-11-28
 - [HW AUTO SERVICE CENTRE](https://sgcarworkshop.sg/workshops/hw-auto-service-centre/): General servicing and repair, Basic listing, Kaki Bukit
 - [Hybrid Automotive](https://sgcarworkshop.sg/workshops/hybrid-automotive/): General servicing and repair, Basic listing, Toh Guan and Jurong East
 - [Hyper Garage](https://sgcarworkshop.sg/workshops/hyper-garage/): General servicing and repair, Basic listing, Sin Ming and Bishan
+- [I Motor Service](https://sgcarworkshop.sg/workshops/i-motor-service/): General servicing and repair, Basic listing, Woodlands
 - [Ibrahim Auto](https://sgcarworkshop.sg/workshops/ibrahim-auto/): General servicing and repair, Basic listing, Kaki Bukit
 - [ICAR Motorwerkz](https://sgcarworkshop.sg/workshops/icar-motorwerkz/): General servicing and repair, Basic listing, Sin Ming and Bishan
 - [Ignite Autowerkz](https://sgcarworkshop.sg/workshops/ignite-autowerkz/): General servicing and repair, Basic listing, Woodlands
@@ -415,6 +418,7 @@ Last updated: 2026-11-28
 - [My Tyre Autoservice](https://sgcarworkshop.sg/workshops/my-tyre-autoservice/): General servicing and repair, Basic listing, Yishun
 - [Nam Bee Trading](https://sgcarworkshop.sg/workshops/nam-bee-trading/): General servicing and repair, Basic listing, Woodlands
 - [NCS Motorwerkz](https://sgcarworkshop.sg/workshops/ncs-motorwerkz/): General servicing and repair, Basic listing, Kaki Bukit
+- [Neudinamix](https://sgcarworkshop.sg/workshops/neudinamix/): General servicing and repair, Basic listing, Ubi
 - [New Age Polish](https://sgcarworkshop.sg/workshops/new-age-polish/): General servicing and repair, Basic listing, Yishun
 - [New Hock Teck Motor Workshop](https://sgcarworkshop.sg/workshops/new-hock-teck-motor-workshop/): General servicing and repair, Basic listing, Kaki Bukit
 - [NightzConcepts](https://sgcarworkshop.sg/workshops/nightzconcepts/): General servicing and repair, Basic listing, Ang Mo Kio
@@ -514,6 +518,7 @@ Last updated: 2026-11-28
 - [Tee Guan Trading Co](https://sgcarworkshop.sg/workshops/tee-guan-trading-co/): General servicing and repair, Basic listing, Toh Guan and Jurong East
 - [TEUTONIC AUTOHAUS](https://sgcarworkshop.sg/workshops/teutonic-autohaus/): General servicing and repair, Basic listing, Ang Mo Kio
 - [TG Auto](https://sgcarworkshop.sg/workshops/tg-auto/): General servicing and repair, Basic listing, Kaki Bukit
+- [The Brake Shop](https://sgcarworkshop.sg/workshops/the-brake-shop/): General servicing and repair, Basic listing, Kaki Bukit
 - [The Local Workshop](https://sgcarworkshop.sg/workshops/the-local-workshop/): General servicing and repair, Basic listing, Bukit Batok
 - [The Right Workshop](https://sgcarworkshop.sg/workshops/the-right-workshop/): General servicing and repair, Basic listing, Kaki Bukit
 - [The Tyre Doc](https://sgcarworkshop.sg/workshops/the-tyre-doc/): General servicing and repair, Basic listing, Ubi

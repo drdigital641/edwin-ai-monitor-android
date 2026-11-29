@@ -1,0 +1,46 @@
+{
+ "lede": "Neudinamix is a continental car repair, servicing and tuning workshop at 1 Ubi Cres, #05-04.",
+ "chips": [
+  "Continental",
+  "Tuning",
+  "Servicing"
+ ],
+ "services": [
+  "Car servicing and maintenance",
+  "Engine and gearbox overhaul",
+  "ECU and gearbox tuning",
+  "Performance upgrades",
+  "Suspension upgrades",
+  "Big brake kits"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Neudinamix do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its own website and Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website. Ask the workshop for its full list.",
+ "specialties": [
+  "Continental car repair and tuning",
+  "Volkswagen group cars"
+ ],
+ "makes": [
+  "Audi",
+  "Volkswagen",
+  "Skoda",
+  "Seat"
+ ],
+ "makes_note": "Named on its own website for tuning. Ask the workshop about other makes.",
+ "good_to_know": [
+  "Its website says its diagnostic tools are similar to dealer-level tools."
+ ]
+}

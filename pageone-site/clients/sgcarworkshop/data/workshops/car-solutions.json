@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "car-solutions",
+ "place_id": "ChIJ54buj3cZ2jERe1R6JRRR7gQ",
+ "place_id_checked_at": "2026-11-29",
+ "name": "Car Solutions",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-11-29",
+ "address": {
+  "block": "",
+  "street": "Outram Rd",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "169074",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-11-29",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6593828499",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-11-29"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-11-29"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-11-29",
+ "last_verified_at": "2026-11-29",
+ "collector_version": "agent-v5",
+ "estate": "tiong-bahru",
+ "planning_area": "Alexandra and Bukit Merah",
+ "region": "central",
+ "lat": 1.2874347,
+ "lng": 103.8338938,
+ "geo_source": "google_places",
+ "geo_checked": "2026-11-29",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": null,
+  "count": null,
+  "checked": "2026-11-29",
+  "source": "Google Places",
+  "source_date": "2026-11-29"
+ }
+}

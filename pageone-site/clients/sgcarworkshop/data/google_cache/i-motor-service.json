@@ -1,0 +1,30 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 5,
+ "userRatingCount": 4,
+ "websiteUri": "https://alandion.wixsite.com/i-motor-service",
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 9:00 AM – 6:00 PM",
+  "Tuesday: 9:00 AM – 6:00 PM",
+  "Wednesday: 9:00 AM – 6:00 PM",
+  "Thursday: 9:00 AM – 6:00 PM",
+  "Friday: 9:00 AM – 6:00 PM",
+  "Saturday: 9:00 AM – 6:00 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 4,
+ "review_themes": "Customers on Google Maps mention honest advice that only fixes what is needed, a steering tie rod repair instead of a full rack change, clear servicing advice by mileage and an aircon compressor oil machine.",
+ "fetched_at": "2026-11-29",
+ "place_id": "ChIJoXCVH1cT2jERIjoBGKdNvZI",
+ "source": "google_places"
+}

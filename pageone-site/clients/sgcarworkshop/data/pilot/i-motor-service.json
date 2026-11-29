@@ -1,0 +1,44 @@
+{
+ "lede": "I Motor Service is a car servicing and repair workshop at 184 Woodlands Industrial Park E5, #01-08.",
+ "chips": [
+  "Servicing",
+  "Repairs",
+  "Diagnostics"
+ ],
+ "services": [
+  "Car servicing",
+  "Car repair and maintenance",
+  "Fault code diagnosis and reset",
+  "Brake pad and battery checks",
+  "Steering repair",
+  "Aircon compressor oil replacement"
+ ],
+ "themes": "Customers on Google Maps mention honest advice that only fixes what is needed, a steering tie rod repair instead of a full rack change, clear servicing advice by mileage and an aircon compressor oil machine.",
+ "faqs": [
+  [
+   "What does I Motor Service do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its own website and Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Car servicing",
+  "Steering repair",
+  "Car aircon"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website and what customers mention on Google Maps. Ask the workshop for its full list.",
+ "specialties": [
+  "Private and commercial vehicles"
+ ],
+ "makes": [],
+ "makes_note": "Its website says it works on all brands. Ask the workshop about your car.",
+ "good_to_know": [
+  "Each service includes checks on brake pads, battery, engine mounting and under the car, says its website."
+ ]
+}

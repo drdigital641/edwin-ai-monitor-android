@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "the-brake-shop",
+ "place_id": "ChIJAQAAAOMX2jER3QIPsN8AXzk",
+ "place_id_checked_at": "2026-11-29",
+ "name": "The Brake Shop",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-11-29",
+ "address": {
+  "block": "",
+  "street": "68 Kaki Bukit Ave 6, #03-19 The Ark @KB",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "417896",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-11-29",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6581235855",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-11-29"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-11-29"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-11-29",
+ "last_verified_at": "2026-11-29",
+ "collector_version": "agent-v5",
+ "estate": "kaki-bukit-industrial-estate",
+ "planning_area": "Bedok",
+ "region": "east",
+ "lat": 1.3410435,
+ "lng": 103.9143812,
+ "geo_source": "google_places",
+ "geo_checked": "2026-11-29",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 4.8,
+  "count": 229,
+  "checked": "2026-11-29",
+  "source": "Google Places",
+  "source_date": "2026-11-29"
+ }
+}

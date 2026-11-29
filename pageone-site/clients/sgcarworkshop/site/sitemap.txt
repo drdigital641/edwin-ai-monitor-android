@@ -183,6 +183,7 @@ https://sgcarworkshop.sg/workshops/braking-point/
 https://sgcarworkshop.sg/workshops/braveries-garage/
 https://sgcarworkshop.sg/workshops/btm-performance-sg/
 https://sgcarworkshop.sg/workshops/bvo-automotive/
+https://sgcarworkshop.sg/workshops/byd-ubi-service-centre/
 https://sgcarworkshop.sg/workshops/caltex-havoline-autopro-car-workshop-bukit-merah-by-motoserv/
 https://sgcarworkshop.sg/workshops/caltex-havoline-autopro-workshop-yishun-by-motoserv/
 https://sgcarworkshop.sg/workshops/calvin-auto-services/
@@ -324,6 +325,7 @@ https://sgcarworkshop.sg/workshops/hup-ley-huat-motor-spray-painting-services/
 https://sgcarworkshop.sg/workshops/hw-auto-service-centre/
 https://sgcarworkshop.sg/workshops/hybrid-automotive/
 https://sgcarworkshop.sg/workshops/hyper-garage/
+https://sgcarworkshop.sg/workshops/i-motor-service/
 https://sgcarworkshop.sg/workshops/ibrahim-auto/
 https://sgcarworkshop.sg/workshops/icar-motorwerkz/
 https://sgcarworkshop.sg/workshops/ignite-autowerkz/
@@ -436,6 +438,7 @@ https://sgcarworkshop.sg/workshops/my-car-garage/
 https://sgcarworkshop.sg/workshops/my-tyre-autoservice/
 https://sgcarworkshop.sg/workshops/nam-bee-trading/
 https://sgcarworkshop.sg/workshops/ncs-motorwerkz/
+https://sgcarworkshop.sg/workshops/neudinamix/
 https://sgcarworkshop.sg/workshops/new-age-polish/
 https://sgcarworkshop.sg/workshops/new-hock-teck-motor-workshop/
 https://sgcarworkshop.sg/workshops/new-zen-werkz/
@@ -536,6 +539,7 @@ https://sgcarworkshop.sg/workshops/techwerkz-automotive/
 https://sgcarworkshop.sg/workshops/tee-guan-trading-co/
 https://sgcarworkshop.sg/workshops/teutonic-autohaus/
 https://sgcarworkshop.sg/workshops/tg-auto/
+https://sgcarworkshop.sg/workshops/the-brake-shop/
 https://sgcarworkshop.sg/workshops/the-ecu-clinic/
 https://sgcarworkshop.sg/workshops/the-local-workshop/
 https://sgcarworkshop.sg/workshops/the-right-workshop/

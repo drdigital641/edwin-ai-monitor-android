@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "prime-autocare-works-pte-ltd",
+ "place_id": "ChIJdSOfCEc92jERK7jr1-U8MMc",
+ "place_id_checked_at": "2026-11-29",
+ "name": "Prime Autocare Works Pte Ltd",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-11-29",
+ "address": {
+  "block": "",
+  "street": "2 Tampines North Drive 4, #04-24",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "529434",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-11-29",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6593860904",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-11-29"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-11-29"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-11-29",
+ "last_verified_at": "2026-11-29",
+ "collector_version": "agent-v5",
+ "hold": "hold: duplicate (details in the private hold notes)",
+ "hold_code": "duplicate",
+ "held_on": "2026-11-30",
+ "estate": "tampines-north-drive-1",
+ "planning_area": "Tampines",
+ "region": "east"
+}
