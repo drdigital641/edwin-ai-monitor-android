@@ -523,5 +523,20 @@
     "alt": "Blush pink pet shop with shelving bays, a centre table of pet beds and bowls, and a glass-walled grooming room with a steel wash tub (AI design concept)",
     "image": "daily/2026-11-30",
     "asset_sha": "598073b"
+  },
+  {
+    "date": "2026-12-01",
+    "space": "F&B",
+    "title": "Juice bar kiosk with concrete and blue tiles",
+    "summary": "An open mall juice bar kiosk with a polished concrete counter base and a thick white top. Crates of oranges, apples, limes and pineapples sit at the front. Behind, three menu screens hang on a cool blue-grey subway tile wall, with open shelves of fruit and bottles on the left and a black metal pendant frame overhead.",
+    "ideas": [
+      "Concrete counter base with a white solid-surface top",
+      "Fruit crates at the front edge as a live display",
+      "Blue-grey subway tile feature wall behind the menu screens",
+      "Open black metal shelving and hanging frame for storage and light"
+    ],
+    "alt": "Mall juice bar kiosk with a concrete counter, white top, fruit crates, three menu screens on blue-grey subway tiles and black metal shelving (AI design concept)",
+    "image": "daily/2026-12-01",
+    "asset_sha": "2f3f4d0"
   }
 ]
