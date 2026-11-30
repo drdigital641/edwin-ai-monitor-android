@@ -1,0 +1,340 @@
+{
+ "client_id": "zats",
+ "country": "MY",
+ "domain": "zats.my",
+ "translations_required": true,
+ "radius_km_override": 50,
+ "business": {
+  "name": "ZENITH Advanced Technical Solutions",
+  "address": "Lot 2217, Block 16, Taman Mabel Shophouse, Lorong Laksamana 2",
+  "town": "Kuching",
+  "state": "Sarawak",
+  "schema_type": "AutoRepair"
+ },
+ "pages": [
+  {
+   "slug": "kuching",
+   "url_path": "areas/kuching/",
+   "service": "ECU repair",
+   "area": "Kuching",
+   "distance_km": 2,
+   "title": "ECU Repair in Kuching City | ZATS Taman Mabel",
+   "meta_description": "ECU, ABS module and car wiring help for Kuching city drivers, from Padungan to Satok, at the ZATS shophouse in Taman Mabel. WhatsApp a photo first.",
+   "h1": "ECU and wiring repair for Kuching city drivers",
+   "intro": "With a warning light on in the city, the ZATS bench at Taman Mabel, Kuching, inspects ECUs, ABS modules and car wiring. Snap the module label and WhatsApp it over, then we will say what to bring.",
+   "directions": "Taman Mabel Shophouse is on the Tabuan side of Kuching, about 2 km from the city centre in a straight line. Padungan, Satok and Pusat Bandar are all close to it.",
+   "services_offered": [
+    "ECU repair",
+    "Wiring and troubleshooting",
+    "Custom-made car parts",
+    "Automotive repairing tools"
+   ],
+   "whatsapp_text": "Hi ZATS, I'm in Kuching city. My car has an ECU fault. Can I send photos?",
+   "translations": {
+    "ms": {
+     "h1": "Pembaikan ECU dan pendawaian untuk pemandu Bandaraya Kuching"
+    },
+    "zh": {
+     "h1": "为古晋市区车主提供汽车电脑与线路维修"
+    }
+   }
+  },
+  {
+   "slug": "tabuan-jaya-stutong",
+   "url_path": "areas/tabuan-jaya-stutong/",
+   "service": "ECU repair",
+   "area": "Tabuan Jaya / Stutong",
+   "distance_km": 2,
+   "title": "ECU Repair Tabuan Jaya and Stutong | ZATS Kuching",
+   "meta_description": "Home area for ZATS: ECU, ABS module and wiring help in Tabuan Jaya, Stutong and Tabuan, at the Taman Mabel shophouse in Kuching. Send photos on WhatsApp.",
+   "h1": "ECU and wiring repair in Tabuan Jaya and Stutong",
+   "intro": "ZATS is based right here in Taman Mabel, Kuching, so Tabuan Jaya and Stutong drivers can bring an ECU, ABS module or wiring problem to us. Message us a photo on WhatsApp and we will say what to bring.",
+   "directions": "The shophouse is in your own area, on the Tabuan and Stutong side of Kuching, about 2 km away in a straight line from the Tabuan Jaya and Stutong neighbourhoods.",
+   "services_offered": [
+    "ECU repair",
+    "Wiring and troubleshooting",
+    "Custom-made car parts",
+    "Automotive repairing tools"
+   ],
+   "whatsapp_text": "Hi ZATS, I'm in Tabuan Jaya. My car's ECU is acting up. Can I send photos?",
+   "translations": {
+    "ms": {
+     "h1": "Pembaikan ECU dan pendawaian di Tabuan Jaya dan Stutong"
+    },
+    "zh": {
+     "h1": "Tabuan Jaya和Stutong的汽车电脑与线路维修"
+    }
+   }
+  },
+  {
+   "slug": "pending",
+   "url_path": "areas/pending/",
+   "service": "ECU repair",
+   "area": "Pending",
+   "distance_km": 2,
+   "title": "ECU and Module Repair Pending | ZATS Kuching",
+   "meta_description": "Module, ECU and wiring support for Pending workshops and drivers, from the ZATS bench in Taman Mabel, Kuching. Send the module label on WhatsApp first.",
+   "h1": "Module and wiring support for Pending workshops",
+   "intro": "Workshops in the Pending industrial area can pass ECU, ABS module and wiring jobs to ZATS at Taman Mabel, Kuching. WhatsApp a photo of the part and we will talk it through.",
+   "directions": "Pending is an industrial area of Kuching, and Taman Mabel is on the Tabuan side, about 2 km away in a straight line.",
+   "services_offered": [
+    "ECU repair",
+    "Wiring and troubleshooting",
+    "Custom-made car parts",
+    "Automotive repairing tools"
+   ],
+   "whatsapp_text": "Hi ZATS, I'm at a workshop in Pending. I have a module to check. Can I send photos?",
+   "translations": {
+    "ms": {
+     "h1": "Sokongan modul dan pendawaian untuk bengkel di Pending"
+    },
+    "zh": {
+     "h1": "为Pending修车厂提供模块与线路支持"
+    }
+   }
+  },
+  {
+   "slug": "stampin",
+   "url_path": "areas/stampin/",
+   "service": "ECU repair",
+   "area": "Stampin",
+   "distance_km": 2,
+   "title": "ECU Repair near Stampin and Batu Lintang | ZATS",
+   "meta_description": "ECU, ABS module and wiring help for Stampin, Batu Lintang and Kenyalang drivers at the ZATS shophouse in Taman Mabel, Kuching. WhatsApp photos first.",
+   "h1": "ECU and ABS module help for Stampin drivers",
+   "intro": "Stampin, Batu Lintang and Kenyalang are a short hop from ZATS at Taman Mabel, Kuching, where ECU, ABS and wiring faults are diagnosed. Send us a WhatsApp photo to get started.",
+   "directions": "Taman Mabel is on the Tabuan side of Kuching, about 2 km from Stampin in a straight line. Batu Lintang and Kenyalang are in the same general part of town.",
+   "services_offered": [
+    "ECU repair",
+    "Wiring and troubleshooting",
+    "Custom-made car parts",
+    "Automotive repairing tools"
+   ],
+   "whatsapp_text": "Hi ZATS, I'm near Stampin. My car shows an ABS light. Can I send photos?",
+   "translations": {
+    "ms": {
+     "h1": "Bantuan ECU dan modul ABS untuk pemandu Stampin"
+    },
+    "zh": {
+     "h1": "为Stampin车主提供ECU与ABS模块支持"
+    }
+   }
+  },
+  {
+   "slug": "batu-kawa",
+   "url_path": "areas/batu-kawa/",
+   "service": "ECU repair",
+   "area": "Batu Kawa",
+   "distance_km": 7,
+   "title": "ECU Repair for Batu Kawa Drivers | ZATS Kuching",
+   "meta_description": "ECU, ABS module and wiring help for Batu Kawa and Kota Sentosa drivers at the ZATS shophouse in Taman Mabel, Kuching. Send photos on WhatsApp first.",
+   "h1": "ECU and wiring repair for Batu Kawa drivers",
+   "intro": "ZATS handles stubborn ECU or wiring trouble from Batu Kawa and Kota Sentosa at the Taman Mabel shophouse in Kuching. A quick WhatsApp photo before you leave saves a wasted trip.",
+   "directions": "Taman Mabel is on the Tabuan side of Kuching, about 7 km from Batu Kawa in a straight line. Kota Sentosa is a similar side of the city.",
+   "services_offered": [
+    "ECU repair",
+    "Wiring and troubleshooting",
+    "Custom-made car parts",
+    "Automotive repairing tools"
+   ],
+   "whatsapp_text": "Hi ZATS, I'm in Batu Kawa. I have an ECU to check. Can I send photos first?",
+   "translations": {
+    "ms": {
+     "h1": "Pembaikan ECU dan pendawaian untuk pemandu Batu Kawa"
+    },
+    "zh": {
+     "h1": "为峇都加威车主提供汽车电脑与线路维修"
+    }
+   }
+  },
+  {
+   "slug": "petra-jaya",
+   "url_path": "areas/petra-jaya/",
+   "service": "ECU repair",
+   "area": "Petra Jaya",
+   "distance_km": 6,
+   "title": "ECU and ABS Module Repair Petra Jaya | ZATS",
+   "meta_description": "ECU, ABS module and wiring help for Petra Jaya drivers, at the ZATS shophouse in Taman Mabel, Kuching. Send a photo of your module on WhatsApp first.",
+   "h1": "ECU and ABS module help for Petra Jaya drivers",
+   "intro": "ZATS in Taman Mabel, Kuching works on ECU, ABS module and wiring faults, and Petra Jaya drivers are welcome to send theirs. Share a photo of the module label on WhatsApp and we will advise.",
+   "directions": "Petra Jaya is across Kuching from us. Taman Mabel is on the Tabuan side, about 6 km away in a straight line.",
+   "services_offered": [
+    "ECU repair",
+    "Wiring and troubleshooting",
+    "Custom-made car parts",
+    "Automotive repairing tools"
+   ],
+   "whatsapp_text": "Hi ZATS, I'm in Petra Jaya. My car has a module problem. Can I send photos?",
+   "translations": {
+    "ms": {
+     "h1": "Bantuan ECU dan modul ABS untuk pemandu Petra Jaya"
+    },
+    "zh": {
+     "h1": "为Petra Jaya车主提供ECU与ABS模块支持"
+    }
+   }
+  },
+  {
+   "slug": "matang",
+   "url_path": "areas/matang/",
+   "service": "ECU repair",
+   "area": "Matang",
+   "distance_km": 14,
+   "title": "ECU Repair near Matang | ZATS Kuching Taman Mabel",
+   "meta_description": "ECU, ABS module and wiring help for Matang drivers at the ZATS shophouse in Taman Mabel, Kuching. Message a photo on WhatsApp before you make the trip.",
+   "h1": "ECU and wiring repair for Matang drivers",
+   "intro": "From Matang, ZATS at Taman Mabel in Kuching is where ECU, ABS module and electrical faults get checked on the bench. Ask first by WhatsApp with a photo, so the journey is worthwhile.",
+   "directions": "Taman Mabel is on the Tabuan side of Kuching, about 14 km from Matang in a straight line.",
+   "services_offered": [
+    "ECU repair",
+    "Wiring and troubleshooting",
+    "Custom-made car parts",
+    "Automotive repairing tools"
+   ],
+   "whatsapp_text": "Hi ZATS, I'm in Matang. My car shows an ECU warning. Can I send photos?",
+   "translations": {
+    "ms": {
+     "h1": "Pembaikan ECU dan pendawaian untuk pemandu Matang"
+    },
+    "zh": {
+     "h1": "为Matang车主提供汽车电脑与线路维修"
+    }
+   }
+  },
+  {
+   "slug": "kota-samarahan",
+   "url_path": "areas/kota-samarahan/",
+   "service": "ECU repair",
+   "area": "Kota Samarahan",
+   "distance_km": 17,
+   "title": "ECU Repair near Kota Samarahan | ZATS Kuching",
+   "meta_description": "ECU, ABS module and wiring help for Kota Samarahan and UNIMAS area drivers, at the ZATS shophouse in Taman Mabel, Kuching. Send photos on WhatsApp first.",
+   "h1": "ECU and wiring repair for Kota Samarahan drivers",
+   "intro": "Kota Samarahan drivers, including those around Desa Ilmu and UNIMAS, can get ECU, ABS module and wiring help at the ZATS shophouse in Taman Mabel, Kuching. WhatsApp us a photo to begin.",
+   "directions": "Taman Mabel is on the Tabuan side of Kuching, about 17 km away in a straight line from Kota Samarahan.",
+   "services_offered": [
+    "ECU repair",
+    "Wiring and troubleshooting",
+    "Custom-made car parts",
+    "Automotive repairing tools"
+   ],
+   "whatsapp_text": "Hi ZATS, I'm in Kota Samarahan. My car has an ABS fault. Can I send photos?",
+   "translations": {
+    "ms": {
+     "h1": "Pembaikan ECU dan pendawaian untuk pemandu Kota Samarahan"
+    },
+    "zh": {
+     "h1": "为三马拉汉车主提供汽车电脑与线路维修"
+    }
+   }
+  },
+  {
+   "slug": "siburan",
+   "url_path": "areas/siburan/",
+   "service": "ECU repair",
+   "area": "Siburan",
+   "distance_km": 20,
+   "title": "ECU Repair near Siburan | ZATS Taman Mabel Kuching",
+   "meta_description": "ECU, ABS module and wiring help for Siburan drivers, at the ZATS shophouse in Taman Mabel, Kuching. Message a photo on WhatsApp before you make the trip.",
+   "h1": "ECU and ABS module help for Siburan drivers",
+   "intro": "Siburan owners with a misbehaving ECU or ABS unit can send details to ZATS, whose shophouse is in Taman Mabel, Kuching. Begin with a photo on WhatsApp and we will advise what to bring.",
+   "directions": "Siburan is south of the city. Taman Mabel is on the Tabuan side of Kuching, about 20 km away in a straight line.",
+   "services_offered": [
+    "ECU repair",
+    "Wiring and troubleshooting",
+    "Custom-made car parts",
+    "Automotive repairing tools"
+   ],
+   "whatsapp_text": "Hi ZATS, I'm in Siburan. My car has an engine ECU problem. Can I send photos?",
+   "translations": {
+    "ms": {
+     "h1": "Bantuan ECU dan modul ABS untuk pemandu Siburan"
+    },
+    "zh": {
+     "h1": "为Siburan车主提供ECU与ABS模块支持"
+    }
+   }
+  },
+  {
+   "slug": "santubong",
+   "url_path": "areas/santubong/",
+   "service": "ECU repair",
+   "area": "Santubong",
+   "distance_km": 21,
+   "title": "ECU Repair for Santubong and Bako | ZATS Kuching",
+   "meta_description": "ECU, ABS module and wiring help for Santubong and Bako side drivers, at the ZATS shophouse in Taman Mabel, Kuching. WhatsApp a photo before you travel.",
+   "h1": "ECU and wiring repair for Santubong drivers",
+   "intro": "Living out on the Santubong peninsula or toward Bako? Our Taman Mabel bench in Kuching takes on ECU, ABS and wiring faults, so share a WhatsApp photo and we will guide you.",
+   "directions": "Santubong is the coastal peninsula north of Kuching. Taman Mabel is on the Tabuan side of the city, about 21 km away in a straight line.",
+   "services_offered": [
+    "ECU repair",
+    "Wiring and troubleshooting",
+    "Custom-made car parts",
+    "Automotive repairing tools"
+   ],
+   "whatsapp_text": "Hi ZATS, I'm in Santubong. My car has a wiring problem. Can I send photos?",
+   "translations": {
+    "ms": {
+     "h1": "Pembaikan ECU dan pendawaian untuk pemandu Santubong"
+    },
+    "zh": {
+     "h1": "为山都望车主提供汽车电脑与线路维修"
+    }
+   }
+  },
+  {
+   "slug": "bau",
+   "url_path": "areas/bau/",
+   "service": "ECU repair",
+   "area": "Bau",
+   "distance_km": 27,
+   "title": "ECU Repair near Bau | ZATS Kuching Taman Mabel",
+   "meta_description": "ECU, ABS module and wiring help for Bau drivers, at the ZATS shophouse in Taman Mabel, Kuching. WhatsApp a photo first so the drive is worth making.",
+   "h1": "ECU and wiring repair for Bau drivers",
+   "intro": "Bau drivers are welcome to send ECU, ABS or wiring problems to our Taman Mabel shophouse in Kuching, where the work is done. Begin with a WhatsApp photo and we will reply honestly.",
+   "directions": "Bau is south-west of Kuching. Taman Mabel is on the Tabuan side of the city, about 27 km away in a straight line.",
+   "services_offered": [
+    "ECU repair",
+    "Wiring and troubleshooting",
+    "Custom-made car parts",
+    "Automotive repairing tools"
+   ],
+   "whatsapp_text": "Hi ZATS, I'm in Bau. My car shows an ABS light. Can I send photos?",
+   "translations": {
+    "ms": {
+     "h1": "Pembaikan ECU dan pendawaian untuk pemandu Bau"
+    },
+    "zh": {
+     "h1": "为石隆门车主提供汽车电脑与线路维修"
+    }
+   }
+  },
+  {
+   "slug": "asajaya",
+   "url_path": "areas/asajaya/",
+   "service": "ECU repair",
+   "area": "Asajaya",
+   "distance_km": 26,
+   "title": "ECU Repair near Asajaya | ZATS Taman Mabel Kuching",
+   "meta_description": "ECU, ABS module and wiring help for Asajaya drivers, at the ZATS shophouse in Taman Mabel, Kuching. Message a photo on WhatsApp before making the trip.",
+   "h1": "ECU and ABS module help for Asajaya drivers",
+   "intro": "Asajaya drivers get module and wiring checks from ZATS at Taman Mabel, Kuching. Message us a photo of the faulty part first, and only come in once we agree it is sensible.",
+   "directions": "Asajaya lies east of Kuching. Taman Mabel is on the Tabuan side of the city, about 26 km away in a straight line.",
+   "services_offered": [
+    "ECU repair",
+    "Wiring and troubleshooting",
+    "Custom-made car parts",
+    "Automotive repairing tools"
+   ],
+   "whatsapp_text": "Hi ZATS, I'm in Asajaya. My car has an ECU problem. Can I send photos?",
+   "translations": {
+    "ms": {
+     "h1": "Bantuan ECU dan modul ABS untuk pemandu Asajaya"
+    },
+    "zh": {
+     "h1": "为Asajaya车主提供ECU与ABS模块支持"
+    }
+   }
+  }
+ ]
+}
