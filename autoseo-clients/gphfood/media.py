@@ -36,6 +36,21 @@ save(p3, 'dining-room', [960, 1440]); save(p3.crop((1250, 0, 2048, 1536)), 'mura
 p5 = blur(src('p05'), [(0, 1230, 1536, 1760)], 26); save(p5.crop((0, 0, 1536, 1920)), 'shopfront', [480, 900])
 # OG 1200x630 JPG from the real claypot
 og = crop_ratio(h, 1200, 630, fy=.55).resize((1200, 630), Image.LANCZOS); og.save(os.path.join(OUT, 'og-gphfood-1200x630.jpg'), 'JPEG', quality=80, optimize=True, progressive=True)
+# article images (Bridge image gate: each article has its own file img/articles/<slug>.webp + its own share image <slug>.jpg).
+# Photos get a 3:2 crop (cards elsewhere use 4:5); posters are shown whole on the soy-brown band so no text is cut.
+ART = os.path.join(OUT, 'articles'); os.makedirs(ART, exist_ok=True)
+def fit(im, rw, rh, W):
+    H = round(W * rh / rw); bg = Image.new('RGB', (W, H), (59, 36, 22)); r = im.copy(); r.thumbnail((W, H), Image.LANCZOS)
+    bg.paste(r, ((W - r.width) // 2, (H - r.height) // 2)); return bg
+for slug, p, poster, fy in [('we-are-back-pulai-mutiara', 'p29', True, .5), ('pontian-style-claypot-bak-kut-teh', 'p30', False, .5),
+                            ('cook-bak-kut-teh-at-home-herbal-pack', 'p15', False, .4), ('lnp-braised-sauce-ideas', 'p27', False, .6),
+                            ('pontian-take-home-dishes', 'p28', True, .5)]:
+    im = src(p)
+    hero = fit(im, 3, 2, 1200) if poster else crop_ratio(im, 3, 2, fy=fy).resize((1200, 800), Image.LANCZOS)
+    hero.save(os.path.join(ART, slug + '.webp'), 'WEBP', quality=78, method=6)
+    og = fit(im, 1200, 630, 1200) if poster else crop_ratio(im, 1200, 630, fy=fy).resize((1200, 630), Image.LANCZOS)
+    og.save(os.path.join(ART, slug + '.jpg'), 'JPEG', quality=80, optimize=True, progressive=True)
+    assert os.path.getsize(os.path.join(ART, slug + '.jpg')) < 300_000
 # icons
 for s in (32, 192, 512): lg.resize((s, s), Image.LANCZOS).save(os.path.join(OUT, f'icon-{s}.png'), optimize=True)
 # reels (2 of 4; the Li Shizhen reel (medical claims) and the clean-bowls TikTok repost stay in the bank unused).

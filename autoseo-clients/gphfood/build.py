@@ -322,11 +322,17 @@ def reels(c):
     return f'<section class="sec reels-sec"><div class="wrap"><h2>{E(c.ui["reels_h"])}</h2><p class="sub">{E(c.ui["reels_p"])}</p><ul class="reels">{lis}</ul></div></section>'
 
 
+def art_pic(c, k, alt, sizes, eager=False):
+    """An article's own image (img/articles/<slug>.webp, 1200x800); the Bridge image gate wants one per article."""
+    load = 'fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"'
+    return f'<img src="{c.u(f"img/articles/{k}.webp")}" width="1200" height="800" alt="{E(alt)}" {load}>'
+
+
 def art_cards(c, keys, hub=False):
     lis = ''
     for k in keys:
         a = c.s['articles'][k]
-        lis += (f'<li><a class="acard" href="{c.lu(f"articles/{k}/")}"><span class="fr">{pic(c, a["img"], a["img_alt"], sizes="(min-width: 960px) 360px, 92vw")}</span>'
+        lis += (f'<li><a class="acard" href="{c.lu(f"articles/{k}/")}"><span class="fr">{art_pic(c, k, a["img_alt"], "")}</span>'
                 f'<span class="ab"><time datetime="{a["date"]}">{a["date"]}</time><b>{E(a["h1"])}</b><span>{E(a["desc"])}</span></span></a></li>')
     return f'<ul class="acards"{" id=\"articles-list\"" if hub else ""}>{lis}</ul>'
 
@@ -493,9 +499,8 @@ def page_area(c, a):
 def page_article(c, k):
     a = c.s['articles'][k]
     trail = [(c.ui['nav_home'], ''), (c.s['pages']['articles/']['h1'], 'articles/'), (a['h1'], c.path)]
-    big = IMG[a['img']][-1]
     ld = [org_ld(c), crumbs_ld(c, trail), {'@type': 'BlogPosting', 'headline': a['h1'], 'description': a['desc'], 'inLanguage': c.L['hreflang'],
-          'datePublished': a['date'], 'dateModified': a['date'], 'image': absu(f'img/{a["img"]}-{big[0]}.webp'),
+          'datePublished': a['date'], 'dateModified': a['date'], 'image': [absu(f'img/articles/{k}.jpg'), absu(f'img/articles/{k}.webp')],
           'mainEntityOfPage': absu(c.site_path), 'author': {'@type': 'Organization', 'name': F['name'], '@id': absu() + '#restaurant'},
           'publisher': {'@id': absu() + '#restaurant'}}]
     body = ''
@@ -506,13 +511,13 @@ def page_article(c, k):
     more = [x for x in ARTS if x != k][:3]
     main = f'''<article class="art"><div class="wrap narrow">{crumbs(c, trail)}
 <h1>{E(a['h1'])}</h1><p class="meta"><time datetime="{a['date']}">{c.ui['published']} {a['date']}</time> · {E(F['name'])}</p>
-<figure class="afig">{pic(c, a['img'], a['img_alt'], sizes='(min-width: 960px) 720px, 92vw', eager=True)}</figure>
+<figure class="afig">{art_pic(c, k, a['img_alt'], '(min-width: 960px) 720px, 92vw', eager=True)}</figure>
 <p class="lead">{E(a['lead'])}</p>
 <div class="prose">{body}</div>
 </div></article>
 <section class="sec alt"><div class="wrap"><h2>{E(c.ui['related_h'])}</h2>{art_cards(c, more)}</div></section>
 {cta_band(c, c.s['home']['end_h'], c.s['home']['end_p'], 'wa_default', 'whatsapp_end')}'''
-    return head(c, a['title'], a['desc'], ld, og_type='article') + header(c) + f'<main id="main">{main}</main>' + footer(c)
+    return head(c, a['title'], a['desc'], ld, og_img=f'img/articles/{k}.jpg', og_type='article') + header(c) + f'<main id="main">{main}</main>' + footer(c)
 
 
 # ---------- search index (rule 31), one per language, URLs relative to <lang>/menu/ ----------
@@ -533,7 +538,7 @@ def search_index(L):
     for a in AREAS:
         items.append({'t': 'page', 'n': s['areas'][a]['h1'], 'u': rel(f'areas/bak-kut-teh-{a}/'), 'c': s['ui']['nav_areas']})
     for a in ARTS:
-        items.append({'t': 'article', 'n': s['articles'][a]['h1'], 'u': rel(f'articles/{a}/'), 'i': thumb(s['articles'][a]['img'])})
+        items.append({'t': 'article', 'n': s['articles'][a]['h1'], 'u': rel(f'articles/{a}/'), 'i': c.u(f'img/articles/{a}.webp')})
     return json.dumps({'v': 1, 'items': items}, ensure_ascii=False, separators=(',', ':'))
 
 
