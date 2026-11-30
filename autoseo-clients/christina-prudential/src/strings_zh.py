@@ -341,3 +341,289 @@ HOME.update({'why_h2': '聊一次，您可以得到什么', 'why': ['用浅白�
 _TITLES = ['医疗卡保险，马来西亚代理咨询 | Christina Ang', '人寿保险，马来西亚代理咨询 | Christina Ang', '重大疾病保险，马来西亚代理咨询 | Christina Ang', '个人意外保险，马来西亚代理咨询 | Christina Ang', '储蓄计划，马来西亚代理咨询 | Christina Ang', '车险，马来西亚代理咨询 | Christina Ang', '屋险，马来西亚代理咨询 | Christina Ang', '教育金计划，马来西亚代理咨询 | Christina Ang']
 for _s, _t in zip(SERVICES, _TITLES):
     _s['title'] = _t
+
+# Verified-facts pass, cheap translation of strings_en.py 30 Nov 2026
+UI.update({"brand_sub": "Prudential 顾问，新山", "quote_cta": "索取报价", "nav_areas": "地区"})
+HOME.update({
+    "title": "新山保险代理：医疗卡、人寿与储蓄 | Christina Ang",
+    "desc": "Christina Ang，Prudential 保险与财务顾问，在新山 Southkey 工作。可以向她索取医疗卡、人寿、储蓄、车险或屋险的报价。",
+    "h1": "新山的医疗卡、人寿与家庭保险",
+    "lead": "Christina Ang（琳惠），自 2019 年起在 Southkey 担任 Prudential 顾问。欢迎向她索取报价。",
+    "portrait_alt": "Christina Ang，新山的保险与财务顾问",
+    "profile_name": "Christina Ang 琳惠",
+    "profile_role": "保险与财务顾问，Prudential Assurance Malaysia Berhad，Southkey",
+    "areas_h2": "协助 Southkey 和新山一带的家庭",
+    "areas_p": "Christina 来自 Johor Bahru，在 Southkey 工作。请选择您所在的地区。",
+})
+ABOUT.update({
+    "lead": "自 2019 年起，在新山 Southkey 担任 Prudential 的保险与财务顾问。",
+    "paras": [
+        "Christina Ang（琳惠）来自 Johor Bahru。自 2019 年 9 月起，她在 Southkey 担任 Prudential Assurance Malaysia Berhad 的保险与财务顾问。",
+        "她协助个人和家庭了解八种保障：医疗卡、人寿保险、重大疾病、个人意外、储蓄、教育金、车险和屋险。",
+        "她的目标很简单：先聆听，用浅白的话讲解各种选择，并与您一起细看保险公司自己的文件，让您在做决定之前，清楚知道一个计划保什么、不保什么。",
+    ],
+})
+DISCLAIMER_EXTRA = DISCLAIMER_EXTRA + " Prudential Assurance Malaysia Berhad 是 Prudential plc 的间接子公司。两者都与美国的 Prudential Financial, Inc. 没有关联。"
+SCHEMA.update({"desc": "Christina Ang（琳惠）是 Prudential Assurance Malaysia Berhad 的保险与财务顾问，在新山 Southkey 工作，协助大家了解医疗卡、人寿、重大疾病、个人意外、储蓄、教育金、车险和屋险。",
+               "job": "保险与财务顾问"})
+LLMS.update({"summary": "Christina Ang（琳惠）是 Prudential Assurance Malaysia Berhad 的保险与财务顾问，自 2019 年 9 月起在新山 Southkey 工作，用浅白的话讲解八种保障：医疗卡、人寿保险、重大疾病、个人意外、储蓄、教育金、车险和屋险。这是她自己的咨询网站，并非任何 Prudential 公司的官方网站。联络方式：Facebook 信息。"})
+_TITLES = ["新山医疗卡保险，索取报价 | Christina Ang", "新山人寿保险，索取报价 | Christina Ang",
+           "新山重大疾病保险，索取报价 | Christina Ang", "新山个人意外保险，索取报价 | Christina Ang",
+           "新山储蓄计划，向代理咨询 | Christina Ang", "新山车险，索取报价 | Christina Ang",
+           "新山屋险，索取报价 | Christina Ang", "新山教育金计划，索取报价 | Christina Ang"]
+for _s, _t in zip(SERVICES, _TITLES):
+    _s["title"] = _t
+
+QUOTE = {
+    "h2": "向 Christina 索取报价",
+    "p": "填写四项简单资料，我们会为您整理成一则信息，让您在 Facebook 发给 Christina。",
+    "l_cover": "保障", "l_who": "为谁投保", "l_name": "您的姓名", "l_time": "方便聊天的时间", "l_note": "其他（选填）",
+    "who": ["我自己", "我的伴侣", "我的孩子", "我的父母", "我的家人"],
+    "time": ["工作日白天", "工作日晚上", "周末"],
+    "btn": "复制我的请求并打开 Facebook",
+    "done": "已复制。请将它贴在您发给 Christina 的 Facebook 信息里。",
+    "fail": "您的请求显示在下方。请复制，然后在 Facebook 发信息给 Christina。",
+    "msg_hi": "您好 Christina，我想索取报价。",
+    "msg_cover": "保障", "msg_who": "为谁", "msg_name": "姓名", "msg_time": "方便时间", "msg_note": "备注",
+    "safety": "请不要在这里填写身份证号码、医疗资料或银行资料。",
+}
+AREAS_HUB = {
+    "title": "Southkey 附近的保险代理，新山各地区 | Christina Ang",
+    "desc": "Christina Ang，在 Southkey 工作的 Prudential 顾问，协助新山 Southkey 附近各地区的家庭了解医疗卡、人寿、储蓄、车险和屋险。",
+    "h1": "新山 Southkey 一带的保险协助",
+    "lead": "Christina 来自 Johor Bahru，在 Southkey 工作。以下是附近的地区。",
+}
+
+
+AREAS = [
+  {
+    "slug": "kota-southkey",
+    "name": "Kota Southkey",
+    "title": "Kota Southkey 保险代理，新山 | Christina Ang",
+    "desc": "在 Kota Southkey 一带找保险代理？Prudential 的 Christina Ang 可以讲解医疗卡、人寿、储蓄、车险和屋险。发条信息就能开始。",
+    "h1": "Kota Southkey 及附近的保险代理",
+    "intro": "Kota Southkey 是 Christina Ang 的工作地点，她在 Southkey 为 Prudential 工作。如果您住在、工作或经常出现在 Kota Southkey 一带，可以用自己的话向她询问医疗卡、人寿或储蓄保障。开始很简单，发一条 Facebook 信息就行。",
+    "why": [
+      "Christina Ang（琳惠）来自 Johor Bahru，自 2019 年 9 月起在 Southkey 为 Prudential Assurance Malaysia Berhad 工作。",
+      "她可以就医疗卡、人寿、重大疾病、个人意外、储蓄、教育金、车险和屋险提供意见。",
+      "她与您一起细看保险公司自己的利益说明书和文件，您可以先发 Facebook 信息开始。"
+    ],
+    "faq": [
+      {
+        "q": "如果我住在 Kota Southkey，可以找 Christina 聊聊吗？",
+        "a": "可以。先在 Facebook 发信息，告诉 Christina 您在哪里、想了解什么，她会为您引路。"
+      },
+      {
+        "q": "我需要先到办公室吗？",
+        "a": "不需要。先发一条信息，Christina 会告诉您下一步。"
+      }
+    ]
+  },
+  {
+    "slug": "johor-bahru-city-centre",
+    "name": "Johor Bahru City Centre",
+    "title": "Johor Bahru City Centre（新山市中心） 保险代理，新山 | Christina Ang",
+    "desc": "住在或在 Johor Bahru City Centre（新山市中心）工作？Prudential 的 Christina Ang 用浅白的话讲解医疗卡、人寿、储蓄、车险和屋险。先发信息给她。",
+    "h1": "Johor Bahru City Centre（新山市中心）的保险代理",
+    "intro": "住在或在 Johor Bahru City Centre（新山市中心）工作的人，日子常常很忙，保险容易被排到后面。来自 Johor Bahru 的 Christina，可以用浅白的话帮您先理清最重要的事。有空时发条信息给她吧。",
+    "why": [
+      "她是新山人，是 Southkey 的保险与财务顾问。",
+      "八种保障任您选择：医疗卡、人寿、重大疾病、个人意外、储蓄、教育金、车险和屋险。",
+      "决定之前，您与她一起阅读保险公司自己的利益说明书和文件。先发 Facebook 信息就能开始。"
+    ],
+    "faq": [
+      {
+        "q": "Johor Bahru City Centre（新山市中心） 离得太远，不方便请 Christina 协助吗？",
+        "a": "无论您在 Johor Bahru City Centre（新山市中心） 的哪里，都可以先发 Facebook 信息。之后 Christina 会告诉您接下来怎么做。"
+      },
+      {
+        "q": "我需要先去办公室吗？",
+        "a": "开始时不需要。先发信息，Christina 会讲解下一步。"
+      }
+    ]
+  },
+  {
+    "slug": "taman-pelangi",
+    "name": "Taman Pelangi",
+    "title": "Taman Pelangi（彩虹花园） 保险代理，新山 | Christina Ang",
+    "desc": "在 Taman Pelangi（彩虹花园）找保险代理？Prudential 的 Christina Ang 可以为您讲解医疗卡、人寿、储蓄、车险和屋险。先发信息就行。",
+    "h1": "Taman Pelangi（彩虹花园）家庭的保险代理",
+    "intro": "如果您住在 Taman Pelangi（彩虹花园），正考虑医疗卡或为家人做保障，Christina 可以为您逐一讲解各种选择。她是新山人，在 Southkey 工作。不管问题看起来多基本，都可以问。",
+    "why": [
+      "Christina 自 2019 年 9 月起在 Southkey 为 Prudential Assurance Malaysia Berhad 工作。",
+      "医疗卡、人寿、重大疾病、个人意外、储蓄、教育金、车险或屋险，都可以问同一个人。",
+      "她用浅白的话讲解保险公司的利益说明书和文件。发一条 Facebook 信息就能开始。"
+    ],
+    "faq": [
+      {
+        "q": "Taman Pelangi（彩虹花园） 的人可以向 Christina 询问保险吗？",
+        "a": "可以。Taman Pelangi（彩虹花园） 的任何人都可以先在 Facebook 发信息，之后由 Christina 接手。"
+      },
+      {
+        "q": "提问之前，我一定要先去办公室吗？",
+        "a": "不用。先发信息给 Christina，她会告诉您下一步。"
+      }
+    ]
+  },
+  {
+    "slug": "taman-sentosa",
+    "name": "Taman Sentosa",
+    "title": "Taman Sentosa 保险代理，新山 | Christina Ang",
+    "desc": "Taman Sentosa 的家庭想把保险弄清楚？Prudential 的 Christina Ang 讲解医疗卡、人寿、储蓄、车险和屋险。今天就发信息给她。",
+    "h1": "Taman Sentosa 家庭的保险代理",
+    "intro": "Taman Sentosa 的家庭，也许正在考虑为父母、孩子或自己做保障。Christina 可以把八种保障并排摆出来，让您看清每一种的用途。她在新山的 Southkey 工作。",
+    "why": [
+      "Christina Ang（琳惠）来自 Johor Bahru，自 2019 年 9 月起在 Southkey 为 Prudential Assurance Malaysia Berhad 工作。",
+      "她可以就医疗卡、人寿、重大疾病、个人意外、储蓄、教育金、车险和屋险提供意见。",
+      "她与您一起细看保险公司自己的利益说明书和文件，您可以先发 Facebook 信息开始。"
+    ],
+    "faq": [
+      {
+        "q": "如果我住在 Taman Sentosa，可以找 Christina 聊聊吗？",
+        "a": "可以。先在 Facebook 发信息，告诉 Christina 您在哪里、想了解什么，她会为您引路。"
+      },
+      {
+        "q": "我需要先到办公室吗？",
+        "a": "不需要。先发一条信息，Christina 会告诉您下一步。"
+      }
+    ]
+  },
+  {
+    "slug": "larkin",
+    "name": "Larkin",
+    "title": "Larkin（拉金） 保险代理，新山 | Christina Ang",
+    "desc": "在 Larkin（拉金）附近找保险代理？Prudential 的 Christina Ang 可以讲解医疗卡、人寿、储蓄、车险和屋险。发一条 Facebook 信息就够了。",
+    "h1": "Larkin（拉金）家庭的保险代理",
+    "intro": "Larkin（拉金）是 Johor Bahru 的一部分，住在或在那里工作的人，都欢迎向 Christina 询问保障。不论您想了解医疗卡、储蓄，还是车险，她都先从聆听开始。然后与您一起细看保险公司自己的利益说明书。",
+    "why": [
+      "她是新山人，是 Southkey 的保险与财务顾问。",
+      "八种保障任您选择：医疗卡、人寿、重大疾病、个人意外、储蓄、教育金、车险和屋险。",
+      "决定之前，您与她一起阅读保险公司自己的利益说明书和文件。先发 Facebook 信息就能开始。"
+    ],
+    "faq": [
+      {
+        "q": "Larkin（拉金） 离得太远，不方便请 Christina 协助吗？",
+        "a": "无论您在 Larkin（拉金） 的哪里，都可以先发 Facebook 信息。之后 Christina 会告诉您接下来怎么做。"
+      },
+      {
+        "q": "我需要先去办公室吗？",
+        "a": "开始时不需要。先发信息，Christina 会讲解下一步。"
+      }
+    ]
+  },
+  {
+    "slug": "taman-molek",
+    "name": "Taman Molek",
+    "title": "Taman Molek（莫力花园） 保险代理，新山 | Christina Ang",
+    "desc": "Taman Molek（莫力花园）的家庭可以向 Prudential 的 Christina Ang 请教医疗卡、人寿、储蓄、车险和屋险，她用浅白的话讲解。请在 Facebook 发信息。",
+    "h1": "Taman Molek（莫力花园）家庭的保险代理",
+    "intro": "想把保险弄得更清楚的 Taman Molek（莫力花园）家庭，可以找 Christina Ang 聊聊。她会在您做任何决定之前，讲解一个计划的用途，以及它不保什么。发一条 Facebook 信息就能开始。",
+    "why": [
+      "Christina 自 2019 年 9 月起在 Southkey 为 Prudential Assurance Malaysia Berhad 工作。",
+      "医疗卡、人寿、重大疾病、个人意外、储蓄、教育金、车险或屋险，都可以问同一个人。",
+      "她用浅白的话讲解保险公司的利益说明书和文件。发一条 Facebook 信息就能开始。"
+    ],
+    "faq": [
+      {
+        "q": "Taman Molek（莫力花园） 的人可以向 Christina 询问保险吗？",
+        "a": "可以。Taman Molek（莫力花园） 的任何人都可以先在 Facebook 发信息，之后由 Christina 接手。"
+      },
+      {
+        "q": "提问之前，我一定要先去办公室吗？",
+        "a": "不用。先发信息给 Christina，她会告诉您下一步。"
+      }
+    ]
+  },
+  {
+    "slug": "taman-johor-jaya",
+    "name": "Taman Johor Jaya",
+    "title": "Taman Johor Jaya 保险代理，新山 | Christina Ang",
+    "desc": "需要 Taman Johor Jaya 一带的保险意见？Prudential 的 Christina Ang 简单讲解医疗卡、人寿、储蓄、车险和屋险。发信息就能开始。",
+    "h1": "Taman Johor Jaya 家庭的保险代理",
+    "intro": "住在 Taman Johor Jaya 的您，也许因为觉得保险很复杂，所以一直没谈。Christina 把它讲得简单，也从不硬推计划。她来自 Johor Bahru，乐意从您的问题开始。",
+    "why": [
+      "Christina Ang（琳惠）来自 Johor Bahru，自 2019 年 9 月起在 Southkey 为 Prudential Assurance Malaysia Berhad 工作。",
+      "她可以就医疗卡、人寿、重大疾病、个人意外、储蓄、教育金、车险和屋险提供意见。",
+      "她与您一起细看保险公司自己的利益说明书和文件，您可以先发 Facebook 信息开始。"
+    ],
+    "faq": [
+      {
+        "q": "如果我住在 Taman Johor Jaya，可以找 Christina 聊聊吗？",
+        "a": "可以。先在 Facebook 发信息，告诉 Christina 您在哪里、想了解什么，她会为您引路。"
+      },
+      {
+        "q": "我需要先到办公室吗？",
+        "a": "不需要。先发一条信息，Christina 会告诉您下一步。"
+      }
+    ]
+  },
+  {
+    "slug": "permas-jaya",
+    "name": "Permas Jaya",
+    "title": "Permas Jaya 保险代理，新山 | Christina Ang",
+    "desc": "住在 Permas Jaya、想了解保险？Prudential 的 Christina Ang 可以与您一起细看医疗卡、人寿、储蓄、车险和屋险。发信息就能开始。",
+    "h1": "Permas Jaya 家庭的保险代理",
+    "intro": "Permas Jaya 的居民，以及在那里工作的人，都是 Christina 服务的 Johor Bahru 社区的一分子。她可以与您逐一谈谈医疗卡、人寿、重大疾病和其他保障。先发一条简短信息，说明您的需要。",
+    "why": [
+      "她是新山人，是 Southkey 的保险与财务顾问。",
+      "八种保障任您选择：医疗卡、人寿、重大疾病、个人意外、储蓄、教育金、车险和屋险。",
+      "决定之前，您与她一起阅读保险公司自己的利益说明书和文件。先发 Facebook 信息就能开始。"
+    ],
+    "faq": [
+      {
+        "q": "Permas Jaya 离得太远，不方便请 Christina 协助吗？",
+        "a": "无论您在 Permas Jaya 的哪里，都可以先发 Facebook 信息。之后 Christina 会告诉您接下来怎么做。"
+      },
+      {
+        "q": "我需要先去办公室吗？",
+        "a": "开始时不需要。先发信息，Christina 会讲解下一步。"
+      }
+    ]
+  },
+  {
+    "slug": "skudai",
+    "name": "Skudai",
+    "title": "Skudai（士姑来） 保险代理，新山 | Christina Ang",
+    "desc": "在 Skudai（士姑来）一带找保险代理？Prudential 的 Christina Ang 讲解医疗卡、人寿、储蓄、车险和屋险。请在 Facebook 发信息给她。",
+    "h1": "Skudai（士姑来）家庭的保险代理",
+    "intro": "Skudai（士姑来）属于更广的 Johor Bahru 地区，任何住在、读书或工作在那里的人，Christina 都欢迎您提问。如果您正为家庭、第一份工作或房子做打算，她可以讲解该问哪些保障。她会与您一起细看保险公司的文件。",
+    "why": [
+      "Christina 自 2019 年 9 月起在 Southkey 为 Prudential Assurance Malaysia Berhad 工作。",
+      "医疗卡、人寿、重大疾病、个人意外、储蓄、教育金、车险或屋险，都可以问同一个人。",
+      "她用浅白的话讲解保险公司的利益说明书和文件。发一条 Facebook 信息就能开始。"
+    ],
+    "faq": [
+      {
+        "q": "Skudai（士姑来） 的人可以向 Christina 询问保险吗？",
+        "a": "可以。Skudai（士姑来） 的任何人都可以先在 Facebook 发信息，之后由 Christina 接手。"
+      },
+      {
+        "q": "提问之前，我一定要先去办公室吗？",
+        "a": "不用。先发信息给 Christina，她会告诉您下一步。"
+      }
+    ]
+  },
+  {
+    "slug": "bukit-indah",
+    "name": "Bukit Indah",
+    "title": "Bukit Indah 保险代理，新山 | Christina Ang",
+    "desc": "Bukit Indah 的家庭正在了解保险？Prudential 的 Christina Ang 可以讲解医疗卡、人寿、储蓄、车险和屋险。先在 Facebook 发信息。",
+    "h1": "Bukit Indah 家庭的保险代理",
+    "intro": "如果您住在 Bukit Indah，联系 Christina Ang 的方式和其他人一样：在 Facebook 发信息。她可以讲解自己负责的八种保障，包括教育金、车险和屋险。她来自 Johor Bahru，在 Southkey 工作。",
+    "why": [
+      "Christina Ang（琳惠）来自 Johor Bahru，自 2019 年 9 月起在 Southkey 为 Prudential Assurance Malaysia Berhad 工作。",
+      "她可以就医疗卡、人寿、重大疾病、个人意外、储蓄、教育金、车险和屋险提供意见。",
+      "她与您一起细看保险公司自己的利益说明书和文件，您可以先发 Facebook 信息开始。"
+    ],
+    "faq": [
+      {
+        "q": "如果我住在 Bukit Indah，可以找 Christina 聊聊吗？",
+        "a": "可以。先在 Facebook 发信息，告诉 Christina 您在哪里、想了解什么，她会为您引路。"
+      },
+      {
+        "q": "我需要先到办公室吗？",
+        "a": "不需要。先发一条信息，Christina 会告诉您下一步。"
+      }
+    ]
+  }
+]

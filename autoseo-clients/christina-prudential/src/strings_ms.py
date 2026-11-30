@@ -530,3 +530,289 @@ HOME.update({'why_h2': 'Apa yang anda dapat daripada satu sembang', 'why': ['Set
 _TITLES = ['Insurans kad perubatan Malaysia, tanya ejen | Christina Ang', 'Insurans hayat Malaysia, tanya ejen | Christina Ang', 'Insurans penyakit kritikal Malaysia, tanya ejen | Christina Ang', 'Insurans kemalangan diri Malaysia, tanya ejen | Christina Ang', 'Pelan simpanan Malaysia, tanya ejen | Christina Ang', 'Insurans kereta Malaysia, tanya ejen | Christina Ang', 'Insurans rumah Malaysia, tanya ejen | Christina Ang', 'Pelan dana pendidikan Malaysia, tanya ejen | Christina Ang']
 for _s, _t in zip(SERVICES, _TITLES):
     _s['title'] = _t
+
+# Verified-facts pass, cheap translation of strings_en.py 30 Nov 2026
+UI.update({"brand_sub": "Perunding Prudential, Johor Bahru", "quote_cta": "Dapatkan sebut harga", "nav_areas": "Kawasan"})
+HOME.update({
+    "title": "Ejen insurans Johor Bahru: kad perubatan, hayat & simpanan | Christina Ang",
+    "desc": "Christina Ang, perunding insurans dan kewangan Prudential di Southkey, Johor Bahru. Minta sebut harga untuk kad perubatan, hayat, simpanan, kereta atau rumah.",
+    "h1": "Kad perubatan, hayat & insurans keluarga di Johor Bahru",
+    "lead": "Christina Ang (琳惠), perunding Prudential di Southkey sejak 2019. Minta sebut harga daripadanya.",
+    "portrait_alt": "Christina Ang, perunding insurans dan kewangan di Johor Bahru",
+    "profile_name": "Christina Ang 琳惠",
+    "profile_role": "Perunding insurans dan kewangan, Prudential Assurance Malaysia Berhad, Southkey",
+    "areas_h2": "Membantu keluarga di sekitar Southkey dan Johor Bahru",
+    "areas_p": "Christina berasal dari Johor Bahru dan bekerja di Southkey. Pilih kawasan anda.",
+})
+ABOUT.update({
+    "lead": "Perunding insurans dan kewangan Prudential di Southkey, Johor Bahru, sejak 2019.",
+    "paras": [
+        "Christina Ang (琳惠) berasal dari Johor Bahru. Beliau telah menjadi Perunding Insurans dan Kewangan dengan Prudential Assurance Malaysia Berhad di Southkey sejak September 2019.",
+        "Beliau membantu individu dan keluarga meneliti lapan jenis perlindungan: kad perubatan, insurans hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, insurans kereta dan insurans rumah.",
+        "Matlamatnya mudah: mendengar dahulu, menerangkan pilihan dengan bahasa mudah, dan meneliti dokumen syarikat insurans sendiri bersama anda supaya anda tahu apa yang dilindungi dan tidak dilindungi oleh sesuatu pelan sebelum membuat keputusan.",
+    ],
+})
+DISCLAIMER_EXTRA = DISCLAIMER_EXTRA + " Prudential Assurance Malaysia Berhad ialah subsidiari tidak langsung Prudential plc. Kedua-duanya tidak bersekutu dengan Prudential Financial, Inc. di Amerika Syarikat."
+SCHEMA.update({"desc": "Christina Ang (琳惠) ialah perunding insurans dan kewangan dengan Prudential Assurance Malaysia Berhad di Southkey, Johor Bahru, yang membantu orang ramai dengan insurans kad perubatan, hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, kereta dan rumah.",
+               "job": "Perunding Insurans dan Kewangan"})
+LLMS.update({"summary": "Christina Ang (琳惠), perunding insurans dan kewangan dengan Prudential Assurance Malaysia Berhad di Southkey, Johor Bahru (sejak September 2019), menerangkan lapan jenis perlindungan dengan bahasa mudah: kad perubatan, insurans hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, insurans kereta dan insurans rumah. Ini ialah laman nasihat miliknya sendiri, bukan laman web rasmi mana-mana syarikat Prudential. Hubungi: mesej Facebook."})
+_TITLES = ["Insurans kad perubatan Johor Bahru, dapatkan sebut harga | Christina Ang", "Insurans hayat Johor Bahru, dapatkan sebut harga | Christina Ang",
+           "Insurans penyakit kritikal Johor Bahru, dapatkan sebut harga | Christina Ang", "Insurans kemalangan diri Johor Bahru, sebut harga | Christina Ang",
+           "Pelan simpanan Johor Bahru, bincang dengan ejen | Christina Ang", "Insurans kereta Johor Bahru, dapatkan sebut harga | Christina Ang",
+           "Insurans rumah Johor Bahru, dapatkan sebut harga | Christina Ang", "Pelan dana pendidikan Johor Bahru, dapatkan sebut harga | Christina Ang"]
+for _s, _t in zip(SERVICES, _TITLES):
+    _s["title"] = _t
+
+QUOTE = {
+    "h2": "Minta sebut harga daripada Christina",
+    "p": "Isi empat perkara ringkas. Kami jadikannya mesej untuk anda hantar kepada Christina di Facebook.",
+    "l_cover": "Perlindungan", "l_who": "Untuk siapa", "l_name": "Nama anda", "l_time": "Waktu sesuai untuk berbual", "l_note": "Lain-lain (pilihan)",
+    "who": ["Diri saya", "Pasangan saya", "Anak-anak saya", "Ibu bapa saya", "Keluarga saya"],
+    "time": ["Siang hari bekerja", "Malam hari bekerja", "Hujung minggu"],
+    "btn": "Salin permintaan saya dan buka Facebook",
+    "done": "Disalin. Tampalkan dalam mesej anda kepada Christina di Facebook.",
+    "fail": "Permintaan anda dipaparkan di bawah. Salin, kemudian mesej Christina di Facebook.",
+    "msg_hi": "Hai Christina, saya ingin minta sebut harga.",
+    "msg_cover": "Perlindungan", "msg_who": "Untuk", "msg_name": "Nama", "msg_time": "Waktu sesuai", "msg_note": "Catatan",
+    "safety": "Sila jangan masukkan nombor IC, butiran perubatan atau butiran bank di sini.",
+}
+AREAS_HUB = {
+    "title": "Ejen insurans berhampiran Southkey, Johor Bahru: kawasan | Christina Ang",
+    "desc": "Christina Ang, perunding Prudential di Southkey, membantu keluarga di kawasan Johor Bahru berhampiran Southkey dengan kad perubatan, hayat, simpanan, kereta dan rumah.",
+    "h1": "Bantuan insurans di sekitar Southkey, Johor Bahru",
+    "lead": "Christina berasal dari Johor Bahru dan bekerja di Southkey. Ini ialah kawasan berhampiran.",
+}
+
+
+AREAS = [
+  {
+    "slug": "kota-southkey",
+    "name": "Kota Southkey",
+    "title": "Ejen insurans Kota Southkey, Johor Bahru | Christina Ang",
+    "desc": "Mencari ejen insurans sekitar Kota Southkey? Christina Ang dari Prudential boleh terangkan kad perubatan, hayat, simpanan, kereta dan rumah. Mesej untuk bermula.",
+    "h1": "Ejen insurans untuk Kota Southkey dan sekitarnya",
+    "intro": "Kota Southkey ialah tempat Christina Ang berpangkalan, bersama Prudential di Southkey. Jika anda tinggal, bekerja atau sering berada di sekitar Kota Southkey, anda boleh bertanya tentang perlindungan kad perubatan, hayat atau simpanan dengan bahasa anda sendiri. Untuk bermula, cukup dengan satu mesej Facebook.",
+    "why": [
+      "Christina Ang (琳惠) berasal dari Johor Bahru dan bersama Prudential Assurance Malaysia Berhad di Southkey sejak September 2019.",
+      "Beliau boleh menasihati tentang kad perubatan, hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, insurans kereta dan rumah.",
+      "Beliau meneliti ilustrasi dan dokumen syarikat insurans sendiri bersama anda, dan anda boleh bermula dengan mesej Facebook."
+    ],
+    "faq": [
+      {
+        "q": "Bolehkah saya berbual dengan Christina jika saya tinggal di Kota Southkey?",
+        "a": "Boleh. Mulakan dengan mesej di Facebook, beritahu Christina di mana anda berada dan apa yang ingin anda fahami, dan beliau akan membimbing anda."
+      },
+      {
+        "q": "Perlukah saya ke pejabat untuk bermula?",
+        "a": "Tidak. Mulakan dengan satu mesej dan Christina akan memberitahu langkah seterusnya."
+      }
+    ]
+  },
+  {
+    "slug": "johor-bahru-city-centre",
+    "name": "Johor Bahru City Centre",
+    "title": "Ejen insurans Johor Bahru City Centre, Johor Bahru | Christina Ang",
+    "desc": "Tinggal atau bekerja di Johor Bahru City Centre? Christina Ang dari Prudential menerangkan kad perubatan, hayat, simpanan, kereta dan rumah dengan mudah. Mesej dahulu.",
+    "h1": "Ejen insurans untuk Johor Bahru City Centre",
+    "intro": "Mereka yang tinggal atau bekerja di Johor Bahru City Centre selalunya sibuk, dan insurans mudah terabai. Christina, yang berasal dari Johor Bahru, boleh membantu anda menyusun perkara yang paling penting dahulu, dengan bahasa mudah. Hantar mesej apabila anda ada masa terluang.",
+    "why": [
+      "Beliau orang Johor Bahru dan Perunding Insurans dan Kewangan di Southkey.",
+      "Lapan perlindungan untuk dipilih: kad perubatan, hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, kereta dan rumah.",
+      "Anda membaca ilustrasi dan dokumen syarikat insurans bersama-sama sebelum membuat keputusan. Mulakan dengan mesej Facebook."
+    ],
+    "faq": [
+      {
+        "q": "Adakah Johor Bahru City Centre terlalu jauh untuk meminta bantuan Christina?",
+        "a": "Anda boleh bermula dengan mesej Facebook dari mana-mana sahaja di Johor Bahru City Centre. Christina kemudian akan memberitahu apa yang berlaku seterusnya."
+      },
+      {
+        "q": "Perlukah saya ke pejabat dahulu?",
+        "a": "Tidak untuk bermula. Hantar mesej dahulu dan Christina akan menerangkan langkah seterusnya."
+      }
+    ]
+  },
+  {
+    "slug": "taman-pelangi",
+    "name": "Taman Pelangi",
+    "title": "Ejen insurans Taman Pelangi, Johor Bahru | Christina Ang",
+    "desc": "Perlukan ejen insurans di Taman Pelangi? Christina Ang dari Prudential boleh bantu terangkan kad perubatan, hayat, simpanan, kereta dan rumah. Mulakan dengan mesej.",
+    "h1": "Ejen insurans untuk keluarga Taman Pelangi",
+    "intro": "Jika anda tinggal di Taman Pelangi dan sedang memikirkan kad perubatan atau perlindungan untuk keluarga, Christina boleh menerangkan pilihan yang ada. Beliau orang Johor Bahru yang bekerja di Southkey. Tanyalah apa sahaja, walaupun nampak asas.",
+    "why": [
+      "Christina telah bekerja dengan Prudential Assurance Malaysia Berhad di Southkey sejak September 2019.",
+      "Seorang untuk ditanya tentang kad perubatan, hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, kereta atau rumah.",
+      "Beliau menerangkan ilustrasi dan dokumen syarikat insurans dengan bahasa mudah. Satu mesej Facebook sudah cukup untuk bermula."
+    ],
+    "faq": [
+      {
+        "q": "Bolehkah orang di Taman Pelangi bertanya Christina tentang insurans?",
+        "a": "Boleh. Sesiapa di Taman Pelangi boleh bermula dengan mesej di Facebook, dan Christina akan mengambil alih dari situ."
+      },
+      {
+        "q": "Mesti saya ke pejabat sebelum boleh bertanya?",
+        "a": "Tidak. Mesej Christina dahulu dan beliau akan memaklumkan langkah seterusnya."
+      }
+    ]
+  },
+  {
+    "slug": "taman-sentosa",
+    "name": "Taman Sentosa",
+    "title": "Ejen insurans Taman Sentosa, Johor Bahru | Christina Ang",
+    "desc": "Keluarga di Taman Sentosa mahu jawapan jelas tentang insurans? Christina Ang dari Prudential menerangkan kad perubatan, hayat, simpanan, kereta dan rumah. Mesej hari ini.",
+    "h1": "Ejen insurans untuk keluarga Taman Sentosa",
+    "intro": "Keluarga di Taman Sentosa mungkin sedang menimbang perlindungan untuk ibu bapa, anak atau diri sendiri. Christina boleh menyusun lapan jenis perlindungan secara bersebelahan supaya anda nampak fungsi setiap satu. Beliau bekerja di Southkey, Johor Bahru.",
+    "why": [
+      "Christina Ang (琳惠) berasal dari Johor Bahru dan bersama Prudential Assurance Malaysia Berhad di Southkey sejak September 2019.",
+      "Beliau boleh menasihati tentang kad perubatan, hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, insurans kereta dan rumah.",
+      "Beliau meneliti ilustrasi dan dokumen syarikat insurans sendiri bersama anda, dan anda boleh bermula dengan mesej Facebook."
+    ],
+    "faq": [
+      {
+        "q": "Bolehkah saya berbual dengan Christina jika saya tinggal di Taman Sentosa?",
+        "a": "Boleh. Mulakan dengan mesej di Facebook, beritahu Christina di mana anda berada dan apa yang ingin anda fahami, dan beliau akan membimbing anda."
+      },
+      {
+        "q": "Perlukah saya ke pejabat untuk bermula?",
+        "a": "Tidak. Mulakan dengan satu mesej dan Christina akan memberitahu langkah seterusnya."
+      }
+    ]
+  },
+  {
+    "slug": "larkin",
+    "name": "Larkin",
+    "title": "Ejen insurans Larkin, Johor Bahru | Christina Ang",
+    "desc": "Mencari ejen insurans berhampiran Larkin? Christina Ang dari Prudential boleh terangkan kad perubatan, hayat, simpanan, kereta dan rumah. Mesej Facebook sudah memadai.",
+    "h1": "Ejen insurans untuk keluarga Larkin",
+    "intro": "Larkin ialah sebahagian daripada Johor Bahru, dan sesiapa yang tinggal atau bekerja di sana dialu-alukan bertanya Christina tentang perlindungan. Sama ada anda ingin tahu tentang kad perubatan, simpanan atau sesuatu untuk kereta, beliau bermula dengan mendengar. Kemudian beliau membaca ilustrasi syarikat insurans bersama anda.",
+    "why": [
+      "Beliau orang Johor Bahru dan Perunding Insurans dan Kewangan di Southkey.",
+      "Lapan perlindungan untuk dipilih: kad perubatan, hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, kereta dan rumah.",
+      "Anda membaca ilustrasi dan dokumen syarikat insurans bersama-sama sebelum membuat keputusan. Mulakan dengan mesej Facebook."
+    ],
+    "faq": [
+      {
+        "q": "Adakah Larkin terlalu jauh untuk meminta bantuan Christina?",
+        "a": "Anda boleh bermula dengan mesej Facebook dari mana-mana sahaja di Larkin. Christina kemudian akan memberitahu apa yang berlaku seterusnya."
+      },
+      {
+        "q": "Perlukah saya ke pejabat dahulu?",
+        "a": "Tidak untuk bermula. Hantar mesej dahulu dan Christina akan menerangkan langkah seterusnya."
+      }
+    ]
+  },
+  {
+    "slug": "taman-molek",
+    "name": "Taman Molek",
+    "title": "Ejen insurans Taman Molek, Johor Bahru | Christina Ang",
+    "desc": "Keluarga Taman Molek boleh bertanya Christina Ang dari Prudential tentang kad perubatan, hayat, simpanan, kereta dan rumah, dengan bahasa mudah. Mesej di Facebook.",
+    "h1": "Ejen insurans untuk keluarga Taman Molek",
+    "intro": "Keluarga Taman Molek yang mahukan jawapan lebih jelas tentang insurans boleh berbual dengan Christina Ang. Beliau menerangkan fungsi sesuatu pelan, dan apa yang tidak dilindungi, sebelum anda membuat keputusan. Satu mesej Facebook sudah cukup untuk bermula.",
+    "why": [
+      "Christina telah bekerja dengan Prudential Assurance Malaysia Berhad di Southkey sejak September 2019.",
+      "Seorang untuk ditanya tentang kad perubatan, hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, kereta atau rumah.",
+      "Beliau menerangkan ilustrasi dan dokumen syarikat insurans dengan bahasa mudah. Satu mesej Facebook sudah cukup untuk bermula."
+    ],
+    "faq": [
+      {
+        "q": "Bolehkah orang di Taman Molek bertanya Christina tentang insurans?",
+        "a": "Boleh. Sesiapa di Taman Molek boleh bermula dengan mesej di Facebook, dan Christina akan mengambil alih dari situ."
+      },
+      {
+        "q": "Mesti saya ke pejabat sebelum boleh bertanya?",
+        "a": "Tidak. Mesej Christina dahulu dan beliau akan memaklumkan langkah seterusnya."
+      }
+    ]
+  },
+  {
+    "slug": "taman-johor-jaya",
+    "name": "Taman Johor Jaya",
+    "title": "Ejen insurans Taman Johor Jaya, Johor Bahru | Christina Ang",
+    "desc": "Perlukan nasihat insurans di Taman Johor Jaya? Christina Ang dari Prudential menerangkan kad perubatan, hayat, simpanan, kereta dan rumah dengan mudah. Mesej untuk bermula.",
+    "h1": "Ejen insurans untuk keluarga Taman Johor Jaya",
+    "intro": "Anda yang tinggal di Taman Johor Jaya mungkin menangguhkan perbincangan tentang insurans kerana ia terasa rumit. Christina memudahkannya dan tidak pernah menekan anda mengambil sesuatu pelan. Beliau berasal dari Johor Bahru dan gembira bermula daripada soalan anda.",
+    "why": [
+      "Christina Ang (琳惠) berasal dari Johor Bahru dan bersama Prudential Assurance Malaysia Berhad di Southkey sejak September 2019.",
+      "Beliau boleh menasihati tentang kad perubatan, hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, insurans kereta dan rumah.",
+      "Beliau meneliti ilustrasi dan dokumen syarikat insurans sendiri bersama anda, dan anda boleh bermula dengan mesej Facebook."
+    ],
+    "faq": [
+      {
+        "q": "Bolehkah saya berbual dengan Christina jika saya tinggal di Taman Johor Jaya?",
+        "a": "Boleh. Mulakan dengan mesej di Facebook, beritahu Christina di mana anda berada dan apa yang ingin anda fahami, dan beliau akan membimbing anda."
+      },
+      {
+        "q": "Perlukah saya ke pejabat untuk bermula?",
+        "a": "Tidak. Mulakan dengan satu mesej dan Christina akan memberitahu langkah seterusnya."
+      }
+    ]
+  },
+  {
+    "slug": "permas-jaya",
+    "name": "Permas Jaya",
+    "title": "Ejen insurans Permas Jaya, Johor Bahru | Christina Ang",
+    "desc": "Penduduk Permas Jaya mahu bantuan insurans? Christina Ang dari Prudential boleh teliti kad perubatan, hayat, simpanan, kereta dan rumah bersama anda. Mesej untuk bermula.",
+    "h1": "Ejen insurans untuk keluarga Permas Jaya",
+    "intro": "Penduduk Permas Jaya, dan mereka yang bekerja di sana, ialah sebahagian daripada komuniti Johor Bahru yang dilayan Christina. Beliau boleh berbincang tentang kad perubatan, hayat, penyakit kritikal dan perlindungan lain bersama anda, satu demi satu. Mulakan dengan mesej ringkas tentang keperluan anda.",
+    "why": [
+      "Beliau orang Johor Bahru dan Perunding Insurans dan Kewangan di Southkey.",
+      "Lapan perlindungan untuk dipilih: kad perubatan, hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, kereta dan rumah.",
+      "Anda membaca ilustrasi dan dokumen syarikat insurans bersama-sama sebelum membuat keputusan. Mulakan dengan mesej Facebook."
+    ],
+    "faq": [
+      {
+        "q": "Adakah Permas Jaya terlalu jauh untuk meminta bantuan Christina?",
+        "a": "Anda boleh bermula dengan mesej Facebook dari mana-mana sahaja di Permas Jaya. Christina kemudian akan memberitahu apa yang berlaku seterusnya."
+      },
+      {
+        "q": "Perlukah saya ke pejabat dahulu?",
+        "a": "Tidak untuk bermula. Hantar mesej dahulu dan Christina akan menerangkan langkah seterusnya."
+      }
+    ]
+  },
+  {
+    "slug": "skudai",
+    "name": "Skudai",
+    "title": "Ejen insurans Skudai, Johor Bahru | Christina Ang",
+    "desc": "Mencari ejen insurans sekitar Skudai? Christina Ang dari Prudential menerangkan kad perubatan, hayat, simpanan, kereta dan rumah. Hantar mesej Facebook kepadanya.",
+    "h1": "Ejen insurans untuk keluarga Skudai",
+    "intro": "Skudai ialah sebahagian daripada kawasan Johor Bahru yang lebih luas, dan Christina mengalu-alukan soalan daripada sesiapa yang tinggal, belajar atau bekerja di sana. Jika anda merancang untuk keluarga, pekerjaan pertama atau rumah, beliau boleh menerangkan perlindungan mana yang wajar ditanya. Beliau akan meneliti dokumen syarikat insurans bersama anda.",
+    "why": [
+      "Christina telah bekerja dengan Prudential Assurance Malaysia Berhad di Southkey sejak September 2019.",
+      "Seorang untuk ditanya tentang kad perubatan, hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, kereta atau rumah.",
+      "Beliau menerangkan ilustrasi dan dokumen syarikat insurans dengan bahasa mudah. Satu mesej Facebook sudah cukup untuk bermula."
+    ],
+    "faq": [
+      {
+        "q": "Bolehkah orang di Skudai bertanya Christina tentang insurans?",
+        "a": "Boleh. Sesiapa di Skudai boleh bermula dengan mesej di Facebook, dan Christina akan mengambil alih dari situ."
+      },
+      {
+        "q": "Mesti saya ke pejabat sebelum boleh bertanya?",
+        "a": "Tidak. Mesej Christina dahulu dan beliau akan memaklumkan langkah seterusnya."
+      }
+    ]
+  },
+  {
+    "slug": "bukit-indah",
+    "name": "Bukit Indah",
+    "title": "Ejen insurans Bukit Indah, Johor Bahru | Christina Ang",
+    "desc": "Keluarga Bukit Indah sedang meneroka insurans? Christina Ang dari Prudential boleh terangkan kad perubatan, hayat, simpanan, kereta dan rumah. Mulakan dengan mesej Facebook.",
+    "h1": "Ejen insurans untuk keluarga Bukit Indah",
+    "intro": "Jika anda tinggal di Bukit Indah, anda boleh menghubungi Christina Ang dengan cara yang sama seperti orang lain: mesej di Facebook. Beliau boleh menerangkan lapan perlindungan yang dikendalikannya, termasuk dana pendidikan, insurans kereta dan rumah. Beliau berasal dari Johor Bahru dan bekerja di Southkey.",
+    "why": [
+      "Christina Ang (琳惠) berasal dari Johor Bahru dan bersama Prudential Assurance Malaysia Berhad di Southkey sejak September 2019.",
+      "Beliau boleh menasihati tentang kad perubatan, hayat, penyakit kritikal, kemalangan diri, simpanan, dana pendidikan, insurans kereta dan rumah.",
+      "Beliau meneliti ilustrasi dan dokumen syarikat insurans sendiri bersama anda, dan anda boleh bermula dengan mesej Facebook."
+    ],
+    "faq": [
+      {
+        "q": "Bolehkah saya berbual dengan Christina jika saya tinggal di Bukit Indah?",
+        "a": "Boleh. Mulakan dengan mesej di Facebook, beritahu Christina di mana anda berada dan apa yang ingin anda fahami, dan beliau akan membimbing anda."
+      },
+      {
+        "q": "Perlukah saya ke pejabat untuk bermula?",
+        "a": "Tidak. Mulakan dengan satu mesej dan Christina akan memberitahu langkah seterusnya."
+      }
+    ]
+  }
+]

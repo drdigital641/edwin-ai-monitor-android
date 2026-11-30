@@ -3,7 +3,7 @@
   "slug": "christina-prudential",
   "person": "Christina Ang",
   "person_source": "inferred from Facebook username christina.ang.205554 (Edwin brief 30 Nov 2026)",
-  "role_en": "Prudential agent in Malaysia",
+  "role_en": "Insurance and Financial Consultant, Prudential Assurance Malaysia Bhd, Southkey",
   "country": "Malaysia",
   "insurer_life": "Prudential Assurance Malaysia Berhad",
   "takaful_or_conventional": "",
@@ -13,13 +13,32 @@
   "phone": "",
   "email": "",
   "address": "",
-  "town": "",
-  "chinese_name": "",
+  "town": "Johor Bahru",
+  "chinese_name": "琳惠",
   "agency_code": "",
   "agency_name": "",
   "licence_no": "",
   "logo": "",
-  "photos": [],
+  "photos": [
+    "resources/used/christina-portrait-from-edwin.jpg"
+  ],
   "future_live_domain": "christinaprudential.my",
-  "services": ["medical-card", "life-insurance", "critical-illness", "personal-accident", "savings-plan", "car-insurance", "home-insurance", "education-fund"]
+  "services": [
+    "medical-card",
+    "life-insurance",
+    "critical-illness",
+    "personal-accident",
+    "savings-plan",
+    "car-insurance",
+    "home-insurance",
+    "education-fund"
+  ],
+  "chinese_name_source": "her Facebook About (Grok/manual public read 30 Nov 2026, sources.md)",
+  "since": "2019-09-01",
+  "base_area": "Kota Southkey, Johor Bahru",
+  "portrait": "img/christina-ang-900w.webp",
+  "portrait_source": "Edwin 30 Nov 2026 11:08pm (Drive 1CQK8tpzznZscXfqTaM0CJxhHXQAMLcSq), 783x1080",
+  "portrait_alt_en": "Christina Ang, insurance and financial consultant in Johor Bahru",
+  "do_not_use": "Prudential CSC Southkey address/phone/hours as her NAP; other Christina Angs (SG Financial Alliance, PropertyGuru etc.)",
+  "brand_approval": "Prudential Brand & Communications approval needed before go-live (Edwin to arrange)"
 }

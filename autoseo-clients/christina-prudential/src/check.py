@@ -26,7 +26,7 @@ for root, _, files in os.walk(DIST):
     for f in files:
         p = os.path.join(root, f)
         rel = os.path.relpath(p, DIST)
-        if f.endswith(('.png', '.jpg', '.woff2', '.ico')):
+        if f.endswith(('.png', '.jpg', '.webp', '.woff2', '.ico')):
             if re.search(r'(?i)prudential|pru[-_]logo', f):
                 probs.append(f'{rel}: Prudential-named asset')
             continue

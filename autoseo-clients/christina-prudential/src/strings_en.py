@@ -662,3 +662,292 @@ HOME.update({'why_h2': 'What you get from one chat', 'why': ['Each cover explain
 _TITLES = ['Medical card insurance Malaysia, ask an agent | Christina Ang', 'Life insurance Malaysia, ask an agent | Christina Ang', 'Critical illness insurance Malaysia, ask an agent | Christina Ang', 'Personal accident insurance Malaysia, ask an agent | Christina Ang', 'Savings plan Malaysia, ask an agent | Christina Ang', 'Car insurance Malaysia, ask an agent | Christina Ang', 'Home insurance Malaysia, ask an agent | Christina Ang', 'Education fund plan Malaysia, ask an agent | Christina Ang']
 for _s, _t in zip(SERVICES, _TITLES):
     _s['title'] = _t
+
+
+# Verified-facts pass (Edwin 30 Nov 2026 11:09pm): portrait, 琳惠, PAMB Southkey since Sep 2019, Johor Bahru. Lead form helper.
+UI.update({"brand_sub": "Prudential consultant, Johor Bahru", "quote_cta": "Get a quote", "nav_areas": "Areas"})
+HOME.update({
+    "title": "Insurance agent Johor Bahru: medical card, life & savings | Christina Ang",
+    "desc": "Christina Ang, Prudential insurance and financial consultant at Southkey, Johor Bahru. Ask for a quote on medical card, life, savings, car or home cover.",
+    "h1": "Medical card, life & family insurance in Johor Bahru",
+    "lead": "Christina Ang (琳惠), Prudential consultant at Southkey since 2019. Ask her for a quote.",
+    "portrait_alt": "Christina Ang, insurance and financial consultant in Johor Bahru",
+    "profile_name": "Christina Ang 琳惠",
+    "profile_role": "Insurance and financial consultant, Prudential Assurance Malaysia Berhad, Southkey",
+    "areas_h2": "Helping families around Southkey and Johor Bahru",
+    "areas_p": "Christina is from Johor Bahru and works from Southkey. Pick your area.",
+})
+ABOUT.update({
+    "lead": "Insurance and financial consultant with Prudential at Southkey, Johor Bahru, since 2019.",
+    "paras": [
+        "Christina Ang (琳惠) is from Johor Bahru. She has been an Insurance and Financial Consultant with Prudential Assurance Malaysia Berhad at Southkey since September 2019.",
+        "She helps individuals and families look at eight kinds of cover: medical card, life insurance, critical illness, personal accident, savings, education fund, car insurance and home insurance.",
+        "Her aim is simple: listen first, explain the options in plain words, and go through the insurer's own documents with you so you know what a plan does and does not cover before you decide.",
+    ],
+})
+DISCLAIMER_EXTRA = DISCLAIMER_EXTRA + " Prudential Assurance Malaysia Berhad is an indirect subsidiary of Prudential plc. Neither is affiliated with Prudential Financial, Inc. in the United States."
+SCHEMA.update({"desc": "Christina Ang (琳惠) is an insurance and financial consultant with Prudential Assurance Malaysia Berhad at Southkey, Johor Bahru, helping people with medical card, life, critical illness, personal accident, savings, education fund, car and home insurance.",
+               "job": "Insurance and Financial Consultant"})
+LLMS.update({"summary": "Christina Ang (琳惠), an insurance and financial consultant with Prudential Assurance Malaysia Berhad at Southkey, Johor Bahru (since September 2019), explains eight kinds of cover in plain words: medical card, life insurance, critical illness, personal accident, savings, education fund, car insurance and home insurance. This is her own advisory website, not the official website of any Prudential company. Contact: Facebook message."})
+_TITLES = ["Medical card insurance Johor Bahru, get a quote | Christina Ang", "Life insurance Johor Bahru, get a quote | Christina Ang",
+           "Critical illness insurance Johor Bahru, get a quote | Christina Ang", "Personal accident insurance Johor Bahru, quote | Christina Ang",
+           "Savings plan Johor Bahru, talk to an agent | Christina Ang", "Car insurance Johor Bahru, get a quote | Christina Ang",
+           "Home insurance Johor Bahru, get a quote | Christina Ang", "Education fund plan Johor Bahru, get a quote | Christina Ang"]
+for _s, _t in zip(SERVICES, _TITLES):
+    _s["title"] = _t
+
+# Quote request helper: nothing is stored on this site. The form writes a message, copies it and opens Facebook.
+QUOTE = {
+    "h2": "Ask Christina for a quote",
+    "p": "Fill in four quick things. We turn it into a message for you to send Christina on Facebook.",
+    "l_cover": "Cover", "l_who": "Who is it for", "l_name": "Your name", "l_time": "Best time to chat", "l_note": "Anything else (optional)",
+    "who": ["Myself", "My partner", "My children", "My parents", "My family"],
+    "time": ["Weekday daytime", "Weekday evening", "Weekend"],
+    "btn": "Copy my request and open Facebook",
+    "done": "Copied. Paste it in your message to Christina on Facebook.",
+    "fail": "Your request is shown below. Copy it, then message Christina on Facebook.",
+    "msg_hi": "Hi Christina, I would like a quote.",
+    "msg_cover": "Cover", "msg_who": "For", "msg_name": "Name", "msg_time": "Best time", "msg_note": "Note",
+    "safety": "Please do not add your IC number, medical details or bank details here.",
+}
+AREAS_HUB = {
+    "title": "Insurance agent near Southkey, Johor Bahru: areas | Christina Ang",
+    "desc": "Christina Ang, Prudential consultant at Southkey, helps families in Johor Bahru areas near Southkey with medical card, life, savings, car and home cover.",
+    "h1": "Insurance help around Southkey, Johor Bahru",
+    "lead": "Christina is from Johor Bahru and works from Southkey. These are the areas nearby.",
+}
+
+
+# Area pages (Part A): ten Johor Bahru areas near Kota Southkey.
+AREAS = [
+  {
+    "slug": "kota-southkey",
+    "name": "Kota Southkey",
+    "title": "Insurance agent Kota Southkey, Johor Bahru | Christina Ang",
+    "desc": "Looking for an insurance agent around Kota Southkey? Christina Ang of Prudential can explain medical, life, savings, car and home cover. Message her to start.",
+    "h1": "Insurance agent for Kota Southkey and nearby",
+    "intro": "Kota Southkey is where Christina Ang is based, with Prudential at Southkey. If you live, work or spend time around Kota Southkey, you can ask her about medical card, life or savings cover in your own words. Starting is as simple as a Facebook message.",
+    "why": [
+      "Christina Ang (琳惠) is from Johor Bahru and has been with Prudential Assurance Malaysia Berhad at Southkey since September 2019.",
+      "She can advise on medical card, life, critical illness, personal accident, savings, education fund, car and home cover.",
+      "She goes through the insurer's own illustration and documents with you, and you can start with a Facebook message."
+    ],
+    "faq": [
+      {
+        "q": "Can I talk to Christina if I live in Kota Southkey?",
+        "a": "Yes. Start with a message on Facebook, tell Christina where you are and what you would like to understand, and she will guide you."
+      },
+      {
+        "q": "Do I need to visit an office to get started?",
+        "a": "No. Start with a message and Christina will tell you the next step."
+      }
+    ]
+  },
+  {
+    "slug": "johor-bahru-city-centre",
+    "name": "Johor Bahru City Centre",
+    "title": "Insurance agent Johor Bahru City Centre | Christina Ang",
+    "desc": "Live or work in Johor Bahru City Centre? Christina Ang of Prudential explains medical, life, savings, car and home cover in plain words. Message her to begin.",
+    "h1": "Insurance agent for Johor Bahru City Centre",
+    "intro": "People who live or work in Johor Bahru City Centre often have busy days, and insurance can slip down the list. Christina, who is from Johor Bahru, can help you sort out what matters first, in plain words. Send a message when you have a spare moment.",
+    "why": [
+      "She is a Johor Bahru local and an Insurance and Financial Consultant at Southkey.",
+      "Eight covers to choose from: medical card, life, critical illness, personal accident, savings, education fund, car and home.",
+      "You read the insurer's own illustration and documents together before you decide. Start with a Facebook message."
+    ],
+    "faq": [
+      {
+        "q": "Is Johor Bahru City Centre too far to ask Christina for help?",
+        "a": "You can start with a Facebook message from wherever you are in Johor Bahru City Centre. Christina will then tell you what happens next."
+      },
+      {
+        "q": "Do I need to visit an office first?",
+        "a": "Not to begin. Send a message first and Christina will explain the next step."
+      }
+    ]
+  },
+  {
+    "slug": "taman-pelangi",
+    "name": "Taman Pelangi",
+    "title": "Insurance agent Taman Pelangi, Johor Bahru | Christina Ang",
+    "desc": "Need an insurance agent in Taman Pelangi? Christina Ang of Prudential can talk you through medical, life, savings, car and home cover. Start with a message.",
+    "h1": "Insurance agent for Taman Pelangi families",
+    "intro": "If you live in Taman Pelangi and have been thinking about a medical card or protection for your family, Christina can walk you through the options. She is a Johor Bahru local who works from Southkey. Ask her anything, however basic it seems.",
+    "why": [
+      "Christina has worked with Prudential Assurance Malaysia Berhad at Southkey since September 2019.",
+      "One person to ask about medical card, life, critical illness, personal accident, savings, education fund, car or home cover.",
+      "She explains the insurer's illustration and documents with you in plain words. A Facebook message is all it takes to start."
+    ],
+    "faq": [
+      {
+        "q": "Can people in Taman Pelangi ask Christina about insurance?",
+        "a": "Yes. Anyone in Taman Pelangi can begin with a message on Facebook, and Christina will take it from there."
+      },
+      {
+        "q": "Must I go to an office before I can ask questions?",
+        "a": "No. Message Christina first and she will let you know the next step."
+      }
+    ]
+  },
+  {
+    "slug": "taman-sentosa",
+    "name": "Taman Sentosa",
+    "title": "Insurance agent Taman Sentosa, Johor Bahru | Christina Ang",
+    "desc": "Taman Sentosa family wanting clear answers on insurance? Christina Ang of Prudential explains medical, life, savings, car and home cover. Message her today.",
+    "h1": "Insurance agent for Taman Sentosa families",
+    "intro": "Families in Taman Sentosa may be weighing up cover for parents, children or themselves. Christina can lay the eight kinds of cover side by side so you see what each one is for. She works at Southkey, in Johor Bahru.",
+    "why": [
+      "Christina Ang (琳惠) is from Johor Bahru and has been with Prudential Assurance Malaysia Berhad at Southkey since September 2019.",
+      "She can advise on medical card, life, critical illness, personal accident, savings, education fund, car and home cover.",
+      "She goes through the insurer's own illustration and documents with you, and you can start with a Facebook message."
+    ],
+    "faq": [
+      {
+        "q": "Can I talk to Christina if I live in Taman Sentosa?",
+        "a": "Yes. Start with a message on Facebook, tell Christina where you are and what you would like to understand, and she will guide you."
+      },
+      {
+        "q": "Do I need to visit an office to get started?",
+        "a": "No. Start with a message and Christina will tell you the next step."
+      }
+    ]
+  },
+  {
+    "slug": "larkin",
+    "name": "Larkin",
+    "title": "Insurance agent Larkin, Johor Bahru | Christina Ang",
+    "desc": "Looking for an insurance agent near Larkin? Christina Ang of Prudential can explain medical, life, savings, car and home cover. A Facebook message is enough.",
+    "h1": "Insurance agent for Larkin families",
+    "intro": "Larkin is part of Johor Bahru, and anyone who lives or works there is welcome to ask Christina about cover. Whether you are curious about a medical card, savings or something for the car, she begins by listening. Then she reads the insurer's own illustration with you.",
+    "why": [
+      "She is a Johor Bahru local and an Insurance and Financial Consultant at Southkey.",
+      "Eight covers to choose from: medical card, life, critical illness, personal accident, savings, education fund, car and home.",
+      "You read the insurer's own illustration and documents together before you decide. Start with a Facebook message."
+    ],
+    "faq": [
+      {
+        "q": "Is Larkin too far to ask Christina for help?",
+        "a": "You can start with a Facebook message from wherever you are in Larkin. Christina will then tell you what happens next."
+      },
+      {
+        "q": "Do I need to visit an office first?",
+        "a": "Not to begin. Send a message first and Christina will explain the next step."
+      }
+    ]
+  },
+  {
+    "slug": "taman-molek",
+    "name": "Taman Molek",
+    "title": "Insurance agent Taman Molek, Johor Bahru | Christina Ang",
+    "desc": "Taman Molek families can ask Christina Ang of Prudential about medical, life, savings, car and home cover, in plain words. Message her on Facebook to start.",
+    "h1": "Insurance agent for Taman Molek families",
+    "intro": "Taman Molek families who want clearer answers about insurance can talk to Christina Ang. She explains what a plan is meant to do, and what it does not, before you decide anything. A Facebook message is enough to begin.",
+    "why": [
+      "Christina has worked with Prudential Assurance Malaysia Berhad at Southkey since September 2019.",
+      "One person to ask about medical card, life, critical illness, personal accident, savings, education fund, car or home cover.",
+      "She explains the insurer's illustration and documents with you in plain words. A Facebook message is all it takes to start."
+    ],
+    "faq": [
+      {
+        "q": "Can people in Taman Molek ask Christina about insurance?",
+        "a": "Yes. Anyone in Taman Molek can begin with a message on Facebook, and Christina will take it from there."
+      },
+      {
+        "q": "Must I go to an office before I can ask questions?",
+        "a": "No. Message Christina first and she will let you know the next step."
+      }
+    ]
+  },
+  {
+    "slug": "taman-johor-jaya",
+    "name": "Taman Johor Jaya",
+    "title": "Insurance agent Taman Johor Jaya, Johor Bahru | Christina Ang",
+    "desc": "Need insurance advice in Taman Johor Jaya? Christina Ang of Prudential explains medical, life, savings, car and home cover simply. Message her to begin now.",
+    "h1": "Insurance agent for Taman Johor Jaya families",
+    "intro": "Living in Taman Johor Jaya, you may have put off a talk about insurance because it feels complicated. Christina keeps it simple and never pushes a plan. She is from Johor Bahru and is happy to start from your questions.",
+    "why": [
+      "Christina Ang (琳惠) is from Johor Bahru and has been with Prudential Assurance Malaysia Berhad at Southkey since September 2019.",
+      "She can advise on medical card, life, critical illness, personal accident, savings, education fund, car and home cover.",
+      "She goes through the insurer's own illustration and documents with you, and you can start with a Facebook message."
+    ],
+    "faq": [
+      {
+        "q": "Can I talk to Christina if I live in Taman Johor Jaya?",
+        "a": "Yes. Start with a message on Facebook, tell Christina where you are and what you would like to understand, and she will guide you."
+      },
+      {
+        "q": "Do I need to visit an office to get started?",
+        "a": "No. Start with a message and Christina will tell you the next step."
+      }
+    ]
+  },
+  {
+    "slug": "permas-jaya",
+    "name": "Permas Jaya",
+    "title": "Insurance agent Permas Jaya, Johor Bahru | Christina Ang",
+    "desc": "Permas Jaya resident wanting insurance help? Christina Ang of Prudential can go through medical, life, savings, car and home cover. Message her to start.",
+    "h1": "Insurance agent for Permas Jaya families",
+    "intro": "Residents of Permas Jaya, and people who work there, are part of the Johor Bahru community Christina serves. She can talk through medical, life, critical illness and other covers with you, one at a time. Begin with a short message about what you need.",
+    "why": [
+      "She is a Johor Bahru local and an Insurance and Financial Consultant at Southkey.",
+      "Eight covers to choose from: medical card, life, critical illness, personal accident, savings, education fund, car and home.",
+      "You read the insurer's own illustration and documents together before you decide. Start with a Facebook message."
+    ],
+    "faq": [
+      {
+        "q": "Is Permas Jaya too far to ask Christina for help?",
+        "a": "You can start with a Facebook message from wherever you are in Permas Jaya. Christina will then tell you what happens next."
+      },
+      {
+        "q": "Do I need to visit an office first?",
+        "a": "Not to begin. Send a message first and Christina will explain the next step."
+      }
+    ]
+  },
+  {
+    "slug": "skudai",
+    "name": "Skudai",
+    "title": "Insurance agent Skudai, Johor Bahru | Christina Ang",
+    "desc": "Looking for an insurance agent around Skudai? Christina Ang of Prudential explains medical, life, savings, car and home cover. Send her a Facebook message.",
+    "h1": "Insurance agent for Skudai families",
+    "intro": "Skudai is part of the wider Johor Bahru area, and Christina welcomes questions from anyone who lives, studies or works there. If you are planning for a family, a first job or a home, she can explain which covers to ask about. She will go through the insurer's documents with you.",
+    "why": [
+      "Christina has worked with Prudential Assurance Malaysia Berhad at Southkey since September 2019.",
+      "One person to ask about medical card, life, critical illness, personal accident, savings, education fund, car or home cover.",
+      "She explains the insurer's illustration and documents with you in plain words. A Facebook message is all it takes to start."
+    ],
+    "faq": [
+      {
+        "q": "Can people in Skudai ask Christina about insurance?",
+        "a": "Yes. Anyone in Skudai can begin with a message on Facebook, and Christina will take it from there."
+      },
+      {
+        "q": "Must I go to an office before I can ask questions?",
+        "a": "No. Message Christina first and she will let you know the next step."
+      }
+    ]
+  },
+  {
+    "slug": "bukit-indah",
+    "name": "Bukit Indah",
+    "title": "Insurance agent Bukit Indah, Johor Bahru | Christina Ang",
+    "desc": "Bukit Indah family exploring insurance? Christina Ang of Prudential can explain medical, life, savings, car and home cover. Start with a Facebook message.",
+    "h1": "Insurance agent for Bukit Indah families",
+    "intro": "If you live in Bukit Indah, you can reach Christina Ang the same way as anyone else: a message on Facebook. She can explain the eight covers she works with, including education funds, car and home cover. She is from Johor Bahru and works at Southkey.",
+    "why": [
+      "Christina Ang (琳惠) is from Johor Bahru and has been with Prudential Assurance Malaysia Berhad at Southkey since September 2019.",
+      "She can advise on medical card, life, critical illness, personal accident, savings, education fund, car and home cover.",
+      "She goes through the insurer's own illustration and documents with you, and you can start with a Facebook message."
+    ],
+    "faq": [
+      {
+        "q": "Can I talk to Christina if I live in Bukit Indah?",
+        "a": "Yes. Start with a message on Facebook, tell Christina where you are and what you would like to understand, and she will guide you."
+      },
+      {
+        "q": "Do I need to visit an office to get started?",
+        "a": "No. Start with a message and Christina will tell you the next step."
+      }
+    ]
+  }
+]

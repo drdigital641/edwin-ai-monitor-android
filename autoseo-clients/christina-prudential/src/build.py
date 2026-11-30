@@ -31,7 +31,9 @@ ORDER = FACTS['services']
 ICON = {'medical-card': 'med', 'life-insurance': 'life', 'critical-illness': 'ci', 'personal-accident': 'pa',
         'savings-plan': 'save', 'car-insurance': 'car', 'home-insurance': 'home', 'education-fund': 'edu'}
 
-PAGES = [''] + [s + '/' for s in ORDER] + ['about/', 'contact/', I18N.PRIVACY_PATH]
+AREA_ORDER = [a['slug'] for a in S['en'].AREAS]
+AREA = {c: {a['slug']: a for a in m.AREAS} for c, m in S.items()}
+PAGES = [''] + [s + '/' for s in ORDER] + ['areas/'] + ['areas/' + a + '/' for a in AREA_ORDER] + ['about/', 'contact/', I18N.PRIVACY_PATH]
 
 
 def u(p=''):
@@ -85,12 +87,18 @@ def business_node(L):
     node = {
         '@type': 'InsuranceAgency', '@id': golive.jsonld_id(CFG), 'name': FACTS['person'],
         'description': m.SCHEMA['desc'], 'url': absu(I18N.page_path(L, '')), 'sameAs': [FB],
-        'areaServed': {'@type': 'Country', 'name': 'Malaysia'},
+        'areaServed': {'@type': 'City', 'name': 'Johor Bahru'},
+        'address': {'@type': 'PostalAddress', 'addressLocality': 'Johor Bahru', 'addressRegion': 'Johor', 'addressCountry': 'MY'},
+        'image': absu('img/christina-ang-900w.webp'),
+        'alternateName': FACTS['person'] + ' ' + FACTS['chinese_name'],
+        'employee': {'@type': 'Person', 'name': FACTS['person'], 'alternateName': FACTS['chinese_name'], 'jobTitle': m.SCHEMA['job'],
+                     'image': absu('img/christina-ang-900w.webp'), 'sameAs': [FB],
+                     'worksFor': {'@type': 'Organization', 'name': 'Prudential Assurance Malaysia Berhad'}, 'homeLocation': {'@type': 'City', 'name': 'Johor Bahru'}},
         'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': m.SCHEMA['catalog'],
                             'itemListElement': [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': SVC[L['code']][s]['name'],
                                                  'url': absu(I18N.page_path(L, s + '/'))}} for s in ORDER]},
     }
-    return node   # telephone, address, geo, image, aggregateRating: omitted (unknown / never invented)
+    return node   # telephone, email, street address, geo, aggregateRating: omitted (unknown / never invented)
 
 
 def faq_node(items):
@@ -115,7 +123,7 @@ def head(L, path, title, desc, graph):
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#F4F7F5">
+<meta name="theme-color" content="#F5EFE8">
 {tags}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{E(FACTS['person'])}">
@@ -143,9 +151,9 @@ def header(L, path):
     drop = ''.join(f'<a href="{svc_url(L, s)}">{ico(ICON[s])}{E(SVC[L["code"]][s]["name"])}</a>' for s in ORDER)
     return f'''<header class="hd" data-ref="header"><div class="wrap">
 <a class="brand" href="{u(I18N.page_path(L, ''))}"><b>{E(FACTS['person'])}</b><span>{E(ui['brand_sub'])}</span></a>
-<nav class="nav" aria-label="{E(ui['menu'])}"><a href="{covers}">{E(ui['nav_covers'])}</a><a href="{u(I18N.page_path(L, 'about/'))}">{E(ui['nav_about'])}</a><a href="{u(I18N.page_path(L, 'contact/'))}">{E(ui['nav_contact'])}</a></nav>
+<nav class="nav" aria-label="{E(ui['menu'])}"><a href="{covers}">{E(ui['nav_covers'])}</a><a href="{u(I18N.page_path(L, 'areas/'))}">{E(ui['nav_areas'])}</a><a href="{u(I18N.page_path(L, 'about/'))}">{E(ui['nav_about'])}</a><a href="{u(I18N.page_path(L, 'contact/'))}">{E(ui['nav_contact'])}</a></nav>
 {sw}
-<details class="menu"><summary aria-label="{E(ui['menu'])}">{ico('menu')}</summary><div class="drop">{drop}<span class="sep"></span><a href="{u(I18N.page_path(L, 'about/'))}">{E(ui['nav_about'])}</a><a href="{u(I18N.page_path(L, 'contact/'))}">{E(ui['nav_contact'])}</a></div></details>
+<details class="menu"><summary aria-label="{E(ui['menu'])}">{ico('menu')}</summary><div class="drop">{drop}<span class="sep"></span><a href="{u(I18N.page_path(L, 'areas/'))}">{E(ui['nav_areas'])}</a><a href="{u(I18N.page_path(L, 'about/'))}">{E(ui['nav_about'])}</a><a href="{u(I18N.page_path(L, 'contact/'))}">{E(ui['nav_contact'])}</a></div></details>
 </div></header>'''
 
 
@@ -158,7 +166,7 @@ def footer(L, float_cta=True):
 <div class="cols">
 <div class="fbrand"><b>{E(FACTS['person'])}</b><p>{E(ui['brand_sub'])}</p>{fb_btn(L, 'footer', 'btn btn-honey', short=True)}</div>
 <div><h2>{E(ui['footer_covers'])}</h2><ul>{covers}</ul></div>
-<div><h2>{E(ui['footer_site'])}</h2><ul><li><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a></li><li><a href="{u(I18N.page_path(L, 'about/'))}">{E(ui['nav_about'])}</a></li><li><a href="{u(I18N.page_path(L, 'contact/'))}">{E(ui['nav_contact'])}</a></li><li>{I18N.privacy_link(u, L)}</li></ul></div>
+<div><h2>{E(ui['footer_site'])}</h2><ul><li><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a></li><li><a href="{u(I18N.page_path(L, 'areas/'))}">{E(ui['nav_areas'])}</a></li><li><a href="{u(I18N.page_path(L, 'about/'))}">{E(ui['nav_about'])}</a></li><li><a href="{u(I18N.page_path(L, 'contact/'))}">{E(ui['nav_contact'])}</a></li><li>{I18N.privacy_link(u, L)}</li></ul></div>
 </div>
 <div class="legal"><p>{E(m.DISCLAIMER)}</p><p>{E(m.DISCLAIMER_EXTRA)}</p><p class="credit"><a href="https://autoseo.my/">{E(ui['footer_credit'])}</a></p></div>
 </div></footer>
@@ -187,6 +195,39 @@ def note(texts):
     return f'<div class="note" role="note">{ico("info")}<div>' + ''.join(f'<p>{E(t)}</p>' for t in texts) + '</div></div>'
 
 
+def portrait(L, cls, size='118px', eager=True):
+    alt = S[L['code']].HOME['portrait_alt']
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    return (f'<figure class="{cls}"><img src="{u("img/christina-ang-900w.webp")}" srcset="{u("img/christina-ang-480w.webp")} 480w, {u("img/christina-ang-900w.webp")} 783w" '
+            f'sizes="{size}" width="783" height="1080" alt="{E(alt)}" {load} decoding="async"></figure>')
+
+
+def quote_form(L, ref, preset=None):
+    c = L['code']; q = S[c].QUOTE
+    opts = ''.join(f'<option value="{E(SVC[c][s]["name"])}"{" selected" if s == preset else ""}>{E(SVC[c][s]["name"])}</option>' for s in ORDER)
+    who = ''.join(f'<option>{E(x)}</option>' for x in q['who'])
+    tm = ''.join(f'<option>{E(x)}</option>' for x in q['time'])
+    msg = json.dumps({k: q[k] for k in ('msg_hi', 'msg_cover', 'msg_who', 'msg_name', 'msg_time', 'msg_note', 'done', 'fail')}, ensure_ascii=False)
+    return f'''<form class="quote" data-quote data-cta="quote_form" data-ref="{ref}" data-fb="{FB}" data-msg='{E(msg)}' novalidate>
+<h3>{E(q['h2'])}</h3><p>{E(q['p'])}</p>
+<div class="row"><label>{E(q['l_cover'])}<select name="cover">{opts}</select></label><label>{E(q['l_who'])}<select name="who">{who}</select></label></div>
+<div class="row"><label>{E(q['l_name'])}<input name="name" autocomplete="given-name"></label><label>{E(q['l_time'])}<select name="time">{tm}</select></label></div>
+<label>{E(q['l_note'])}<textarea name="note"></textarea></label>
+<p class="safety">{E(q['safety'])}</p>
+<button class="btn btn-main" type="submit">{ico('msg')}<span>{E(q['btn'])}</span></button>
+<p class="status" role="status" aria-live="polite"></p><div class="out"></div>
+</form>'''
+
+
+def chips_strip(L):
+    return '<nav class="chips-strip" aria-label="' + E(S[L['code']].UI['chips_aria']) + '">' + ''.join(
+        f'<a href="{svc_url(L, s)}">{ico(ICON[s])}{E(SVC[L["code"]][s]["name"])}</a>' for s in ORDER) + '</nav>'
+
+
+def area_links(L):
+    return '<ul class="related">' + ''.join(f'<li><a href="{u(I18N.page_path(L, "areas/" + a + "/"))}">{ico("home")}{E(AREA[L["code"]][a]["name"])}</a></li>' for a in AREA_ORDER) + '</ul>'
+
+
 ORBIT = '''<svg class="orbit" viewBox="0 0 360 360" aria-hidden="true"><circle class="o3" cx="180" cy="180" r="120"/><g><circle class="o1" cx="180" cy="180" r="160"/><circle cx="340" cy="180" r="6" fill="#E9A94B"/></g><circle class="o2" cx="180" cy="180" r="140"/></svg>'''
 
 
@@ -199,14 +240,16 @@ def page_home(L):
     body = f'''{header(L, '')}
 <main id="main">
 <section class="hero"><div class="wrap">{ORBIT}<div class="hero-grid">
-<div><h1>{E(h['h1'])}</h1><p class="lead">{E(h['lead'])}</p>{fb_btn(L, 'hero', extra=' data-hero-cta')}</div>
-<div class="hero-panel">{chips(L)}</div>
+<div><div class="profile">{portrait(L, 'portrait')}<div><b>{E(h['profile_name'])}</b><span>{E(h['profile_role'])}</span></div></div>
+<h1>{E(h['h1'])}</h1><p class="lead">{E(h['lead'])}</p><div class="ctas">{fb_btn(L, 'hero', extra=' data-hero-cta')}<a class="btn btn-ghost" href="#quote" data-ref="hero-quote">{E(m.UI['quote_cta'])}</a></div>{chips_strip(L)}</div>
+<figure class="hero-photo"><img src="{u('img/christina-ang-1920w.webp')}" width="783" height="1080" alt="{E(h['portrait_alt'])}" loading="lazy" decoding="async"></figure>
 </div></div></section>
 <section class="band band-white" id="covers"><div class="wrap"><div class="sec-head"><h2>{E(h['groups_h2'])}</h2><p>{E(h['groups_p'])}</p></div><div class="groups">{groups}</div>
-<div class="why"><h3>{E(h['why_h2'])}</h3><ul>{''.join(f'<li>{ico("chev")}<span>{E(x)}</span></li>' for x in h['why'])}</ul><p>{E(h['groups_cta'])}</p>{fb_btn(L, 'after-covers', short=True)}</div></div></section>
+<div class="why"><h3>{E(h['why_h2'])}</h3><ul>{''.join(f'<li>{ico("chev")}<span>{E(x)}</span></li>' for x in h['why'])}</ul><p>{E(h['groups_cta'])}</p>{fb_btn(L, 'after-covers', short=True)}</div><div id="quote" style="margin-top:18px">{quote_form(L, 'home-quote')}</div></div></section>
 <section class="band band-dark" id="how"><div class="wrap"><div class="sec-head"><h2>{E(m.UI['process_title'])}</h2><p>{E(h['process_p'])}</p></div>{steps(L)}</div></section>
 <section class="band band-white" id="faq"><div class="wrap"><div class="sec-head"><h2>{E(m.UI['faq_title'])}</h2></div>{faq_html(h['faq'])}
 <div class="trust" style="margin-top:34px"><h2>{E(h['about_h2'])}</h2><div><p>{E(m.DISCLAIMER)}</p><p style="margin-top:.7em">{E(m.DISCLAIMER_EXTRA)}</p></div></div></div></section>
+<section class="band band-white" id="areas" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>{E(h['areas_h2'])}</h2><p>{E(h['areas_p'])}</p></div>{area_links(L)}</div></section>
 <section class="band cta-band"><div class="wrap"><div class="inner"><h2>{E(h['cta_h2'])}</h2><p>{E(h['cta_p'])}</p><div>{fb_btn(L, 'cta-band')}</div></div></div></section>
 </main>
 {footer(L)}'''
@@ -230,20 +273,20 @@ def page_service(L, slug):
     graph = [business_node(L),
              {'@type': 'Service', '@id': absu(I18N.page_path(L, path)) + '#service', 'name': s['name'], 'serviceType': s['name'],
               'description': s['desc'], 'url': absu(I18N.page_path(L, path)), 'provider': {'@id': golive.jsonld_id(CFG)},
-              'areaServed': {'@type': 'Country', 'name': 'Malaysia'}},
+              'areaServed': {'@type': 'City', 'name': 'Johor Bahru'}},
              crumbs_node(L, trail), faq_node(s['faq'])]
     body = f'''{header(L, path)}
 <main id="main">
 <section class="page-hero"><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a> / <span>{E(s['name'])}</span></nav>
 <span class="tag">{ico(ICON[slug])}</span>
-<h1>{E(s['h1'])}</h1><p class="lead">{E(s['lead'])}</p>{fb_btn(L, 'hero', extra=' data-hero-cta')}
+<h1>{E(s['h1'])}</h1><p class="lead">{E(s['lead'])}</p><div class="ctas" style="display:flex;flex-wrap:wrap;gap:10px">{fb_btn(L, 'hero', extra=' data-hero-cta')}<a class="btn btn-ghost" href="#quote" data-ref="hero-quote">{E(ui['quote_cta'])}</a></div>
 </div></section>
 <div class="page"><div class="wrap page-grid">
 <article class="prose">{secs}
 <h2>{E(ui['faq_title'])}</h2>{faq_html(s['faq'])}
 <h2>{E(ui['process_title'])}</h2>{steps(L)}
-<div class="side-cta end-cta"><p>{E(m.HOME['end_h2'])}</p>{fb_btn(L, 'service-end')}</div>
+<div id="quote" class="end-cta">{quote_form(L, 'service-quote', slug)}</div><div class="side-cta end-cta"><p>{E(m.HOME['end_h2'])}</p>{fb_btn(L, 'service-end')}</div>
 </article>
 <aside><div class="side-cta"><p>{E(m.HOME['cta_p'])}</p>{fb_btn(L, 'service-aside')}</div><h2 style="font-size:1.15rem">{E(ui['related'])}</h2>{related}</aside>
 </div></div>
@@ -265,6 +308,7 @@ def page_about(L):
 <section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a> / <span>{E(ui['nav_about'])}</span></nav>
 <h1>{E(a['h1'])}</h1><p class="lead">{E(a['lead'])}</p>{fb_btn(L, 'hero', extra=' data-hero-cta')}</div></section>
 <div class="page"><div class="wrap page-grid"><article class="prose">
+{portrait(L, 'about-photo', '(min-width: 760px) 340px, 86vw', eager=False)}
 {''.join(f'<p>{E(p)}</p>' for p in a['paras'])}
 <h2>{E(a['role_h2'])}</h2><ul>{''.join(f'<li>{E(x)}</li>' for x in a['role'])}</ul>
 {note([m.DISCLAIMER])}
@@ -286,6 +330,7 @@ def page_contact(L):
 <section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a> / <span>{E(ui['nav_contact'])}</span></nav>
 <h1>{E(k['h1'])}</h1><p class="lead">{E(k['lead'])}</p>{fb_btn(L, 'hero', extra=' data-hero-cta')}</div></section>
 <div class="page"><div class="wrap page-grid"><article class="prose">
+<div id="quote">{quote_form(L, 'contact-quote')}</div>
 <h2>{E(k['include_h2'])}</h2><ul>{''.join(f'<li>{E(x)}</li>' for x in k['include'])}</ul>
 {note([k['privacy_p']])}
 <h2>{E(k['next_h2'])}</h2>{steps(L)}
@@ -295,6 +340,51 @@ def page_contact(L):
 </main>
 {footer(L)}'''
     return head(L, path, k['title'], k['desc'], graph) + body
+
+
+def page_areas_hub(L):
+    c = L['code']; m = S[c]; a = m.AREAS_HUB; ui = m.UI
+    path = 'areas/'
+    rows = '<ul class="rows">' + ''.join(
+        f'<li><a href="{u(I18N.page_path(L, "areas/" + x + "/"))}"><span class="dot">{ico("home")}</span><span class="t"><b>{E(AREA[c][x]["name"])}</b><span>{E(AREA[c][x]["h1"])}</span></span>{ico("chev", "ico chev")}</a></li>' for x in AREA_ORDER) + '</ul>'
+    graph = [business_node(L), crumbs_node(L, [(ui['home'], I18N.page_path(L, '')), (ui['nav_areas'], I18N.page_path(L, path))])]
+    body = f'''{header(L, path)}
+<main id="main">
+<section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a> / <span>{E(ui['nav_areas'])}</span></nav>
+<h1>{E(a['h1'])}</h1><p class="lead">{E(a['lead'])}</p><div class="ctas" style="display:flex;flex-wrap:wrap;gap:10px">{fb_btn(L, 'hero', extra=' data-hero-cta')}<a class="btn btn-ghost" href="#quote" data-ref="hero-quote">{E(ui['quote_cta'])}</a></div></div></section>
+<div class="page"><div class="wrap page-grid"><article class="prose">{rows}<div id="quote" class="end-cta">{quote_form(L, 'areas-quote')}</div></article>
+<aside><div class="side-cta"><p>{E(m.HOME['cta_h2'])}</p>{fb_btn(L, 'areas-aside')}</div></aside></div></div>
+</main>
+{footer(L)}'''
+    return head(L, path, a['title'], a['desc'], graph) + body
+
+
+def page_area(L, slug):
+    c = L['code']; m = S[c]; a = AREA[c][slug]; ui = m.UI
+    path = 'areas/' + slug + '/'
+    covers = '<ul class="rows">' + ''.join(
+        f'<li><a href="{svc_url(L, s)}"><span class="dot">{ico(ICON[s])}</span><span class="t"><b>{E(SVC[c][s]["name"])}</b><span>{E(SVC[c][s]["short"])}</span></span>{ico("chev", "ico chev")}</a></li>' for s in ORDER) + '</ul>'
+    others = '<ul class="related">' + ''.join(f'<li><a href="{u(I18N.page_path(L, "areas/" + x + "/"))}">{ico("home")}{E(AREA[c][x]["name"])}</a></li>' for x in AREA_ORDER if x != slug) + '</ul>'
+    graph = [business_node(L),
+             {'@type': 'Service', 'name': a['h1'], 'serviceType': 'Insurance advice', 'url': absu(I18N.page_path(L, path)),
+              'provider': {'@id': golive.jsonld_id(CFG)}, 'areaServed': {'@type': 'Place', 'name': a['name'] + ', Johor Bahru'}},
+             crumbs_node(L, [(ui['home'], I18N.page_path(L, '')), (ui['nav_areas'], I18N.page_path(L, 'areas/')), (a['name'], I18N.page_path(L, path))]),
+             faq_node(a['faq'])]
+    body = f'''{header(L, path)}
+<main id="main">
+<section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a> / <a href="{u(I18N.page_path(L, 'areas/'))}">{E(ui['nav_areas'])}</a> / <span>{E(a['name'])}</span></nav>
+<div class="profile">{portrait(L, 'portrait')}<div><b>{E(m.HOME['profile_name'])}</b><span>{E(m.HOME['profile_role'])}</span></div></div>
+<h1>{E(a['h1'])}</h1><p class="lead">{E(a['intro'])}</p><div class="ctas" style="display:flex;flex-wrap:wrap;gap:10px">{fb_btn(L, 'hero', extra=' data-hero-cta')}<a class="btn btn-ghost" href="#quote" data-ref="hero-quote">{E(ui['quote_cta'])}</a></div></div></section>
+<div class="page"><div class="wrap page-grid"><article class="prose">
+<ul>{''.join(f'<li>{E(x)}</li>' for x in a['why'])}</ul>
+<h2>{E(m.ABOUT['covers_h2'])}</h2>{covers}
+{note([m.DISCLAIMER])}
+<h2>{E(ui['faq_title'])}</h2>{faq_html(a['faq'])}
+<div id="quote" class="end-cta">{quote_form(L, 'area-quote')}</div>
+</article><aside><div class="side-cta"><p>{E(m.HOME['cta_p'])}</p>{fb_btn(L, 'area-aside')}</div><h2 style="font-size:1.15rem">{E(ui['nav_areas'])}</h2>{others}</aside></div></div>
+</main>
+{footer(L)}'''
+    return head(L, path, a['title'], a['desc'], graph) + body
 
 
 UPDATED = {'en': '30 November 2026', 'ms': '30 November 2026', 'zh': '2026年11月30日'}
@@ -322,13 +412,13 @@ def page_404():
 def check_keys():
     """Build fails if a language misses a key or a service field (switcher must never lead to a missing page)."""
     bad = []
-    names = ['UI', 'DISCLAIMER', 'DISCLAIMER_EXTRA', 'PRODUCT_NOTE', 'PROCESS', 'GROUPS', 'HOME', 'ABOUT', 'CONTACT', 'PRIVACY', 'NOT_FOUND', 'SCHEMA', 'LLMS', 'SERVICES']
+    names = ['UI', 'DISCLAIMER', 'DISCLAIMER_EXTRA', 'PRODUCT_NOTE', 'PROCESS', 'GROUPS', 'HOME', 'ABOUT', 'CONTACT', 'PRIVACY', 'NOT_FOUND', 'SCHEMA', 'LLMS', 'SERVICES', 'QUOTE', 'AREAS', 'AREAS_HUB']
     en = S['en']
     for c, mod in S.items():
         for n in names:
             if not hasattr(mod, n):
                 bad.append(f'{c}: missing {n}')
-        for n in ('UI', 'HOME', 'ABOUT', 'CONTACT'):
+        for n in ('UI', 'HOME', 'ABOUT', 'CONTACT', 'QUOTE', 'AREAS_HUB'):
             miss = set(getattr(en, n)) - set(getattr(mod, n, {}))
             if miss:
                 bad.append(f'{c}: {n} missing {sorted(miss)}')
@@ -368,6 +458,10 @@ def main():
                 h = page_contact(L)
             elif p == I18N.PRIVACY_PATH:
                 h = page_privacy(L)
+            elif p == 'areas/':
+                h = page_areas_hub(L)
+            elif p.startswith('areas/'):
+                h = page_area(L, p.split('/')[1])
             else:
                 h = page_service(L, p.rstrip('/'))
             sp = I18N.page_path(L, p)
