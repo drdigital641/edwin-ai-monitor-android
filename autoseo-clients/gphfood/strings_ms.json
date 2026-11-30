@@ -58,7 +58,45 @@
   "wa_visit": "Hi LNP Pontian Flavor, kami nak datang makan. Adakah kedai buka sekarang?",
   "wa_area": "Hi LNP Pontian Flavor, saya di {area}. Saya ingin bertanya tentang bak kut teh.",
   "logo_alt": "Logo LNP Pontian Flavor 笨珍风味, Pulai Mutiara",
-  "brand_sub": "Pulai Mutiara"
+  "brand_sub": "Pulai Mutiara",
+  "price_note": "Harga mungkin berubah. Sila sahkan melalui WhatsApp sebelum membuat pesanan.",
+  "lunch_strip": "Set makan tengah hari hari bekerja, 11:00 pagi–4:00 petang, makan di kedai",
+  "lunch_strip_go": "Lihat set",
+  "lunch_rules": [
+   "Isnin hingga Jumaat, 11:00 pagi–4:00 petang",
+   "Tidak ada pada cuti umum",
+   "Makan di kedai sahaja",
+   "Setiap set ada hidangan, nasi dan teh, serta pilihan cakoi kecil, sayur jeruk kecil atau telur mata"
+  ],
+  "lunch_rules_h": "Syarat set makan tengah hari (seperti dalam menu kami)",
+  "cats": {
+   "Bak Kut Teh": "Bak kut teh",
+   "Main dishes": "Hidangan utama",
+   "Fish": "Ikan",
+   "Sides & vegetables": "Lauk sampingan & sayur",
+   "Noodles": "Mi",
+   "Add-ons": "Tambahan",
+   "Tea (pot)": "Teh (teko)",
+   "Tea bags": "Teh uncang",
+   "Coffee": "Kopi",
+   "Beverages": "Minuman",
+   "Lunch sets": "Set makan tengah hari"
+  },
+  "var": {
+   "L": "L",
+   "S": "S",
+   "Hot": "Panas",
+   "Ice": "Ais"
+  },
+  "menu_full_h": "Menu penuh dengan harga",
+  "menu_jump": "Pergi ke bahagian",
+  "code_note": "Kod seperti yang tertera dalam menu kedai kami.",
+  "search_all_tpl": "Cari \"{q}\" dalam seluruh menu",
+  "wa_menu": "Hi LNP Pontian Flavor, saya lihat menu anda di laman web. Saya ingin memesan (kod, hidangan, kuantiti): ",
+  "map_fallback": "Buka di Google Maps",
+  "sg_product": "Menu",
+  "sg_page": "Halaman",
+  "sg_article": "Artikel"
  },
  "home": {
   "title": "Bak Kut Teh Gaya Pontian di Pulai Mutiara | LNP Pontian Flavor",
@@ -157,7 +195,7 @@
    "title": "Menu Bak Kut Teh dan Hidangan Bawa Pulang | LNP Pontian Flavor",
    "desc": "Menu LNP Pontian Flavor: bak kut teh periuk tanah untuk makan di kedai, serta hidangan bawa pulang, sos braised dan paket herba. WhatsApp 019-556 6523 untuk menempah.",
    "h1": "Menu kami",
-   "lead": "Bak kut teh periuk tanah di meja, dan hidangan rumah Pontian untuk dibawa pulang. Tanya di WhatsApp apa yang sedia hari ini.",
+   "lead": "Bak kut teh periuk tanah, hidangan rumah Pontian, mi, teh dan minuman, dengan harga. Pesan melalui WhatsApp atau datang terus.",
    "img_alt": "Bak kut teh periuk tanah dengan sup herba dan tulang rusuk babi",
    "sections": [
     {
@@ -190,7 +228,7 @@
    "faq": [
     {
      "q": "Berapa harganya?",
-     "a": "Sila WhatsApp kami di 019-556 6523 untuk harga hari ini. Kami tidak menyenaraikan harga di laman web."
+     "a": "Setiap hidangan, set dan minuman disenaraikan dengan harganya di halaman ini. Harga mungkin berubah, jadi sila sahkan melalui WhatsApp 019-556 6523 sebelum membuat pesanan."
     },
     {
      "q": "Boleh tempah sebelum sampai?",
@@ -254,7 +292,7 @@
     },
     {
      "q": "Berapa harga satu periuk tanah?",
-     "a": "Harga tiada di laman web. WhatsApp 019-556 6523 dan kami akan beritahu."
+     "a": "P02 Bak kut teh berharga RM17.00 dan P01 Bak kut teh (rusuk) RM20.00 di halaman menu kami. Harga mungkin berubah. Sila sahkan melalui WhatsApp sebelum membuat pesanan."
     }
    ],
    "cta_h": "Nak datang makan?",
@@ -297,8 +335,8 @@
      "a": "Kami ada menghantar sesetengah tempahan. Sila WhatsApp kawasan anda dan kami akan beritahu apa yang boleh kami lakukan."
     },
     {
-     "q": "Berapa harga setiap hidangan?",
-     "a": "Sila WhatsApp kami untuk harga. Kami tidak menyenaraikannya di laman web."
+     "q": "Berapa harga hidangan bawa pulang?",
+     "a": "Sila WhatsApp kami untuk harga bawa pulang dan apa yang sedia hari ini."
     }
    ],
    "cta_h": "Nak beberapa untuk malam ini?",
@@ -460,7 +498,7 @@
     },
     {
      "q": "Nombor mana yang patut saya guna?",
-     "a": "019-556 6523 untuk WhatsApp dan panggilan. Itu satu-satunya nombor kedai kami."
+     "a": "019-556 6523 untuk WhatsApp dan panggilan."
     }
    ],
    "cta_h": "Mesej kami sekarang",
@@ -525,8 +563,13 @@
     {
      "q": "Berbaloikah datang dari Sri Pulai semata-mata untuk makan malam?",
      "a": "Ia dekat, dan periuk tanah dihidang panas dari 11:00 pagi hingga 10:00 malam, Selasa hingga Ahad."
+    },
+    {
+     "q": "Boleh saya lihat harga sebelum datang?",
+     "a": "Boleh. Menu penuh dengan harga ada di halaman menu kami. Harga mungkin berubah, jadi sila sahkan melalui WhatsApp sebelum membuat pesanan."
     }
-   ]
+   ],
+   "local": "Taman Pulai Mutiara dan Kangkar Pulai sama-sama di Mukim Pulai, dalam bandar Iskandar Puteri. Menu penuh makan di kedai, dengan harga, ada di halaman menu, jadi anda boleh pilih sebelum keluar rumah."
   },
   "taman-universiti": {
    "area": "Taman Universiti dan UTM Skudai",
@@ -545,8 +588,13 @@
     {
      "q": "Boleh sekumpulan kawan datang lewat?",
      "a": "Kami tutup pada 10:00 malam. WhatsApp kami bilangan orang sebelum anda datang."
+    },
+    {
+     "q": "Boleh saya ambil hidangan bawa pulang tanpa makan di kedai?",
+     "a": "Boleh. WhatsApp 019-556 6523 senarai anda dan masa ambil, kemudian ambil di kedai."
     }
-   ]
+   ],
+   "local": "Malam hari bekerja memang sibuk di Taman Universiti. Hidangan bawa pulang kami dalam pek bertutup, jadi satu perjalanan boleh cukup untuk beberapa makan malam. Tekan Arah dan Google Maps akan rancang laluan dari tempat anda."
   },
   "skudai": {
    "area": "Skudai",
@@ -565,8 +613,13 @@
     {
      "q": "Boleh saya tempah hidangan bawa pulang dan ambil sendiri?",
      "a": "Boleh. WhatsApp 019-556 6523 dengan senarai anda dan waktu mengambil."
+    },
+    {
+     "q": "Boleh saya pesan dahulu sebelum memandu ke sana?",
+     "a": "Boleh. WhatsApp kami apa yang anda mahu dan pukul berapa anda sampai, dan kami akan balas untuk mengesahkan."
     }
-   ]
+   ],
+   "local": "Tekan Arah dan Google Maps akan rancang laluan terbaik dari Skudai ke No. 22, Jalan Pulai Mutiara 4/3. Untuk jimat masa, semak menu dan harga dahulu dan WhatsApp pesanan anda sebelum bertolak."
   },
   "mutiara-rini": {
    "area": "Mutiara Rini dan Lima Kedai",
@@ -585,8 +638,13 @@
     {
      "q": "Adakah anda buka pada hari Ahad?",
      "a": "Ya, 11:00 pagi hingga 10:00 malam. Kami hanya tutup pada hari Isnin."
+    },
+    {
+     "q": "Ada hidangan selain bak kut teh?",
+     "a": "Ada. Menu juga ada kaki babi masak kicap, kaki babi cuka hitam, ayam wain merah, siakap stim, sayur, mi wantan Pontian, kopi dan minuman lain."
     }
-   ]
+   ],
+   "local": "Dari Mutiara Rini, butang Arah membuka Google Maps dengan alamat tepat kami, No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Pilih beberapa lauk dari menu untuk dikongsi di meja."
   },
   "bukit-indah": {
    "area": "Bukit Indah dan Taman Perling",
@@ -605,8 +663,13 @@
     {
      "q": "Boleh hantar makanan ke Bukit Indah?",
      "a": "Kami ada menghantar sesetengah tempahan. WhatsApp kawasan anda dahulu dan kami akan beritahu apa yang boleh kami lakukan."
+    },
+    {
+     "q": "Boleh saya masak bak kut teh anda di rumah?",
+     "a": "Boleh. Pek herba bak kut teh kami membolehkan anda masak sup di rumah. WhatsApp kami untuk memesan."
     }
-   ]
+   ],
+   "local": "Bukit Indah dan Taman Pulai Mutiara sama-sama sebahagian daripada Iskandar Puteri. Jika tidak sempat datang, pek herba bak kut teh kami membolehkan anda masak sup di rumah."
   },
   "nusa-bestari": {
    "area": "Nusa Bestari dan Sutera Utama",
@@ -625,8 +688,13 @@
     {
      "q": "Perlukah saya tempah?",
      "a": "Biasanya tidak perlu, tetapi untuk kumpulan sila WhatsApp kami waktu dan bilangan orang."
+    },
+    {
+     "q": "Adakah anda menjual sos rebus?",
+     "a": "Ya. Sos rebus kami dalam balang 380 g. WhatsApp kami untuk tanya stok dan harga."
     }
-   ]
+   ],
+   "local": "Nusa Bestari sebahagian daripada Iskandar Puteri, sama seperti Taman Pulai Mutiara. Anda juga boleh membawa pulang sebalang sos rebus kami untuk babi masak kicap, telur atau mi."
   },
   "iskandar-puteri": {
    "area": "Iskandar Puteri dan Gelang Patah",
@@ -645,8 +713,13 @@
     {
      "q": "Adakah rasanya sama seperti di Pontian?",
      "a": "Tukang masak kami membesar di Pontian dan meneruskan resipi ayah mereka. Datang dan nilai sendiri."
+    },
+    {
+     "q": "Ada menu bahasa Cina?",
+     "a": "Ada. Halaman menu kami dalam bahasa Inggeris, Melayu dan Cina, dengan kod dan nama Cina seperti dalam menu kedai."
     }
-   ]
+   ],
+   "local": "Taman Pulai Mutiara sendiri sebahagian daripada bandar Iskandar Puteri, di Mukim Pulai. Halaman menu kami dalam bahasa Inggeris, Melayu dan Cina, dengan kod yang sama seperti menu di kedai."
   }
  },
  "articles": {

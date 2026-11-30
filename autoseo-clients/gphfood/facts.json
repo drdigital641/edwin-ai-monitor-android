@@ -6,7 +6,11 @@
   "live_domain": "",
   "golive_domain": "gphfood.my",
   "live": false,
-  "languages": ["en", "ms", "zh"],
+  "languages": [
+    "en",
+    "ms",
+    "zh"
+  ],
   "malaysian_address": true,
   "name": "LNP Pontian Flavor",
   "name_zh": "笨珍风味",
@@ -27,26 +31,97 @@
   "maps_query": "No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor",
   "opens": "11:00",
   "closes": "22:00",
-  "open_days": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+  "open_days": [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+  ],
   "closed_day": "Monday",
-  "cuisine": ["Bak kut teh", "Malaysian Chinese"],
+  "cuisine": [
+    "Bak kut teh",
+    "Malaysian Chinese"
+  ],
   "jar_weight": "380 g",
-  "prices": null,
+  "prices": "menu.json (official dine-in menu, 104 items, sent by Edwin 30 Nov 2026 11:53pm; shown on /menu/ from 1 Dec 2026). Take-home packs, sauce jar and herbal pack: no price, ask on WhatsApp.",
   "rating": null,
   "takehome": [
-    {"zh": "黑胡椒猪脚", "en": "Black pepper pork knuckles", "img": "takehome-poster"},
-    {"zh": "梅菜扣肉", "en": "Braised pork with preserved vegetable", "img": "takehome-poster"},
-    {"zh": "芋头扣肉", "en": "Braised pork belly with taro", "img": "takehome-poster"},
-    {"zh": "亚参辣鱼", "en": "Asam tou shad", "img": "takehome-poster"},
-    {"zh": "南乳炸肉", "en": "Nam yu fried pork", "img": "takehome-poster"},
-    {"zh": "虾酱鸡翅", "en": "Shrimp paste chicken wing", "img": "takehome-poster"},
-    {"zh": "焖鸡脚", "en": "Braised chicken feet", "img": null},
-    {"zh": "当归胡椒猪肚汤", "en": "Angelica and pepper pork stomach soup", "img": null},
-    {"zh": "药材绍兴醉鸡腿", "en": "Herbal Shaoxing drunken chicken drumstick", "img": null},
-    {"zh": "香菇栗子焖鸭腿", "en": "Mushroom and chestnut braised duck drumstick", "img": null},
-    {"zh": "潮州虾", "en": "Teochew prawns", "img": null},
-    {"zh": "卤肉酱汁", "en": "Braised sauce", "img": "braised-sauce-jars"},
-    {"zh": "肉骨茶药材包", "en": "Bak kut teh herbal pack", "img": "herbal-packs"}
+    {
+      "zh": "黑胡椒猪脚",
+      "en": "Black pepper pork knuckles",
+      "img": "takehome-poster"
+    },
+    {
+      "zh": "梅菜扣肉",
+      "en": "Braised pork with preserved vegetable",
+      "img": "takehome-poster"
+    },
+    {
+      "zh": "芋头扣肉",
+      "en": "Braised pork belly with taro",
+      "img": "takehome-poster"
+    },
+    {
+      "zh": "亚参辣鱼",
+      "en": "Asam tou shad",
+      "img": "takehome-poster"
+    },
+    {
+      "zh": "南乳炸肉",
+      "en": "Nam yu fried pork",
+      "img": "takehome-poster"
+    },
+    {
+      "zh": "虾酱鸡翅",
+      "en": "Shrimp paste chicken wing",
+      "img": "takehome-poster"
+    },
+    {
+      "zh": "焖鸡脚",
+      "en": "Braised chicken feet",
+      "img": null
+    },
+    {
+      "zh": "当归胡椒猪肚汤",
+      "en": "Angelica and pepper pork stomach soup",
+      "img": null
+    },
+    {
+      "zh": "药材绍兴醉鸡腿",
+      "en": "Herbal Shaoxing drunken chicken drumstick",
+      "img": null
+    },
+    {
+      "zh": "香菇栗子焖鸭腿",
+      "en": "Mushroom and chestnut braised duck drumstick",
+      "img": null
+    },
+    {
+      "zh": "潮州虾",
+      "en": "Teochew prawns",
+      "img": null
+    },
+    {
+      "zh": "卤肉酱汁",
+      "en": "Braised sauce",
+      "img": "braised-sauce-jars"
+    },
+    {
+      "zh": "肉骨茶药材包",
+      "en": "Bak kut teh herbal pack",
+      "img": "herbal-packs"
+    }
   ],
-  "do_not_publish": ["012-922 1175 (hiring only)", "jar factory address and extra jar numbers", "Facebook $$", "any price or delivery fee", "ratings", "customer or club names", "medical claims", "halal claims"]
+  "do_not_publish": [
+    "012-922 1175 (hiring only)",
+    "jar factory address and extra jar numbers",
+    "Facebook $$",
+    "any price not in menu.json, any delivery fee, dine-in prices on take-home packs",
+    "ratings",
+    "customer or club names",
+    "medical claims",
+    "halal claims"
+  ]
 }

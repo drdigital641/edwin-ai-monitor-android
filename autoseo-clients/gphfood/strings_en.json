@@ -1,5 +1,5 @@
 {
-"ui": {
+ "ui": {
   "skip": "Skip to content",
   "nav_home": "Home",
   "nav_menu": "Menu",
@@ -58,9 +58,47 @@
   "wa_visit": "Hi LNP Pontian Flavor, we are coming to eat. Are you open now?",
   "wa_area": "Hi LNP Pontian Flavor, I am in {area}. I would like to ask about bak kut teh.",
   "logo_alt": "LNP Pontian Flavor 笨珍风味 logo, Pulai Mutiara",
-  "brand_sub": "Pulai Mutiara"
-},
-"home": {
+  "brand_sub": "Pulai Mutiara",
+  "price_note": "Prices may change. Please confirm on WhatsApp before you order.",
+  "lunch_strip": "Weekday lunch sets, 11:00am–4:00pm, dine-in",
+  "lunch_strip_go": "See the sets",
+  "lunch_rules": [
+   "Monday to Friday, 11:00am–4:00pm",
+   "Not available on public holidays",
+   "Dine-in only",
+   "Each set comes with the dish, rice and tea, plus your choice of small you tiao, small pickled vegetables or a fried egg"
+  ],
+  "lunch_rules_h": "Lunch set rules (as printed on our menu)",
+  "cats": {
+   "Bak Kut Teh": "Bak kut teh",
+   "Main dishes": "Main dishes",
+   "Fish": "Fish",
+   "Sides & vegetables": "Sides & vegetables",
+   "Noodles": "Noodles",
+   "Add-ons": "Add-ons",
+   "Tea (pot)": "Tea (pot)",
+   "Tea bags": "Tea bags",
+   "Coffee": "Coffee",
+   "Beverages": "Drinks",
+   "Lunch sets": "Lunch sets"
+  },
+  "var": {
+   "L": "L",
+   "S": "S",
+   "Hot": "Hot",
+   "Ice": "Iced"
+  },
+  "menu_full_h": "Full menu with prices",
+  "menu_jump": "Jump to a section",
+  "code_note": "Codes are as printed on our shop menu.",
+  "search_all_tpl": "Search the whole menu for “{q}”",
+  "wa_menu": "Hi LNP Pontian Flavor, I saw your menu on the website. I would like to order (code, dish, quantity): ",
+  "map_fallback": "Open in Google Maps",
+  "sg_product": "Menu",
+  "sg_page": "Pages",
+  "sg_article": "Articles"
+ },
+ "home": {
   "title": "Pontian-Style Bak Kut Teh in Pulai Mutiara | LNP Pontian Flavor",
   "desc": "Claypot bak kut teh the Pontian way at Taman Pulai Mutiara, Johor. Dine in 11 AM to 10 PM (closed Mondays), or WhatsApp 019-556 6523 for take-home packs.",
   "h1": "Pontian-style bak kut teh in Pulai Mutiara",
@@ -71,25 +109,70 @@
   "strip_where": "Taman Pulai Mutiara, 81300 Johor",
   "why_h": "Why people come back",
   "why": [
-    {"h": "A Pontian recipe, carried on", "p": "A few young people from Pontian, born and raised there, carry on what their fathers cooked."},
-    {"h": "Served bubbling in claypot", "p": "Herbal broth, pork ribs, mushrooms, enoki and beancurd, with rice and chilli soy sauce on the side."},
-    {"h": "Take the taste home", "p": "More than ten take-home dishes, our braised sauce and a herbal pack to cook at home."}
+   {
+    "h": "A Pontian recipe, carried on",
+    "p": "A few young people from Pontian, born and raised there, carry on what their fathers cooked."
+   },
+   {
+    "h": "Served bubbling in claypot",
+    "p": "Herbal broth, pork ribs, mushrooms, enoki and beancurd, with rice and chilli soy sauce on the side."
+   },
+   {
+    "h": "Take the taste home",
+    "p": "More than ten take-home dishes, our braised sauce and a herbal pack to cook at home."
+   }
   ],
   "menu_h": "What to eat here, and what to take home",
   "menu_p": "Swipe through. Every item has its own page, and WhatsApp is one tap away.",
   "rail": [
-    {"k": "bkt", "t": "Signature claypot bak kut teh", "c": "Dine in"},
-    {"k": "broth", "t": "Rich herbal broth, ribs and beancurd", "c": "Dine in"},
-    {"k": "poster", "t": "Take-home dishes, heat and eat", "c": "Take home"},
-    {"k": "pack", "t": "Bak kut teh herbal pack", "c": "Cook at home"},
-    {"k": "sauce", "t": "LNP braised sauce, 380 g jar", "c": "Take home"},
-    {"k": "table", "t": "A claypot for the table", "c": "Dine in"}
+   {
+    "k": "bkt",
+    "t": "Signature claypot bak kut teh",
+    "c": "Dine in"
+   },
+   {
+    "k": "broth",
+    "t": "Rich herbal broth, ribs and beancurd",
+    "c": "Dine in"
+   },
+   {
+    "k": "poster",
+    "t": "Take-home dishes, heat and eat",
+    "c": "Take home"
+   },
+   {
+    "k": "pack",
+    "t": "Bak kut teh herbal pack",
+    "c": "Cook at home"
+   },
+   {
+    "k": "sauce",
+    "t": "LNP braised sauce, 380 g jar",
+    "c": "Take home"
+   },
+   {
+    "k": "table",
+    "t": "A claypot for the table",
+    "c": "Dine in"
+   }
   ],
   "ways_h": "Three ways to get your bak kut teh",
   "ways": [
-    {"h": "Dine in", "p": "Walk in from 11 AM. A hot claypot, rice and chilli soy sauce at your table.", "cta": "directions"},
-    {"h": "Take home", "p": "Heat-and-eat dishes such as pork knuckles, braised pork and our braised sauce.", "cta": "takehome"},
-    {"h": "Order on WhatsApp", "p": "Message us what you want. We reply with what is ready and how to collect.", "cta": "wa"}
+   {
+    "h": "Dine in",
+    "p": "Walk in from 11 AM. A hot claypot, rice and chilli soy sauce at your table.",
+    "cta": "directions"
+   },
+   {
+    "h": "Take home",
+    "p": "Heat-and-eat dishes such as pork knuckles, braised pork and our braised sauce.",
+    "cta": "takehome"
+   },
+   {
+    "h": "Order on WhatsApp",
+    "p": "Message us what you want. We reply with what is ready and how to collect.",
+    "cta": "wa"
+   }
   ],
   "proof_h": "Bowls scraped clean",
   "proof_p": "Our favourite thank-you is an empty claypot. Guests finishing every drop of the soup is what keeps us going.",
@@ -105,320 +188,764 @@
   "articles_h": "From our kitchen notebook",
   "end_h": "Hungry now?",
   "end_p": "WhatsApp us to check the table or order take-home. We reply during opening hours."
-},
-"pages": {
-"menu/": {
-  "kind": "hub",
-  "title": "Bak Kut Teh Menu and Take-Home Dishes | LNP Pontian Flavor",
-  "desc": "The LNP Pontian Flavor menu: claypot bak kut teh to dine in, plus take-home dishes, braised sauce and herbal packs. WhatsApp 019-556 6523 to order.",
-  "h1": "Our menu",
-  "lead": "Claypot bak kut teh at the table, and Pontian home dishes to take away. Ask on WhatsApp for what is ready today.",
-  "img_alt": "Claypot bak kut teh with herbal broth and pork ribs",
-  "sections": [
-    {"h2": "Dine in: the signature claypot", "p": ["Our bak kut teh comes to the table in a claypot, still bubbling: a herbal broth simmered slowly, pork ribs and belly cooked until tender, mushrooms, enoki, beancurd and spring onion. Add a bowl of rice and dip the meat in chilli soy sauce."], "link": "bak-kut-teh-pulai-mutiara/", "link_t": "About our claypot bak kut teh"},
-    {"h2": "Take home: heat and enjoy", "p": ["More than ten Pontian home dishes in sealed packs. Heat them and you have a full table without cooking for hours."], "link": "take-home-dishes/", "link_t": "See all take-home dishes"},
-    {"h2": "Cook it yourself", "p": ["Our bak kut teh herbal pack lets you cook the same broth at home. Our braised sauce works for braised pork, eggs, chicken, noodles and rice."], "link": "bak-kut-teh-herbal-pack/", "link_t": "The herbal pack", "link2": "braised-sauce/", "link2_t": "The braised sauce"}
-  ],
-  "faq": [
-    {"q": "How much does it cost?", "a": "Please WhatsApp us at 019-556 6523 for today's prices. We do not list prices on the website."},
-    {"q": "Can I order before I arrive?", "a": "Yes. WhatsApp us what you want and when you are coming, and we will reply."}
-  ],
-  "cta_h": "Ready to order?", "cta_p": "Tell us what you want on WhatsApp.", "wa": "wa_default"
-},
-"bak-kut-teh-pulai-mutiara/": {
-  "kind": "service",
-  "title": "Claypot Bak Kut Teh in Pulai Mutiara, Johor | LNP Pontian Flavor",
-  "desc": "Pontian-style claypot bak kut teh at Taman Pulai Mutiara: herbal broth, tender ribs, beancurd and enoki. Open 11 AM to 10 PM, closed Mondays.",
-  "h1": "Claypot bak kut teh in Pulai Mutiara",
-  "lead": "Hot herbal broth, tender pork and a bowl of rice, the way Pontian families cook it.",
-  "img_alt": "Claypot bak kut teh with pork, enoki, beancurd and spring onion served at LNP Pontian Flavor",
-  "sections": [
-    {"h2": "What comes in the claypot", "p": ["The broth is simmered slowly so the herbs and the pork come together. It arrives at your table still steaming in a black claypot."], "list": ["Pork ribs and belly, cooked until soft", "Mushrooms and enoki", "Beancurd", "Spring onion on top", "Rice and chilli soy sauce on the side"]},
-    {"h2": "Why it tastes like Pontian", "p": ["LNP Pontian Flavor was started by a few young people from Pontian who were born and raised there. The recipe carries on what their fathers cooked, so the broth tastes of home rather than of a chain."]},
-    {"h2": "When to come", "p": ["We open Tuesday to Sunday from 11:00 AM to 10:00 PM and close every Monday. Come for lunch, a late dinner, or a table with family and friends."], "img": "dining-room", "img_alt": "The dining room at LNP Pontian Flavor with the LNP mural wall"},
-    {"h2": "Bringing a group?", "p": ["WhatsApp us before you come so we can get the table ready. Tell us how many people and the time."]}
-  ],
-  "faq": [
-    {"q": "Where is the shop?", "a": "No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor."},
-    {"q": "Are you open on Monday?", "a": "No. We are closed every Monday and open Tuesday to Sunday, 11:00 AM to 10:00 PM."},
-    {"q": "How much is a claypot?", "a": "Prices are not on the website. WhatsApp 019-556 6523 and we will tell you."}
-  ],
-  "cta_h": "Coming to eat?", "cta_p": "WhatsApp us your group size and time.", "wa": "wa_visit"
-},
-"take-home-dishes/": {
-  "kind": "product",
-  "title": "Take-Home Dishes: Pontian Home Cooking to Heat and Eat | LNP Pontian Flavor",
-  "desc": "Black pepper pork knuckles, braised pork with preserved vegetable, asam fish and more. Heat-and-eat take-home dishes from LNP Pontian Flavor. Order on WhatsApp.",
-  "h1": "Take-home dishes from Pontian",
-  "lead": "More than ten home dishes, ready to heat. Order on WhatsApp and collect.",
-  "img_alt": "LNP Pontian Flavor take-home dishes poster with pork knuckles, braised pork, asam fish and chicken wings",
-  "sections": [
-    {"h2": "Busy days still deserve good food", "p": ["Our packs carry the Pontian home taste: heat, serve and you have a full table without hours at the stove. Our packaging says preservative free and no artificial colouring."]},
-    {"h2": "The take-home list", "p": ["Ask on WhatsApp which ones are ready today."], "takehome": true},
-    {"h2": "How to order", "list": ["WhatsApp 019-556 6523 with the dishes you want", "We confirm what is available and when you can collect", "Collect at the shop in Taman Pulai Mutiara"]}
-  ],
-  "faq": [
-    {"q": "Do you deliver?", "a": "We do send out some orders. Please WhatsApp us your area and we will tell you what we can do."},
-    {"q": "What is the price of each dish?", "a": "Please WhatsApp us for prices. We do not list them on the website."}
-  ],
-  "cta_h": "Want a few for tonight?", "cta_p": "Send us your list on WhatsApp.", "wa": "wa_takehome"
-},
-"bak-kut-teh-herbal-pack/": {
-  "kind": "product",
-  "title": "Bak Kut Teh Herbal Pack to Cook at Home | LNP Pontian Flavor",
-  "desc": "Cook Pontian-style bak kut teh at home with the LNP Pontian Flavor herbal pack. Goes with rice, noodles or wanton. Order on WhatsApp 019-556 6523.",
-  "h1": "Bak kut teh herbal pack",
-  "lead": "The same Pontian broth, cooked in your own kitchen.",
-  "img_alt": "Vacuum-sealed LNP bak kut teh herbal packs held in a hand",
-  "sections": [
-    {"h2": "Our broth, your kitchen", "p": ["The herbal pack lets you cook our bak kut teh at home and get the taste you know from the shop. Add your own pork, simmer and serve."]},
-    {"h2": "Ways people eat it", "list": ["With a bowl of rice", "With noodles", "With wanton, as one of our customers likes it"]},
-    {"h2": "Order and collect", "p": ["WhatsApp us how many packs you want. Collect at the shop, or ask us whether we can send them to your area."]}
-  ],
-  "faq": [
-    {"q": "How do I cook it?", "a": "WhatsApp us and we will share how we cook it at the shop."},
-    {"q": "Can you send it to me?", "a": "We send out herbal packs to some customers. Tell us your area on WhatsApp first."}
-  ],
-  "cta_h": "Want to cook it at home?", "cta_p": "Order your herbal packs on WhatsApp.", "wa": "wa_pack"
-},
-"braised-sauce/": {
-  "kind": "product",
-  "title": "LNP Braised Sauce (Lu Rou Sauce), 380 g Jar | LNP Pontian Flavor",
-  "desc": "LNP Pontian Flavor braised sauce for braised pork, eggs, chicken, noodles and rice. 380 g jar. Order on WhatsApp 019-556 6523.",
-  "h1": "LNP braised sauce",
-  "lead": "One jar for braised pork, eggs, chicken, noodles and rice.",
-  "img_alt": "Two jars of LNP Pontian Flavor braised sauce, 380 g",
-  "sections": [
-    {"h2": "What it is", "p": ["Our 卤肉酱汁, the braised sauce we bottle in a 380 g jar. It adds a deep braised taste to home cooking without a long list of ingredients."]},
-    {"h2": "What to cook with it", "list": ["Braised pork", "Braised eggs", "Braised chicken", "Stewed meat", "Tossed noodles", "Over rice"]},
-    {"h2": "How to order", "p": ["WhatsApp us how many jars you need. We will tell you what is available and when to collect."]}
-  ],
-  "faq": [
-    {"q": "How big is a jar?", "a": "The jar we photographed is 380 g."},
-    {"q": "What does it cost?", "a": "Please WhatsApp us for the price and stock."}
-  ],
-  "cta_h": "Add a jar to your order", "cta_p": "WhatsApp us how many you need.", "wa": "wa_sauce"
-},
-"about/": {
-  "kind": "about",
-  "title": "Our Story: Young Pontian Cooks Carrying On | LNP Pontian Flavor",
-  "desc": "LNP Pontian Flavor was started by young people from Pontian carrying on their fathers' bak kut teh. Now back with a new start in Taman Pulai Mutiara.",
-  "h1": "Our story",
-  "lead": "Pontian flavour, carried on by Pontian people.",
-  "img_alt": "LNP Pontian Flavor shopfront at night with the Bak Kut Teh signboard",
-  "sections": [
-    {"h2": "Where the name comes from", "p": ["笨珍风味 means the flavour of Pontian. It started as the idea of a few young people from Pontian who were born and raised there, carrying on the cooking of their fathers' generation."], "img": "mural-wall", "img_alt": "The story of bak kut teh mural with the LNP logo on our dining room wall"},
-    {"h2": "A new start", "p": ["We will be honest: we had shortcomings before. We stopped, reorganised and started again, from how we run the shop and how we treat guests to every small detail. New start, new attitude, new service."], "img": "were-back", "img_alt": "We're Back poster from LNP Pontian Flavor with a claypot of bak kut teh"},
-    {"h2": "The mural on our wall", "p": ["Our dining room carries a hand-drawn mural, the story of bak kut teh, with our kampung-house LNP mark."]},
-    {"h2": "Who we are", "p": ["LNP PONTIAN FLAVOR SDN. BHD. runs the restaurant at No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, and makes our take-home dishes and sauce."]}
-  ],
-  "faq": [],
-  "cta_h": "Come and taste it", "cta_p": "Open Tuesday to Sunday, 11 AM to 10 PM.", "wa": "wa_visit"
-},
-"contact/": {
-  "kind": "contact",
-  "title": "Visit and Order: Address, Hours, WhatsApp | LNP Pontian Flavor",
-  "desc": "LNP Pontian Flavor, No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor. Open 11 AM to 10 PM, closed Mondays. WhatsApp 019-556 6523.",
-  "h1": "Visit and order",
-  "lead": "WhatsApp is the fastest way to reach us.",
-  "img_alt": "LNP Pontian Flavor shopfront at Taman Pulai Mutiara",
-  "sections": [
-    {"h2": "To order take-home or herbal packs", "list": ["WhatsApp 019-556 6523 with what you want", "We reply with what is ready and when to collect", "Ask us about sending to your area"]}
-  ],
-  "faq": [
-    {"q": "Do you take table bookings?", "a": "WhatsApp us your group size and time and we will reply."},
-    {"q": "Which number should I use?", "a": "019-556 6523 for WhatsApp and calls. It is our only shop number."}
-  ],
-  "cta_h": "Message us now", "cta_p": "We reply during opening hours.", "wa": "wa_default"
-},
-"areas/": {
-  "kind": "areas_hub",
-  "title": "Bak Kut Teh Near You: Areas Around Pulai Mutiara | LNP Pontian Flavor",
-  "desc": "Looking for bak kut teh near Kangkar Pulai, Taman Universiti, Skudai, Mutiara Rini, Bukit Indah, Nusa Bestari or Iskandar Puteri? LNP Pontian Flavor is close by.",
-  "h1": "Bak kut teh near you",
-  "lead": "We are in Taman Pulai Mutiara. These are the neighbourhoods our guests come from.",
-  "img_alt": "Claypot bak kut teh on the table at LNP Pontian Flavor",
-  "sections": [],
-  "faq": [],
-  "cta_h": "Not sure how far?", "cta_p": "Tap directions or WhatsApp us.", "wa": "wa_default"
-},
-"articles/": {
-  "kind": "articles_hub",
-  "title": "Articles: Bak Kut Teh, Take-Home Dishes and Our Story | LNP Pontian Flavor",
-  "desc": "Notes from LNP Pontian Flavor in Pulai Mutiara: our claypot bak kut teh, the herbal pack, braised sauce, take-home dishes and our new start.",
-  "h1": "Articles",
-  "lead": "Short notes from our kitchen in Taman Pulai Mutiara.",
-  "img_alt": "Claypot bak kut teh",
-  "sections": [],
-  "faq": [],
-  "cta_h": "Have a question?", "cta_p": "WhatsApp us any time during opening hours.", "wa": "wa_default"
-},
-"privacy/": {
-  "kind": "privacy",
-  "title": "Privacy | LNP Pontian Flavor",
-  "desc": "How LNP Pontian Flavor handles the details you share when you WhatsApp or call us, under Malaysia's PDPA 2010.",
-  "h1": "", "lead": "", "img_alt": "", "sections": [], "faq": [], "cta_h": "", "cta_p": "", "wa": "wa_default"
-}
-},
-"areas": {
-"kangkar-pulai": {
-  "area": "Kangkar Pulai and Taman Sri Pulai",
-  "title": "Bak Kut Teh near Kangkar Pulai and Sri Pulai | LNP Pontian Flavor",
-  "desc": "Bak kut teh near Kangkar Pulai and Taman Sri Pulai: Pontian-style claypot at Taman Pulai Mutiara, minutes away. Open 11 AM to 10 PM, closed Mondays.",
-  "h1": "Bak kut teh near Kangkar Pulai and Sri Pulai",
-  "intro": "Taman Pulai Mutiara sits on the Pulai side of town, so Kangkar Pulai and Taman Sri Pulai are our closest neighbours. A hot claypot is a short drive away.",
-  "way": "Set Waze or Google Maps to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. We are in the shophouse row with the Bak Kut Teh signboard.",
-  "why": ["Closest Pontian-style claypot for Pulai families", "Open until 10 PM for a late dinner after work", "Pick up take-home dishes on the way home"],
-  "body": "Many of our guests live within the Pulai estates. Come in for dinner with the family, or WhatsApp your take-home order and collect it on your way back from work.",
-  "faq": [{"q": "Is it worth coming from Sri Pulai just for dinner?", "a": "It is close, and the claypot is served hot from 11 AM to 10 PM, Tuesday to Sunday."}]
-},
-"taman-universiti": {
-  "area": "Taman Universiti and UTM Skudai",
-  "title": "Bak Kut Teh near Taman Universiti and UTM | LNP Pontian Flavor",
-  "desc": "Bak kut teh near Taman Universiti and UTM Skudai. Pontian-style claypot at Taman Pulai Mutiara, open till 10 PM, closed Mondays. WhatsApp 019-556 6523.",
-  "h1": "Bak kut teh near Taman Universiti and UTM",
-  "intro": "Studying or working around UTM and Taman Universiti? Our claypot bak kut teh is a quick drive over to Taman Pulai Mutiara.",
-  "way": "Drive towards Pulai and set your map to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara.",
-  "why": ["A proper sit-down meal with rice for a long day", "Open until 10 PM for late classes and late shifts", "Bring friends for a shared claypot"],
-  "body": "A bubbling claypot is made for sharing. Gather a few friends after class or work, order rice on the side and dip the ribs in chilli soy sauce.",
-  "faq": [{"q": "Can a group of friends come late?", "a": "We close at 10 PM. WhatsApp us your group size before you come."}]
-},
-"skudai": {
-  "area": "Skudai",
-  "title": "Bak Kut Teh near Skudai, Johor | LNP Pontian Flavor",
-  "desc": "Looking for bak kut teh near Skudai? LNP Pontian Flavor serves Pontian-style claypot at Taman Pulai Mutiara, 11 AM to 10 PM, closed Mondays.",
-  "h1": "Bak kut teh near Skudai",
-  "intro": "From Skudai, Taman Pulai Mutiara is an easy drive for lunch or dinner. We cook bak kut teh the Pontian way, in claypot.",
-  "way": "Search No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara on Waze or Google Maps and follow it to our shophouse.",
-  "why": ["A Pontian family recipe you will not find at a chain", "Lunch from 11 AM, dinner until 10 PM", "Take-home packs for the rest of the week"],
-  "body": "Skudai has plenty of places to eat. We are the ones cooking our fathers' Pontian bak kut teh, with take-home dishes you can stock up on while you are here.",
-  "faq": [{"q": "Can I order take-home dishes and collect them?", "a": "Yes. WhatsApp 019-556 6523 with your list and a pick-up time."}]
-},
-"mutiara-rini": {
-  "area": "Mutiara Rini and Lima Kedai",
-  "title": "Bak Kut Teh near Mutiara Rini and Lima Kedai | LNP Pontian Flavor",
-  "desc": "Bak kut teh near Mutiara Rini and Lima Kedai: Pontian-style claypot at Taman Pulai Mutiara. Dine in or WhatsApp 019-556 6523 for take-home.",
-  "h1": "Bak kut teh near Mutiara Rini and Lima Kedai",
-  "intro": "For families in Mutiara Rini and Lima Kedai, Taman Pulai Mutiara is close enough for a weekend lunch or a weeknight dinner.",
-  "way": "Head towards Pulai and set your map to No. 22, Jalan Pulai Mutiara 4/3. Look for the Bak Kut Teh signboard.",
-  "why": ["Claypot that keeps hot through a long family meal", "Open on weekends: Saturday and Sunday 11 AM to 10 PM", "Herbal packs if you would rather cook at home"],
-  "body": "Bring the whole family for a claypot, or buy the herbal pack and cook the same broth at home on a rainy evening.",
-  "faq": [{"q": "Are you open on Sunday?", "a": "Yes, 11:00 AM to 10:00 PM. We only close on Mondays."}]
-},
-"bukit-indah": {
-  "area": "Bukit Indah and Taman Perling",
-  "title": "Bak Kut Teh near Bukit Indah and Perling | LNP Pontian Flavor",
-  "desc": "Bak kut teh for Bukit Indah and Taman Perling: Pontian-style claypot at Taman Pulai Mutiara, plus take-home dishes to order on WhatsApp 019-556 6523.",
-  "h1": "Bak kut teh near Bukit Indah and Perling",
-  "intro": "Living in Bukit Indah or Taman Perling? Drive over to Taman Pulai Mutiara for a claypot, or order take-home dishes for the family table.",
-  "way": "Set Waze or Google Maps to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor.",
-  "why": ["Worth the drive for a Pontian family recipe", "Order take-home on WhatsApp and collect in one stop", "Braised sauce for easy home cooking all week"],
-  "body": "If the drive is part of your evening, make it count: eat a claypot here, then take a few heat-and-eat packs and a jar of braised sauce home.",
-  "faq": [{"q": "Can you send food to Bukit Indah?", "a": "We send out some orders. WhatsApp us your area first and we will tell you what we can do."}]
-},
-"nusa-bestari": {
-  "area": "Nusa Bestari and Sutera Utama",
-  "title": "Bak Kut Teh near Nusa Bestari and Sutera Utama | LNP Pontian Flavor",
-  "desc": "Bak kut teh near Nusa Bestari and Sutera Utama: Pontian-style claypot at Taman Pulai Mutiara. Open till 10 PM, closed Mondays.",
-  "h1": "Bak kut teh near Nusa Bestari and Sutera Utama",
-  "intro": "Meeting friends around Nusa Bestari or Sutera Utama? Make it a claypot dinner at Taman Pulai Mutiara instead.",
-  "way": "Set your map to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Look for the Bak Kut Teh signboard.",
-  "why": ["A relaxed place for a meal with three or five friends", "Open until 10 PM", "Bowls so good guests finish the soup"],
-  "body": "Our guests often come in small groups to share a claypot. WhatsApp us before you come so we can get your table ready.",
-  "faq": [{"q": "Do I need to book?", "a": "Not usually, but for a group please WhatsApp us your time and number of people."}]
-},
-"iskandar-puteri": {
-  "area": "Iskandar Puteri and Gelang Patah",
-  "title": "Bak Kut Teh near Iskandar Puteri and Gelang Patah | LNP Pontian Flavor",
-  "desc": "Bak kut teh for Iskandar Puteri and Gelang Patah: Pontian-style claypot at Taman Pulai Mutiara, plus herbal packs and take-home dishes on WhatsApp.",
-  "h1": "Bak kut teh near Iskandar Puteri and Gelang Patah",
-  "intro": "Taman Pulai Mutiara is part of the wider Iskandar Puteri area. From the Gelang Patah side, it is an easy run for a claypot dinner.",
-  "way": "Search No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara on Waze or Google Maps.",
-  "why": ["Pontian taste without the long drive to Pontian", "Take-home dishes and herbal packs to stock up", "Open Tuesday to Sunday until 10 PM"],
-  "body": "Pontian is a long way to go for bak kut teh. We bring that taste closer: eat here, or take home herbal packs and heat-and-eat dishes for the week.",
-  "faq": [{"q": "Is this the same taste as in Pontian?", "a": "Our cooks grew up in Pontian and carry on their fathers' recipe. Come and judge for yourself."}]
-}
-},
-"articles": {
-"we-are-back-pulai-mutiara": {
-  "date": "2026-11-19",
-  "img": "were-back",
-  "title": "We're Back: A New Start for LNP Pontian Flavor in Pulai Mutiara",
-  "desc": "LNP Pontian Flavor reopens in Taman Pulai Mutiara with a new start, a new attitude and new service. Here is what changed and what stayed the same.",
-  "h1": "We're back: a new start in Pulai Mutiara",
-  "img_alt": "We're Back poster with a claypot of bak kut teh from LNP Pontian Flavor",
-  "lead": "New start, new attitude, new service. The Pontian taste stays the same.",
-  "body": [
-    {"h2": "Why we started again", "p": ["We want to be straight with our guests. Before, we had shortcomings. Instead of hiding that, we chose to stop, reorganise and start again.", "That meant looking at everything: how the shop is run, how we serve you at the table, and the small details that make a meal feel right."]},
-    {"h2": "What stays the same", "p": ["The recipe does not change. LNP Pontian Flavor began with a few young people from Pontian, born and raised there, carrying on the cooking of their fathers. The claypot bak kut teh you get today is that same Pontian taste."]},
-    {"h2": "What you will notice", "list": ["Better running of the shop, day to day", "A better attitude and better service at your table", "More care with every small detail"]},
-    {"h2": "Come and see for yourself", "p": ["We are at No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, open Tuesday to Sunday from 11:00 AM to 10:00 PM and closed every Monday. Thank you to everyone who has already come back to eat with us."]}
-  ]
-},
-"pontian-style-claypot-bak-kut-teh": {
-  "date": "2026-11-22",
-  "img": "claypot-broth",
-  "title": "What Makes Our Claypot Bak Kut Teh Pontian-Style",
-  "desc": "Inside the LNP Pontian Flavor claypot: slow-simmered herbal broth, tender ribs, beancurd and enoki, with rice and chilli soy sauce. Pulai Mutiara, Johor.",
-  "h1": "What makes our claypot bak kut teh Pontian-style",
-  "img_alt": "Close-up of a claypot of bak kut teh with herbal broth, pork and enoki",
-  "lead": "Hot to the table, rich herbal broth, and meat soft enough to fall off the bone.",
-  "body": [
-    {"h2": "It starts with the broth", "p": ["Our broth is simmered slowly until the herbal aroma and the pork come together. The goal is a soup that is rich but smooth, with a gentle sweetness at the end."]},
-    {"h2": "Cooked until tender", "p": ["We pick pork ribs and belly and cook them until they are soft and full of flavour. In the claypot they sit with mushrooms, enoki, beancurd and a handful of spring onion."]},
-    {"h2": "Why a claypot", "p": ["The claypot keeps everything hot from the first spoonful to the last, so a long family meal never goes cold."]},
-    {"h2": "How to eat it", "list": ["Start with a spoon of broth on its own", "Take the meat, dip it in chilli soy sauce", "Pour a little broth over your rice", "Ask for more soup if you need it"]},
-    {"h2": "Where to try it", "p": ["Come to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, Tuesday to Sunday, 11:00 AM to 10:00 PM. For groups, WhatsApp 019-556 6523 before you come."]}
-  ]
-},
-"cook-bak-kut-teh-at-home-herbal-pack": {
-  "date": "2026-11-23",
-  "img": "herbal-packs",
-  "title": "Cook Bak Kut Teh at Home with Our Herbal Pack",
-  "desc": "The LNP Pontian Flavor bak kut teh herbal pack lets you cook our broth at home. Eat it with rice, noodles or wanton. Order on WhatsApp 019-556 6523.",
-  "h1": "Cook bak kut teh at home with our herbal pack",
-  "img_alt": "LNP bak kut teh herbal packs, vacuum sealed",
-  "lead": "The taste you know from our shop, in your own kitchen.",
-  "body": [
-    {"h2": "Why we made a herbal pack", "p": ["Not everyone can come to Taman Pulai Mutiara every week. Our herbal pack lets you cook a pot of our Pontian-style bak kut teh at home, so the familiar taste is there whenever you want it."]},
-    {"h2": "What you need", "list": ["One LNP bak kut teh herbal pack", "Your choice of pork", "Water and a pot", "Rice, noodles or wanton to go with it"]},
-    {"h2": "Ideas from our customers", "p": ["One customer told us they planned to eat it with wanton. Others have it the simple way with rice, or turn it into a noodle soup for lunch."]},
-    {"h2": "How to get one", "p": ["WhatsApp 019-556 6523 with how many packs you want. Collect at the shop, or ask whether we can send them to your area. We will tell you how we cook it at the shop."]}
-  ]
-},
-"lnp-braised-sauce-ideas": {
-  "date": "2026-11-22",
-  "img": "braised-sauce-jars",
-  "title": "Six Easy Ways to Use LNP Braised Sauce at Home",
-  "desc": "Braised pork, eggs, chicken, stewed meat, tossed noodles and rice: six easy home dishes with LNP Pontian Flavor braised sauce (380 g jar).",
-  "h1": "Six easy ways to use LNP braised sauce",
-  "img_alt": "Two jars of LNP braised sauce on a table",
-  "lead": "One jar, many home meals.",
-  "body": [
-    {"h2": "Meet the jar", "p": ["Our braised sauce, 卤肉酱汁, comes in a 380 g jar. It is the shortcut to a deep braised taste without a long list of ingredients."]},
-    {"h2": "1. Braised pork", "p": ["Brown the pork, add the sauce and some water, and let it braise until tender."]},
-    {"h2": "2. Braised eggs", "p": ["Simmer boiled eggs in the sauce and let them sit so the colour and flavour go right through."]},
-    {"h2": "3. Braised chicken", "p": ["Chicken pieces take on the sauce well. Cook gently so the meat stays juicy."]},
-    {"h2": "4. Stewed meat", "p": ["Use it as the base for a slow stew on the stove."]},
-    {"h2": "5. Tossed noodles", "p": ["A spoon of sauce over hot noodles makes a fast lunch."]},
-    {"h2": "6. Over rice", "p": ["Spoon it over plain rice with an egg on top."]},
-    {"h2": "Order a jar", "p": ["WhatsApp 019-556 6523 to ask about stock and pick-up at Taman Pulai Mutiara."]}
-  ]
-},
-"pontian-take-home-dishes": {
-  "date": "2026-11-20",
-  "img": "takehome-poster",
-  "title": "Our Take-Home Dishes: Pontian Home Cooking, Heat and Eat",
-  "desc": "Black pepper pork knuckles, braised pork with preserved vegetable, asam fish, nam yu pork and more: LNP Pontian Flavor take-home dishes. Order on WhatsApp.",
-  "h1": "Our take-home dishes: Pontian home cooking, heat and eat",
-  "img_alt": "LNP Pontian Flavor poster of take-home dishes",
-  "lead": "No need to cook a whole table yourself.",
-  "body": [
-    {"h2": "Busy life, good food", "p": ["We made our take-home range for evenings when there is no time to cook. Each dish is a Pontian home recipe that you simply heat and serve."]},
-    {"h2": "Family favourites", "list": ["Black pepper pork knuckles", "Braised pork with preserved vegetable (梅菜扣肉)", "Braised pork belly with taro (芋头扣肉)", "Asam tou shad (亚参辣鱼)", "Nam yu fried pork (南乳炸肉)", "Shrimp paste chicken wing (虾酱鸡翅)"]},
-    {"h2": "More from the kitchen", "list": ["Braised chicken feet", "Angelica and pepper pork stomach soup", "Herbal Shaoxing drunken chicken drumstick", "Mushroom and chestnut braised duck drumstick", "Teochew prawns", "Braised sauce and bak kut teh herbal pack"]},
-    {"h2": "How to order", "p": ["WhatsApp 019-556 6523 with the dishes you want. We will confirm what is ready and when you can collect at Taman Pulai Mutiara."]}
-  ]
-}
-}
+ },
+ "pages": {
+  "menu/": {
+   "kind": "hub",
+   "title": "Bak Kut Teh Menu and Take-Home Dishes | LNP Pontian Flavor",
+   "desc": "The LNP Pontian Flavor menu: claypot bak kut teh to dine in, plus take-home dishes, braised sauce and herbal packs. WhatsApp 019-556 6523 to order.",
+   "h1": "Our menu",
+   "lead": "Claypot bak kut teh, Pontian home dishes, noodles, tea and drinks, with prices. WhatsApp your order or come in.",
+   "img_alt": "Claypot bak kut teh with herbal broth and pork ribs",
+   "sections": [
+    {
+     "h2": "Dine in: the signature claypot",
+     "p": [
+      "Our bak kut teh comes to the table in a claypot, still bubbling: a herbal broth simmered slowly, pork ribs and belly cooked until tender, mushrooms, enoki, beancurd and spring onion. Add a bowl of rice and dip the meat in chilli soy sauce."
+     ],
+     "link": "bak-kut-teh-pulai-mutiara/",
+     "link_t": "About our claypot bak kut teh"
+    },
+    {
+     "h2": "Take home: heat and enjoy",
+     "p": [
+      "More than ten Pontian home dishes in sealed packs. Heat them and you have a full table without cooking for hours."
+     ],
+     "link": "take-home-dishes/",
+     "link_t": "See all take-home dishes"
+    },
+    {
+     "h2": "Cook it yourself",
+     "p": [
+      "Our bak kut teh herbal pack lets you cook the same broth at home. Our braised sauce works for braised pork, eggs, chicken, noodles and rice."
+     ],
+     "link": "bak-kut-teh-herbal-pack/",
+     "link_t": "The herbal pack",
+     "link2": "braised-sauce/",
+     "link2_t": "The braised sauce"
+    }
+   ],
+   "faq": [
+    {
+     "q": "How much does it cost?",
+     "a": "Every dish, set and drink is listed with its price on this page. Prices may change, so please confirm on WhatsApp 019-556 6523 before you order."
+    },
+    {
+     "q": "Can I order before I arrive?",
+     "a": "Yes. WhatsApp us what you want and when you are coming, and we will reply."
+    }
+   ],
+   "cta_h": "Ready to order?",
+   "cta_p": "Tell us what you want on WhatsApp.",
+   "wa": "wa_default"
+  },
+  "bak-kut-teh-pulai-mutiara/": {
+   "kind": "service",
+   "title": "Claypot Bak Kut Teh in Pulai Mutiara, Johor | LNP Pontian Flavor",
+   "desc": "Pontian-style claypot bak kut teh at Taman Pulai Mutiara: herbal broth, tender ribs, beancurd and enoki. Open 11 AM to 10 PM, closed Mondays.",
+   "h1": "Claypot bak kut teh in Pulai Mutiara",
+   "lead": "Hot herbal broth, tender pork and a bowl of rice, the way Pontian families cook it.",
+   "img_alt": "Claypot bak kut teh with pork, enoki, beancurd and spring onion served at LNP Pontian Flavor",
+   "sections": [
+    {
+     "h2": "What comes in the claypot",
+     "p": [
+      "The broth is simmered slowly so the herbs and the pork come together. It arrives at your table still steaming in a black claypot."
+     ],
+     "list": [
+      "Pork ribs and belly, cooked until soft",
+      "Mushrooms and enoki",
+      "Beancurd",
+      "Spring onion on top",
+      "Rice and chilli soy sauce on the side"
+     ]
+    },
+    {
+     "h2": "Why it tastes like Pontian",
+     "p": [
+      "LNP Pontian Flavor was started by a few young people from Pontian who were born and raised there. The recipe carries on what their fathers cooked, so the broth tastes of home rather than of a chain."
+     ]
+    },
+    {
+     "h2": "When to come",
+     "p": [
+      "We open Tuesday to Sunday from 11:00 AM to 10:00 PM and close every Monday. Come for lunch, a late dinner, or a table with family and friends."
+     ],
+     "img": "dining-room",
+     "img_alt": "The dining room at LNP Pontian Flavor with the LNP mural wall"
+    },
+    {
+     "h2": "Bringing a group?",
+     "p": [
+      "WhatsApp us before you come so we can get the table ready. Tell us how many people and the time."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where is the shop?",
+     "a": "No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor."
+    },
+    {
+     "q": "Are you open on Monday?",
+     "a": "No. We are closed every Monday and open Tuesday to Sunday, 11:00 AM to 10:00 PM."
+    },
+    {
+     "q": "How much is a claypot?",
+     "a": "P02 Bak Kut Teh is RM17.00 and P01 Bak Kut Teh (Spare Ribs) is RM20.00 on our menu page. Prices may change. Please confirm on WhatsApp before you order."
+    }
+   ],
+   "cta_h": "Coming to eat?",
+   "cta_p": "WhatsApp us your group size and time.",
+   "wa": "wa_visit"
+  },
+  "take-home-dishes/": {
+   "kind": "product",
+   "title": "Take-Home Dishes: Pontian Home Cooking to Heat and Eat | LNP Pontian Flavor",
+   "desc": "Black pepper pork knuckles, braised pork with preserved vegetable, asam fish and more. Heat-and-eat take-home dishes from LNP Pontian Flavor. Order on WhatsApp.",
+   "h1": "Take-home dishes from Pontian",
+   "lead": "More than ten home dishes, ready to heat. Order on WhatsApp and collect.",
+   "img_alt": "LNP Pontian Flavor take-home dishes poster with pork knuckles, braised pork, asam fish and chicken wings",
+   "sections": [
+    {
+     "h2": "Busy days still deserve good food",
+     "p": [
+      "Our packs carry the Pontian home taste: heat, serve and you have a full table without hours at the stove. Our packaging says preservative free and no artificial colouring."
+     ]
+    },
+    {
+     "h2": "The take-home list",
+     "p": [
+      "Ask on WhatsApp which ones are ready today."
+     ],
+     "takehome": true
+    },
+    {
+     "h2": "How to order",
+     "list": [
+      "WhatsApp 019-556 6523 with the dishes you want",
+      "We confirm what is available and when you can collect",
+      "Collect at the shop in Taman Pulai Mutiara"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do you deliver?",
+     "a": "We do send out some orders. Please WhatsApp us your area and we will tell you what we can do."
+    },
+    {
+     "q": "What do take-home dishes cost?",
+     "a": "Please WhatsApp us for take-home prices and what is ready today."
+    }
+   ],
+   "cta_h": "Want a few for tonight?",
+   "cta_p": "Send us your list on WhatsApp.",
+   "wa": "wa_takehome"
+  },
+  "bak-kut-teh-herbal-pack/": {
+   "kind": "product",
+   "title": "Bak Kut Teh Herbal Pack to Cook at Home | LNP Pontian Flavor",
+   "desc": "Cook Pontian-style bak kut teh at home with the LNP Pontian Flavor herbal pack. Goes with rice, noodles or wanton. Order on WhatsApp 019-556 6523.",
+   "h1": "Bak kut teh herbal pack",
+   "lead": "The same Pontian broth, cooked in your own kitchen.",
+   "img_alt": "Vacuum-sealed LNP bak kut teh herbal packs held in a hand",
+   "sections": [
+    {
+     "h2": "Our broth, your kitchen",
+     "p": [
+      "The herbal pack lets you cook our bak kut teh at home and get the taste you know from the shop. Add your own pork, simmer and serve."
+     ]
+    },
+    {
+     "h2": "Ways people eat it",
+     "list": [
+      "With a bowl of rice",
+      "With noodles",
+      "With wanton, as one of our customers likes it"
+     ]
+    },
+    {
+     "h2": "Order and collect",
+     "p": [
+      "WhatsApp us how many packs you want. Collect at the shop, or ask us whether we can send them to your area."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I cook it?",
+     "a": "WhatsApp us and we will share how we cook it at the shop."
+    },
+    {
+     "q": "Can you send it to me?",
+     "a": "We send out herbal packs to some customers. Tell us your area on WhatsApp first."
+    }
+   ],
+   "cta_h": "Want to cook it at home?",
+   "cta_p": "Order your herbal packs on WhatsApp.",
+   "wa": "wa_pack"
+  },
+  "braised-sauce/": {
+   "kind": "product",
+   "title": "LNP Braised Sauce (Lu Rou Sauce), 380 g Jar | LNP Pontian Flavor",
+   "desc": "LNP Pontian Flavor braised sauce for braised pork, eggs, chicken, noodles and rice. 380 g jar. Order on WhatsApp 019-556 6523.",
+   "h1": "LNP braised sauce",
+   "lead": "One jar for braised pork, eggs, chicken, noodles and rice.",
+   "img_alt": "Two jars of LNP Pontian Flavor braised sauce, 380 g",
+   "sections": [
+    {
+     "h2": "What it is",
+     "p": [
+      "Our 卤肉酱汁, the braised sauce we bottle in a 380 g jar. It adds a deep braised taste to home cooking without a long list of ingredients."
+     ]
+    },
+    {
+     "h2": "What to cook with it",
+     "list": [
+      "Braised pork",
+      "Braised eggs",
+      "Braised chicken",
+      "Stewed meat",
+      "Tossed noodles",
+      "Over rice"
+     ]
+    },
+    {
+     "h2": "How to order",
+     "p": [
+      "WhatsApp us how many jars you need. We will tell you what is available and when to collect."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How big is a jar?",
+     "a": "The jar we photographed is 380 g."
+    },
+    {
+     "q": "What does it cost?",
+     "a": "Please WhatsApp us for the price and stock."
+    }
+   ],
+   "cta_h": "Add a jar to your order",
+   "cta_p": "WhatsApp us how many you need.",
+   "wa": "wa_sauce"
+  },
+  "about/": {
+   "kind": "about",
+   "title": "Our Story: Young Pontian Cooks Carrying On | LNP Pontian Flavor",
+   "desc": "LNP Pontian Flavor was started by young people from Pontian carrying on their fathers' bak kut teh. Now back with a new start in Taman Pulai Mutiara.",
+   "h1": "Our story",
+   "lead": "Pontian flavour, carried on by Pontian people.",
+   "img_alt": "LNP Pontian Flavor shopfront at night with the Bak Kut Teh signboard",
+   "sections": [
+    {
+     "h2": "Where the name comes from",
+     "p": [
+      "笨珍风味 means the flavour of Pontian. It started as the idea of a few young people from Pontian who were born and raised there, carrying on the cooking of their fathers' generation."
+     ],
+     "img": "mural-wall",
+     "img_alt": "The story of bak kut teh mural with the LNP logo on our dining room wall"
+    },
+    {
+     "h2": "A new start",
+     "p": [
+      "We will be honest: we had shortcomings before. We stopped, reorganised and started again, from how we run the shop and how we treat guests to every small detail. New start, new attitude, new service."
+     ],
+     "img": "were-back",
+     "img_alt": "We're Back poster from LNP Pontian Flavor with a claypot of bak kut teh"
+    },
+    {
+     "h2": "The mural on our wall",
+     "p": [
+      "Our dining room carries a hand-drawn mural, the story of bak kut teh, with our kampung-house LNP mark."
+     ]
+    },
+    {
+     "h2": "Who we are",
+     "p": [
+      "LNP PONTIAN FLAVOR SDN. BHD. runs the restaurant at No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, and makes our take-home dishes and sauce."
+     ]
+    }
+   ],
+   "faq": [],
+   "cta_h": "Come and taste it",
+   "cta_p": "Open Tuesday to Sunday, 11 AM to 10 PM.",
+   "wa": "wa_visit"
+  },
+  "contact/": {
+   "kind": "contact",
+   "title": "Visit and Order: Address, Hours, WhatsApp | LNP Pontian Flavor",
+   "desc": "LNP Pontian Flavor, No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor. Open 11 AM to 10 PM, closed Mondays. WhatsApp 019-556 6523.",
+   "h1": "Visit and order",
+   "lead": "WhatsApp is the fastest way to reach us.",
+   "img_alt": "LNP Pontian Flavor shopfront at Taman Pulai Mutiara",
+   "sections": [
+    {
+     "h2": "To order take-home or herbal packs",
+     "list": [
+      "WhatsApp 019-556 6523 with what you want",
+      "We reply with what is ready and when to collect",
+      "Ask us about sending to your area"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do you take table bookings?",
+     "a": "WhatsApp us your group size and time and we will reply."
+    },
+    {
+     "q": "Which number should I use?",
+     "a": "019-556 6523 for WhatsApp and calls."
+    }
+   ],
+   "cta_h": "Message us now",
+   "cta_p": "We reply during opening hours.",
+   "wa": "wa_default"
+  },
+  "areas/": {
+   "kind": "areas_hub",
+   "title": "Bak Kut Teh Near You: Areas Around Pulai Mutiara | LNP Pontian Flavor",
+   "desc": "Looking for bak kut teh near Kangkar Pulai, Taman Universiti, Skudai, Mutiara Rini, Bukit Indah, Nusa Bestari or Iskandar Puteri? LNP Pontian Flavor is close by.",
+   "h1": "Bak kut teh near you",
+   "lead": "We are in Taman Pulai Mutiara. These are the neighbourhoods our guests come from.",
+   "img_alt": "Claypot bak kut teh on the table at LNP Pontian Flavor",
+   "sections": [],
+   "faq": [],
+   "cta_h": "Not sure how far?",
+   "cta_p": "Tap directions or WhatsApp us.",
+   "wa": "wa_default"
+  },
+  "articles/": {
+   "kind": "articles_hub",
+   "title": "Articles: Bak Kut Teh, Take-Home Dishes and Our Story | LNP Pontian Flavor",
+   "desc": "Notes from LNP Pontian Flavor in Pulai Mutiara: our claypot bak kut teh, the herbal pack, braised sauce, take-home dishes and our new start.",
+   "h1": "Articles",
+   "lead": "Short notes from our kitchen in Taman Pulai Mutiara.",
+   "img_alt": "Claypot bak kut teh",
+   "sections": [],
+   "faq": [],
+   "cta_h": "Have a question?",
+   "cta_p": "WhatsApp us any time during opening hours.",
+   "wa": "wa_default"
+  },
+  "privacy/": {
+   "kind": "privacy",
+   "title": "Privacy | LNP Pontian Flavor",
+   "desc": "How LNP Pontian Flavor handles the details you share when you WhatsApp or call us, under Malaysia's PDPA 2010.",
+   "h1": "",
+   "lead": "",
+   "img_alt": "",
+   "sections": [],
+   "faq": [],
+   "cta_h": "",
+   "cta_p": "",
+   "wa": "wa_default"
+  }
+ },
+ "areas": {
+  "kangkar-pulai": {
+   "area": "Kangkar Pulai and Taman Sri Pulai",
+   "title": "Bak Kut Teh near Kangkar Pulai and Sri Pulai | LNP Pontian Flavor",
+   "desc": "Bak kut teh near Kangkar Pulai and Taman Sri Pulai: Pontian-style claypot at Taman Pulai Mutiara, minutes away. Open 11 AM to 10 PM, closed Mondays.",
+   "h1": "Bak kut teh near Kangkar Pulai and Sri Pulai",
+   "intro": "Taman Pulai Mutiara sits on the Pulai side of town, so Kangkar Pulai and Taman Sri Pulai are our closest neighbours. A hot claypot is a short drive away.",
+   "way": "Set Waze or Google Maps to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. We are in the shophouse row with the Bak Kut Teh signboard.",
+   "why": [
+    "Closest Pontian-style claypot for Pulai families",
+    "Open until 10 PM for a late dinner after work",
+    "Pick up take-home dishes on the way home"
+   ],
+   "body": "Many of our guests live within the Pulai estates. Come in for dinner with the family, or WhatsApp your take-home order and collect it on your way back from work.",
+   "faq": [
+    {
+     "q": "Is it worth coming from Sri Pulai just for dinner?",
+     "a": "It is close, and the claypot is served hot from 11 AM to 10 PM, Tuesday to Sunday."
+    },
+    {
+     "q": "Can I see the prices before I come?",
+     "a": "Yes. The full dine-in menu with prices is on our menu page. Prices may change, so please confirm on WhatsApp before you order."
+    }
+   ],
+   "local": "Taman Pulai Mutiara and Kangkar Pulai are both in Mukim Pulai, in the city of Iskandar Puteri. Our full dine-in menu, with prices, is on the menu page, so you can choose before you leave home."
+  },
+  "taman-universiti": {
+   "area": "Taman Universiti and UTM Skudai",
+   "title": "Bak Kut Teh near Taman Universiti and UTM | LNP Pontian Flavor",
+   "desc": "Bak kut teh near Taman Universiti and UTM Skudai. Pontian-style claypot at Taman Pulai Mutiara, open till 10 PM, closed Mondays. WhatsApp 019-556 6523.",
+   "h1": "Bak kut teh near Taman Universiti and UTM",
+   "intro": "Studying or working around UTM and Taman Universiti? Our claypot bak kut teh is a quick drive over to Taman Pulai Mutiara.",
+   "way": "Drive towards Pulai and set your map to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara.",
+   "why": [
+    "A proper sit-down meal with rice for a long day",
+    "Open until 10 PM for late classes and late shifts",
+    "Bring friends for a shared claypot"
+   ],
+   "body": "A bubbling claypot is made for sharing. Gather a few friends after class or work, order rice on the side and dip the ribs in chilli soy sauce.",
+   "faq": [
+    {
+     "q": "Can a group of friends come late?",
+     "a": "We close at 10 PM. WhatsApp us your group size before you come."
+    },
+    {
+     "q": "Can I collect take-home dishes without dining in?",
+     "a": "Yes. WhatsApp 019-556 6523 your list and a pick-up time, then collect it at the shop."
+    }
+   ],
+   "local": "Weeknights get busy in Taman Universiti. Our take-home dishes come in sealed packs, so one trip can cover several dinners. Tap Directions and Google Maps plans the route from wherever you are."
+  },
+  "skudai": {
+   "area": "Skudai",
+   "title": "Bak Kut Teh near Skudai, Johor | LNP Pontian Flavor",
+   "desc": "Looking for bak kut teh near Skudai? LNP Pontian Flavor serves Pontian-style claypot at Taman Pulai Mutiara, 11 AM to 10 PM, closed Mondays.",
+   "h1": "Bak kut teh near Skudai",
+   "intro": "From Skudai, Taman Pulai Mutiara is an easy drive for lunch or dinner. We cook bak kut teh the Pontian way, in claypot.",
+   "way": "Search No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara on Waze or Google Maps and follow it to our shophouse.",
+   "why": [
+    "A Pontian family recipe you will not find at a chain",
+    "Lunch from 11 AM, dinner until 10 PM",
+    "Take-home packs for the rest of the week"
+   ],
+   "body": "Skudai has plenty of places to eat. We are the ones cooking our fathers' Pontian bak kut teh, with take-home dishes you can stock up on while you are here.",
+   "faq": [
+    {
+     "q": "Can I order take-home dishes and collect them?",
+     "a": "Yes. WhatsApp 019-556 6523 with your list and a pick-up time."
+    },
+    {
+     "q": "Can I order ahead before I drive over?",
+     "a": "Yes. WhatsApp us what you would like and what time you will arrive, and we will reply to confirm."
+    }
+   ],
+   "local": "Tap Directions and Google Maps plans the best route from where you are in Skudai to No. 22, Jalan Pulai Mutiara 4/3. To save time at the table, check the menu and prices first and WhatsApp your order before you set off."
+  },
+  "mutiara-rini": {
+   "area": "Mutiara Rini and Lima Kedai",
+   "title": "Bak Kut Teh near Mutiara Rini and Lima Kedai | LNP Pontian Flavor",
+   "desc": "Bak kut teh near Mutiara Rini and Lima Kedai: Pontian-style claypot at Taman Pulai Mutiara. Dine in or WhatsApp 019-556 6523 for take-home.",
+   "h1": "Bak kut teh near Mutiara Rini and Lima Kedai",
+   "intro": "For families in Mutiara Rini and Lima Kedai, Taman Pulai Mutiara is close enough for a weekend lunch or a weeknight dinner.",
+   "way": "Head towards Pulai and set your map to No. 22, Jalan Pulai Mutiara 4/3. Look for the Bak Kut Teh signboard.",
+   "why": [
+    "Claypot that keeps hot through a long family meal",
+    "Open on weekends: Saturday and Sunday 11 AM to 10 PM",
+    "Herbal packs if you would rather cook at home"
+   ],
+   "body": "Bring the whole family for a claypot, or buy the herbal pack and cook the same broth at home on a rainy evening.",
+   "faq": [
+    {
+     "q": "Are you open on Sunday?",
+     "a": "Yes, 11:00 AM to 10:00 PM. We only close on Mondays."
+    },
+    {
+     "q": "Do you have dishes besides bak kut teh?",
+     "a": "Yes. The menu also has braised pork trotter, black vinegar pork trotter, red wine chicken, steamed sea bass, vegetables, Pontian wan tan mee, coffee and other drinks."
+    }
+   ],
+   "local": "Coming from Mutiara Rini, the Directions button opens Google Maps with our exact address, No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Pick a few side dishes from the menu to share around the table."
+  },
+  "bukit-indah": {
+   "area": "Bukit Indah and Taman Perling",
+   "title": "Bak Kut Teh near Bukit Indah and Perling | LNP Pontian Flavor",
+   "desc": "Bak kut teh for Bukit Indah and Taman Perling: Pontian-style claypot at Taman Pulai Mutiara, plus take-home dishes to order on WhatsApp 019-556 6523.",
+   "h1": "Bak kut teh near Bukit Indah and Perling",
+   "intro": "Living in Bukit Indah or Taman Perling? Drive over to Taman Pulai Mutiara for a claypot, or order take-home dishes for the family table.",
+   "way": "Set Waze or Google Maps to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor.",
+   "why": [
+    "Worth the drive for a Pontian family recipe",
+    "Order take-home on WhatsApp and collect in one stop",
+    "Braised sauce for easy home cooking all week"
+   ],
+   "body": "If the drive is part of your evening, make it count: eat a claypot here, then take a few heat-and-eat packs and a jar of braised sauce home.",
+   "faq": [
+    {
+     "q": "Can you send food to Bukit Indah?",
+     "a": "We send out some orders. WhatsApp us your area first and we will tell you what we can do."
+    },
+    {
+     "q": "Can I cook your bak kut teh at home?",
+     "a": "Yes. Our bak kut teh herbal pack lets you cook the broth at home. WhatsApp us to order one."
+    }
+   ],
+   "local": "Bukit Indah and Taman Pulai Mutiara are both part of Iskandar Puteri. If you cannot make it over, our bak kut teh herbal pack lets you cook the broth at home."
+  },
+  "nusa-bestari": {
+   "area": "Nusa Bestari and Sutera Utama",
+   "title": "Bak Kut Teh near Nusa Bestari and Sutera Utama | LNP Pontian Flavor",
+   "desc": "Bak kut teh near Nusa Bestari and Sutera Utama: Pontian-style claypot at Taman Pulai Mutiara. Open till 10 PM, closed Mondays.",
+   "h1": "Bak kut teh near Nusa Bestari and Sutera Utama",
+   "intro": "Meeting friends around Nusa Bestari or Sutera Utama? Make it a claypot dinner at Taman Pulai Mutiara instead.",
+   "way": "Set your map to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Look for the Bak Kut Teh signboard.",
+   "why": [
+    "A relaxed place for a meal with three or five friends",
+    "Open until 10 PM",
+    "Bowls so good guests finish the soup"
+   ],
+   "body": "Our guests often come in small groups to share a claypot. WhatsApp us before you come so we can get your table ready.",
+   "faq": [
+    {
+     "q": "Do I need to book?",
+     "a": "Not usually, but for a group please WhatsApp us your time and number of people."
+    },
+    {
+     "q": "Do you sell your braised sauce?",
+     "a": "Yes. Our braised sauce comes in 380 g jars. WhatsApp us to ask about stock and price."
+    }
+   ],
+   "local": "Nusa Bestari is part of Iskandar Puteri, like Taman Pulai Mutiara. You can also take home a jar of our braised sauce for braised pork, eggs or noodles."
+  },
+  "iskandar-puteri": {
+   "area": "Iskandar Puteri and Gelang Patah",
+   "title": "Bak Kut Teh near Iskandar Puteri and Gelang Patah | LNP Pontian Flavor",
+   "desc": "Bak kut teh for Iskandar Puteri and Gelang Patah: Pontian-style claypot at Taman Pulai Mutiara, plus herbal packs and take-home dishes on WhatsApp.",
+   "h1": "Bak kut teh near Iskandar Puteri and Gelang Patah",
+   "intro": "Taman Pulai Mutiara is part of the wider Iskandar Puteri area. From the Gelang Patah side, it is an easy run for a claypot dinner.",
+   "way": "Search No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara on Waze or Google Maps.",
+   "why": [
+    "Pontian taste without the long drive to Pontian",
+    "Take-home dishes and herbal packs to stock up",
+    "Open Tuesday to Sunday until 10 PM"
+   ],
+   "body": "Pontian is a long way to go for bak kut teh. We bring that taste closer: eat here, or take home herbal packs and heat-and-eat dishes for the week.",
+   "faq": [
+    {
+     "q": "Is this the same taste as in Pontian?",
+     "a": "Our cooks grew up in Pontian and carry on their fathers' recipe. Come and judge for yourself."
+    },
+    {
+     "q": "Is there a Chinese menu?",
+     "a": "Yes. Our menu page is in English, Malay and Chinese, with codes and Chinese names as printed in the shop."
+    }
+   ],
+   "local": "Taman Pulai Mutiara is itself part of the city of Iskandar Puteri, in Mukim Pulai. Our menu page is in English, Malay and Chinese, with the same codes as the menu in the shop."
+  }
+ },
+ "articles": {
+  "we-are-back-pulai-mutiara": {
+   "date": "2026-11-19",
+   "img": "were-back",
+   "title": "We're Back: A New Start for LNP Pontian Flavor in Pulai Mutiara",
+   "desc": "LNP Pontian Flavor reopens in Taman Pulai Mutiara with a new start, a new attitude and new service. Here is what changed and what stayed the same.",
+   "h1": "We're back: a new start in Pulai Mutiara",
+   "img_alt": "We're Back poster with a claypot of bak kut teh from LNP Pontian Flavor",
+   "lead": "New start, new attitude, new service. The Pontian taste stays the same.",
+   "body": [
+    {
+     "h2": "Why we started again",
+     "p": [
+      "We want to be straight with our guests. Before, we had shortcomings. Instead of hiding that, we chose to stop, reorganise and start again.",
+      "That meant looking at everything: how the shop is run, how we serve you at the table, and the small details that make a meal feel right."
+     ]
+    },
+    {
+     "h2": "What stays the same",
+     "p": [
+      "The recipe does not change. LNP Pontian Flavor began with a few young people from Pontian, born and raised there, carrying on the cooking of their fathers. The claypot bak kut teh you get today is that same Pontian taste."
+     ]
+    },
+    {
+     "h2": "What you will notice",
+     "list": [
+      "Better running of the shop, day to day",
+      "A better attitude and better service at your table",
+      "More care with every small detail"
+     ]
+    },
+    {
+     "h2": "Come and see for yourself",
+     "p": [
+      "We are at No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, open Tuesday to Sunday from 11:00 AM to 10:00 PM and closed every Monday. Thank you to everyone who has already come back to eat with us."
+     ]
+    }
+   ]
+  },
+  "pontian-style-claypot-bak-kut-teh": {
+   "date": "2026-11-22",
+   "img": "claypot-broth",
+   "title": "What Makes Our Claypot Bak Kut Teh Pontian-Style",
+   "desc": "Inside the LNP Pontian Flavor claypot: slow-simmered herbal broth, tender ribs, beancurd and enoki, with rice and chilli soy sauce. Pulai Mutiara, Johor.",
+   "h1": "What makes our claypot bak kut teh Pontian-style",
+   "img_alt": "Close-up of a claypot of bak kut teh with herbal broth, pork and enoki",
+   "lead": "Hot to the table, rich herbal broth, and meat soft enough to fall off the bone.",
+   "body": [
+    {
+     "h2": "It starts with the broth",
+     "p": [
+      "Our broth is simmered slowly until the herbal aroma and the pork come together. The goal is a soup that is rich but smooth, with a gentle sweetness at the end."
+     ]
+    },
+    {
+     "h2": "Cooked until tender",
+     "p": [
+      "We pick pork ribs and belly and cook them until they are soft and full of flavour. In the claypot they sit with mushrooms, enoki, beancurd and a handful of spring onion."
+     ]
+    },
+    {
+     "h2": "Why a claypot",
+     "p": [
+      "The claypot keeps everything hot from the first spoonful to the last, so a long family meal never goes cold."
+     ]
+    },
+    {
+     "h2": "How to eat it",
+     "list": [
+      "Start with a spoon of broth on its own",
+      "Take the meat, dip it in chilli soy sauce",
+      "Pour a little broth over your rice",
+      "Ask for more soup if you need it"
+     ]
+    },
+    {
+     "h2": "Where to try it",
+     "p": [
+      "Come to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, Tuesday to Sunday, 11:00 AM to 10:00 PM. For groups, WhatsApp 019-556 6523 before you come."
+     ]
+    }
+   ]
+  },
+  "cook-bak-kut-teh-at-home-herbal-pack": {
+   "date": "2026-11-23",
+   "img": "herbal-packs",
+   "title": "Cook Bak Kut Teh at Home with Our Herbal Pack",
+   "desc": "The LNP Pontian Flavor bak kut teh herbal pack lets you cook our broth at home. Eat it with rice, noodles or wanton. Order on WhatsApp 019-556 6523.",
+   "h1": "Cook bak kut teh at home with our herbal pack",
+   "img_alt": "LNP bak kut teh herbal packs, vacuum sealed",
+   "lead": "The taste you know from our shop, in your own kitchen.",
+   "body": [
+    {
+     "h2": "Why we made a herbal pack",
+     "p": [
+      "Not everyone can come to Taman Pulai Mutiara every week. Our herbal pack lets you cook a pot of our Pontian-style bak kut teh at home, so the familiar taste is there whenever you want it."
+     ]
+    },
+    {
+     "h2": "What you need",
+     "list": [
+      "One LNP bak kut teh herbal pack",
+      "Your choice of pork",
+      "Water and a pot",
+      "Rice, noodles or wanton to go with it"
+     ]
+    },
+    {
+     "h2": "Ideas from our customers",
+     "p": [
+      "One customer told us they planned to eat it with wanton. Others have it the simple way with rice, or turn it into a noodle soup for lunch."
+     ]
+    },
+    {
+     "h2": "How to get one",
+     "p": [
+      "WhatsApp 019-556 6523 with how many packs you want. Collect at the shop, or ask whether we can send them to your area. We will tell you how we cook it at the shop."
+     ]
+    }
+   ]
+  },
+  "lnp-braised-sauce-ideas": {
+   "date": "2026-11-22",
+   "img": "braised-sauce-jars",
+   "title": "Six Easy Ways to Use LNP Braised Sauce at Home",
+   "desc": "Braised pork, eggs, chicken, stewed meat, tossed noodles and rice: six easy home dishes with LNP Pontian Flavor braised sauce (380 g jar).",
+   "h1": "Six easy ways to use LNP braised sauce",
+   "img_alt": "Two jars of LNP braised sauce on a table",
+   "lead": "One jar, many home meals.",
+   "body": [
+    {
+     "h2": "Meet the jar",
+     "p": [
+      "Our braised sauce, 卤肉酱汁, comes in a 380 g jar. It is the shortcut to a deep braised taste without a long list of ingredients."
+     ]
+    },
+    {
+     "h2": "1. Braised pork",
+     "p": [
+      "Brown the pork, add the sauce and some water, and let it braise until tender."
+     ]
+    },
+    {
+     "h2": "2. Braised eggs",
+     "p": [
+      "Simmer boiled eggs in the sauce and let them sit so the colour and flavour go right through."
+     ]
+    },
+    {
+     "h2": "3. Braised chicken",
+     "p": [
+      "Chicken pieces take on the sauce well. Cook gently so the meat stays juicy."
+     ]
+    },
+    {
+     "h2": "4. Stewed meat",
+     "p": [
+      "Use it as the base for a slow stew on the stove."
+     ]
+    },
+    {
+     "h2": "5. Tossed noodles",
+     "p": [
+      "A spoon of sauce over hot noodles makes a fast lunch."
+     ]
+    },
+    {
+     "h2": "6. Over rice",
+     "p": [
+      "Spoon it over plain rice with an egg on top."
+     ]
+    },
+    {
+     "h2": "Order a jar",
+     "p": [
+      "WhatsApp 019-556 6523 to ask about stock and pick-up at Taman Pulai Mutiara."
+     ]
+    }
+   ]
+  },
+  "pontian-take-home-dishes": {
+   "date": "2026-11-20",
+   "img": "takehome-poster",
+   "title": "Our Take-Home Dishes: Pontian Home Cooking, Heat and Eat",
+   "desc": "Black pepper pork knuckles, braised pork with preserved vegetable, asam fish, nam yu pork and more: LNP Pontian Flavor take-home dishes. Order on WhatsApp.",
+   "h1": "Our take-home dishes: Pontian home cooking, heat and eat",
+   "img_alt": "LNP Pontian Flavor poster of take-home dishes",
+   "lead": "No need to cook a whole table yourself.",
+   "body": [
+    {
+     "h2": "Busy life, good food",
+     "p": [
+      "We made our take-home range for evenings when there is no time to cook. Each dish is a Pontian home recipe that you simply heat and serve."
+     ]
+    },
+    {
+     "h2": "Family favourites",
+     "list": [
+      "Black pepper pork knuckles",
+      "Braised pork with preserved vegetable (梅菜扣肉)",
+      "Braised pork belly with taro (芋头扣肉)",
+      "Asam tou shad (亚参辣鱼)",
+      "Nam yu fried pork (南乳炸肉)",
+      "Shrimp paste chicken wing (虾酱鸡翅)"
+     ]
+    },
+    {
+     "h2": "More from the kitchen",
+     "list": [
+      "Braised chicken feet",
+      "Angelica and pepper pork stomach soup",
+      "Herbal Shaoxing drunken chicken drumstick",
+      "Mushroom and chestnut braised duck drumstick",
+      "Teochew prawns",
+      "Braised sauce and bak kut teh herbal pack"
+     ]
+    },
+    {
+     "h2": "How to order",
+     "p": [
+      "WhatsApp 019-556 6523 with the dishes you want. We will confirm what is ready and when you can collect at Taman Pulai Mutiara."
+     ]
+    }
+   ]
+  }
+ }
 }

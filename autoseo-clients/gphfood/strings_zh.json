@@ -58,7 +58,45 @@
   "wa_visit": "你好笨珍风味 LNP Pontian Flavor，我们要过去吃。现在有营业吗？",
   "wa_area": "你好笨珍风味 LNP Pontian Flavor，我在 {area}。我想询问肉骨茶。",
   "logo_alt": "笨珍风味 LNP Pontian Flavor 标志，Pulai Mutiara",
-  "brand_sub": "Pulai Mutiara"
+  "brand_sub": "Pulai Mutiara",
+  "price_note": "价格可能会有变动，点餐前请先 WhatsApp 确认。",
+  "lunch_strip": "平日午餐套餐，11:00am–4:00pm，只限堂食",
+  "lunch_strip_go": "查看套餐",
+  "lunch_rules": [
+   "星期一至星期五，11:00am–4:00pm",
+   "公共假期不供应",
+   "只限堂食",
+   "每份套餐包括主菜、白饭和茶，另可选小油条、小咸菜或荷包蛋"
+  ],
+  "lunch_rules_h": "午餐套餐规则（以店内菜单为准）",
+  "cats": {
+   "Bak Kut Teh": "肉骨茶",
+   "Main dishes": "主菜",
+   "Fish": "鱼",
+   "Sides & vegetables": "小菜和蔬菜",
+   "Noodles": "面类",
+   "Add-ons": "加料",
+   "Tea (pot)": "茶（壶）",
+   "Tea bags": "茶包",
+   "Coffee": "咖啡",
+   "Beverages": "饮料",
+   "Lunch sets": "午餐套餐"
+  },
+  "var": {
+   "L": "大",
+   "S": "小",
+   "Hot": "热",
+   "Ice": "冰"
+  },
+  "menu_full_h": "完整菜单和价格",
+  "menu_jump": "跳到分类",
+  "code_note": "编号与店内菜单相同。",
+  "search_all_tpl": "搜索完整菜单：“{q}”",
+  "wa_menu": "你好笨珍风味 LNP Pontian Flavor，我在网站看到菜单，想点（编号、菜名、数量）：",
+  "map_fallback": "在 Google Maps 打开",
+  "sg_product": "菜单",
+  "sg_page": "页面",
+  "sg_article": "文章"
  },
  "home": {
   "title": "Pulai Mutiara 笨珍式肉骨茶 | 笨珍风味 LNP Pontian Flavor",
@@ -157,7 +195,7 @@
    "title": "肉骨茶菜单与外带菜式 | 笨珍风味 LNP Pontian Flavor",
    "desc": "笨珍风味 LNP Pontian Flavor 菜单：堂食砂煲肉骨茶，以及外带菜式、卤肉酱汁和药材包。订购请 WhatsApp 019-556 6523。",
    "h1": "我们的菜单",
-   "lead": "桌上有砂煲肉骨茶，也有可带走的笨珍家常菜。今天有什么现成的，欢迎 WhatsApp 询问。",
+   "lead": "砂煲肉骨茶、笨珍家常菜、面类、茶和饮料，全部附上价格。WhatsApp 点餐或直接来店。",
    "img_alt": "砂煲肉骨茶，药材汤头配排骨",
    "sections": [
     {
@@ -190,7 +228,7 @@
    "faq": [
     {
      "q": "多少钱？",
-     "a": "今天的价钱请 WhatsApp 我们 019-556 6523。网站上不列出价钱。"
+     "a": "每道菜、套餐和饮料的价格都列在本页。价格可能会有变动，点餐前请先 WhatsApp 019-556 6523 确认。"
     },
     {
      "q": "可以先订再过来吗？",
@@ -254,7 +292,7 @@
     },
     {
      "q": "一煲多少钱？",
-     "a": "价钱不在网站上列出。WhatsApp 019-556 6523，我们会告诉您。"
+     "a": "菜单上 P02 肉骨茶 RM17.00，P01 正排肉骨茶(排骨支) RM20.00。价格可能会有变动，点餐前请先 WhatsApp 确认。"
     }
    ],
    "cta_h": "要来吃吗？",
@@ -297,8 +335,8 @@
      "a": "有些订单我们可以送。请 WhatsApp 告诉我们您的地区，我们会告知可以怎么安排。"
     },
     {
-     "q": "每道菜多少钱？",
-     "a": "价钱请 WhatsApp 询问。网站上不列出价钱。"
+     "q": "带走的家常菜多少钱？",
+     "a": "带走的价格和今天有什么现成的，请 WhatsApp 询问。"
     }
    ],
    "cta_h": "今晚想带几道回家？",
@@ -460,7 +498,7 @@
     },
     {
      "q": "要用哪个号码？",
-     "a": "WhatsApp 和来电都用 019-556 6523。这是我们店唯一的号码。"
+     "a": "WhatsApp 和来电都用 019-556 6523。"
     }
    ],
    "cta_h": "现在就留言给我们",
@@ -525,8 +563,13 @@
     {
      "q": "从 Sri Pulai 特地过来吃晚餐值得吗？",
      "a": "很近的，而且砂煲星期二至星期日上午11点至晚上10点都热腾腾供应。"
+    },
+    {
+     "q": "来之前可以先看价格吗？",
+     "a": "可以。完整堂食菜单和价格在我们的菜单页。价格可能会有变动，点餐前请先 WhatsApp 确认。"
     }
-   ]
+   ],
+   "local": "Taman Pulai Mutiara 和 Kangkar Pulai 同属 Iskandar Puteri 市的 Mukim Pulai。完整的堂食菜单和价格都在菜单页，出门前就可以先选好。"
   },
   "taman-universiti": {
    "area": "Taman Universiti 和 UTM 士古来",
@@ -545,8 +588,13 @@
     {
      "q": "一群朋友晚一点来可以吗？",
      "a": "我们晚上10点关门。来之前请先 WhatsApp 告诉我们人数。"
+    },
+    {
+     "q": "可以不堂食，只来拿带走的家常菜吗？",
+     "a": "可以。WhatsApp 019-556 6523 告诉我们要什么和几点来拿，到店取货即可。"
     }
-   ]
+   ],
+   "local": "Taman Universiti 的平日晚上总是忙碌。我们的家常菜是密封包装，跑一趟就能准备好几顿晚餐。点“导航前往”，Google Maps 会从您所在的位置规划路线。"
   },
   "skudai": {
    "area": "士古来",
@@ -565,8 +613,13 @@
     {
      "q": "可以订外带再来取吗？",
      "a": "可以。WhatsApp 019-556 6523，发给我们清单和取货时间。"
+    },
+    {
+     "q": "开车过来前可以先点餐吗？",
+     "a": "可以。WhatsApp 告诉我们您要什么和几点到，我们会回复确认。"
     }
-   ]
+   ],
+   "local": "点“导航前往”，Google Maps 会从您在 Skudai 的位置规划到 No. 22, Jalan Pulai Mutiara 4/3 的最佳路线。想省时间，可以先看菜单和价格，出发前 WhatsApp 点好。"
   },
   "mutiara-rini": {
    "area": "Mutiara Rini 和 Lima Kedai",
@@ -585,8 +638,13 @@
     {
      "q": "星期日有营业吗？",
      "a": "有，上午11点至晚上10点。我们只有星期一休息。"
+    },
+    {
+     "q": "除了肉骨茶还有什么？",
+     "a": "有。菜单还有卤猪脚、猪脚醋、红酒鸡、蒸金目鲈、蔬菜、笨珍云吞面、咖啡和其他饮料。"
     }
-   ]
+   ],
+   "local": "从 Mutiara Rini 过来，点“导航前往”就会在 Google Maps 打开我们的准确地址：No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara。可以从菜单挑几样小菜一起分享。"
   },
   "bukit-indah": {
    "area": "Bukit Indah 和 Taman Perling",
@@ -605,8 +663,13 @@
     {
      "q": "可以送到 Bukit Indah 吗？",
      "a": "有些订单我们可以送。请先 WhatsApp 告诉我们您的地区，我们会告知可以怎么安排。"
+    },
+    {
+     "q": "可以在家煮你们的肉骨茶吗？",
+     "a": "可以。用我们的肉骨茶药材包在家就能煮汤。WhatsApp 我们订购。"
     }
-   ]
+   ],
+   "local": "Bukit Indah 和 Taman Pulai Mutiara 同属 Iskandar Puteri。没空过来的话，用我们的肉骨茶药材包在家也能煮出同样的汤。"
   },
   "nusa-bestari": {
    "area": "Nusa Bestari 和 Sutera Utama",
@@ -625,8 +688,13 @@
     {
      "q": "需要订位吗？",
      "a": "一般不用，但人多的话，请 WhatsApp 告诉我们时间和人数。"
+    },
+    {
+     "q": "你们有卖卤肉酱汁吗？",
+     "a": "有。卤肉酱汁是 380 g 一罐。库存和价格请 WhatsApp 询问。"
     }
-   ]
+   ],
+   "local": "Nusa Bestari 和 Taman Pulai Mutiara 一样属于 Iskandar Puteri。也可以带一罐卤肉酱汁回家，卤肉、卤蛋或拌面都适合。"
   },
   "iskandar-puteri": {
    "area": "依斯干达公主城和振林山",
@@ -645,8 +713,13 @@
     {
      "q": "和笨珍的味道一样吗？",
      "a": "我们的师傅在笨珍长大，延续父辈的食谱。来尝尝就知道。"
+    },
+    {
+     "q": "有中文菜单吗？",
+     "a": "有。菜单页有英文、马来文和中文，编号和中文菜名都和店内菜单一样。"
     }
-   ]
+   ],
+   "local": "Taman Pulai Mutiara 本身就在 Iskandar Puteri 市的 Mukim Pulai。我们的菜单页有英文、马来文和中文，编号和店内菜单一样。"
   }
  },
  "articles": {

@@ -1,10 +1,10 @@
-/*! p1-suggest 1.2.0 (shared-modules/search-suggest) | live search suggestions for client sites.
+/*! p1-suggest 1.3.0 (shared-modules/search-suggest) | live search suggestions for client sites.
  * Master copy: Bluehost Bridge master folder modules/search-suggest/ (outside public_html).
  * Change the master first, bump module.json + CHANGELOG, then copy to sites. Never edit a site copy alone.
  *
  * Hook-up (two lines, no other markup changes):
- *   <link rel="stylesheet" href="./assets/p1-suggest.css?v=1.2.0">
- *   <script src="./assets/p1-suggest.js?v=1.2.0" defer data-index="./assets/search-index.json"></script>
+ *   <link rel="stylesheet" href="./assets/p1-suggest.css?v=1.3.0">
+ *   <script src="./assets/p1-suggest.js?v=1.3.0" defer data-index="./assets/search-index.json"></script>
  * It attaches to every input/textarea with [data-p1-suggest]; when none is marked, to the site's own
  * search boxes (type=search, inputs/textareas inside form[role=search], or name q/s/search/query/keyword).
  * Data: a static JSON index (data-index) OR a live endpoint (data-endpoint, "q=" is appended).
@@ -12,6 +12,7 @@
  *   An endpoint may return the same items or Eunice-style {u,i,n,p,s}.
  * Options (script tag, overridable per box): data-min (2), data-delay (160 ms), data-max (6),
  *   data-base (prefix for root-relative item URLs, e.g. "/preview/x" or "/ms"), data-img-base (same for thumbnails; default data-base), data-all-label, data-all-url,
+ *   data-all-template (whole translated "see all" row, {q} = query; 1.3.0), CJK queries match substrings from 1 character (1.3.0),
  *   data-empty (text when nothing matches; empty string = hide the list), data-label-page (group label),
  *   data-max-phone (4, rows on screens up to 640px), data-offset (76, sticky header height kept clear), data-anchor (wrapper to line up with), data-min-width (0 = exactly the box width).
  *   item.f (fill mode): choosing it types f into the box and fires input/change, for in-page finders;
@@ -25,7 +26,9 @@
   var d = document, w = window;
   var me = d.currentScript || d.querySelector('script[src*="p1-suggest"]');
   var CFG = me ? me.dataset : {};
-  var CACHE = {}, UID = 0;
+  var CACHE = {}, UID = 0, CJK = /[㐀-鿿]/;
+  // A query with a CJK character is long enough from 1 character (酱); other queries need data-min (2).
+  function short(q, min) { return q.length < min && !(q.length && CJK.test(q)); }
   var STOP = { a: 1, an: 1, the: 1, my: 1, me: 1, i: 1, is: 1, it: 1, of: 1, to: 1, in: 1, at: 1, on: 1, for: 1, and: 1, or: 1, near: 1, not: 1, no: 1, can: 1, do: 1, does: 1, how: 1, what: 1, where: 1, who: 1, need: 1, want: 1, get: 1, with: 1, from: 1, any: 1, some: 1, please: 1, best: 1 };
 
   function norm(s) {
@@ -62,9 +65,11 @@
     var name = it._n, hay = it._h;
     if (name.indexOf(t) === 0) return 60;
     if ((' ' + name).indexOf(' ' + t) >= 0) return 45;
-    if (t.length >= 3 && name.indexOf(t) >= 0) return 30;
+    // 1.3.0: Chinese/Japanese have no spaces between words, so a CJK token matches anywhere from 1 character (猪脚 -> 黑胡椒猪脚).
+    var cjk = CJK.test(t);
+    if ((cjk || t.length >= 3) && name.indexOf(t) >= 0) return 30;
     if ((' ' + hay).indexOf(' ' + t) >= 0) return 20;
-    if (t.length >= 4 && hay.indexOf(t) >= 0) return 12;
+    if ((cjk || t.length >= 4) && hay.indexOf(t) >= 0) return 12;
     if (t.length >= 5) for (var x = 0; x < it._w.length; x++) { var wd = it._w[x]; if (near(t, wd) || near(t, wd.slice(0, t.length))) return 8; }
     return 0;
   }
@@ -195,11 +200,16 @@
       if (!base) return '';
       return base + (base.indexOf('?') >= 0 ? '&' : '?') + encodeURIComponent(inp.name || 'q') + '=' + encodeURIComponent(q);
     }
-    function allLabel(q) { return esc(o('allLabel', 'See all results')) + ' for &ldquo;' + esc(q.length > 40 ? q.slice(0, 40) + '…' : q) + '&rdquo;'; }
+    // 1.3.0: data-all-template translates the whole row, {q} = the query (e.g. zh 搜索完整菜单：“{q}”, ms Cari "{q}" dalam seluruh menu).
+    function allLabel(q) {
+      var qq = esc(q.length > 40 ? q.slice(0, 40) + '…' : q), tpl = o('allTemplate', '');
+      if (tpl) return esc(tpl).split('{q}').join(qq);
+      return esc(o('allLabel', 'See all results')) + ' for &ldquo;' + qq + '&rdquo;';
+    }
     // 1.2.0: the last row follows every key at once (the list itself is debounced), so it never lags a letter.
     function syncAll() {
       var a = box.querySelector('.p1s-all'), q = inp.value.trim();
-      if (!a || box.hidden || q.length < MIN) return;
+      if (!a || box.hidden || short(q, MIN)) return;
       a.innerHTML = allLabel(q);
       var au = allUrl(q);
       if (au) a.setAttribute('href', au);
@@ -285,7 +295,7 @@
     }
     function run() {
       var q = inp.value.trim();
-      if (q.length < MIN) { close(); lastQ = null; return; }
+      if (short(q, MIN)) { close(); lastQ = null; return; }
       if (muted !== null && q === muted.trim()) { muted = null; return; }
       muted = null;
       if (q === lastQ && !box.hidden) return;
@@ -295,7 +305,7 @@
       p.then(function (list) { if (my === seq && inp.value.trim() === q && d.activeElement === inp) render(q, list); });
     }
     inp.addEventListener('input', function () { syncAll(); clearTimeout(timer); timer = setTimeout(run, DELAY); });
-    inp.addEventListener('focus', function () { d.documentElement.classList.add('p1s-typing'); if (!endpoint && indexUrl) load(indexUrl); if (inp.value.trim().length >= MIN) { lastQ = null; run(); } });
+    inp.addEventListener('focus', function () { d.documentElement.classList.add('p1s-typing'); if (!endpoint && indexUrl) load(indexUrl); if (!short(inp.value.trim(), MIN)) { lastQ = null; run(); } });
     inp.addEventListener('blur', function () { setTimeout(function () { if (d.activeElement !== inp) { close(); lifted = false; d.documentElement.classList.remove('p1s-typing'); } }, 150); });
     // Keys are taken in the capture phase, so a site's own Enter handler (e.g. "Enter = search")
     // does not fire when the visitor is choosing a suggestion.
@@ -303,7 +313,7 @@
       if (e.target !== inp) return;
       var k = e.key;
       if (box.hidden || !opts.length) {
-        if (k === 'ArrowDown' && inp.tagName !== 'TEXTAREA' && inp.value.trim().length >= MIN) { e.preventDefault(); lastQ = null; run(); }
+        if (k === 'ArrowDown' && inp.tagName !== 'TEXTAREA' && !short(inp.value.trim(), MIN)) { e.preventDefault(); lastQ = null; run(); }
         return;
       }
       if (k === 'ArrowDown' || k === 'ArrowUp') {
@@ -334,6 +344,6 @@
       .filter(function (x) { return x.type !== 'hidden' && !x.closest('[data-p1-suggest-off]'); });
   }
   function init() { targets().forEach(attach); }
-  w.P1Suggest = { version: '1.2.0', attach: attach, init: init };
+  w.P1Suggest = { version: '1.3.0', attach: attach, init: init };
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', init); else init();
 })();

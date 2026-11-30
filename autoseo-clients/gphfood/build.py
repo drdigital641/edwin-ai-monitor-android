@@ -27,7 +27,7 @@ S = {L['code']: json.load(open(os.path.join(HERE, f'strings_{L["code"]}.json'), 
 OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, 'site'))
 SRC = os.path.join(HERE, 'src')
 BASE = (F['live_domain'] if F.get('live') and F.get('live_domain') else F['preview_url']).rstrip('/') + '/'
-LASTMOD = '2026-11-30'
+LASTMOD = '2026-12-01'
 absu = lambda p='': BASE + p
 WA = 'https://wa.me/' + F['wa_number']
 TEL = 'tel:' + F['phone_intl']
@@ -72,14 +72,36 @@ ICON = {
 
 # ---------- page model ----------
 PRODUCT_PAGES = ['bak-kut-teh-pulai-mutiara/', 'take-home-dishes/', 'bak-kut-teh-herbal-pack/', 'braised-sauce/']
-PAGE_IMG = {'menu/': 'claypot-table', 'bak-kut-teh-pulai-mutiara/': 'claypot-broth', 'take-home-dishes/': 'takehome-poster',
+PAGE_IMG = {'menu/': 'hero-claypot', 'bak-kut-teh-pulai-mutiara/': 'claypot-broth', 'take-home-dishes/': 'takehome-poster',
             'bak-kut-teh-herbal-pack/': 'herbal-packs', 'braised-sauce/': 'braised-sauce-jars', 'about/': 'shopfront',
             'contact/': 'shopfront', 'areas/': 'claypot-table', 'articles/': 'claypot-broth', 'privacy/': None}
 CONTAIN = {'takehome-poster', 'were-back', 'brand-claypot'}  # designed posters: object-fit contain
 EN = S['en']
+MENU = json.load(open(os.path.join(HERE, 'menu.json'), encoding='utf-8'))
+MCATS = []
+for _it in MENU['items']:
+    if _it['category'] not in MCATS: MCATS.append(_it['category'])
+for _i, _it in enumerate(MENU['items']): _it['id'] = 'm-' + re.sub(r'[^a-z0-9]+', '', _it['code'].lower()) + f'-{_i + 1}'
+CAT_ID = {k: 'cat-' + re.sub(r'[^a-z0-9]+', '-', k.lower()).strip('-') for k in MCATS}
+CAT_ICON = {'Tea (pot)': 'cup', 'Tea bags': 'cup', 'Coffee': 'cup', 'Beverages': 'cup', 'Lunch sets': 'set'}
+
+
+def rm(v):
+    return f'RM{v:.2f}'
+
+
+def m_price(c, it):
+    if 'price_rm' in it: return rm(it['price_rm'])
+    return ' · '.join(f'{c.ui["var"][k]} {rm(v)}' for k, v in it['prices_rm'].items())
+
+
+def m_names(c, it):
+    # big name in the page language, the other name small (zh page: Chinese big, English small)
+    if c.code == 'zh': return it['zh'], it['en_display'], 'en'
+    return (it['ms'] if c.code == 'ms' else it['en_display']), it['zh'], 'zh-Hans'
 AREAS = list(EN['areas'].keys())
 ARTS = sorted(EN['articles'].keys(), key=lambda k: EN['articles'][k]['date'], reverse=True)
-AREA_IMG = ['claypot-broth', 'claypot-table', 'empty-pots', 'herbal-packs', 'dining-room', 'braised-sauce-jars', 'mural-wall']
+AREA_IMG = ['claypot-broth', 'claypot-table', 'hero-claypot', 'herbal-packs', 'dining-room', 'braised-sauce-jars', 'mural-wall']
 PATHS = [''] + ['menu/'] + PRODUCT_PAGES + ['about/', 'contact/', 'areas/'] + [f'areas/bak-kut-teh-{a}/' for a in AREAS] + \
         ['articles/'] + [f'articles/{a}/' for a in ARTS] + [I18N.PRIVACY_PATH]
 
@@ -158,11 +180,30 @@ def faq_ld(faq):
 
 
 def menu_ld(c):
-    th = [{'@type': 'MenuItem', 'name': d['en'], 'alternateName': d['zh']} for d in F['takehome']]
+    # official dine-in menu (menu.json): prices in MYR, two Offers for L/S and Hot/Ice, no ratings or offerCount
+    def offers(it):
+        if 'price_rm' in it: return {'@type': 'Offer', 'price': it['price_rm'], 'priceCurrency': 'MYR'}
+        return [{'@type': 'Offer', 'name': c.ui['var'][k], 'price': v, 'priceCurrency': 'MYR'} for k, v in it['prices_rm'].items()]
+    secs = []
+    for cat in MCATS:
+        its = []
+        for it in MENU['items']:
+            if it['category'] != cat: continue
+            big, small, _ = m_names(c, it)
+            its.append({'@type': 'MenuItem', 'name': big, 'alternateName': small, 'identifier': it['code'],
+                        'url': absu(I18N.page_path(c.L, 'menu/')) + '#' + it['id'], 'offers': offers(it)})
+        secs.append({'@type': 'MenuSection', 'name': c.ui['cats'][cat], 'hasMenuItem': its})
     return {'@type': 'Menu', '@id': absu(I18N.page_path(c.L, 'menu/')) + '#menu', 'name': c.ui['nav_menu'], 'inLanguage': c.L['hreflang'],
-            'hasMenuSection': [
-                {'@type': 'MenuSection', 'name': c.s['pages']['bak-kut-teh-pulai-mutiara/']['h1'], 'hasMenuItem': [{'@type': 'MenuItem', 'name': 'Bak kut teh', 'alternateName': '肉骨茶'}]},
-                {'@type': 'MenuSection', 'name': c.s['pages']['take-home-dishes/']['h1'], 'hasMenuItem': th}]}
+            'hasMenuSection': secs}
+
+
+def takehome_ld(c):
+    # take-home packs: no prices published (dine-in prices are not copied onto packs); the full menu is at /menu/
+    th = [{'@type': 'MenuItem', 'name': d['en'], 'alternateName': d['zh']} for d in F['takehome']]
+    return {'@type': 'Menu', '@id': absu(I18N.page_path(c.L, 'take-home-dishes/')) + '#takehome', 'name': c.s['pages']['take-home-dishes/']['h1'],
+            'inLanguage': c.L['hreflang'], 'url': absu(I18N.page_path(c.L, 'take-home-dishes/')),
+            'isPartOf': {'@id': absu(I18N.page_path(c.L, 'menu/')) + '#menu'},
+            'hasMenuSection': [{'@type': 'MenuSection', 'name': c.s['pages']['take-home-dishes/']['h1'], 'hasMenuItem': th}]}
 
 
 # ---------- shared head / header / footer ----------
@@ -249,7 +290,7 @@ def footer(c):
 </div>
 <div class="ft-bot"><span>{E(F['legal_name'])}</span><span>{I18N.privacy_link(c.u, c.L)} <a href="https://autoseo.my/" target="_blank" rel="noopener">{E(c.ui['credit'])}</a></span></div>
 </div></footer>
-<div class="dock" id="dock">{btn_wa(c, 'whatsapp_mobile_bar', cls='btn wa')}{btn_call(c, 'call_mobile_bar', label=c.ui['call_short'], cls='btn ghost')}</div>
+<div class="dock" id="dock">{btn_wa(c, 'whatsapp_mobile_bar', key='wa_menu' if c.path == 'menu/' else 'wa_default', cls='btn wa')}{btn_call(c, 'call_mobile_bar', label=c.ui['call_short'], cls='btn ghost')}</div>
 <dialog class="vdlg" id="vdlg" aria-label="{E(c.ui['play'])}"><button class="mbtn vclose" type="button" aria-label="{E(c.ui['close_video'])}">{ICON['x']}</button><video controls playsinline preload="none"></video></dialog>
 <script src="{c.a('site.js')}" defer></script>
 <script src="{c.a('p1-cta.js')}" defer></script>
@@ -260,12 +301,14 @@ def footer(c):
 
 # ---------- blocks ----------
 def cta_band(c, h, p, key, ref):
-    return f'''<section class="endcta"><div class="wrap"><h2>{E(h)}</h2><p>{E(p)}</p>
-<div class="ctas">{btn_wa(c, ref, c.ui['wa_order'] if key in ('wa_takehome', 'wa_pack', 'wa_sauce') else None, key)}{btn_call(c, ref.replace('whatsapp', 'call'))}</div></div></section>'''
+    note = f'<p class="pnote">{E(c.ui["price_note"])}</p>' if key == 'wa_menu' else ''
+    return f'''<section class="endcta"><div class="wrap"><h2>{E(h)}</h2><p>{E(p)}</p>{note}
+<div class="ctas">{btn_wa(c, ref, c.ui['wa_order'] if key in ('wa_takehome', 'wa_pack', 'wa_sauce', 'wa_menu') else None, key)}{btn_call(c, ref.replace('whatsapp', 'call'))}</div></div></section>'''
 
 
 def mid_cta(c, key, ref):
-    return f'<div class="midcta">{btn_wa(c, ref, c.ui["wa_order"] if key != "wa_default" and key != "wa_visit" else None, key)}{btn_dir(c, ref.replace("whatsapp", "directions"))}</div>'
+    second = btn_call(c, ref.replace('whatsapp', 'call')) if key == 'wa_menu' else btn_dir(c, ref.replace('whatsapp', 'directions'))
+    return f'<div class="midcta">{btn_wa(c, ref, c.ui["wa_order"] if key != "wa_default" and key != "wa_visit" else None, key)}{second}</div>'
 
 
 def faq_block(c, faq):
@@ -288,7 +331,9 @@ def hours_card(c, ref='visit'):
 
 
 def map_frame(c):
-    return f'<div class="map"><iframe src="{E(EMBED)}" title="{E(c.ui["map_title"])}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" width="600" height="420"></iframe></div>'
+    fb = (f'<a class="map-fb" href="{E(MAPQ)}" target="_blank" rel="noopener" data-cta="map" data-ref="map_fallback">'
+          f'{pic(c, "shopfront", c.ui["map_title"], sizes="(min-width: 960px) 46vw, 92vw")}<span class="btn wa sm">{ICON["pin"]}<span>{E(c.ui["map_fallback"])}</span></span></a>')
+    return f'<div class="map">{fb}<iframe src="{E(EMBED)}" title="{E(c.ui["map_title"])}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" width="600" height="420"></iframe></div>'
 
 
 RAIL = {'bkt': ('hero-claypot', 'bak-kut-teh-pulai-mutiara/'), 'broth': ('claypot-broth', 'bak-kut-teh-pulai-mutiara/'),
@@ -363,6 +408,30 @@ def dish_list(c):
     return f'<ul class="dishes" id="dishes">{out}</ul>'
 
 
+def menu_block(c):
+    jump = ''.join(f'<li><a href="#{CAT_ID[k]}">{E(c.ui["cats"][k])}</a></li>' for k in MCATS)
+    cats = ''
+    for k in MCATS:
+        rows = ''
+        for it in [x for x in MENU['items'] if x['category'] == k]:
+            big, small, sl = m_names(c, it)
+            rows += (f'<li id="{it["id"]}"><span class="mc">{E(it["code"])}</span><span class="mn"><b>{E(big)}</b><span lang="{sl}">{E(small)}</span></span>'
+                     f'<span class="mp">{E(m_price(c, it))}</span></li>')
+        extra = ''
+        if k == 'Lunch sets':
+            extra = (f'<div class="lrules"><h4>{E(c.ui["lunch_rules_h"])}</h4><ul class="ticks">'
+                     + ''.join(f'<li>{E(x)}</li>' for x in c.ui['lunch_rules']) + '</ul></div>')
+        fig = f'<figure class="mfig">{pic(c, "claypot-broth", c.s["pages"]["menu/"]["img_alt"], sizes="(min-width: 960px) 360px, 92vw")}</figure>' if k == 'Bak Kut Teh' else ''
+        cats += f'<div class="mcat{" lunch" if k == "Lunch sets" else ""}" id="{CAT_ID[k]}"><h3>{E(c.ui["cats"][k])}</h3>{fig}{extra}<ul class="mrows">{rows}</ul></div>'
+        if k == 'Fish': cats += mid_cta(c, 'wa_menu', 'whatsapp_menu_mid')
+    return f'''<section class="sec mtop"><div class="wrap">
+<a class="lstrip" href="#{CAT_ID['Lunch sets']}" data-cta="lunch_sets" data-ref="lunch_strip">{ICON['clock']}<span>{E(c.ui['lunch_strip'])}</span><b>{E(c.ui['lunch_strip_go'])}{ICON['go']}</b></a>
+{search_box(c)}
+<h2>{E(c.ui['menu_full_h'])}</h2><p class="pnote">{E(c.ui['price_note'])}</p><p class="cnote">{E(c.ui['code_note'])}</p>
+<nav aria-label="{E(c.ui['menu_jump'])}"><ul class="chips mjump">{jump}</ul></nav></div></section>
+<section class="sec mlist"><div class="wrap">{cats}</div></section>'''
+
+
 def search_box(c):
     idx = c.u(f'assets/search-{c.code}.json') + '?v=' + VER[f'search-{c.code}.json']
     return f'''<form class="find" role="search" action="./" method="get" data-p1-suggest-wrap>
@@ -370,7 +439,7 @@ def search_box(c):
 <div class="frow">{ICON['search']}<input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="{E(c.ui['search_ph'])}" data-p1-suggest>
 <button class="btn soft" type="submit">{E(c.ui['search_btn'])}</button></div></form>
 <link rel="stylesheet" href="{c.a('p1-suggest.css')}">
-<script src="{c.a('p1-suggest.js')}" defer data-index="{idx}" data-anchor=".frow" data-empty="{E(c.ui['search_empty'])}" data-all-label="{E(c.ui['search_all'])}" data-img-base=""></script>'''
+<script src="{c.a('p1-suggest.js')}" defer data-index="{idx}" data-anchor=".frow" data-empty="{E(c.ui['search_empty'])}" data-all-label="{E(c.ui['search_all'])}" data-all-template="{E(c.ui['search_all_tpl'])}" data-label-product="{E(c.ui['sg_product'])}" data-label-page="{E(c.ui['sg_page'])}" data-label-article="{E(c.ui['sg_article'])}" data-img-base=""></script>'''
 
 
 def sections(c, pg, wa_key):
@@ -439,8 +508,9 @@ def page_inner(c):
     trail = [(home, ''), (pg['h1'] or PV.TITLES[c.code], c.path)]
     ld = [org_ld(c), crumbs_ld(c, trail)]
     if pg.get('faq'): ld.append(faq_ld(pg['faq']))
-    if c.path in ('menu/', 'take-home-dishes/'): ld.append(menu_ld(c))
-    wa_key = pg.get('wa', 'wa_default')
+    if c.path == 'menu/': ld.append(menu_ld(c))
+    if c.path == 'take-home-dishes/': ld.append(takehome_ld(c))
+    wa_key = 'wa_menu' if c.path == 'menu/' else pg.get('wa', 'wa_default')
     if kind == 'privacy':
         facts = {'name': F['name'], 'address': F['address_line'], 'wa_display': F['phone_display'], 'wa_link': WA,
                  'tel_display': F['phone_display'], 'tel_link': TEL, 'trade': 'retail', 'extras': ['maps', 'facebook'],
@@ -450,11 +520,12 @@ def page_inner(c):
     im = PAGE_IMG.get(c.path)
     top = f'''<section class="ptop"><div class="wrap split">
 <div>{crumbs(c, trail)}<h1>{E(pg['h1'])}</h1><p class="lead">{E(pg['lead'])}</p>
-<div class="ctas">{btn_wa(c, 'whatsapp_top', c.ui['wa_order'] if wa_key in ('wa_takehome', 'wa_pack', 'wa_sauce') else None, wa_key)}{btn_call(c, 'call_top')}</div></div>
+<div class="ctas">{btn_wa(c, 'whatsapp_top', c.ui['wa_order'] if wa_key in ('wa_takehome', 'wa_pack', 'wa_sauce', 'wa_menu') else None, wa_key)}{btn_call(c, 'call_top')}</div>{f'<p class="pnote">{E(c.ui["price_note"])}</p>' if c.path == 'menu/' else ''}</div>
 {f'<figure class="pfig">{pic(c, im, pg["img_alt"], eager=True)}</figure>' if im else ''}</div></section>'''
     body = ''
     if kind == 'hub':
-        body += f'<section class="sec"><div class="wrap">{search_box(c)}{product_tiles(c)}</div></section>'
+        body += menu_block(c)
+        body += f'<section class="sec alt"><div class="wrap"><h2>{E(c.s["home"]["menu_h"])}</h2>{product_tiles(c)}</div></section>'
     if kind == 'contact':
         body += f'<section class="sec visit"><div class="wrap split"><div>{hours_card(c, "contact")}<p class="fbline"><a class="lnk" href="{E(F["facebook"])}" target="_blank" rel="noopener" data-cta="facebook" data-ref="facebook_contact">{ICON["fb"]}{E(c.ui["fb"])}</a></p></div>{map_frame(c)}</div></section>'
     if kind == 'areas_hub':
@@ -488,7 +559,7 @@ def page_area(c, a):
 <div>{crumbs(c, trail)}<h1>{E(ar['h1'])}</h1><p class="lead">{E(ar['intro'])}</p>
 <div class="ctas">{btn_wa(c, 'whatsapp_area_top', key='wa_area', area=ar['area'])}{btn_dir(c, 'directions_area_top')}</div></div>
 <figure class="pfig">{pic(c, AREA_IMG[i % len(AREA_IMG)], c.s['home']['hero_alt'], eager=True)}</figure></div></section>
-<section class="sec"><div class="wrap narrow"><h2>{E(c.ui['area_why_h'])}</h2><ul class="ticks">{why}</ul><p>{E(ar['body'])}</p>
+<section class="sec"><div class="wrap narrow"><h2>{E(c.ui['area_why_h'])}</h2><ul class="ticks">{why}</ul><p>{E(ar['body'])}</p><p>{E(ar['local'])}</p>
 {mid_cta(c, 'wa_visit', 'whatsapp_area_mid')}</div></section>
 <section class="sec alt"><div class="wrap">{product_tiles(c)}</div></section>
 <section class="sec visit"><div class="wrap split"><div><h2>{E(c.ui['area_way_h'])}</h2><p>{E(ar['way'])}</p>{hours_card(c, 'area')}</div>{map_frame(c)}</div></section>
@@ -535,10 +606,18 @@ def search_index(L):
     for d in F['takehome']:
         items.append({'t': 'product', 'n': d['zh'] + ' ' + d['en'], 'u': rel('take-home-dishes/') + '#dishes',
                       'i': thumb(d['img'] or 'takehome-poster'), 'c': s['pages']['take-home-dishes/']['h1']})
+    for it in MENU['items']:
+        big, small, _ = m_names(c, it)
+        k = ' '.join([it['code'], it['code'].replace(' ', ''), it['zh'], it['en'], it['en_display'], it['ms']])
+        if 'Bak Kut Teh' in it['en']: k += ' bkt bak kut teh 肉骨茶'
+        if '猪脚' in it['zh'] or '猪手' in it['zh']: k += ' pork leg trotter kaki babi'
+        if '扣肉' in it['zh']: k += ' khau yuk kau yoke'
+        items.append({'t': 'product', 'n': big + ' · ' + small, 'u': rel('menu/') + '#' + it['id'], 'p': m_price(c, it),
+                      'i': c.u('img/ic/' + CAT_ICON.get(it['category'], 'bowl') + '.svg'), 'c': it['code'] + ' · ' + s['ui']['cats'][it['category']], 'k': k})
     for p in ('about/', 'contact/', 'areas/', 'articles/'):
-        items.append({'t': 'page', 'n': s['pages'][p]['h1'], 'u': rel(p)})
+        items.append({'t': 'page', 'n': s['pages'][p]['h1'], 'u': rel(p), 'i': c.u('img/ic/page.svg')})
     for a in AREAS:
-        items.append({'t': 'page', 'n': s['areas'][a]['h1'], 'u': rel(f'areas/bak-kut-teh-{a}/'), 'c': s['ui']['nav_areas']})
+        items.append({'t': 'page', 'n': s['areas'][a]['h1'], 'u': rel(f'areas/bak-kut-teh-{a}/'), 'c': s['ui']['nav_areas'], 'i': c.u('img/ic/pin.svg')})
     for a in ARTS:
         items.append({'t': 'article', 'n': s['articles'][a]['h1'], 'u': rel(f'articles/{a}/'), 'i': c.u(f'img/articles/{a}-card.webp')})
     return json.dumps({'v': 1, 'items': items}, ensure_ascii=False, separators=(',', ':'))
@@ -547,7 +626,7 @@ def search_index(L):
 def llms(c_en):
     lines = [f'# {F["name"]} ({F["trading_name"]})', '',
              f'> Pontian-style claypot bak kut teh restaurant at {F["address_line"]}. Dine in Tuesday to Sunday 11:00 AM to 10:00 PM, closed every Monday. '
-             f'Take-home dishes, braised sauce and bak kut teh herbal packs by WhatsApp {F["phone_display"]} ({WA}). No prices are published; ask on WhatsApp.', '',
+             f'Take-home dishes, braised sauce and bak kut teh herbal packs by WhatsApp {F["phone_display"]} ({WA}). Dine-in menu with prices (MYR) at /menu/; prices may change, confirm on WhatsApp. Take-home pack prices: ask on WhatsApp.', '',
              '## Pages (English; Malay at /ms/, Simplified Chinese at /zh/)']
     for p in PATHS:
         if p == '': t = EN['home']['title']

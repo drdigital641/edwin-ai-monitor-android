@@ -1,0 +1,972 @@
+{
+ "source": "Official LNP Pontian Flavor menu, 7 pages sent by Edwin 30 Nov 2026 11:53pm (transcribed by Website Manager from the images)",
+ "status": "COMPLETE",
+ "currency": "MYR",
+ "_added_by_claude": "en_display = clearer display English (brief 1 Dec 2026 allows Chesnut->Chestnut, Teow Chew->Teochew, Oo Long->Oolong, Blank Water->Hot water, Owned Tea->bring your own tea leaves, Kim Bak Lor->sea bass, Vege->vegetables); ms = Malay display name. Codes, zh names and prices are copied unchanged.",
+ "items": [
+  {
+   "code": "P01",
+   "zh": "正排肉骨茶(排骨支)",
+   "en": "Bak Kut Teh (Spare Ribs)",
+   "category": "Bak Kut Teh",
+   "price_rm": 20.0,
+   "en_display": "Bak Kut Teh (Spare Ribs)",
+   "ms": "Bak kut teh (rusuk)"
+  },
+  {
+   "code": "P02",
+   "zh": "肉骨茶",
+   "en": "Bak Kut Teh",
+   "category": "Bak Kut Teh",
+   "price_rm": 17.0,
+   "en_display": "Bak Kut Teh",
+   "ms": "Bak kut teh"
+  },
+  {
+   "code": "P03",
+   "zh": "鱿鱼丝肉骨茶(干)",
+   "en": "Dry Bak Kut Teh with Squid Shreds",
+   "category": "Bak Kut Teh",
+   "price_rm": 17.0,
+   "en_display": "Dry Bak Kut Teh with Squid Shreds",
+   "ms": "Bak kut teh kering dengan sotong carik"
+  },
+  {
+   "code": "P37",
+   "zh": "干咖喱肉骨茶",
+   "en": "Dry Curry Bak Kut Teh",
+   "category": "Bak Kut Teh",
+   "price_rm": 17.0,
+   "en_display": "Dry Curry Bak Kut Teh",
+   "ms": "Bak kut teh kari kering"
+  },
+  {
+   "code": "P04",
+   "zh": "猪肚汤",
+   "en": "Pork Stomach Soup",
+   "category": "Main dishes",
+   "price_rm": 15.5,
+   "en_display": "Pork Stomach Soup",
+   "ms": "Sup perut babi"
+  },
+  {
+   "code": "P05",
+   "zh": "红酒鸡",
+   "en": "Red Wine Chicken",
+   "category": "Main dishes",
+   "price_rm": 14.0,
+   "en_display": "Red Wine Chicken",
+   "ms": "Ayam wain merah"
+  },
+  {
+   "code": "P06",
+   "zh": "卤猪脚",
+   "en": "Braised Pork Trotter",
+   "category": "Main dishes",
+   "price_rm": 17.0,
+   "en_display": "Braised Pork Trotter",
+   "ms": "Kaki babi masak kicap"
+  },
+  {
+   "code": "P07",
+   "zh": "猪脚醋",
+   "en": "Black Vinegar Pork Trotter",
+   "category": "Main dishes",
+   "price_rm": 19.0,
+   "en_display": "Black Vinegar Pork Trotter",
+   "ms": "Kaki babi cuka hitam"
+  },
+  {
+   "code": "P08",
+   "zh": "焖凤脚",
+   "en": "Braised Chicken Feet",
+   "category": "Main dishes",
+   "price_rm": 13.5,
+   "en_display": "Braised Chicken Feet",
+   "ms": "Kaki ayam masak rebus"
+  },
+  {
+   "code": "P09",
+   "zh": "黑胡椒猪手",
+   "en": "Black Pepper Pork Knuckle",
+   "category": "Main dishes",
+   "price_rm": 35.5,
+   "en_display": "Black Pepper Pork Knuckle",
+   "ms": "Lutut babi lada hitam"
+  },
+  {
+   "code": "P10",
+   "zh": "药材绍兴醉鸡腿",
+   "en": "Herbal Shao Hsing Drunken Chicken Drumstick",
+   "category": "Main dishes",
+   "price_rm": 12.0,
+   "en_display": "Herbal Shao Hsing Drunken Chicken Drumstick",
+   "ms": "Paha ayam herba arak Shao Hsing"
+  },
+  {
+   "code": "P11",
+   "zh": "香菇栗子鸭腿",
+   "en": "Braised Duck Drumstick with Mushroom and Chesnut",
+   "category": "Main dishes",
+   "price_rm": 18.0,
+   "en_display": "Braised Duck Drumstick with Mushroom and Chestnut",
+   "ms": "Paha itik masak cendawan dan buah berangan"
+  },
+  {
+   "code": "P12",
+   "zh": "梅菜扣肉(5片)",
+   "en": "Braised Pork with Preserved Vegetable (5pcs)",
+   "category": "Main dishes",
+   "price_rm": 19.0,
+   "en_display": "Braised Pork with Preserved Vegetable (5pcs)",
+   "ms": "Khau yuk dengan sayur jeruk (5 keping)"
+  },
+  {
+   "code": "P13",
+   "zh": "芋头扣肉",
+   "en": "Braised Pork with Taro",
+   "category": "Main dishes",
+   "price_rm": 20.5,
+   "en_display": "Braised Pork with Taro",
+   "ms": "Khau yuk dengan keladi"
+  },
+  {
+   "code": "P14",
+   "zh": "扣肉荷叶包(10片)",
+   "en": "Pork Belly Lotus Bun (10pcs)",
+   "category": "Main dishes",
+   "price_rm": 34.0,
+   "en_display": "Pork Belly Lotus Bun (10pcs)",
+   "ms": "Pau lotus dengan perut babi (10 keping)"
+  },
+  {
+   "code": "P21",
+   "zh": "咕噜肉",
+   "en": "Sweet & Sour Pork",
+   "category": "Main dishes",
+   "price_rm": 14.0,
+   "en_display": "Sweet & Sour Pork",
+   "ms": "Babi masam manis"
+  },
+  {
+   "code": "P22",
+   "zh": "排骨王",
+   "en": "Pork Ribs",
+   "category": "Main dishes",
+   "price_rm": 16.5,
+   "en_display": "Pork Ribs",
+   "ms": "Rusuk babi"
+  },
+  {
+   "code": "P15",
+   "zh": "亚叁刺壳鱼(大)",
+   "en": "Asam Fish (Large)",
+   "category": "Fish",
+   "price_rm": 19.0,
+   "en_display": "Asam Fish (Large)",
+   "ms": "Ikan asam (besar)"
+  },
+  {
+   "code": "P16",
+   "zh": "亚叁刺壳鱼(小)",
+   "en": "Asam Fish (Small)",
+   "category": "Fish",
+   "price_rm": 15.5,
+   "en_display": "Asam Fish (Small)",
+   "ms": "Ikan asam (kecil)"
+  },
+  {
+   "code": "P17",
+   "zh": "红烧金目鲈",
+   "en": "Braised Kim Bak Lor",
+   "category": "Fish",
+   "price_rm": 41.0,
+   "en_display": "Braised Sea Bass (Kim Bak Lor)",
+   "ms": "Siakap masak kicap"
+  },
+  {
+   "code": "P18",
+   "zh": "港式蒸鱼(金目鲈)",
+   "en": "Hong Kong Style Steam (Kim Bak Lor)",
+   "category": "Fish",
+   "price_rm": 41.0,
+   "en_display": "Hong Kong Style Steamed Sea Bass (Kim Bak Lor)",
+   "ms": "Siakap stim gaya Hong Kong"
+  },
+  {
+   "code": "P18",
+   "zh": "娘惹蒸鱼",
+   "en": "Nyonya Style Steam Fish",
+   "category": "Fish",
+   "price_rm": 41.0,
+   "note": "menu prints code P18 twice",
+   "en_display": "Nyonya Style Steamed Fish",
+   "ms": "Ikan stim gaya Nyonya"
+  },
+  {
+   "code": "P17",
+   "zh": "潮州蒸金目鲈",
+   "en": "Teow Chew Steam Kim Bak Lor",
+   "category": "Fish",
+   "price_rm": 41.0,
+   "note": "menu prints code P17 twice",
+   "en_display": "Teochew Style Steamed Sea Bass (Kim Bak Lor)",
+   "ms": "Siakap stim gaya Teochew"
+  },
+  {
+   "code": "P23",
+   "zh": "香菇肉碎豆腐",
+   "en": "Beancurd with Mushroom Minced Pork",
+   "category": "Sides & vegetables",
+   "price_rm": 10.0,
+   "en_display": "Beancurd with Mushroom Minced Pork",
+   "ms": "Tauhu dengan cendawan dan daging cincang"
+  },
+  {
+   "code": "P24",
+   "zh": "泰式豆腐",
+   "en": "Thai Sauce Beancurd",
+   "category": "Sides & vegetables",
+   "price_rm": 10.5,
+   "en_display": "Thai Sauce Beancurd",
+   "ms": "Tauhu sos Thai"
+  },
+  {
+   "code": "P25",
+   "zh": "焖豆卜(5粒)",
+   "en": "Braised Tau Pok (5pcs)",
+   "category": "Sides & vegetables",
+   "price_rm": 6.0,
+   "en_display": "Braised Tau Pok (5pcs)",
+   "ms": "Tau pok masak rebus (5 biji)"
+  },
+  {
+   "code": "P26",
+   "zh": "南乳炸肉",
+   "en": "Nam Yu Fried Pork",
+   "category": "Sides & vegetables",
+   "price_rm": 13.5,
+   "en_display": "Nam Yu Fried Pork",
+   "ms": "Babi goreng nam yu"
+  },
+  {
+   "code": "P27",
+   "zh": "虾酱鸡翅",
+   "en": "Shrimp Paste Chicken Wing",
+   "category": "Sides & vegetables",
+   "price_rm": 14.5,
+   "en_display": "Shrimp Paste Chicken Wing",
+   "ms": "Kepak ayam belacan udang"
+  },
+  {
+   "code": "P28",
+   "zh": "潮州虾卷(2条)",
+   "en": "Teochew Prawn Roll (2pcs)",
+   "category": "Sides & vegetables",
+   "price_rm": 15.0,
+   "en_display": "Teochew Prawn Roll (2pcs)",
+   "ms": "Gulung udang Teochew (2 batang)"
+  },
+  {
+   "code": "P29",
+   "zh": "海鲜豆腐",
+   "en": "Seafood Beancurd",
+   "category": "Sides & vegetables",
+   "price_rm": 8.5,
+   "en_display": "Seafood Beancurd",
+   "ms": "Tauhu makanan laut"
+  },
+  {
+   "code": "P30",
+   "zh": "咸鱼春卷",
+   "en": "Salted Fish Spring Roll",
+   "category": "Sides & vegetables",
+   "price_rm": 9.0,
+   "en_display": "Salted Fish Spring Roll",
+   "ms": "Popia goreng ikan masin"
+  },
+  {
+   "code": "P31",
+   "zh": "海鲜腐竹片",
+   "en": "Seafood Beancurd Skin",
+   "category": "Sides & vegetables",
+   "price_rm": 9.0,
+   "en_display": "Seafood Beancurd Skin",
+   "ms": "Kulit tauhu makanan laut"
+  },
+  {
+   "code": "P32",
+   "zh": "咸菜",
+   "en": "Pickled Sour Vege",
+   "category": "Sides & vegetables",
+   "price_rm": 4.5,
+   "en_display": "Pickled Sour Vegetables",
+   "ms": "Sayur jeruk masam"
+  },
+  {
+   "code": "P33",
+   "zh": "小白菜",
+   "en": "Bok Choy",
+   "category": "Sides & vegetables",
+   "price_rm": 8.0,
+   "en_display": "Bok Choy",
+   "ms": "Sawi pendek (bok choy)"
+  },
+  {
+   "code": "P34",
+   "zh": "玻璃生菜",
+   "en": "Lettuce",
+   "category": "Sides & vegetables",
+   "price_rm": 8.5,
+   "en_display": "Lettuce",
+   "ms": "Salad (lettuce)"
+  },
+  {
+   "code": "P35",
+   "zh": "娘惹羊角豆",
+   "en": "Nyonya Style Okra",
+   "category": "Sides & vegetables",
+   "price_rm": 9.5,
+   "en_display": "Nyonya Style Okra",
+   "ms": "Bendi gaya Nyonya"
+  },
+  {
+   "code": "P36",
+   "zh": "叁巴羊角豆",
+   "en": "Sambal Okra",
+   "category": "Sides & vegetables",
+   "price_rm": 9.5,
+   "en_display": "Sambal Okra",
+   "ms": "Bendi sambal"
+  },
+  {
+   "code": "N1",
+   "zh": "笨珍云吞面(红酱)",
+   "en": "Pontian Wan Tan Mee (Red Sauce)",
+   "category": "Noodles",
+   "prices_rm": {
+    "L": 9.0,
+    "S": 8.0
+   },
+   "en_display": "Pontian Wan Tan Mee (Red Sauce)",
+   "ms": "Mi wantan Pontian (sos merah)"
+  },
+  {
+   "code": "N2",
+   "zh": "笨珍云吞面(黑酱)",
+   "en": "Pontian Wan Tan Mee (Black Sauce)",
+   "category": "Noodles",
+   "prices_rm": {
+    "L": 9.0,
+    "S": 8.0
+   },
+   "en_display": "Pontian Wan Tan Mee (Black Sauce)",
+   "ms": "Mi wantan Pontian (sos hitam)"
+  },
+  {
+   "code": "N3",
+   "zh": "粿条汤",
+   "en": "Kueh Teow Soup",
+   "category": "Noodles",
+   "prices_rm": {
+    "L": 9.5,
+    "S": 8.5
+   },
+   "en_display": "Kueh Teow Soup",
+   "ms": "Kuey teow sup"
+  },
+  {
+   "code": "L01",
+   "zh": "白饭(大)",
+   "en": "White Rice (Big)",
+   "category": "Add-ons",
+   "price_rm": 2.0,
+   "en_display": "White Rice (Big)",
+   "ms": "Nasi putih (besar)"
+  },
+  {
+   "code": "L02",
+   "zh": "白饭(小)",
+   "en": "White Rice (Small)",
+   "category": "Add-ons",
+   "price_rm": 1.5,
+   "en_display": "White Rice (Small)",
+   "ms": "Nasi putih (kecil)"
+  },
+  {
+   "code": "L03",
+   "zh": "腐竹片",
+   "en": "Yuba",
+   "category": "Add-ons",
+   "price_rm": 4.0,
+   "en_display": "Yuba (Beancurd Skin)",
+   "ms": "Kulit tauhu (fucuk)"
+  },
+  {
+   "code": "L04",
+   "zh": "油條",
+   "en": "You Tiao",
+   "category": "Add-ons",
+   "price_rm": 2.0,
+   "en_display": "You Tiao",
+   "ms": "Cakoi (you tiao)"
+  },
+  {
+   "code": "L05",
+   "zh": "油條(條)",
+   "en": "You Tiao (stick)",
+   "category": "Add-ons",
+   "price_rm": 2.5,
+   "en_display": "You Tiao (stick)",
+   "ms": "Cakoi (sebatang)"
+  },
+  {
+   "code": "L06",
+   "zh": "排骨(3片)",
+   "en": "Spare Ribs (3pcs)",
+   "category": "Add-ons",
+   "price_rm": 8.0,
+   "en_display": "Spare Ribs (3pcs)",
+   "ms": "Rusuk (3 keping)"
+  },
+  {
+   "code": "L07",
+   "zh": "肉骨(3片)",
+   "en": "Pork Meat (3pcs)",
+   "category": "Add-ons",
+   "price_rm": 8.0,
+   "en_display": "Pork Meat (3pcs)",
+   "ms": "Daging babi (3 keping)"
+  },
+  {
+   "code": "L08",
+   "zh": "粉肠(8片)",
+   "en": "Intestine (8pcs)",
+   "category": "Add-ons",
+   "price_rm": 5.5,
+   "en_display": "Intestine (8pcs)",
+   "ms": "Usus (8 keping)"
+  },
+  {
+   "code": "L09",
+   "zh": "猪肝(8片)",
+   "en": "Pork Liver (8pcs)",
+   "category": "Add-ons",
+   "price_rm": 5.0,
+   "en_display": "Pork Liver (8pcs)",
+   "ms": "Hati babi (8 keping)"
+  },
+  {
+   "code": "L10",
+   "zh": "猪肚(50g)",
+   "en": "Pork Stomach (50g)",
+   "category": "Add-ons",
+   "price_rm": 5.5,
+   "en_display": "Pork Stomach (50g)",
+   "ms": "Perut babi (50g)"
+  },
+  {
+   "code": "L11",
+   "zh": "花肉(8片)",
+   "en": "Pork Belly (8pcs)",
+   "category": "Add-ons",
+   "price_rm": 6.0,
+   "en_display": "Pork Belly (8pcs)",
+   "ms": "Perut babi berlapis (8 keping)"
+  },
+  {
+   "code": "L12",
+   "zh": "蘑菇",
+   "en": "Mushroom",
+   "category": "Add-ons",
+   "price_rm": 4.0,
+   "en_display": "Mushroom",
+   "ms": "Cendawan"
+  },
+  {
+   "code": "L13",
+   "zh": "金针菇",
+   "en": "Enoki",
+   "category": "Add-ons",
+   "price_rm": 3.5,
+   "en_display": "Enoki",
+   "ms": "Cendawan enoki"
+  },
+  {
+   "code": "L14",
+   "zh": "买汤",
+   "en": "Soup",
+   "category": "Add-ons",
+   "price_rm": 4.0,
+   "en_display": "Extra Soup",
+   "ms": "Sup tambahan"
+  },
+  {
+   "code": "L15",
+   "zh": "荷包蛋",
+   "en": "Fried Egg",
+   "category": "Add-ons",
+   "price_rm": 1.5,
+   "en_display": "Fried Egg",
+   "ms": "Telur mata"
+  },
+  {
+   "code": "B01",
+   "zh": "秋王",
+   "en": "Qiu Wang",
+   "category": "Tea (pot)",
+   "price_rm": 8.5,
+   "en_display": "Qiu Wang",
+   "ms": "Teh Qiu Wang"
+  },
+  {
+   "code": "B02",
+   "zh": "茶王",
+   "en": "Tea King",
+   "category": "Tea (pot)",
+   "price_rm": 8.5,
+   "en_display": "Tea King",
+   "ms": "Teh Tea King"
+  },
+  {
+   "code": "B03",
+   "zh": "普洱",
+   "en": "PU-ER Tea",
+   "category": "Tea (pot)",
+   "price_rm": 8.5,
+   "en_display": "Pu-erh Tea",
+   "ms": "Teh pu-erh"
+  },
+  {
+   "code": "B04",
+   "zh": "留香茶",
+   "en": "Liu Xiang Tea",
+   "category": "Tea (pot)",
+   "price_rm": 8.5,
+   "en_display": "Liu Xiang Tea",
+   "ms": "Teh Liu Xiang"
+  },
+  {
+   "code": "B05",
+   "zh": "香片",
+   "en": "Xiang Pian",
+   "category": "Tea (pot)",
+   "price_rm": 6.5,
+   "en_display": "Xiang Pian",
+   "ms": "Teh Xiang Pian"
+  },
+  {
+   "code": "B06",
+   "zh": "铁观音",
+   "en": "Tie Guan Yin",
+   "category": "Tea (pot)",
+   "price_rm": 6.5,
+   "en_display": "Tie Guan Yin",
+   "ms": "Teh Tie Guan Yin"
+  },
+  {
+   "code": "B07",
+   "zh": "菊堡",
+   "en": "Kuk Poh",
+   "category": "Tea (pot)",
+   "price_rm": 6.5,
+   "en_display": "Kuk Poh",
+   "ms": "Teh Kuk Poh"
+  },
+  {
+   "code": "B08",
+   "zh": "自带茶叶",
+   "en": "Owned Tea",
+   "category": "Tea (pot)",
+   "price_rm": 5.5,
+   "en_display": "Bring Your Own Tea Leaves",
+   "ms": "Bawa daun teh sendiri"
+  },
+  {
+   "code": "F01",
+   "zh": "开水",
+   "en": "Blank Water",
+   "category": "Tea bags",
+   "price_rm": 0.8,
+   "en_display": "Hot Water",
+   "ms": "Air panas"
+  },
+  {
+   "code": "F02",
+   "zh": "观音",
+   "en": "Guan Yin",
+   "category": "Tea bags",
+   "price_rm": 2.2,
+   "en_display": "Guan Yin",
+   "ms": "Teh Guan Yin"
+  },
+  {
+   "code": "F03",
+   "zh": "茉莉花茶",
+   "en": "Jasmine Tea",
+   "category": "Tea bags",
+   "price_rm": 2.2,
+   "en_display": "Jasmine Tea",
+   "ms": "Teh melur"
+  },
+  {
+   "code": "F04",
+   "zh": "绿茶",
+   "en": "Green Tea",
+   "category": "Tea bags",
+   "price_rm": 2.2,
+   "en_display": "Green Tea",
+   "ms": "Teh hijau"
+  },
+  {
+   "code": "F05",
+   "zh": "乌龙",
+   "en": "Oo Long",
+   "category": "Tea bags",
+   "price_rm": 2.2,
+   "en_display": "Oolong",
+   "ms": "Teh oolong"
+  },
+  {
+   "code": "F06",
+   "zh": "普洱",
+   "en": "PU-ER Tea",
+   "category": "Tea bags",
+   "price_rm": 2.2,
+   "en_display": "Pu-erh Tea",
+   "ms": "Teh pu-erh"
+  },
+  {
+   "code": "F07",
+   "zh": "红茶",
+   "en": "Black Tea",
+   "category": "Tea bags",
+   "price_rm": 2.2,
+   "en_display": "Black Tea",
+   "ms": "Teh hitam"
+  },
+  {
+   "code": "F08",
+   "zh": "白茶",
+   "en": "White Tea",
+   "category": "Tea bags",
+   "price_rm": 2.2,
+   "en_display": "White Tea",
+   "ms": "Teh putih"
+  },
+  {
+   "code": "C01",
+   "zh": "笨珍白咖啡",
+   "en": "Pontian White Coffee",
+   "category": "Coffee",
+   "prices_rm": {
+    "Hot": 3.0,
+    "Ice": 3.5
+   },
+   "en_display": "Pontian White Coffee",
+   "ms": "Kopi putih Pontian"
+  },
+  {
+   "code": "C02",
+   "zh": "笨珍咖啡乌",
+   "en": "Pontian Coffee O",
+   "category": "Coffee",
+   "prices_rm": {
+    "Hot": 2.9,
+    "Ice": 3.4
+   },
+   "en_display": "Pontian Coffee O",
+   "ms": "Kopi O Pontian"
+  },
+  {
+   "code": "C03",
+   "zh": "笨珍咖啡C",
+   "en": "Pontian Coffee C",
+   "category": "Coffee",
+   "prices_rm": {
+    "Hot": 3.2,
+    "Ice": 3.7
+   },
+   "en_display": "Pontian Coffee C",
+   "ms": "Kopi C Pontian"
+  },
+  {
+   "code": "N01",
+   "zh": "可口可乐",
+   "en": "Coca-Cola",
+   "category": "Beverages",
+   "price_rm": 3.2,
+   "en_display": "Coca-Cola",
+   "ms": "Coca-Cola"
+  },
+  {
+   "code": "N02",
+   "zh": "雪碧",
+   "en": "Sprite",
+   "category": "Beverages",
+   "price_rm": 3.2,
+   "en_display": "Sprite",
+   "ms": "Sprite"
+  },
+  {
+   "code": "N03",
+   "zh": "100号",
+   "en": "100 Plus",
+   "category": "Beverages",
+   "price_rm": 3.2,
+   "en_display": "100 Plus",
+   "ms": "100 Plus"
+  },
+  {
+   "code": "N04",
+   "zh": "柠檬茶",
+   "en": "Ice Lemon Tea",
+   "category": "Beverages",
+   "price_rm": 3.2,
+   "en_display": "Ice Lemon Tea",
+   "ms": "Teh lemon ais"
+  },
+  {
+   "code": "N05",
+   "zh": "绿茶",
+   "en": "Green Tea",
+   "category": "Beverages",
+   "price_rm": 3.2,
+   "en_display": "Green Tea",
+   "ms": "Teh hijau"
+  },
+  {
+   "code": "N06",
+   "zh": "豆奶",
+   "en": "Soya Milk",
+   "category": "Beverages",
+   "price_rm": 3.2,
+   "en_display": "Soya Milk",
+   "ms": "Susu soya"
+  },
+  {
+   "code": "N07",
+   "zh": "小麦草",
+   "en": "Wheat Grass",
+   "category": "Beverages",
+   "price_rm": 3.2,
+   "en_display": "Wheat Grass",
+   "ms": "Wheatgrass"
+  },
+  {
+   "code": "N08",
+   "zh": "吉宝凉",
+   "en": "Ji Bao Herbal Tea",
+   "category": "Beverages",
+   "price_rm": 3.2,
+   "en_display": "Ji Bao Herbal Tea",
+   "ms": "Teh herba Ji Bao"
+  },
+  {
+   "code": "N09",
+   "zh": "菊花",
+   "en": "Chrysanthemum",
+   "category": "Beverages",
+   "price_rm": 3.2,
+   "en_display": "Chrysanthemum",
+   "ms": "Kekwa"
+  },
+  {
+   "code": "N10",
+   "zh": "仙草",
+   "en": "Grass Jelly",
+   "category": "Beverages",
+   "price_rm": 3.2,
+   "en_display": "Grass Jelly",
+   "ms": "Cincau"
+  },
+  {
+   "code": "N11",
+   "zh": "冬瓜",
+   "en": "Winter Melon",
+   "category": "Beverages",
+   "price_rm": 3.2,
+   "en_display": "Winter Melon",
+   "ms": "Air kundur"
+  },
+  {
+   "code": "N12",
+   "zh": "洋参菊花",
+   "en": "Ginseng Chrysanthemum",
+   "category": "Beverages",
+   "price_rm": 4.5,
+   "en_display": "Ginseng Chrysanthemum",
+   "ms": "Kekwa ginseng"
+  },
+  {
+   "code": "N13",
+   "zh": "龙眼罗汉果",
+   "en": "Longan Luo Han",
+   "category": "Beverages",
+   "price_rm": 4.5,
+   "en_display": "Longan Luo Han",
+   "ms": "Longan luo han"
+  },
+  {
+   "code": "N14",
+   "zh": "百香果爱玉",
+   "en": "Passion Fruit Aiyu Jelly",
+   "category": "Beverages",
+   "price_rm": 5.5,
+   "en_display": "Passion Fruit Aiyu Jelly",
+   "ms": "Jeli aiyu markisa"
+  },
+  {
+   "code": "N15",
+   "zh": "利宾纳爱玉",
+   "en": "Ribena Aiyu Jelly",
+   "category": "Beverages",
+   "price_rm": 5.5,
+   "en_display": "Ribena Aiyu Jelly",
+   "ms": "Jeli aiyu Ribena"
+  },
+  {
+   "code": "N16",
+   "zh": "蜂蜜爱玉",
+   "en": "Honey Aiyu Jelly",
+   "category": "Beverages",
+   "price_rm": 5.5,
+   "en_display": "Honey Aiyu Jelly",
+   "ms": "Jeli aiyu madu"
+  },
+  {
+   "code": "N17",
+   "zh": "酸梅橘子",
+   "en": "Sour Plum Calamansi",
+   "category": "Beverages",
+   "price_rm": 5.5,
+   "en_display": "Sour Plum Calamansi",
+   "ms": "Asam boi limau kasturi"
+  },
+  {
+   "code": "N18",
+   "zh": "蜂蜜芦荟",
+   "en": "Honey Aloe Vera",
+   "category": "Beverages",
+   "price_rm": 6.0,
+   "en_display": "Honey Aloe Vera",
+   "ms": "Lidah buaya madu"
+  },
+  {
+   "code": "N19",
+   "zh": "泰式奶茶",
+   "en": "Thai Style Milk Tea",
+   "category": "Beverages",
+   "price_rm": 6.0,
+   "en_display": "Thai Style Milk Tea",
+   "ms": "Teh susu Thai"
+  },
+  {
+   "code": "N20",
+   "zh": "泰式绿奶",
+   "en": "Thai Style Green Milk",
+   "category": "Beverages",
+   "price_rm": 6.0,
+   "en_display": "Thai Style Green Milk",
+   "ms": "Teh hijau susu Thai"
+  },
+  {
+   "code": "N21",
+   "zh": "红糖桃胶",
+   "en": "Brown Sugar Peach Gum",
+   "category": "Beverages",
+   "price_rm": 6.0,
+   "en_display": "Brown Sugar Peach Gum",
+   "ms": "Gam pic gula perang"
+  },
+  {
+   "code": "N22",
+   "zh": "冬瓜雪燕",
+   "en": "Winter Melon Gum Tragacanth",
+   "category": "Beverages",
+   "price_rm": 6.0,
+   "en_display": "Winter Melon Gum Tragacanth",
+   "ms": "Kundur dengan gam tragacanth"
+  },
+  {
+   "code": "SET A",
+   "zh": "肉骨茶",
+   "en": "Bak Kut Teh",
+   "category": "Lunch sets",
+   "price_rm": 17.5,
+   "note": "Mon-Fri 11:00am-4:00pm, not on public holidays, dine-in only. Each set: dish + rice + tea + choice of small you tiao / small pickled veg / fried egg.",
+   "en_display": "Bak Kut Teh",
+   "ms": "Bak kut teh"
+  },
+  {
+   "code": "SET B",
+   "zh": "卤猪脚",
+   "en": "Braised Pork Trotter",
+   "category": "Lunch sets",
+   "price_rm": 17.5,
+   "note": "Mon-Fri 11:00am-4:00pm, not on public holidays, dine-in only. Each set: dish + rice + tea + choice of small you tiao / small pickled veg / fried egg.",
+   "en_display": "Braised Pork Trotter",
+   "ms": "Kaki babi masak kicap"
+  },
+  {
+   "code": "SET C",
+   "zh": "红酒鸡",
+   "en": "Red Wine Chicken",
+   "category": "Lunch sets",
+   "price_rm": 15.5,
+   "note": "Mon-Fri 11:00am-4:00pm, not on public holidays, dine-in only. Each set: dish + rice + tea + choice of small you tiao / small pickled veg / fried egg.",
+   "en_display": "Red Wine Chicken",
+   "ms": "Ayam wain merah"
+  },
+  {
+   "code": "SET D",
+   "zh": "猪脚醋",
+   "en": "Black Vinegar Pork Trotter",
+   "category": "Lunch sets",
+   "price_rm": 20.5,
+   "note": "Mon-Fri 11:00am-4:00pm, not on public holidays, dine-in only. Each set: dish + rice + tea + choice of small you tiao / small pickled veg / fried egg.",
+   "en_display": "Black Vinegar Pork Trotter",
+   "ms": "Kaki babi cuka hitam"
+  },
+  {
+   "code": "SET E",
+   "zh": "猪肚汤",
+   "en": "Pork Stomach Soup",
+   "category": "Lunch sets",
+   "price_rm": 16.5,
+   "note": "Mon-Fri 11:00am-4:00pm, not on public holidays, dine-in only. Each set: dish + rice + tea + choice of small you tiao / small pickled veg / fried egg.",
+   "en_display": "Pork Stomach Soup",
+   "ms": "Sup perut babi"
+  },
+  {
+   "code": "SET F",
+   "zh": "鱿鱼干肉骨茶",
+   "en": "Dried Squid Bak Kut Teh",
+   "category": "Lunch sets",
+   "price_rm": 17.5,
+   "note": "Mon-Fri 11:00am-4:00pm, not on public holidays, dine-in only. Each set: dish + rice + tea + choice of small you tiao / small pickled veg / fried egg.",
+   "en_display": "Dried Squid Bak Kut Teh",
+   "ms": "Bak kut teh sotong kering"
+  },
+  {
+   "code": "SET G",
+   "zh": "药材绍兴醉鸡腿",
+   "en": "Herbal Shao Hsing Drunken Chicken Drumstick",
+   "category": "Lunch sets",
+   "price_rm": 12.5,
+   "note": "Mon-Fri 11:00am-4:00pm, not on public holidays, dine-in only. Each set: dish + rice + tea + choice of small you tiao / small pickled veg / fried egg.",
+   "en_display": "Herbal Shao Hsing Drunken Chicken Drumstick",
+   "ms": "Paha ayam herba arak Shao Hsing"
+  },
+  {
+   "code": "SET H",
+   "zh": "香菇栗子鸭腿",
+   "en": "Braised Duck Drumstick with Mushroom and Chestnut",
+   "category": "Lunch sets",
+   "price_rm": 19.5,
+   "note": "Mon-Fri 11:00am-4:00pm, not on public holidays, dine-in only. Each set: dish + rice + tea + choice of small you tiao / small pickled veg / fried egg.",
+   "en_display": "Braised Duck Drumstick with Mushroom and Chestnut",
+   "ms": "Paha itik masak cendawan dan buah berangan"
+  }
+ ]
+}
