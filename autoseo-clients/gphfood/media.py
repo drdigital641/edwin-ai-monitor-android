@@ -38,10 +38,14 @@ p5 = blur(src('p05'), [(0, 1230, 1536, 1760)], 26); save(p5.crop((0, 0, 1536, 19
 og = crop_ratio(h, 1200, 630, fy=.55).resize((1200, 630), Image.LANCZOS); og.save(os.path.join(OUT, 'og-gphfood-1200x630.jpg'), 'JPEG', quality=80, optimize=True, progressive=True)
 # icons
 for s in (32, 192, 512): lg.resize((s, s), Image.LANCZOS).save(os.path.join(OUT, f'icon-{s}.png'), optimize=True)
-# reels (2 of 4; the Li Shizhen reel (medical claims) and the clean-bowls TikTok repost stay in the bank unused)
-for rid, name in [('1475436944553009', 'reel-takehome-range'), ('29368394419446163', 'reel-braised-sauce')]  # clean-bowls reel = third-party TikTok repost with guests' faces: not used:
-    # re-encode (H.264 crf 30, max 540 wide, true aspect ratio kept, faststart) so each clip stays under ~1.6 MB for the Bridge
-    import subprocess
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(M, f'reel_{rid}.mp4'), '-vf', "scale='min(540,iw)':-2", '-c:v', 'libx264', '-preset', 'slow', '-crf', '30', '-profile:v', 'main', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '64k', os.path.join(VID, name + '.mp4')], check=True)
+# reels (2 of 4; the Li Shizhen reel (medical claims) and the clean-bowls TikTok repost stay in the bank unused).
+# Two-pass H.264 at a fixed bitrate, max 480 wide, true aspect ratio kept, faststart: each file stays under 1 MB because the
+# Bridge can only verify files up to 1 MB (-v2 names: the first >1 MB uploads on 30 Nov failed verification and stay on the server).
+import subprocess
+for rid, name, vb, ab in [('1475436944553009', 'reel-takehome-range-v2', '380k', '48k'), ('29368394419446163', 'reel-braised-sauce-v2', '150k', '40k')]:
+    src_mp4 = os.path.join(M, f'reel_{rid}.mp4'); out = os.path.join(VID, name + '.mp4'); vf = "scale='min(480,iw)':-2"
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src_mp4, '-vf', vf, '-c:v', 'libx264', '-preset', 'slow', '-b:v', vb, '-pass', '1', '-an', '-f', 'null', '/dev/null'], check=True, cwd='/tmp')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src_mp4, '-vf', vf, '-c:v', 'libx264', '-preset', 'slow', '-b:v', vb, '-pass', '2', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', ab, out], check=True, cwd='/tmp')
+    assert os.path.getsize(out) < 1_000_000, (name, os.path.getsize(out))
     p = Image.open(os.path.join(M, f'reel_{rid}_poster.jpg')).convert('RGB'); p.thumbnail((540, 960)); p.save(os.path.join(VID, name + '.jpg'), 'JPEG', quality=78, optimize=True)
-    print(name, p.size)
+    print(name, p.size, os.path.getsize(out))

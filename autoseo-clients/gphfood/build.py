@@ -307,7 +307,7 @@ def rail(c, items):
 
 # reel-clean-bowls (1562327242301801) is a third-party TikTok repost with unblurred guests and the Li Shizhen reel carries
 # medical claims: both stay in the photo bank, unused.
-REELS = [('reel-takehome-range', 'poster'), ('reel-braised-sauce', 'sauce')]
+REELS = [('reel-takehome-range-v2', 'poster'), ('reel-braised-sauce-v2', 'sauce')]
 
 
 def reels(c):
