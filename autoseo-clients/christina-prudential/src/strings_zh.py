@@ -627,3 +627,31 @@ AREAS = [
     ]
   }
 ]
+
+
+# WhatsApp pass (Edwin 30 Nov 2026 11:35pm), cheap translation of the English block.
+UI.update({"wa_cta": "WhatsApp 联系 Christina", "wa_cta_short": "WhatsApp", "wa_aria": "WhatsApp 联系 Christina（将打开 WhatsApp）",
+           "call_cta": "致电", "call_aria": "致电 Christina：+60 16-778 0781", "fb_secondary": "或在 Facebook 留言"})
+WA = {"generic": "您好 Christina，我想咨询保险保障。",
+      "service": "您好 Christina，我想咨询{name}保障。",
+      "area": "您好 Christina，我住在 {area}，想咨询保险保障。"}
+QUOTE = {
+    "h2": "向 Christina 索取报价",
+    "p": "填写四项简单资料。点击按钮后会打开 WhatsApp，信息已准备好，直接发送即可。",
+    "l_name": "您的名字", "l_phone": "您的电话号码", "l_need": "您的需要", "l_lang": "偏好语言",
+    "langs": ["English", "Bahasa Melayu", "中文"],
+    "btn": "通过 WhatsApp 发送",
+    "done": "正在打开 WhatsApp，点击发送即可联系 Christina。",
+    "need_name": "请填写您的名字。",
+    "msg_hi": "您好 Christina，我想索取报价。",
+    "msg_name": "名字", "msg_phone": "电话", "msg_need": "需要", "msg_lang": "偏好语言",
+    "safety": "请不要在这里填写身份证号码、医疗资料或银行资料。",
+}
+ABOUT["paras"] = ABOUT["paras"] + [
+    "在她自己的海报上，她署名为“Christina, Prudential Wealth Planner”。她通常从保障需要谈起：收入中断时的收入替代、意外后的财务缓冲，以及留给家人的传承。",
+]
+for _s in SERVICES:
+    if _s["slug"] == "savings-plan":
+        _s["sections"][-1]["paras"] = _s["sections"][-1]["paras"] + [
+            "Christina 可以为您讲解的计划包括 PRUWealth Enrich 2.0 和 PRUElite Flex。任何计划她都会与您一起阅读保险公司自己的文件；本页不提供任何数字。"]
+LLMS["summary"] = LLMS["summary"].replace("联络方式：Facebook 信息", "联络方式：WhatsApp 或致电 +60 16-778 0781，或 Facebook 信息").replace("联系方式：Facebook 留言", "联系方式：WhatsApp 或致电 +60 16-778 0781，或 Facebook 留言")

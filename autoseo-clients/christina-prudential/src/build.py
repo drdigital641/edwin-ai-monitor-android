@@ -26,6 +26,22 @@ FB = FACTS['facebook']
 E = html.escape
 
 S = {L['code']: importlib.import_module('strings_' + L['code']) for L in LANGS}
+
+
+def _wa_copy(o, skip=False):
+    """WhatsApp is the primary contact now (Edwin 11:35pm): body copy that said 'Facebook message' now says WhatsApp. FB link labels (fb_*) keep Facebook."""
+    if isinstance(o, str):
+        return o if skip else o.replace('Facebook', 'WhatsApp')
+    if isinstance(o, list):
+        return [_wa_copy(x, skip) for x in o]
+    if isinstance(o, dict):
+        return {k: _wa_copy(v, skip or str(k).startswith('fb_')) for k, v in o.items()}
+    return o
+
+
+for _m in S.values():
+    for _n in ('HOME', 'ABOUT', 'CONTACT', 'SERVICES', 'AREAS', 'AREAS_HUB', 'PROCESS', 'GROUPS', 'NOT_FOUND', 'SCHEMA', 'UI'):
+        setattr(_m, _n, _wa_copy(getattr(_m, _n)))
 SVC = {c: {s['slug']: s for s in m.SERVICES} for c, m in S.items()}
 ORDER = FACTS['services']
 ICON = {'medical-card': 'med', 'life-insurance': 'life', 'critical-illness': 'ci', 'personal-accident': 'pa',
@@ -60,6 +76,8 @@ SPRITE = '''<svg class="sprite" aria-hidden="true" focusable="false"><defs>
 <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 11L12 4.5l8.5 6.5M6 9.5V19.5h12V9.5M10 19.5v-5h4v5"/></symbol>
 <symbol id="i-edu" viewBox="0 0 24 24"><path d="M2.5 9L12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3V11M21.5 9v5"/></symbol>
 <symbol id="i-msg" viewBox="0 0 24 24"><path d="M5 4.5h14a1.5 1.5 0 0 1 1.5 1.5v9.5A1.5 1.5 0 0 1 19 17H9.5L4.5 20.5V6A1.5 1.5 0 0 1 5 4.5z"/><path d="M8.5 9.5h7M8.5 12.5h4.5"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.6 18.6z"/><path d="M9.2 8.6c.2 2.6 2.3 4.9 5.2 5.4l1-1.2-1.7-.9-.8.8c-.9-.4-1.8-1.3-2.2-2.2l.8-.8-.9-1.7z"/></symbol>
+<symbol id="i-call" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.3a10.5 10.5 0 0 0 6.2 6.2l1.3-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z"/></symbol>
 <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
 <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
 <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8h.01"/></symbol>
@@ -71,11 +89,42 @@ def ico(name, cls='ico'):
     return f'<svg class="{cls}" aria-hidden="true"><use href="#i-{name}"/></svg>'
 
 
-def fb_btn(L, ref, cls='btn btn-main', short=False, extra=''):
+WA_NUM = FACTS['whatsapp']          # 60167780781 (Edwin 30 Nov 2026 11:35pm, also on her own poster)
+TEL = FACTS['phone']                 # +60167780781
+CTX = {'msg': ''}                    # per-page WhatsApp prefill, set in main() before each page renders
+
+
+def wa_href(text):
+    from urllib.parse import quote
+    return f'https://wa.me/{WA_NUM}?text=' + quote(text)
+
+
+def wa_btn(L, ref, cls='btn btn-main', short=False, extra=''):
     ui = S[L['code']].UI
-    label = ui['fb_cta_short'] if short else ui['fb_cta']
-    return (f'<a class="{cls}" href="{FB}" target="_blank" rel="noopener" data-cta="facebook_message" data-ref="{ref}" '
-            f'aria-label="{E(ui["fb_aria"])}"{extra}>{ico("msg")}<span>{E(label)}</span></a>')
+    label = ui['wa_cta_short'] if short else ui['wa_cta']
+    return (f'<a class="{cls} btn-wa" href="{E(wa_href(CTX["msg"]))}" target="_blank" rel="noopener" data-cta="whatsapp" data-ref="{ref}" '
+            f'aria-label="{E(ui["wa_aria"])}"{extra}>{ico("wa")}<span>{E(label)}</span></a>')
+
+
+def call_btn(L, ref, cls='btn btn-ghost'):
+    ui = S[L['code']].UI
+    return f'<a class="{cls}" href="tel:{TEL}" data-cta="call" data-ref="{ref}" aria-label="{E(ui["call_aria"])}">{ico("call")}<span>{E(ui["call_cta"])}</span></a>'
+
+
+def fb_link(L, ref):
+    ui = S[L['code']].UI
+    return f'<a class="fb-link" href="{FB}" target="_blank" rel="noopener" data-cta="facebook_message" data-ref="{ref}">{E(ui["fb_secondary"])}</a>'
+
+
+def wa_msg(L, p):
+    w = S[L['code']].WA
+    if p.startswith('areas/') and p != 'areas/':
+        return w['area'].format(area=AREA[L['code']][p.split('/')[1]]['name'])
+    slug = p.rstrip('/')
+    if slug in ORDER:
+        n = SVC[L['code']][slug]['name']
+        return w['service'].format(name=n if L['code'] == 'zh' else n[0].lower() + n[1:])
+    return w['generic']
 
 
 def svc_url(L, slug):
@@ -88,17 +137,17 @@ def business_node(L):
         '@type': 'InsuranceAgency', '@id': golive.jsonld_id(CFG), 'name': FACTS['person'],
         'description': m.SCHEMA['desc'], 'url': absu(I18N.page_path(L, '')), 'sameAs': [FB],
         'areaServed': {'@type': 'City', 'name': 'Johor Bahru'},
-        'address': {'@type': 'PostalAddress', 'addressLocality': 'Johor Bahru', 'addressRegion': 'Johor', 'addressCountry': 'MY'},
+        'telephone': TEL,
         'image': absu('img/christina-ang-900w.webp'),
         'alternateName': FACTS['person'] + ' ' + FACTS['chinese_name'],
         'employee': {'@type': 'Person', 'name': FACTS['person'], 'alternateName': FACTS['chinese_name'], 'jobTitle': m.SCHEMA['job'],
-                     'image': absu('img/christina-ang-900w.webp'), 'sameAs': [FB],
+                     'image': absu('img/christina-ang-900w.webp'), 'sameAs': [FB], 'telephone': TEL,
                      'worksFor': {'@type': 'Organization', 'name': 'Prudential Assurance Malaysia Berhad'}, 'homeLocation': {'@type': 'City', 'name': 'Johor Bahru'}},
         'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': m.SCHEMA['catalog'],
                             'itemListElement': [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': SVC[L['code']][s]['name'],
                                                  'url': absu(I18N.page_path(L, s + '/'))}} for s in ORDER]},
     }
-    return node   # telephone, email, street address, geo, aggregateRating: omitted (unknown / never invented)
+    return node   # no address (no public office, Edwin 11:35pm); email, geo, aggregateRating omitted (unknown / never invented)
 
 
 def faq_node(items):
@@ -161,10 +210,10 @@ def footer(L, float_cta=True):
     m = S[L['code']]
     ui = m.UI
     covers = ''.join(f'<li><a href="{svc_url(L, s)}">{E(SVC[L["code"]][s]["name"])}</a></li>' for s in ORDER)
-    fl = f'<div class="float" data-ref="float">{fb_btn(L, "float")}</div>' if float_cta else ''
+    fl = (f'<div class="mbar" data-ref="sticky">{wa_btn(L, "sticky-bar", "btn btn-main", short=True)}{call_btn(L, "sticky-bar", "btn btn-call")}</div>') if float_cta else ''
     return f'''<footer class="ft" data-ref="footer"><div class="wrap">
 <div class="cols">
-<div class="fbrand"><b>{E(FACTS['person'])}</b><p>{E(ui['brand_sub'])}</p>{fb_btn(L, 'footer', 'btn btn-honey', short=True)}</div>
+<div class="fbrand"><b>{E(FACTS['person'])}</b><p>{E(ui['brand_sub'])}</p>{wa_btn(L, 'footer', 'btn btn-honey', short=True)}<p class="fcontact"><a href="tel:{TEL}" data-cta="call" data-ref="footer">{E(ui['call_cta'])} +60 16-778 0781</a></p><p>{fb_link(L, 'footer')}</p></div>
 <div><h2>{E(ui['footer_covers'])}</h2><ul>{covers}</ul></div>
 <div><h2>{E(ui['footer_site'])}</h2><ul><li><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a></li><li><a href="{u(I18N.page_path(L, 'areas/'))}">{E(ui['nav_areas'])}</a></li><li><a href="{u(I18N.page_path(L, 'about/'))}">{E(ui['nav_about'])}</a></li><li><a href="{u(I18N.page_path(L, 'contact/'))}">{E(ui['nav_contact'])}</a></li><li>{I18N.privacy_link(u, L)}</li></ul></div>
 </div>
@@ -202,20 +251,26 @@ def portrait(L, cls, size='118px', eager=True):
             f'sizes="{size}" width="783" height="1080" alt="{E(alt)}" {load} decoding="async"></figure>')
 
 
+def armchair(L, cls='chair-photo'):
+    """Armchair photo (Edwin 11:35pm): About + contact. Square, shown whole at every width; object-position on her face."""
+    alt = S[L['code']].HOME['portrait_alt']
+    return (f'<figure class="{cls}"><img src="{u("img/christina-armchair-900w.webp")}" srcset="{u("img/christina-armchair-480w.webp")} 480w, {u("img/christina-armchair-900w.webp")} 900w" '
+            f'sizes="(min-width: 760px) 340px, 86vw" width="900" height="900" alt="{E(alt)}" loading="lazy" decoding="async"></figure>')
+
+
 def quote_form(L, ref, preset=None):
+    """Lead form (Edwin 11:35pm): name, phone, need, preferred language -> opens WhatsApp with the message. Nothing stored here."""
     c = L['code']; q = S[c].QUOTE
     opts = ''.join(f'<option value="{E(SVC[c][s]["name"])}"{" selected" if s == preset else ""}>{E(SVC[c][s]["name"])}</option>' for s in ORDER)
-    who = ''.join(f'<option>{E(x)}</option>' for x in q['who'])
-    tm = ''.join(f'<option>{E(x)}</option>' for x in q['time'])
-    msg = json.dumps({k: q[k] for k in ('msg_hi', 'msg_cover', 'msg_who', 'msg_name', 'msg_time', 'msg_note', 'done', 'fail')}, ensure_ascii=False)
-    return f'''<form class="quote" data-quote data-cta="quote_form" data-ref="{ref}" data-fb="{FB}" data-msg='{E(msg)}' novalidate>
+    langs = ''.join(f'<option{" selected" if i == [x["code"] for x in LANGS].index(c) else ""}>{E(x)}</option>' for i, x in enumerate(q['langs']))
+    msg = json.dumps({k: q[k] for k in ('msg_hi', 'msg_name', 'msg_phone', 'msg_need', 'msg_lang', 'done', 'need_name')}, ensure_ascii=False)
+    return f'''<form class="quote" data-quote data-cta="form_submit" data-ref="{ref}" data-wa="{WA_NUM}" data-msg='{E(msg)}' novalidate>
 <h3>{E(q['h2'])}</h3><p>{E(q['p'])}</p>
-<div class="row"><label>{E(q['l_cover'])}<select name="cover">{opts}</select></label><label>{E(q['l_who'])}<select name="who">{who}</select></label></div>
-<div class="row"><label>{E(q['l_name'])}<input name="name" autocomplete="given-name"></label><label>{E(q['l_time'])}<select name="time">{tm}</select></label></div>
-<label>{E(q['l_note'])}<textarea name="note"></textarea></label>
+<div class="row"><label>{E(q['l_name'])}<input name="name" autocomplete="name" required></label><label>{E(q['l_phone'])}<input name="phone" type="tel" inputmode="tel" autocomplete="tel"></label></div>
+<div class="row"><label>{E(q['l_need'])}<select name="need">{opts}</select></label><label>{E(q['l_lang'])}<select name="lang">{langs}</select></label></div>
 <p class="safety">{E(q['safety'])}</p>
-<button class="btn btn-main" type="submit">{ico('msg')}<span>{E(q['btn'])}</span></button>
-<p class="status" role="status" aria-live="polite"></p><div class="out"></div>
+<button class="btn btn-main btn-wa" type="submit">{ico('wa')}<span>{E(q['btn'])}</span></button>
+<p class="status" role="status" aria-live="polite"></p>
 </form>'''
 
 
@@ -241,16 +296,16 @@ def page_home(L):
 <main id="main">
 <section class="hero"><div class="wrap">{ORBIT}<div class="hero-grid">
 <div><div class="profile">{portrait(L, 'portrait')}<div><b>{E(h['profile_name'])}</b><span>{E(h['profile_role'])}</span></div></div>
-<h1>{E(h['h1'])}</h1><p class="lead">{E(h['lead'])}</p><div class="ctas">{fb_btn(L, 'hero', extra=' data-hero-cta')}<a class="btn btn-ghost" href="#quote" data-ref="hero-quote">{E(m.UI['quote_cta'])}</a></div>{chips_strip(L)}</div>
+<h1>{E(h['h1'])}</h1><p class="lead">{E(h['lead'])}</p><div class="ctas">{wa_btn(L, 'hero', extra=' data-hero-cta')}<a class="btn btn-ghost" href="#quote" data-ref="hero-quote">{E(m.UI['quote_cta'])}</a></div><p class="alt-contact">{call_btn(L, 'hero', 'call-link')} · {fb_link(L, 'hero')}</p>{chips_strip(L)}</div>
 <figure class="hero-photo"><img src="{u('img/christina-ang-1920w.webp')}" width="783" height="1080" alt="{E(h['portrait_alt'])}" loading="lazy" decoding="async"></figure>
 </div></div></section>
 <section class="band band-white" id="covers"><div class="wrap"><div class="sec-head"><h2>{E(h['groups_h2'])}</h2><p>{E(h['groups_p'])}</p></div><div class="groups">{groups}</div>
-<div class="why"><h3>{E(h['why_h2'])}</h3><ul>{''.join(f'<li>{ico("chev")}<span>{E(x)}</span></li>' for x in h['why'])}</ul><p>{E(h['groups_cta'])}</p>{fb_btn(L, 'after-covers', short=True)}</div><div id="quote" style="margin-top:18px">{quote_form(L, 'home-quote')}</div></div></section>
+<div class="why"><h3>{E(h['why_h2'])}</h3><ul>{''.join(f'<li>{ico("chev")}<span>{E(x)}</span></li>' for x in h['why'])}</ul><p>{E(h['groups_cta'])}</p>{wa_btn(L, 'after-covers', short=True)}</div><div id="quote" style="margin-top:18px">{quote_form(L, 'home-quote')}</div></div></section>
 <section class="band band-dark" id="how"><div class="wrap"><div class="sec-head"><h2>{E(m.UI['process_title'])}</h2><p>{E(h['process_p'])}</p></div>{steps(L)}</div></section>
-<section class="band band-white" id="faq"><div class="wrap"><div class="sec-head"><h2>{E(m.UI['faq_title'])}</h2></div>{faq_html(h['faq'])}
+<section class="band band-white" id="faq"><div class="wrap"><div class="sec-head"><h2>{E(m.UI['faq_title'])}</h2></div>{faq_html(h['faq'])}<p class="after-faq">{wa_btn(L, 'after-faq')}</p>
 <div class="trust" style="margin-top:34px"><h2>{E(h['about_h2'])}</h2><div><p>{E(m.DISCLAIMER)}</p><p style="margin-top:.7em">{E(m.DISCLAIMER_EXTRA)}</p></div></div></div></section>
 <section class="band band-white" id="areas" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>{E(h['areas_h2'])}</h2><p>{E(h['areas_p'])}</p></div>{area_links(L)}</div></section>
-<section class="band cta-band"><div class="wrap"><div class="inner"><h2>{E(h['cta_h2'])}</h2><p>{E(h['cta_p'])}</p><div>{fb_btn(L, 'cta-band')}</div></div></div></section>
+<section class="band cta-band"><div class="wrap"><div class="inner"><h2>{E(h['cta_h2'])}</h2><p>{E(h['cta_p'])}</p><div>{wa_btn(L, 'cta-band')}</div></div></div></section>
 </main>
 {footer(L)}'''
     return head(L, '', h['title'], h['desc'], graph) + body
@@ -267,7 +322,9 @@ def page_service(L, slug):
         if i == 0:
             secs += note([s['note'], m.PRODUCT_NOTE])
         if i == 2:
-            secs += f'<div class="side-cta"><p>{E(m.HOME["cta_h2"])}</p>{fb_btn(L, "service-mid")}</div>'
+            secs += f'<div class="side-cta"><p>{E(m.HOME["cta_h2"])}</p>{wa_btn(L, "service-mid")}</div>'
+        elif i != 0:
+            secs += f'<p class="after-sec">{wa_btn(L, f"after-section-{i + 1}", "btn btn-ghost", short=True)}</p>'
     related = '<ul class="related">' + ''.join(f'<li><a href="{svc_url(L, o)}">{ico(ICON[o])}{E(SVC[c][o]["name"])}</a></li>' for o in ORDER if o != slug) + '</ul>'
     trail = [(ui['home'], I18N.page_path(L, '')), (s['name'], I18N.page_path(L, path))]
     graph = [business_node(L),
@@ -280,15 +337,15 @@ def page_service(L, slug):
 <section class="page-hero"><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a> / <span>{E(s['name'])}</span></nav>
 <span class="tag">{ico(ICON[slug])}</span>
-<h1>{E(s['h1'])}</h1><p class="lead">{E(s['lead'])}</p><div class="ctas" style="display:flex;flex-wrap:wrap;gap:10px">{fb_btn(L, 'hero', extra=' data-hero-cta')}<a class="btn btn-ghost" href="#quote" data-ref="hero-quote">{E(ui['quote_cta'])}</a></div>
+<h1>{E(s['h1'])}</h1><p class="lead">{E(s['lead'])}</p><div class="ctas" style="display:flex;flex-wrap:wrap;gap:10px">{wa_btn(L, 'hero', extra=' data-hero-cta')}<a class="btn btn-ghost" href="#quote" data-ref="hero-quote">{E(ui['quote_cta'])}</a></div><p class="alt-contact">{call_btn(L, 'hero', 'call-link')} · {fb_link(L, 'hero')}</p>
 </div></section>
 <div class="page"><div class="wrap page-grid">
 <article class="prose">{secs}
-<h2>{E(ui['faq_title'])}</h2>{faq_html(s['faq'])}
+<h2>{E(ui['faq_title'])}</h2>{faq_html(s['faq'])}<p class="after-faq">{wa_btn(L, 'after-faq')}</p>
 <h2>{E(ui['process_title'])}</h2>{steps(L)}
-<div id="quote" class="end-cta">{quote_form(L, 'service-quote', slug)}</div><div class="side-cta end-cta"><p>{E(m.HOME['end_h2'])}</p>{fb_btn(L, 'service-end')}</div>
+<div id="quote" class="end-cta">{quote_form(L, 'service-quote', slug)}</div><div class="side-cta end-cta"><p>{E(m.HOME['end_h2'])}</p>{wa_btn(L, 'service-end')}</div>
 </article>
-<aside><div class="side-cta"><p>{E(m.HOME['cta_p'])}</p>{fb_btn(L, 'service-aside')}</div><h2 style="font-size:1.15rem">{E(ui['related'])}</h2>{related}</aside>
+<aside><div class="side-cta"><p>{E(m.HOME['cta_p'])}</p>{wa_btn(L, 'service-aside')}</div><h2 style="font-size:1.15rem">{E(ui['related'])}</h2>{related}</aside>
 </div></div>
 </main>
 {footer(L)}'''
@@ -306,14 +363,14 @@ def page_about(L):
     body = f'''{header(L, path)}
 <main id="main">
 <section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a> / <span>{E(ui['nav_about'])}</span></nav>
-<h1>{E(a['h1'])}</h1><p class="lead">{E(a['lead'])}</p>{fb_btn(L, 'hero', extra=' data-hero-cta')}</div></section>
+<h1>{E(a['h1'])}</h1><p class="lead">{E(a['lead'])}</p>{wa_btn(L, 'hero', extra=' data-hero-cta')}</div></section>
 <div class="page"><div class="wrap page-grid"><article class="prose">
-{portrait(L, 'about-photo', '(min-width: 760px) 340px, 86vw', eager=False)}
+{armchair(L)}
 {''.join(f'<p>{E(p)}</p>' for p in a['paras'])}
 <h2>{E(a['role_h2'])}</h2><ul>{''.join(f'<li>{E(x)}</li>' for x in a['role'])}</ul>
 {note([m.DISCLAIMER])}
 <h2>{E(ui['process_title'])}</h2>{steps(L)}
-<div class="side-cta end-cta"><p>{E(m.HOME['cta_h2'])}</p>{fb_btn(L, 'about-end')}</div>
+<div class="side-cta end-cta"><p>{E(m.HOME['cta_h2'])}</p>{wa_btn(L, 'about-end')}</div>
 </article><aside><h2 style="font-size:1.15rem">{E(a['covers_h2'])}</h2>{rows}</aside></div></div>
 </main>
 {footer(L)}'''
@@ -328,15 +385,16 @@ def page_contact(L):
     body = f'''{header(L, path)}
 <main id="main">
 <section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a> / <span>{E(ui['nav_contact'])}</span></nav>
-<h1>{E(k['h1'])}</h1><p class="lead">{E(k['lead'])}</p>{fb_btn(L, 'hero', extra=' data-hero-cta')}</div></section>
+<h1>{E(k['h1'])}</h1><p class="lead">{E(k['lead'])}</p><div class="ctas">{wa_btn(L, 'hero', extra=' data-hero-cta')}{call_btn(L, 'hero')}</div><p class="alt-contact">{fb_link(L, 'hero')}</p></div></section>
 <div class="page"><div class="wrap page-grid"><article class="prose">
+{armchair(L)}
 <div id="quote">{quote_form(L, 'contact-quote')}</div>
 <h2>{E(k['include_h2'])}</h2><ul>{''.join(f'<li>{E(x)}</li>' for x in k['include'])}</ul>
 {note([k['privacy_p']])}
 <h2>{E(k['next_h2'])}</h2>{steps(L)}
 {note([m.DISCLAIMER])}
-<div class="side-cta end-cta"><p>{E(m.HOME['cta_p'])}</p>{fb_btn(L, 'contact-end')}</div>
-</article><aside><div class="side-cta"><p>{E(m.HOME['cta_h2'])}</p>{fb_btn(L, 'contact-aside')}</div></aside></div></div>
+<div class="side-cta end-cta"><p>{E(m.HOME['cta_p'])}</p>{wa_btn(L, 'contact-end')}</div>
+</article><aside><div class="side-cta"><p>{E(m.HOME['cta_h2'])}</p>{wa_btn(L, 'contact-aside')}</div></aside></div></div>
 </main>
 {footer(L)}'''
     return head(L, path, k['title'], k['desc'], graph) + body
@@ -351,9 +409,9 @@ def page_areas_hub(L):
     body = f'''{header(L, path)}
 <main id="main">
 <section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a> / <span>{E(ui['nav_areas'])}</span></nav>
-<h1>{E(a['h1'])}</h1><p class="lead">{E(a['lead'])}</p><div class="ctas" style="display:flex;flex-wrap:wrap;gap:10px">{fb_btn(L, 'hero', extra=' data-hero-cta')}<a class="btn btn-ghost" href="#quote" data-ref="hero-quote">{E(ui['quote_cta'])}</a></div></div></section>
+<h1>{E(a['h1'])}</h1><p class="lead">{E(a['lead'])}</p><div class="ctas" style="display:flex;flex-wrap:wrap;gap:10px">{wa_btn(L, 'hero', extra=' data-hero-cta')}<a class="btn btn-ghost" href="#quote" data-ref="hero-quote">{E(ui['quote_cta'])}</a></div><p class="alt-contact">{call_btn(L, 'hero', 'call-link')} · {fb_link(L, 'hero')}</p></div></section>
 <div class="page"><div class="wrap page-grid"><article class="prose">{rows}<div id="quote" class="end-cta">{quote_form(L, 'areas-quote')}</div></article>
-<aside><div class="side-cta"><p>{E(m.HOME['cta_h2'])}</p>{fb_btn(L, 'areas-aside')}</div></aside></div></div>
+<aside><div class="side-cta"><p>{E(m.HOME['cta_h2'])}</p>{wa_btn(L, 'areas-aside')}</div></aside></div></div>
 </main>
 {footer(L)}'''
     return head(L, path, a['title'], a['desc'], graph) + body
@@ -374,14 +432,14 @@ def page_area(L, slug):
 <main id="main">
 <section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{u(I18N.page_path(L, ''))}">{E(ui['home'])}</a> / <a href="{u(I18N.page_path(L, 'areas/'))}">{E(ui['nav_areas'])}</a> / <span>{E(a['name'])}</span></nav>
 <div class="profile">{portrait(L, 'portrait')}<div><b>{E(m.HOME['profile_name'])}</b><span>{E(m.HOME['profile_role'])}</span></div></div>
-<h1>{E(a['h1'])}</h1><p class="lead">{E(a['intro'])}</p><div class="ctas" style="display:flex;flex-wrap:wrap;gap:10px">{fb_btn(L, 'hero', extra=' data-hero-cta')}<a class="btn btn-ghost" href="#quote" data-ref="hero-quote">{E(ui['quote_cta'])}</a></div></div></section>
+<h1>{E(a['h1'])}</h1><p class="lead">{E(a['intro'])}</p><div class="ctas" style="display:flex;flex-wrap:wrap;gap:10px">{wa_btn(L, 'hero', extra=' data-hero-cta')}<a class="btn btn-ghost" href="#quote" data-ref="hero-quote">{E(ui['quote_cta'])}</a></div><p class="alt-contact">{call_btn(L, 'hero', 'call-link')} · {fb_link(L, 'hero')}</p></div></section>
 <div class="page"><div class="wrap page-grid"><article class="prose">
 <ul>{''.join(f'<li>{E(x)}</li>' for x in a['why'])}</ul>
-<h2>{E(m.ABOUT['covers_h2'])}</h2>{covers}
+<h2>{E(m.ABOUT['covers_h2'])}</h2>{covers}<p class="after-sec">{wa_btn(L, 'area-after-covers')}</p>
 {note([m.DISCLAIMER])}
-<h2>{E(ui['faq_title'])}</h2>{faq_html(a['faq'])}
+<h2>{E(ui['faq_title'])}</h2>{faq_html(a['faq'])}<p class="after-faq">{wa_btn(L, 'after-faq')}</p>
 <div id="quote" class="end-cta">{quote_form(L, 'area-quote')}</div>
-</article><aside><div class="side-cta"><p>{E(m.HOME['cta_p'])}</p>{fb_btn(L, 'area-aside')}</div><h2 style="font-size:1.15rem">{E(ui['nav_areas'])}</h2>{others}</aside></div></div>
+</article><aside><div class="side-cta"><p>{E(m.HOME['cta_p'])}</p>{wa_btn(L, 'area-aside')}</div><h2 style="font-size:1.15rem">{E(ui['nav_areas'])}</h2>{others}</aside></div></div>
 </main>
 {footer(L)}'''
     return head(L, path, a['title'], a['desc'], graph) + body
@@ -393,7 +451,8 @@ UPDATED = {'en': '30 November 2026', 'ms': '30 November 2026', 'zh': '2026年11�
 def page_privacy(L):
     c = L['code']; m = S[c]
     path = I18N.PRIVACY_PATH
-    facts = {'name': FACTS['person'], 'extras': ['facebook'], 'updated': UPDATED[c], 'trade': 'insurance'}
+    facts = {'name': FACTS['person'], 'extras': ['facebook'], 'updated': UPDATED[c], 'trade': 'insurance',
+             'wa_link': 'https://wa.me/' + WA_NUM, 'wa_display': '+60 16-778 0781', 'tel_link': 'tel:' + TEL, 'tel_display': '+60 16-778 0781'}
     graph = [business_node(L)]
     body = f'''{header(L, path)}
 <main id="main"><div class="page" style="margin-top:20px"><div class="wrap"><article class="prose">{PV.render_main(c, 'my', facts)}</article></div></div></main>
@@ -403,8 +462,9 @@ def page_privacy(L):
 
 def page_404():
     L = I18N.DEFAULT; m = S['en']; n = m.NOT_FOUND
+    CTX['msg'] = wa_msg(L, '')
     body = f'''{header(L, '')}
-<main id="main"><section class="hero"><div class="wrap"><h1>{E(n['h1'])}</h1><p class="lead">{E(n['p'])}</p>{chips(L)}<p style="margin-top:18px">{fb_btn(L, 'hero', extra=' data-hero-cta')}</p></div></section></main>
+<main id="main"><section class="hero"><div class="wrap"><h1>{E(n['h1'])}</h1><p class="lead">{E(n['p'])}</p>{chips(L)}<p style="margin-top:18px">{wa_btn(L, 'hero', extra=' data-hero-cta')}</p></div></section></main>
 {footer(L)}'''
     return head(L, '', n['title'], n['p'], [business_node(L)]).replace(golive.head_tags(CFG, '', 'en'), '') + body
 
@@ -412,13 +472,13 @@ def page_404():
 def check_keys():
     """Build fails if a language misses a key or a service field (switcher must never lead to a missing page)."""
     bad = []
-    names = ['UI', 'DISCLAIMER', 'DISCLAIMER_EXTRA', 'PRODUCT_NOTE', 'PROCESS', 'GROUPS', 'HOME', 'ABOUT', 'CONTACT', 'PRIVACY', 'NOT_FOUND', 'SCHEMA', 'LLMS', 'SERVICES', 'QUOTE', 'AREAS', 'AREAS_HUB']
+    names = ['UI', 'DISCLAIMER', 'DISCLAIMER_EXTRA', 'PRODUCT_NOTE', 'PROCESS', 'GROUPS', 'HOME', 'ABOUT', 'CONTACT', 'PRIVACY', 'NOT_FOUND', 'SCHEMA', 'LLMS', 'SERVICES', 'QUOTE', 'AREAS', 'AREAS_HUB', 'WA']
     en = S['en']
     for c, mod in S.items():
         for n in names:
             if not hasattr(mod, n):
                 bad.append(f'{c}: missing {n}')
-        for n in ('UI', 'HOME', 'ABOUT', 'CONTACT', 'QUOTE', 'AREAS_HUB'):
+        for n in ('UI', 'HOME', 'ABOUT', 'CONTACT', 'QUOTE', 'AREAS_HUB', 'WA'):
             miss = set(getattr(en, n)) - set(getattr(mod, n, {}))
             if miss:
                 bad.append(f'{c}: {n} missing {sorted(miss)}')
@@ -450,6 +510,7 @@ def main():
     built = {}
     for L in LANGS:
         for p in PAGES:
+            CTX['msg'] = wa_msg(L, p)
             if p == '':
                 h = page_home(L)
             elif p == 'about/':

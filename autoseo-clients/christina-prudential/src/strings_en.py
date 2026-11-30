@@ -951,3 +951,32 @@ AREAS = [
     ]
   }
 ]
+
+
+# WhatsApp pass (Edwin 30 Nov 2026 11:35pm): WhatsApp primary, Call, Facebook secondary; lead form to WhatsApp; poster facts.
+UI.update({"wa_cta": "WhatsApp Christina", "wa_cta_short": "WhatsApp", "wa_aria": "WhatsApp Christina (opens WhatsApp)",
+           "call_cta": "Call", "call_aria": "Call Christina on +60 16-778 0781", "fb_secondary": "Or message her on Facebook",
+           "quote_cta": "Get a quote"})
+WA = {"generic": "Hi Christina, I'd like to ask about insurance coverage.",
+      "service": "Hi Christina, I'd like to ask about {name} coverage.",
+      "area": "Hi Christina, I'm in {area} and I'd like to ask about insurance coverage."}
+QUOTE = {
+    "h2": "Ask Christina for a quote",
+    "p": "Four quick things. Tap the button and WhatsApp opens with your message ready to send.",
+    "l_name": "Your name", "l_phone": "Your phone number", "l_need": "What you need", "l_lang": "Preferred language",
+    "langs": ["English", "Bahasa Melayu", "中文"],
+    "btn": "Send on WhatsApp",
+    "done": "Opening WhatsApp. Tap send to reach Christina.",
+    "need_name": "Please add your name.",
+    "msg_hi": "Hi Christina, I would like a quote.",
+    "msg_name": "Name", "msg_phone": "Phone", "msg_need": "Need", "msg_lang": "Preferred language",
+    "safety": "Please do not add your IC number, medical details or bank details here.",
+}
+ABOUT["paras"] = ABOUT["paras"] + [
+    "On her own posters she signs as \"Christina, Prudential Wealth Planner\". Her chats usually start with protection needs: replacing income if it stops, a financial cushion after an accident, and a legacy for the family.",
+]
+for _s in SERVICES:
+    if _s["slug"] == "savings-plan":
+        _s["sections"][-1]["paras"] = _s["sections"][-1]["paras"] + [
+            "Plans Christina can explain include PRUWealth Enrich 2.0 and PRUElite Flex. She goes through the insurer's own documents for any plan; this page gives no figures."]
+LLMS["summary"] = LLMS["summary"].replace("Contact: Facebook message.", "Contact: WhatsApp or call +60 16-778 0781, or a Facebook message.").replace("Contact: WhatsApp message.", "Contact: WhatsApp or call +60 16-778 0781, or a Facebook message.")

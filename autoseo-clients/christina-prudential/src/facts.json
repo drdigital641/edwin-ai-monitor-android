@@ -9,8 +9,8 @@
   "takaful_or_conventional": "",
   "facebook": "https://www.facebook.com/christina.ang.205554",
   "facebook_share_link": "https://www.facebook.com/share/1CYsa9z5Qm/",
-  "whatsapp": "",
-  "phone": "",
+  "whatsapp": "60167780781",
+  "phone": "+60167780781",
   "email": "",
   "address": "",
   "town": "Johor Bahru",
@@ -40,5 +40,14 @@
   "portrait_source": "Edwin 30 Nov 2026 11:08pm (Drive 1CQK8tpzznZscXfqTaM0CJxhHXQAMLcSq), 783x1080",
   "portrait_alt_en": "Christina Ang, insurance and financial consultant in Johor Bahru",
   "do_not_use": "Prudential CSC Southkey address/phone/hours as her NAP; other Christina Angs (SG Financial Alliance, PropertyGuru etc.)",
-  "brand_approval": "Prudential Brand & Communications approval needed before go-live (Edwin to arrange)"
+  "brand_approval": "Prudential Brand & Communications approval needed before go-live (Edwin to arrange)",
+  "phone_display": "+60 16-778 0781",
+  "whatsapp_source": "Edwin 30 Nov 2026 11:35pm SGT; also printed on her own poster",
+  "signs_as": "Christina, Prudential Wealth Planner (her own poster, source only)",
+  "plans_she_can_explain": [
+    "PRUWealth Enrich 2.0",
+    "PRUElite Flex"
+  ],
+  "plans_rule": "name only, no figures/premiums/sums assured/cashback; poster cashback campaign ended 30 Jun 2026, never show the poster",
+  "address_note": "no public office: no address in schema or page (Edwin 11:35pm)"
 }

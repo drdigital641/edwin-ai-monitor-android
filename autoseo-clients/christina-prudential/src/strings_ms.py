@@ -816,3 +816,31 @@ AREAS = [
     ]
   }
 ]
+
+
+# WhatsApp pass (Edwin 30 Nov 2026 11:35pm), cheap translation of the English block.
+UI.update({"wa_cta": "WhatsApp Christina", "wa_cta_short": "WhatsApp", "wa_aria": "WhatsApp Christina (buka WhatsApp)",
+           "call_cta": "Telefon", "call_aria": "Telefon Christina di +60 16-778 0781", "fb_secondary": "Atau mesej di Facebook"})
+WA = {"generic": "Hai Christina, saya ingin bertanya tentang perlindungan insurans.",
+      "service": "Hai Christina, saya ingin bertanya tentang perlindungan {name}.",
+      "area": "Hai Christina, saya di {area} dan ingin bertanya tentang perlindungan insurans."}
+QUOTE = {
+    "h2": "Minta sebut harga daripada Christina",
+    "p": "Empat perkara ringkas. Tekan butang dan WhatsApp dibuka dengan mesej anda sedia untuk dihantar.",
+    "l_name": "Nama anda", "l_phone": "Nombor telefon anda", "l_need": "Keperluan anda", "l_lang": "Bahasa pilihan",
+    "langs": ["English", "Bahasa Melayu", "中文"],
+    "btn": "Hantar melalui WhatsApp",
+    "done": "Membuka WhatsApp. Tekan hantar untuk menghubungi Christina.",
+    "need_name": "Sila masukkan nama anda.",
+    "msg_hi": "Hai Christina, saya ingin mendapatkan sebut harga.",
+    "msg_name": "Nama", "msg_phone": "Telefon", "msg_need": "Keperluan", "msg_lang": "Bahasa pilihan",
+    "safety": "Sila jangan masukkan nombor IC, butiran perubatan atau butiran bank anda di sini.",
+}
+ABOUT["paras"] = ABOUT["paras"] + [
+    "Pada poster miliknya sendiri, dia menandatangani sebagai \"Christina, Prudential Wealth Planner\". Perbualannya biasanya bermula dengan keperluan perlindungan: menggantikan pendapatan jika ia terhenti, kusyen kewangan selepas kemalangan, dan legasi untuk keluarga.",
+]
+for _s in SERVICES:
+    if _s["slug"] == "savings-plan":
+        _s["sections"][-1]["paras"] = _s["sections"][-1]["paras"] + [
+            "Pelan yang boleh diterangkan oleh Christina termasuk PRUWealth Enrich 2.0 dan PRUElite Flex. Dia akan meneliti dokumen syarikat insurans sendiri untuk mana-mana pelan; halaman ini tidak memberikan sebarang angka."]
+LLMS["summary"] = LLMS["summary"].replace("Hubungi: mesej Facebook.", "Hubungi: WhatsApp atau telefon +60 16-778 0781, atau mesej Facebook.")

@@ -280,3 +280,23 @@ html:lang(zh-Hans) .hero h1{max-width:12em}
 .brand{min-width:0}
 .brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:48vw}
 @media (max-width:759px){.hero .ctas .btn{flex:1 1 100%}}
+/* WhatsApp pass (30 Nov 2026 11:35pm): WhatsApp primary, call + Facebook secondary, phone sticky bar */
+.btn-wa{background:#1F7A4D;border-color:#1F7A4D;color:#fff}
+.btn-wa:hover{background:#17623D;border-color:#17623D}
+.btn-honey.btn-wa{background:var(--honey);border-color:var(--honey);color:var(--juniper-deep)}
+.alt-contact{margin:12px 0 0;font-size:.95rem;color:var(--ink-2)}
+.alt-contact a,.fb-link,.call-link{color:var(--juniper);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.call-link .ico{display:none}
+.ft .fb-link,.ft .fcontact a{color:var(--honey-soft)}
+.fcontact{margin-top:12px}
+.after-faq,.after-sec{margin:18px 0 8px}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,250,.97);border-top:1px solid var(--line);box-shadow:0 -6px 18px rgba(43,37,32,.08)}
+.mbar .btn{flex:1 1 0;justify-content:center;min-height:48px;margin:0}
+.btn-call{background:var(--paper);border:1.5px solid var(--juniper);color:var(--juniper)}
+body{padding-bottom:76px}
+.float{display:none!important}
+@media (min-width:760px){.mbar{display:none}body{padding-bottom:0}}
+.quote input[type=tel]{font:inherit}
+.chair-photo{margin:0 0 22px;max-width:340px;border-radius:22px;overflow:hidden;background:var(--sage);box-shadow:0 18px 40px -24px rgba(58,48,38,.55)}
+.chair-photo img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:53% 24%}
+@media (max-width:759px){.chair-photo{max-width:none}}
