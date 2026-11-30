@@ -21,9 +21,6 @@
   "map_open": "Buka dalam Google Maps",
   "fb": "Laman Facebook",
   "hours_h": "Waktu operasi",
-  "hours_days": "Selasa hingga Ahad",
-  "hours_time": "11:00 pagi hingga 10:00 malam",
-  "hours_closed": "Tutup setiap hari Isnin",
   "addr_h": "Cari kami",
   "talk_h": "Tempah dan bertanya",
   "more_h": "Lagi",
@@ -96,16 +93,16 @@
   "map_fallback": "Buka di Google Maps",
   "sg_product": "Menu",
   "sg_page": "Halaman",
-  "sg_article": "Artikel"
+  "sg_article": "Artikel",
+  "hours_confirm": "Hubungi atau WhatsApp 019-556 6523 untuk sahkan waktu buka."
  },
  "home": {
   "title": "Bak Kut Teh Gaya Pontian di Pulai Mutiara | LNP Pontian Flavor",
-  "desc": "Bak kut teh periuk tanah cara Pontian di Taman Pulai Mutiara, Johor. Makan di kedai 11:00 pagi hingga 10:00 malam (tutup Isnin), atau WhatsApp 019-556 6523 untuk paket bawa pulang.",
+  "desc": "Bak kut teh periuk tanah cara Pontian di Taman Pulai Mutiara, Johor. Makan di kedai, atau WhatsApp 019-556 6523 untuk pek bawa pulang dan waktu buka.",
   "h1": "Bak kut teh gaya Pontian di Pulai Mutiara",
-  "line": "Sup herba periuk tanah dan tulang rusuk yang empuk, dihidang panas hingga 10:00 malam.",
+  "line": "Sup herba periuk tanah dan tulang rusuk yang empuk, dihidang panas.",
   "hero_alt": "Periuk tanah bak kut teh yang berasap dengan daging babi, enoki dan daun bawang di LNP Pontian Flavor",
-  "strip_open": "Buka Selasa hingga Ahad, 11:00 pagi hingga 10:00 malam",
-  "strip_closed": "Tutup hari Isnin",
+  "strip_open": "Hubungi atau WhatsApp 019-556 6523 untuk sahkan waktu buka.",
   "strip_where": "Taman Pulai Mutiara, 81300 Johor",
   "why_h": "Kenapa pelanggan datang lagi",
   "why": [
@@ -160,7 +157,7 @@
   "ways": [
    {
     "h": "Makan di kedai",
-    "p": "Datang terus dari 11:00 pagi. Periuk tanah panas, nasi dan sos soya cili di meja anda.",
+    "p": "Datang terus untuk periuk tanah panas, nasi dan sos soya cili di meja anda.",
     "cta": "directions"
    },
    {
@@ -242,7 +239,7 @@
   "bak-kut-teh-pulai-mutiara/": {
    "kind": "service",
    "title": "Bak Kut Teh Periuk Tanah di Pulai Mutiara, Johor | LNP Pontian Flavor",
-   "desc": "Bak kut teh periuk tanah gaya Pontian di Taman Pulai Mutiara: sup herba, tulang rusuk empuk, tauhu dan enoki. Buka 11:00 pagi hingga 10:00 malam, tutup Isnin.",
+   "desc": "Bak kut teh periuk tanah gaya Pontian di Taman Pulai Mutiara: sup herba, tulang rusuk empuk, tauhu dan enoki. WhatsApp 019-556 6523 untuk sahkan waktu buka.",
    "h1": "Bak kut teh periuk tanah di Pulai Mutiara",
    "lead": "Sup herba panas, daging babi yang empuk dan semangkuk nasi, seperti cara keluarga Pontian memasaknya.",
    "img_alt": "Bak kut teh periuk tanah dengan daging babi, enoki, tauhu dan daun bawang yang dihidang di LNP Pontian Flavor",
@@ -269,7 +266,7 @@
     {
      "h2": "Bila nak datang",
      "p": [
-      "Kami buka Selasa hingga Ahad dari 11:00 pagi hingga 10:00 malam dan tutup setiap hari Isnin. Datanglah untuk makan tengah hari, makan malam lewat, atau meja bersama keluarga dan kawan-kawan."
+      "Hubungi atau WhatsApp 019-556 6523 untuk sahkan waktu buka sebelum datang. Datanglah untuk makan tengah hari, makan malam, atau meja bersama keluarga dan kawan-kawan."
      ],
      "img": "dining-room",
      "img_alt": "Ruang makan LNP Pontian Flavor dengan dinding mural LNP"
@@ -287,8 +284,8 @@
      "a": "No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor."
     },
     {
-     "q": "Adakah anda buka pada hari Isnin?",
-     "a": "Tidak. Kami tutup setiap hari Isnin dan buka Selasa hingga Ahad, 11:00 pagi hingga 10:00 malam."
+     "q": "Apakah waktu buka anda?",
+     "a": "Hubungi atau WhatsApp 019-556 6523 untuk sahkan waktu buka."
     },
     {
      "q": "Berapa harga satu periuk tanah?",
@@ -471,13 +468,13 @@
    ],
    "faq": [],
    "cta_h": "Mari rasa sendiri",
-   "cta_p": "Buka Selasa hingga Ahad, 11:00 pagi hingga 10:00 malam.",
+   "cta_p": "Hubungi atau WhatsApp 019-556 6523 untuk sahkan waktu buka.",
    "wa": "wa_visit"
   },
   "contact/": {
    "kind": "contact",
    "title": "Singgah dan Tempah: Alamat, Waktu, WhatsApp | LNP Pontian Flavor",
-   "desc": "LNP Pontian Flavor, No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor. Buka 11:00 pagi hingga 10:00 malam, tutup Isnin. WhatsApp 019-556 6523.",
+   "desc": "LNP Pontian Flavor, No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor. Hubungi atau WhatsApp 019-556 6523 untuk sahkan waktu buka.",
    "h1": "Singgah dan tempah",
    "lead": "WhatsApp ialah cara paling cepat untuk menghubungi kami.",
    "img_alt": "Hadapan kedai LNP Pontian Flavor di Taman Pulai Mutiara",
@@ -549,20 +546,20 @@
   "kangkar-pulai": {
    "area": "Kangkar Pulai dan Taman Sri Pulai",
    "title": "Bak Kut Teh dekat Kangkar Pulai dan Sri Pulai | LNP Pontian Flavor",
-   "desc": "Bak kut teh dekat Kangkar Pulai dan Taman Sri Pulai: periuk tanah gaya Pontian di Taman Pulai Mutiara, hanya beberapa minit. Buka 11:00 pagi hingga 10:00 malam, tutup Isnin.",
+   "desc": "Bak kut teh dekat Kangkar Pulai dan Taman Sri Pulai: periuk tanah gaya Pontian di Taman Pulai Mutiara. WhatsApp 019-556 6523 untuk sahkan waktu buka.",
    "h1": "Bak kut teh dekat Kangkar Pulai dan Sri Pulai",
    "intro": "Taman Pulai Mutiara terletak di sebelah Pulai, jadi Kangkar Pulai dan Taman Sri Pulai ialah jiran terdekat kami. Periuk tanah panas hanya sekejap memandu.",
    "way": "Tetapkan Waze atau Google Maps ke No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Kami di barisan kedai dengan papan tanda Bak Kut Teh.",
    "why": [
     "Periuk tanah gaya Pontian paling dekat untuk keluarga Pulai",
-    "Buka hingga 10:00 malam untuk makan malam lewat selepas kerja",
+    "Makan tengah hari atau malam, WhatsApp dahulu untuk sahkan waktu buka",
     "Ambil hidangan bawa pulang dalam perjalanan pulang"
    ],
    "body": "Ramai pelanggan kami tinggal dalam taman-taman perumahan di Pulai. Datanglah makan malam bersama keluarga, atau WhatsApp tempahan bawa pulang anda dan ambil dalam perjalanan pulang dari kerja.",
    "faq": [
     {
      "q": "Berbaloikah datang dari Sri Pulai semata-mata untuk makan malam?",
-     "a": "Ia dekat, dan periuk tanah dihidang panas dari 11:00 pagi hingga 10:00 malam, Selasa hingga Ahad."
+     "a": "Ia dekat, dan periuk tanah dihidang panas. Hubungi atau WhatsApp 019-556 6523 untuk sahkan waktu buka."
     },
     {
      "q": "Boleh saya lihat harga sebelum datang?",
@@ -574,20 +571,20 @@
   "taman-universiti": {
    "area": "Taman Universiti dan UTM Skudai",
    "title": "Bak Kut Teh dekat Taman Universiti dan UTM | LNP Pontian Flavor",
-   "desc": "Bak kut teh dekat Taman Universiti dan UTM Skudai. Periuk tanah gaya Pontian di Taman Pulai Mutiara, buka hingga 10:00 malam, tutup Isnin. WhatsApp 019-556 6523.",
+   "desc": "Bak kut teh dekat Taman Universiti dan UTM Skudai. Periuk tanah gaya Pontian di Taman Pulai Mutiara. WhatsApp 019-556 6523 untuk sahkan waktu buka.",
    "h1": "Bak kut teh dekat Taman Universiti dan UTM",
    "intro": "Belajar atau bekerja sekitar UTM dan Taman Universiti? Bak kut teh periuk tanah kami hanya sekejap memandu ke Taman Pulai Mutiara.",
    "way": "Memandu ke arah Pulai dan tetapkan peta anda ke No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara.",
    "why": [
     "Hidangan duduk makan dengan nasi yang mengenyangkan untuk hari yang panjang",
-    "Buka hingga 10:00 malam untuk kuliah lewat dan syif lewat",
+    "Pek bawa pulang untuk malam hari bekerja yang sibuk",
     "Bawa kawan-kawan untuk berkongsi satu periuk tanah"
    ],
    "body": "Periuk tanah yang mendidih memang sesuai untuk dikongsi. Ajak beberapa kawan selepas kuliah atau kerja, pesan nasi di tepi dan cecah tulang rusuk dalam sos soya cili.",
    "faq": [
     {
      "q": "Boleh sekumpulan kawan datang lewat?",
-     "a": "Kami tutup pada 10:00 malam. WhatsApp kami bilangan orang sebelum anda datang."
+     "a": "Hubungi atau WhatsApp 019-556 6523 untuk sahkan waktu buka, dan beritahu bilangan orang sebelum anda datang."
     },
     {
      "q": "Boleh saya ambil hidangan bawa pulang tanpa makan di kedai?",
@@ -599,13 +596,13 @@
   "skudai": {
    "area": "Skudai",
    "title": "Bak Kut Teh dekat Skudai, Johor | LNP Pontian Flavor",
-   "desc": "Cari bak kut teh dekat Skudai? LNP Pontian Flavor menghidangkan periuk tanah gaya Pontian di Taman Pulai Mutiara, 11:00 pagi hingga 10:00 malam, tutup Isnin.",
+   "desc": "Cari bak kut teh dekat Skudai? LNP Pontian Flavor menghidangkan periuk tanah gaya Pontian di Taman Pulai Mutiara. WhatsApp 019-556 6523 untuk sahkan waktu buka.",
    "h1": "Bak kut teh dekat Skudai",
    "intro": "Dari Skudai, Taman Pulai Mutiara mudah dituju untuk makan tengah hari atau makan malam. Kami masak bak kut teh cara Pontian, dalam periuk tanah.",
    "way": "Cari No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara di Waze atau Google Maps dan ikut sehingga ke kedai kami.",
    "why": [
     "Resipi keluarga Pontian yang tidak akan anda jumpa di rangkaian restoran",
-    "Makan tengah hari dari 11:00 pagi, makan malam hingga 10:00 malam",
+    "Makan tengah hari atau malam, dengan hidangan selain bak kut teh",
     "Pek bawa pulang untuk baki minggu ini"
    ],
    "body": "Skudai ada banyak tempat makan. Kami yang memasak bak kut teh Pontian resipi ayah kami, dengan hidangan bawa pulang yang boleh anda simpan stok semasa berada di sini.",
@@ -630,14 +627,14 @@
    "way": "Menuju ke arah Pulai dan tetapkan peta anda ke No. 22, Jalan Pulai Mutiara 4/3. Cari papan tanda Bak Kut Teh.",
    "why": [
     "Periuk tanah yang kekal panas sepanjang makan keluarga yang lama",
-    "Buka hujung minggu: Sabtu dan Ahad 11:00 pagi hingga 10:00 malam",
+    "Meja keluarga dengan bak kut teh dan masakan rumah",
     "Paket herba jika anda lebih suka masak di rumah"
    ],
    "body": "Bawa seluruh keluarga untuk satu periuk tanah, atau beli paket herba dan masak sup yang sama di rumah pada petang hujan.",
    "faq": [
     {
      "q": "Adakah anda buka pada hari Ahad?",
-     "a": "Ya, 11:00 pagi hingga 10:00 malam. Kami hanya tutup pada hari Isnin."
+     "a": "Hubungi atau WhatsApp 019-556 6523 untuk sahkan waktu buka."
     },
     {
      "q": "Ada hidangan selain bak kut teh?",
@@ -674,13 +671,13 @@
   "nusa-bestari": {
    "area": "Nusa Bestari dan Sutera Utama",
    "title": "Bak Kut Teh dekat Nusa Bestari dan Sutera Utama | LNP Pontian Flavor",
-   "desc": "Bak kut teh dekat Nusa Bestari dan Sutera Utama: periuk tanah gaya Pontian di Taman Pulai Mutiara. Buka hingga 10:00 malam, tutup Isnin.",
+   "desc": "Bak kut teh dekat Nusa Bestari dan Sutera Utama: periuk tanah gaya Pontian di Taman Pulai Mutiara. WhatsApp 019-556 6523 untuk sahkan waktu buka.",
    "h1": "Bak kut teh dekat Nusa Bestari dan Sutera Utama",
    "intro": "Berjumpa kawan sekitar Nusa Bestari atau Sutera Utama? Jadikan ia makan malam periuk tanah di Taman Pulai Mutiara.",
    "way": "Tetapkan peta anda ke No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Cari papan tanda Bak Kut Teh.",
    "why": [
     "Tempat santai untuk makan bersama tiga atau lima kawan",
-    "Buka hingga 10:00 malam",
+    "Balang dan pek bawa pulang, tempah melalui WhatsApp",
     "Mangkuk yang sedap sampai pelanggan habiskan supnya"
    ],
    "body": "Pelanggan kami selalunya datang dalam kumpulan kecil untuk berkongsi satu periuk tanah. WhatsApp kami sebelum datang supaya kami boleh sediakan meja anda.",
@@ -706,7 +703,7 @@
    "why": [
     "Rasa Pontian tanpa perlu memandu jauh ke Pontian",
     "Hidangan bawa pulang dan paket herba untuk simpan stok",
-    "Buka Selasa hingga Ahad hingga 10:00 malam"
+    "WhatsApp 019-556 6523 untuk sahkan waktu buka"
    ],
    "body": "Pontian jauh untuk dituju demi bak kut teh. Kami bawa rasa itu lebih dekat: makan di sini, atau bawa pulang paket herba dan hidangan panaskan dan makan untuk seminggu.",
    "faq": [
@@ -756,7 +753,7 @@
     {
      "h2": "Mari lihat sendiri",
      "p": [
-      "Kami di No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, buka Selasa hingga Ahad dari 11:00 pagi hingga 10:00 malam dan tutup setiap hari Isnin. Terima kasih kepada semua yang sudah kembali makan bersama kami."
+      "Kami di No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Hubungi atau WhatsApp 019-556 6523 untuk sahkan waktu buka. Terima kasih kepada semua yang sudah kembali makan bersama kami."
      ]
     }
    ]
@@ -800,7 +797,7 @@
     {
      "h2": "Di mana nak cuba",
      "p": [
-      "Datang ke No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, Selasa hingga Ahad, 11:00 pagi hingga 10:00 malam. Untuk kumpulan, WhatsApp 019-556 6523 sebelum datang."
+      "Datang ke No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Hubungi atau WhatsApp 019-556 6523 untuk sahkan waktu buka, dan untuk kumpulan, sebelum anda datang."
      ]
     }
    ]

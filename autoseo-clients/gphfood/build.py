@@ -161,7 +161,6 @@ def org_ld(c, area=None):
         'logo': absu('img/logo-480.webp'), 'telephone': F['phone_intl'],
         'address': {'@type': 'PostalAddress', 'streetAddress': F['street'] + ', ' + F['estate'], 'addressLocality': F['estate'],
                     'postalCode': F['postcode'], 'addressRegion': F['state'], 'addressCountry': F['country']},
-        'openingHoursSpecification': [{'@type': 'OpeningHoursSpecification', 'dayOfWeek': F['open_days'], 'opens': F['opens'], 'closes': F['closes']}],
         'servesCuisine': F['cuisine'], 'hasMap': MAPQ, 'sameAs': [F['facebook']],
         'hasMenu': absu(I18N.page_path(c.L, 'menu/')),
         'contactPoint': [{'@type': 'ContactPoint', 'telephone': F['phone_intl'], 'contactType': 'customer service', 'availableLanguage': ['en', 'ms', 'zh']}],
@@ -279,7 +278,7 @@ def footer(c):
 <div class="ft-brand"><span class="disc lg"><img src="{c.u('img/logo-240.webp')}" width="1174" height="960" alt="{E(c.ui['logo_alt'])}" loading="lazy"></span>
 <p>{E(c.ui['footer_line'])}</p><p class="zh-brand">{F['trading_name']}</p></div>
 <div class="ft-cols">
-<div><h2>{E(c.ui['hours_h'])}</h2><p>{E(c.ui['hours_days'])}<br>{E(c.ui['hours_time'])}<br><b>{E(c.ui['hours_closed'])}</b></p>
+<div><h2>{E(c.ui['hours_h'])}</h2><p>{E(c.ui['hours_confirm'])}</p>
 <h2>{E(c.ui['addr_h'])}</h2><p>{E(F['address_line'])}</p><p><a href="{E(MAPQ)}" target="_blank" rel="noopener" data-cta="map" data-ref="map_footer">{E(c.ui['map_open'])}</a><br><a href="{E(DIR)}" target="_blank" rel="noopener" data-cta="directions" data-ref="directions_footer">{E(c.ui['directions'])}</a></p></div>
 <div><h2>{E(c.ui['talk_h'])}</h2><ul>
 <li><a href="{E(wa_href(c))}" target="_blank" rel="noopener" data-cta="whatsapp" data-ref="whatsapp_footer">{E(c.ui['wa_line'])}</a></li>
@@ -324,8 +323,7 @@ def crumbs(c, trail):
 
 def hours_card(c, ref='visit'):
     return f'''<div class="hours">
-<p class="hrow">{ICON['clock']}<span><b>{E(c.ui['hours_days'])}</b><br>{E(c.ui['hours_time'])}</span></p>
-<p class="hrow">{ICON['off']}<span><b>{E(c.ui['hours_closed'])}</b></span></p>
+<p class="hrow">{ICON['clock']}<span><b>{E(c.ui['hours_confirm'])}</b></span></p>
 <p class="hrow">{ICON['pin']}<span>{E(F['address_line'])}</span></p>
 <div class="ctas">{btn_wa(c, 'whatsapp_' + ref, key='wa_visit')}{btn_dir(c, 'directions_' + ref)}{btn_call(c, 'call_' + ref)}</div></div>'''
 
@@ -481,7 +479,7 @@ def page_home(c):
 </div>
 </section>
 <section class="strip"><div class="wrap"><ul>
-<li>{ICON['clock']}<span>{E(h['strip_open'])}</span></li><li>{ICON['off']}<span>{E(h['strip_closed'])}</span></li><li>{ICON['pin']}<span>{E(h['strip_where'])}</span></li></ul></div></section>
+<li>{ICON['clock']}<span>{E(h['strip_open'])}</span></li><li>{ICON['pin']}<span>{E(h['strip_where'])}</span></li></ul></div></section>
 <section class="sec why"><div class="wrap"><h2>{E(h['why_h'])}</h2><ul class="whys">{why}</ul>
 {mid_cta(c, 'wa_visit', 'whatsapp_why')}</div></section>
 <section class="sec rise menu-sec"><div class="wrap"><h2>{E(h['menu_h'])}</h2><p class="sub">{E(h['menu_p'])}</p></div>
@@ -625,7 +623,7 @@ def search_index(L):
 
 def llms(c_en):
     lines = [f'# {F["name"]} ({F["trading_name"]})', '',
-             f'> Pontian-style claypot bak kut teh restaurant at {F["address_line"]}. Dine in Tuesday to Sunday 11:00 AM to 10:00 PM, closed every Monday. '
+             f'> Pontian-style claypot bak kut teh restaurant at {F["address_line"]}. Opening hours: call or WhatsApp {F["phone_display"]} to confirm. '
              f'Take-home dishes, braised sauce and bak kut teh herbal packs by WhatsApp {F["phone_display"]} ({WA}). Dine-in menu with prices (MYR) at /menu/; prices may change, confirm on WhatsApp. Take-home pack prices: ask on WhatsApp.', '',
              '## Pages (English; Malay at /ms/, Simplified Chinese at /zh/)']
     for p in PATHS:

@@ -21,9 +21,6 @@
   "map_open": "Open in Google Maps",
   "fb": "Facebook page",
   "hours_h": "Opening hours",
-  "hours_days": "Tuesday to Sunday",
-  "hours_time": "11:00 AM to 10:00 PM",
-  "hours_closed": "Closed every Monday",
   "addr_h": "Find us",
   "talk_h": "Order and ask",
   "more_h": "More",
@@ -96,16 +93,16 @@
   "map_fallback": "Open in Google Maps",
   "sg_product": "Menu",
   "sg_page": "Pages",
-  "sg_article": "Articles"
+  "sg_article": "Articles",
+  "hours_confirm": "Call or WhatsApp 019-556 6523 to confirm opening hours."
  },
  "home": {
   "title": "Pontian-Style Bak Kut Teh in Pulai Mutiara | LNP Pontian Flavor",
-  "desc": "Claypot bak kut teh the Pontian way at Taman Pulai Mutiara, Johor. Dine in 11 AM to 10 PM (closed Mondays), or WhatsApp 019-556 6523 for take-home packs.",
+  "desc": "Claypot bak kut teh the Pontian way at Taman Pulai Mutiara, Johor. Dine in, or WhatsApp 019-556 6523 for take-home packs and opening hours.",
   "h1": "Pontian-style bak kut teh in Pulai Mutiara",
-  "line": "Claypot herbal broth and tender ribs, served hot till 10 PM.",
+  "line": "Claypot herbal broth and tender ribs, served hot.",
   "hero_alt": "A steaming claypot of bak kut teh with pork, enoki and spring onion at LNP Pontian Flavor",
-  "strip_open": "Open Tuesday to Sunday, 11 AM to 10 PM",
-  "strip_closed": "Closed Mondays",
+  "strip_open": "Call or WhatsApp 019-556 6523 to confirm opening hours.",
   "strip_where": "Taman Pulai Mutiara, 81300 Johor",
   "why_h": "Why people come back",
   "why": [
@@ -160,7 +157,7 @@
   "ways": [
    {
     "h": "Dine in",
-    "p": "Walk in from 11 AM. A hot claypot, rice and chilli soy sauce at your table.",
+    "p": "Walk in for a hot claypot, rice and chilli soy sauce at your table.",
     "cta": "directions"
    },
    {
@@ -242,7 +239,7 @@
   "bak-kut-teh-pulai-mutiara/": {
    "kind": "service",
    "title": "Claypot Bak Kut Teh in Pulai Mutiara, Johor | LNP Pontian Flavor",
-   "desc": "Pontian-style claypot bak kut teh at Taman Pulai Mutiara: herbal broth, tender ribs, beancurd and enoki. Open 11 AM to 10 PM, closed Mondays.",
+   "desc": "Pontian-style claypot bak kut teh at Taman Pulai Mutiara: herbal broth, tender ribs, beancurd and enoki. WhatsApp 019-556 6523 to confirm opening hours.",
    "h1": "Claypot bak kut teh in Pulai Mutiara",
    "lead": "Hot herbal broth, tender pork and a bowl of rice, the way Pontian families cook it.",
    "img_alt": "Claypot bak kut teh with pork, enoki, beancurd and spring onion served at LNP Pontian Flavor",
@@ -269,7 +266,7 @@
     {
      "h2": "When to come",
      "p": [
-      "We open Tuesday to Sunday from 11:00 AM to 10:00 PM and close every Monday. Come for lunch, a late dinner, or a table with family and friends."
+      "Call or WhatsApp 019-556 6523 to confirm opening hours before you come. Come for lunch, dinner, or a table with family and friends."
      ],
      "img": "dining-room",
      "img_alt": "The dining room at LNP Pontian Flavor with the LNP mural wall"
@@ -287,8 +284,8 @@
      "a": "No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor."
     },
     {
-     "q": "Are you open on Monday?",
-     "a": "No. We are closed every Monday and open Tuesday to Sunday, 11:00 AM to 10:00 PM."
+     "q": "What are your opening hours?",
+     "a": "Call or WhatsApp 019-556 6523 to confirm opening hours."
     },
     {
      "q": "How much is a claypot?",
@@ -471,13 +468,13 @@
    ],
    "faq": [],
    "cta_h": "Come and taste it",
-   "cta_p": "Open Tuesday to Sunday, 11 AM to 10 PM.",
+   "cta_p": "Call or WhatsApp 019-556 6523 to confirm opening hours.",
    "wa": "wa_visit"
   },
   "contact/": {
    "kind": "contact",
    "title": "Visit and Order: Address, Hours, WhatsApp | LNP Pontian Flavor",
-   "desc": "LNP Pontian Flavor, No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor. Open 11 AM to 10 PM, closed Mondays. WhatsApp 019-556 6523.",
+   "desc": "LNP Pontian Flavor, No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor. Call or WhatsApp 019-556 6523 to confirm opening hours.",
    "h1": "Visit and order",
    "lead": "WhatsApp is the fastest way to reach us.",
    "img_alt": "LNP Pontian Flavor shopfront at Taman Pulai Mutiara",
@@ -549,20 +546,20 @@
   "kangkar-pulai": {
    "area": "Kangkar Pulai and Taman Sri Pulai",
    "title": "Bak Kut Teh near Kangkar Pulai and Sri Pulai | LNP Pontian Flavor",
-   "desc": "Bak kut teh near Kangkar Pulai and Taman Sri Pulai: Pontian-style claypot at Taman Pulai Mutiara, minutes away. Open 11 AM to 10 PM, closed Mondays.",
+   "desc": "Bak kut teh near Kangkar Pulai and Taman Sri Pulai: Pontian-style claypot at Taman Pulai Mutiara. WhatsApp 019-556 6523 to confirm opening hours.",
    "h1": "Bak kut teh near Kangkar Pulai and Sri Pulai",
    "intro": "Taman Pulai Mutiara sits on the Pulai side of town, so Kangkar Pulai and Taman Sri Pulai are our closest neighbours. A hot claypot is a short drive away.",
    "way": "Set Waze or Google Maps to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. We are in the shophouse row with the Bak Kut Teh signboard.",
    "why": [
     "Closest Pontian-style claypot for Pulai families",
-    "Open until 10 PM for a late dinner after work",
+    "Lunch or dinner, WhatsApp first to confirm opening hours",
     "Pick up take-home dishes on the way home"
    ],
    "body": "Many of our guests live within the Pulai estates. Come in for dinner with the family, or WhatsApp your take-home order and collect it on your way back from work.",
    "faq": [
     {
      "q": "Is it worth coming from Sri Pulai just for dinner?",
-     "a": "It is close, and the claypot is served hot from 11 AM to 10 PM, Tuesday to Sunday."
+     "a": "It is close, and the claypot is served hot. Call or WhatsApp 019-556 6523 to confirm opening hours."
     },
     {
      "q": "Can I see the prices before I come?",
@@ -574,20 +571,20 @@
   "taman-universiti": {
    "area": "Taman Universiti and UTM Skudai",
    "title": "Bak Kut Teh near Taman Universiti and UTM | LNP Pontian Flavor",
-   "desc": "Bak kut teh near Taman Universiti and UTM Skudai. Pontian-style claypot at Taman Pulai Mutiara, open till 10 PM, closed Mondays. WhatsApp 019-556 6523.",
+   "desc": "Bak kut teh near Taman Universiti and UTM Skudai. Pontian-style claypot at Taman Pulai Mutiara. WhatsApp 019-556 6523 to confirm opening hours.",
    "h1": "Bak kut teh near Taman Universiti and UTM",
    "intro": "Studying or working around UTM and Taman Universiti? Our claypot bak kut teh is a quick drive over to Taman Pulai Mutiara.",
    "way": "Drive towards Pulai and set your map to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara.",
    "why": [
     "A proper sit-down meal with rice for a long day",
-    "Open until 10 PM for late classes and late shifts",
+    "Take-home packs for busy weeknights",
     "Bring friends for a shared claypot"
    ],
    "body": "A bubbling claypot is made for sharing. Gather a few friends after class or work, order rice on the side and dip the ribs in chilli soy sauce.",
    "faq": [
     {
      "q": "Can a group of friends come late?",
-     "a": "We close at 10 PM. WhatsApp us your group size before you come."
+     "a": "Call or WhatsApp 019-556 6523 to confirm opening hours, and tell us your group size before you come."
     },
     {
      "q": "Can I collect take-home dishes without dining in?",
@@ -599,13 +596,13 @@
   "skudai": {
    "area": "Skudai",
    "title": "Bak Kut Teh near Skudai, Johor | LNP Pontian Flavor",
-   "desc": "Looking for bak kut teh near Skudai? LNP Pontian Flavor serves Pontian-style claypot at Taman Pulai Mutiara, 11 AM to 10 PM, closed Mondays.",
+   "desc": "Looking for bak kut teh near Skudai? LNP Pontian Flavor serves Pontian-style claypot at Taman Pulai Mutiara. WhatsApp 019-556 6523 to confirm opening hours.",
    "h1": "Bak kut teh near Skudai",
    "intro": "From Skudai, Taman Pulai Mutiara is an easy drive for lunch or dinner. We cook bak kut teh the Pontian way, in claypot.",
    "way": "Search No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara on Waze or Google Maps and follow it to our shophouse.",
    "why": [
     "A Pontian family recipe you will not find at a chain",
-    "Lunch from 11 AM, dinner until 10 PM",
+    "Lunch or dinner, with dishes besides bak kut teh",
     "Take-home packs for the rest of the week"
    ],
    "body": "Skudai has plenty of places to eat. We are the ones cooking our fathers' Pontian bak kut teh, with take-home dishes you can stock up on while you are here.",
@@ -630,14 +627,14 @@
    "way": "Head towards Pulai and set your map to No. 22, Jalan Pulai Mutiara 4/3. Look for the Bak Kut Teh signboard.",
    "why": [
     "Claypot that keeps hot through a long family meal",
-    "Open on weekends: Saturday and Sunday 11 AM to 10 PM",
+    "Family tables with bak kut teh and home dishes",
     "Herbal packs if you would rather cook at home"
    ],
    "body": "Bring the whole family for a claypot, or buy the herbal pack and cook the same broth at home on a rainy evening.",
    "faq": [
     {
      "q": "Are you open on Sunday?",
-     "a": "Yes, 11:00 AM to 10:00 PM. We only close on Mondays."
+     "a": "Call or WhatsApp 019-556 6523 to confirm opening hours."
     },
     {
      "q": "Do you have dishes besides bak kut teh?",
@@ -674,13 +671,13 @@
   "nusa-bestari": {
    "area": "Nusa Bestari and Sutera Utama",
    "title": "Bak Kut Teh near Nusa Bestari and Sutera Utama | LNP Pontian Flavor",
-   "desc": "Bak kut teh near Nusa Bestari and Sutera Utama: Pontian-style claypot at Taman Pulai Mutiara. Open till 10 PM, closed Mondays.",
+   "desc": "Bak kut teh near Nusa Bestari and Sutera Utama: Pontian-style claypot at Taman Pulai Mutiara. WhatsApp 019-556 6523 to confirm opening hours.",
    "h1": "Bak kut teh near Nusa Bestari and Sutera Utama",
    "intro": "Meeting friends around Nusa Bestari or Sutera Utama? Make it a claypot dinner at Taman Pulai Mutiara instead.",
    "way": "Set your map to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Look for the Bak Kut Teh signboard.",
    "why": [
     "A relaxed place for a meal with three or five friends",
-    "Open until 10 PM",
+    "Take-home jars and packs to order on WhatsApp",
     "Bowls so good guests finish the soup"
    ],
    "body": "Our guests often come in small groups to share a claypot. WhatsApp us before you come so we can get your table ready.",
@@ -706,7 +703,7 @@
    "why": [
     "Pontian taste without the long drive to Pontian",
     "Take-home dishes and herbal packs to stock up",
-    "Open Tuesday to Sunday until 10 PM"
+    "WhatsApp 019-556 6523 to confirm opening hours"
    ],
    "body": "Pontian is a long way to go for bak kut teh. We bring that taste closer: eat here, or take home herbal packs and heat-and-eat dishes for the week.",
    "faq": [
@@ -756,7 +753,7 @@
     {
      "h2": "Come and see for yourself",
      "p": [
-      "We are at No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, open Tuesday to Sunday from 11:00 AM to 10:00 PM and closed every Monday. Thank you to everyone who has already come back to eat with us."
+      "We are at No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Call or WhatsApp 019-556 6523 to confirm opening hours. Thank you to everyone who has already come back to eat with us."
      ]
     }
    ]
@@ -800,7 +797,7 @@
     {
      "h2": "Where to try it",
      "p": [
-      "Come to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, Tuesday to Sunday, 11:00 AM to 10:00 PM. For groups, WhatsApp 019-556 6523 before you come."
+      "Come to No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Call or WhatsApp 019-556 6523 to confirm opening hours, and for groups, before you come."
      ]
     }
    ]

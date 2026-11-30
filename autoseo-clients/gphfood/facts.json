@@ -29,17 +29,6 @@
   "wa_number": "60195566523",
   "facebook": "https://www.facebook.com/ben.zhen.feng.wei.rou.gu.chapulai.mutiara/",
   "maps_query": "No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor",
-  "opens": "11:00",
-  "closes": "22:00",
-  "open_days": [
-    "Tuesday",
-    "Wednesday",
-    "Thursday",
-    "Friday",
-    "Saturday",
-    "Sunday"
-  ],
-  "closed_day": "Monday",
   "cuisine": [
     "Bak kut teh",
     "Malaysian Chinese"
@@ -123,5 +112,6 @@
     "customer or club names",
     "medical claims",
     "halal claims"
-  ]
+  ],
+  "hours_note": "Opening hours and closed day NOT published (SgGarage re-QA 1 Dec 2026: Facebook said closed Monday, Google says closed Tuesday, Edwin not confirmed). Site says: call or WhatsApp to confirm opening hours. No schema openingHours until confirmed."
 }

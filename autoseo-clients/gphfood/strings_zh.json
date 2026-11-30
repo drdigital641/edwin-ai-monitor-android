@@ -21,9 +21,6 @@
   "map_open": "在 Google Maps 打开",
   "fb": "Facebook 专页",
   "hours_h": "营业时间",
-  "hours_days": "星期二至星期日",
-  "hours_time": "上午11点至晚上10点",
-  "hours_closed": "每逢星期一休息",
   "addr_h": "找到我们",
   "talk_h": "订购与询问",
   "more_h": "更多",
@@ -96,16 +93,16 @@
   "map_fallback": "在 Google Maps 打开",
   "sg_product": "菜单",
   "sg_page": "页面",
-  "sg_article": "文章"
+  "sg_article": "文章",
+  "hours_confirm": "营业时间请致电或 WhatsApp 019-556 6523 确认。"
  },
  "home": {
   "title": "Pulai Mutiara 笨珍式肉骨茶 | 笨珍风味 LNP Pontian Flavor",
-  "desc": "柔佛 Taman Pulai Mutiara 的笨珍式砂煲肉骨茶。上午11点至晚上10点堂食（每逢星期一休息），外带药材包请 WhatsApp 019-556 6523。",
+  "desc": "柔佛 Taman Pulai Mutiara 的笨珍式砂煲肉骨茶。欢迎堂食，外带药材包和营业时间请 WhatsApp 019-556 6523。",
   "h1": "Pulai Mutiara 的笨珍式肉骨茶",
-  "line": "砂煲药材汤头配软嫩排骨，热腾腾供应至晚上10点。",
+  "line": "砂煲药材汤头配软嫩排骨，热腾腾上桌。",
   "hero_alt": "笨珍风味 LNP Pontian Flavor 一锅热气腾腾的砂煲肉骨茶，有猪肉、金针菇和葱花",
-  "strip_open": "星期二至星期日营业，上午11点至晚上10点",
-  "strip_closed": "每逢星期一休息",
+  "strip_open": "营业时间请致电或 WhatsApp 019-556 6523 确认。",
   "strip_where": "柔佛 Taman Pulai Mutiara，81300",
   "why_h": "大家为什么一吃再吃",
   "why": [
@@ -160,7 +157,7 @@
   "ways": [
    {
     "h": "堂食",
-    "p": "上午11点起欢迎直接来。热腾腾的砂煲、白饭和辣椒酱油，直接上桌。",
+    "p": "欢迎直接来。热腾腾的砂煲、白饭和辣椒酱油，直接上桌。",
     "cta": "directions"
    },
    {
@@ -242,7 +239,7 @@
   "bak-kut-teh-pulai-mutiara/": {
    "kind": "service",
    "title": "柔佛 Pulai Mutiara 砂煲肉骨茶 | 笨珍风味 LNP Pontian Flavor",
-   "desc": "Taman Pulai Mutiara 的笨珍式砂煲肉骨茶：药材汤头、软嫩排骨、豆腐和金针菇。上午11点至晚上10点营业，每逢星期一休息。",
+   "desc": "Taman Pulai Mutiara 的笨珍式砂煲肉骨茶：药材汤头、软嫩排骨、豆腐和金针菇。营业时间请 WhatsApp 019-556 6523 确认。",
    "h1": "Pulai Mutiara 的砂煲肉骨茶",
    "lead": "热腾腾的药材汤头，软嫩的猪肉，再来一碗白饭，就是笨珍人家的煮法。",
    "img_alt": "笨珍风味 LNP Pontian Flavor 供应的砂煲肉骨茶，有猪肉、金针菇、豆腐和葱花",
@@ -269,7 +266,7 @@
     {
      "h2": "什么时候来",
      "p": [
-      "我们星期二至星期日上午11点至晚上10点营业，每逢星期一休息。午餐、晚一点的晚餐，或者一家人朋友聚餐，都欢迎。"
+      "来之前请致电或 WhatsApp 019-556 6523 确认营业时间。午餐、晚餐，或者一家人朋友聚餐，都欢迎。"
      ],
      "img": "dining-room",
      "img_alt": "笨珍风味 LNP Pontian Flavor 的餐厅，墙上有 LNP 壁画"
@@ -287,8 +284,8 @@
      "a": "No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor。"
     },
     {
-     "q": "星期一有营业吗？",
-     "a": "没有。我们每逢星期一休息，星期二至星期日上午11点至晚上10点营业。"
+     "q": "营业时间是几点？",
+     "a": "营业时间请致电或 WhatsApp 019-556 6523 确认。"
     },
     {
      "q": "一煲多少钱？",
@@ -471,13 +468,13 @@
    ],
    "faq": [],
    "cta_h": "来尝尝吧",
-   "cta_p": "星期二至星期日营业，上午11点至晚上10点。",
+   "cta_p": "营业时间请致电或 WhatsApp 019-556 6523 确认。",
    "wa": "wa_visit"
   },
   "contact/": {
    "kind": "contact",
    "title": "到店与订购：地址、营业时间、WhatsApp | 笨珍风味 LNP Pontian Flavor",
-   "desc": "笨珍风味 LNP Pontian Flavor，No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor。上午11点至晚上10点营业，每逢星期一休息。WhatsApp 019-556 6523。",
+   "desc": "笨珍风味 LNP Pontian Flavor，No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor。营业时间请致电或 WhatsApp 019-556 6523 确认。",
    "h1": "到店与订购",
    "lead": "WhatsApp 是最快联络到我们的方式。",
    "img_alt": "Taman Pulai Mutiara 的笨珍风味 LNP Pontian Flavor 店面",
@@ -549,20 +546,20 @@
   "kangkar-pulai": {
    "area": "Kangkar Pulai 和 Taman Sri Pulai",
    "title": "Kangkar Pulai 和 Sri Pulai 附近的肉骨茶 | 笨珍风味 LNP Pontian Flavor",
-   "desc": "Kangkar Pulai 和 Taman Sri Pulai 附近的肉骨茶：Taman Pulai Mutiara 的笨珍式砂煲，几分钟车程。上午11点至晚上10点营业，每逢星期一休息。",
+   "desc": "Kangkar Pulai 和 Taman Sri Pulai 附近的肉骨茶：Taman Pulai Mutiara 的笨珍式砂煲。营业时间请 WhatsApp 019-556 6523 确认。",
    "h1": "Kangkar Pulai 和 Sri Pulai 附近的肉骨茶",
    "intro": "Taman Pulai Mutiara 就在 Pulai 这一带，所以 Kangkar Pulai 和 Taman Sri Pulai 是我们最近的邻居。开一小段车，就有热腾腾的砂煲等您。",
    "way": "在 Waze 或 Google Maps 输入 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara。我们在那排店屋，有肉骨茶招牌。",
    "why": [
     "Pulai 一家大小最近的笨珍式砂煲",
-    "营业到晚上10点，下班后吃晚餐刚好",
+    "午餐晚餐都适合，来之前先 WhatsApp 确认营业时间",
     "回家路上顺便取外带菜式"
    ],
    "body": "我们很多客人住在 Pulai 各个花园。可以一家人来吃晚餐，也可以 WhatsApp 订外带，下班回家路上取货。",
    "faq": [
     {
      "q": "从 Sri Pulai 特地过来吃晚餐值得吗？",
-     "a": "很近的，而且砂煲星期二至星期日上午11点至晚上10点都热腾腾供应。"
+     "a": "很近的，砂煲热腾腾供应。营业时间请致电或 WhatsApp 019-556 6523 确认。"
     },
     {
      "q": "来之前可以先看价格吗？",
@@ -574,20 +571,20 @@
   "taman-universiti": {
    "area": "Taman Universiti 和 UTM 士古来",
    "title": "Taman Universiti 和 UTM 附近的肉骨茶 | 笨珍风味 LNP Pontian Flavor",
-   "desc": "Taman Universiti 和 UTM 士古来附近的肉骨茶。Taman Pulai Mutiara 的笨珍式砂煲，营业到晚上10点，每逢星期一休息。WhatsApp 019-556 6523。",
+   "desc": "Taman Universiti 和 UTM 士古来附近的肉骨茶。Taman Pulai Mutiara 的笨珍式砂煲。营业时间请 WhatsApp 019-556 6523 确认。",
    "h1": "Taman Universiti 和 UTM 附近的肉骨茶",
    "intro": "在 UTM 和 Taman Universiti 一带读书或工作吗？我们的砂煲肉骨茶，开车一下就到 Taman Pulai Mutiara。",
    "way": "往 Pulai 方向开，地图输入 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara。",
    "why": [
     "忙了一天，坐下来好好吃一顿有饭的正餐",
-    "营业到晚上10点，晚课和晚班都赶得及",
+    "外带包装，忙碌的平日晚上也方便",
     "约朋友一起分享一煲"
    ],
    "body": "一煲滚烫的肉骨茶，就是用来分享的。下课或下班后约几个朋友，另点白饭，把排骨蘸上辣椒酱油。",
    "faq": [
     {
      "q": "一群朋友晚一点来可以吗？",
-     "a": "我们晚上10点关门。来之前请先 WhatsApp 告诉我们人数。"
+     "a": "营业时间请致电或 WhatsApp 019-556 6523 确认，来之前也请告诉我们人数。"
     },
     {
      "q": "可以不堂食，只来拿带走的家常菜吗？",
@@ -599,13 +596,13 @@
   "skudai": {
    "area": "士古来",
    "title": "柔佛士古来附近的肉骨茶 | 笨珍风味 LNP Pontian Flavor",
-   "desc": "在士古来附近找肉骨茶？笨珍风味 LNP Pontian Flavor 在 Taman Pulai Mutiara 供应笨珍式砂煲，上午11点至晚上10点营业，每逢星期一休息。",
+   "desc": "在士古来附近找肉骨茶？笨珍风味 LNP Pontian Flavor 在 Taman Pulai Mutiara 供应笨珍式砂煲。营业时间请 WhatsApp 019-556 6523 确认。",
    "h1": "士古来附近的肉骨茶",
    "intro": "从士古来过来，Taman Pulai Mutiara 开车很方便，午餐晚餐都合适。我们用砂煲，按笨珍的方式煮肉骨茶。",
    "way": "在 Waze 或 Google Maps 搜索 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara，跟着导航到我们的店屋。",
    "why": [
     "连锁店吃不到的笨珍家传食谱",
-    "上午11点起供应午餐，晚餐到晚上10点",
+    "午餐晚餐都适合，肉骨茶以外还有其他菜",
     "外带包让您一整个星期都有得吃"
    ],
    "body": "士古来吃的地方很多。我们煮的是父辈传下来的笨珍肉骨茶，还有外带菜式，来的时候可以顺便多买一些。",
@@ -630,14 +627,14 @@
    "way": "往 Pulai 方向开，地图输入 No. 22, Jalan Pulai Mutiara 4/3。认住肉骨茶招牌就对了。",
    "why": [
     "砂煲保温，一家人慢慢吃也不会凉",
-    "周末也营业：星期六和星期日上午11点至晚上10点",
+    "适合一家人吃，肉骨茶配家常菜",
     "想在家煮的话，有药材包"
    ],
    "body": "带一家大小来吃砂煲，或者买药材包，在下雨的傍晚在家煮同样的汤头。",
    "faq": [
     {
      "q": "星期日有营业吗？",
-     "a": "有，上午11点至晚上10点。我们只有星期一休息。"
+     "a": "营业时间请致电或 WhatsApp 019-556 6523 确认。"
     },
     {
      "q": "除了肉骨茶还有什么？",
@@ -674,13 +671,13 @@
   "nusa-bestari": {
    "area": "Nusa Bestari 和 Sutera Utama",
    "title": "Nusa Bestari 和 Sutera Utama 附近的肉骨茶 | 笨珍风味 LNP Pontian Flavor",
-   "desc": "Nusa Bestari 和 Sutera Utama 附近的肉骨茶：Taman Pulai Mutiara 的笨珍式砂煲。营业到晚上10点，每逢星期一休息。",
+   "desc": "Nusa Bestari 和 Sutera Utama 附近的肉骨茶：Taman Pulai Mutiara 的笨珍式砂煲。营业时间请 WhatsApp 019-556 6523 确认。",
    "h1": "Nusa Bestari 和 Sutera Utama 附近的肉骨茶",
    "intro": "在 Nusa Bestari 或 Sutera Utama 一带约朋友吗？不如改到 Taman Pulai Mutiara 吃砂煲晚餐。",
    "way": "地图输入 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara。认住肉骨茶招牌就对了。",
    "why": [
     "三五好友轻松聚餐的好地方",
-    "营业到晚上10点",
+    "外带罐装和包装，WhatsApp 订购",
     "汤好喝到客人都喝光"
    ],
    "body": "我们的客人常常几个人一起来分享一煲。来之前先 WhatsApp 我们，我们好把位子准备好。",
@@ -706,7 +703,7 @@
    "why": [
     "不用大老远开去笨珍，也吃得到笨珍味道",
     "外带菜式和药材包，可以多买一些备着",
-    "星期二至星期日营业到晚上10点"
+    "营业时间请 WhatsApp 019-556 6523 确认"
    ],
    "body": "为了吃肉骨茶特地去笨珍，路途遥远。我们把这个味道带近一点：在这里吃，或者带药材包和加热即享的菜式回家，吃一整个星期。",
    "faq": [
@@ -756,7 +753,7 @@
     {
      "h2": "欢迎来亲自看看",
      "p": [
-      "我们在 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara，星期二至星期日上午11点至晚上10点营业，每逢星期一休息。感谢每一位已经回来和我们一起吃饭的客人。"
+      "我们在 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara。营业时间请致电或 WhatsApp 019-556 6523 确认。感谢每一位已经回来和我们一起吃饭的客人。"
      ]
     }
    ]
@@ -800,7 +797,7 @@
     {
      "h2": "哪里吃得到",
      "p": [
-      "欢迎来 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara，星期二至星期日，上午11点至晚上10点。人多的话，来之前请 WhatsApp 019-556 6523。"
+      "欢迎来 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara。来之前请致电或 WhatsApp 019-556 6523 确认营业时间，人多的话也请先告诉我们。"
      ]
     }
    ]
