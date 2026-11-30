@@ -40,6 +40,8 @@ og = crop_ratio(h, 1200, 630, fy=.55).resize((1200, 630), Image.LANCZOS); og.sav
 for s in (32, 192, 512): lg.resize((s, s), Image.LANCZOS).save(os.path.join(OUT, f'icon-{s}.png'), optimize=True)
 # reels (2 of 4; the Li Shizhen reel (medical claims) and the clean-bowls TikTok repost stay in the bank unused)
 for rid, name in [('1475436944553009', 'reel-takehome-range'), ('29368394419446163', 'reel-braised-sauce')]  # clean-bowls reel = third-party TikTok repost with guests' faces: not used:
-    shutil.copy(os.path.join(M, f'reel_{rid}.mp4'), os.path.join(VID, name + '.mp4'))
+    # re-encode (H.264 crf 30, max 540 wide, true aspect ratio kept, faststart) so each clip stays under ~1.6 MB for the Bridge
+    import subprocess
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(M, f'reel_{rid}.mp4'), '-vf', "scale='min(540,iw)':-2", '-c:v', 'libx264', '-preset', 'slow', '-crf', '30', '-profile:v', 'main', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '64k', os.path.join(VID, name + '.mp4')], check=True)
     p = Image.open(os.path.join(M, f'reel_{rid}_poster.jpg')).convert('RGB'); p.thumbnail((540, 960)); p.save(os.path.join(VID, name + '.jpg'), 'JPEG', quality=78, optimize=True)
     print(name, p.size)
