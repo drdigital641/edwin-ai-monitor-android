@@ -110,6 +110,16 @@ html:lang(zh-Hans) .hero h1{max-width:12em}
 .rows .t span{font-size:.88rem;color:var(--ink-2)}
 .rows .chev{width:18px;height:18px;color:var(--juniper-soft)}
 
+/* why + CTA after the cover list */
+.why{margin-top:22px;background:var(--juniper);color:#E3ECE8;border-radius:var(--r-lg);padding:22px;display:grid;gap:12px}
+.why h3{color:#fff;margin:0;font-size:1.3rem}
+.why ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.why li{display:flex;gap:10px;align-items:flex-start}
+.why li .ico{color:var(--honey);width:18px;height:18px;margin-top:4px}
+.why p{margin:0;font-weight:800;color:#fff}
+.why .btn-main{background:var(--honey);color:var(--juniper-deep)}
+.end-cta{margin-top:1.6em}
+
 /* timeline */
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:s}
 .steps li{position:relative;padding:0 0 22px 56px;counter-increment:s}
@@ -212,6 +222,8 @@ html:lang(zh-Hans) .hero h1{max-width:12em}
   .chips a:hover{background:var(--sage)}
   .band{padding:84px 0}
   .groups{grid-template-columns:1fr 1fr}
+  .why{grid-template-columns:1fr 1.4fr;align-items:center;padding:30px 34px}
+  .why h3{grid-column:1}.why ul{grid-column:2;grid-row:1/4}
   .steps{grid-template-columns:repeat(4,1fr);gap:22px}
   .steps li{padding:56px 0 0}
   .steps li::after{left:46px;right:-14px;top:18px;bottom:auto;width:auto;height:2px}

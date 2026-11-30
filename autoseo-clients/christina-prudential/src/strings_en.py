@@ -656,3 +656,9 @@ SERVICES = [{'slug': 'medical-card',
   'note': 'Values, charges and terms for any education plan depend on the plan type and, where '
           "investment-linked, on fund performance, as shown in the insurer's illustration and "
           'contract.'}]
+
+# ROI pass (Edwin 30 Nov 2026 11:02pm): buying-intent titles + CTA at every decision point.
+HOME.update({'why_h2': 'What you get from one chat', 'why': ['Each cover explained in plain words, for your situation.', "The insurer's own illustration, read through with you.", 'Help with forms now, and with reviews and claims later.'], 'groups_cta': 'Not sure which cover fits? Ask Christina.', 'end_h2': 'Ready to talk about this cover?'})
+_TITLES = ['Medical card insurance Malaysia, ask an agent | Christina Ang', 'Life insurance Malaysia, ask an agent | Christina Ang', 'Critical illness insurance Malaysia, ask an agent | Christina Ang', 'Personal accident insurance Malaysia, ask an agent | Christina Ang', 'Savings plan Malaysia, ask an agent | Christina Ang', 'Car insurance Malaysia, ask an agent | Christina Ang', 'Home insurance Malaysia, ask an agent | Christina Ang', 'Education fund plan Malaysia, ask an agent | Christina Ang']
+for _s, _t in zip(SERVICES, _TITLES):
+    _s['title'] = _t

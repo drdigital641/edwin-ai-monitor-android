@@ -524,3 +524,9 @@ SERVICES = [
         "note": "Nilai, caj dan terma bagi mana-mana pelan pendidikan bergantung pada jenis pelan dan, jika dikaitkan dengan pelaburan, pada prestasi dana, seperti yang ditunjukkan dalam ilustrasi dan kontrak penanggung insurans.",
     },
 ]
+
+# ROI pass (Edwin 30 Nov 2026 11:02pm): buying-intent titles + CTA at every decision point.
+HOME.update({'why_h2': 'Apa yang anda dapat daripada satu sembang', 'why': ['Setiap perlindungan diterangkan dengan mudah, mengikut keadaan anda.', 'Ilustrasi syarikat insurans sendiri, diteliti bersama anda.', 'Bantuan borang sekarang, serta semakan dan tuntutan kemudian.'], 'groups_cta': 'Tidak pasti perlindungan mana yang sesuai? Tanya Christina.', 'end_h2': 'Sedia untuk berbincang tentang perlindungan ini?'})
+_TITLES = ['Insurans kad perubatan Malaysia, tanya ejen | Christina Ang', 'Insurans hayat Malaysia, tanya ejen | Christina Ang', 'Insurans penyakit kritikal Malaysia, tanya ejen | Christina Ang', 'Insurans kemalangan diri Malaysia, tanya ejen | Christina Ang', 'Pelan simpanan Malaysia, tanya ejen | Christina Ang', 'Insurans kereta Malaysia, tanya ejen | Christina Ang', 'Insurans rumah Malaysia, tanya ejen | Christina Ang', 'Pelan dana pendidikan Malaysia, tanya ejen | Christina Ang']
+for _s, _t in zip(SERVICES, _TITLES):
+    _s['title'] = _t

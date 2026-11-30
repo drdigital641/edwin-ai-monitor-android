@@ -335,3 +335,9 @@ SERVICES = [{'slug': 'medical-card',
           {'q': '提早开始会比较好吗？', 'a': '提早开始，有更多时间养成习惯，不过什么时候才合适，要看您的情况。'},
           {'q': '它会随着市场增长吗？', 'a': '只有当计划是投资相连的，才会这样，而且价值取决于基金的表现，一切以利益说明书所示为准。'}],
   'note': '任何教育金计划的价值、收费和条款，取决于计划的类型，若是投资相连的，则取决于基金的表现，一切以保险公司的利益说明书和合约所示为准。'}]
+
+# ROI pass (Edwin 30 Nov 2026 11:02pm): buying-intent titles + CTA at every decision point.
+HOME.update({'why_h2': '聊一次，您可以得到什么', 'why': ['用浅白的话，按您的情况讲解每一种保障。', '与您一起逐项细看保险公司的利益说明书。', '现在协助填写表格，日后协助检视保单与索赔。'], 'groups_cta': '不确定哪种保障适合您？问问 Christina。', 'end_h2': '准备好聊聊这项保障了吗？'})
+_TITLES = ['医疗卡保险，马来西亚代理咨询 | Christina Ang', '人寿保险，马来西亚代理咨询 | Christina Ang', '重大疾病保险，马来西亚代理咨询 | Christina Ang', '个人意外保险，马来西亚代理咨询 | Christina Ang', '储蓄计划，马来西亚代理咨询 | Christina Ang', '车险，马来西亚代理咨询 | Christina Ang', '屋险，马来西亚代理咨询 | Christina Ang', '教育金计划，马来西亚代理咨询 | Christina Ang']
+for _s, _t in zip(SERVICES, _TITLES):
+    _s['title'] = _t

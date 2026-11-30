@@ -202,7 +202,8 @@ def page_home(L):
 <div><h1>{E(h['h1'])}</h1><p class="lead">{E(h['lead'])}</p>{fb_btn(L, 'hero', extra=' data-hero-cta')}</div>
 <div class="hero-panel">{chips(L)}</div>
 </div></div></section>
-<section class="band band-white" id="covers"><div class="wrap"><div class="sec-head"><h2>{E(h['groups_h2'])}</h2><p>{E(h['groups_p'])}</p></div><div class="groups">{groups}</div></div></section>
+<section class="band band-white" id="covers"><div class="wrap"><div class="sec-head"><h2>{E(h['groups_h2'])}</h2><p>{E(h['groups_p'])}</p></div><div class="groups">{groups}</div>
+<div class="why"><h3>{E(h['why_h2'])}</h3><ul>{''.join(f'<li>{ico("chev")}<span>{E(x)}</span></li>' for x in h['why'])}</ul><p>{E(h['groups_cta'])}</p>{fb_btn(L, 'after-covers', short=True)}</div></div></section>
 <section class="band band-dark" id="how"><div class="wrap"><div class="sec-head"><h2>{E(m.UI['process_title'])}</h2><p>{E(h['process_p'])}</p></div>{steps(L)}</div></section>
 <section class="band band-white" id="faq"><div class="wrap"><div class="sec-head"><h2>{E(m.UI['faq_title'])}</h2></div>{faq_html(h['faq'])}
 <div class="trust" style="margin-top:34px"><h2>{E(h['about_h2'])}</h2><div><p>{E(m.DISCLAIMER)}</p><p style="margin-top:.7em">{E(m.DISCLAIMER_EXTRA)}</p></div></div></div></section>
@@ -242,6 +243,7 @@ def page_service(L, slug):
 <article class="prose">{secs}
 <h2>{E(ui['faq_title'])}</h2>{faq_html(s['faq'])}
 <h2>{E(ui['process_title'])}</h2>{steps(L)}
+<div class="side-cta end-cta"><p>{E(m.HOME['end_h2'])}</p>{fb_btn(L, 'service-end')}</div>
 </article>
 <aside><div class="side-cta"><p>{E(m.HOME['cta_p'])}</p>{fb_btn(L, 'service-aside')}</div><h2 style="font-size:1.15rem">{E(ui['related'])}</h2>{related}</aside>
 </div></div>
@@ -267,6 +269,7 @@ def page_about(L):
 <h2>{E(a['role_h2'])}</h2><ul>{''.join(f'<li>{E(x)}</li>' for x in a['role'])}</ul>
 {note([m.DISCLAIMER])}
 <h2>{E(ui['process_title'])}</h2>{steps(L)}
+<div class="side-cta end-cta"><p>{E(m.HOME['cta_h2'])}</p>{fb_btn(L, 'about-end')}</div>
 </article><aside><h2 style="font-size:1.15rem">{E(a['covers_h2'])}</h2>{rows}</aside></div></div>
 </main>
 {footer(L)}'''
@@ -287,6 +290,7 @@ def page_contact(L):
 {note([k['privacy_p']])}
 <h2>{E(k['next_h2'])}</h2>{steps(L)}
 {note([m.DISCLAIMER])}
+<div class="side-cta end-cta"><p>{E(m.HOME['cta_p'])}</p>{fb_btn(L, 'contact-end')}</div>
 </article><aside><div class="side-cta"><p>{E(m.HOME['cta_h2'])}</p>{fb_btn(L, 'contact-aside')}</div></aside></div></div>
 </main>
 {footer(L)}'''
