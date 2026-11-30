@@ -41,6 +41,7 @@ ALL_SVC = CORE + SUBS
 ICON = {'ecu-repair-kuching': 'ecu', 'car-wiring-repair-kuching': 'wire', 'custom-car-parts-kuching': 'board', 'automotive-tools-kuching': 'tool',
         'abs-module-repair-kuching': 'ecu', 'ecu-board-chip-repair-kuching': 'board', 'autel-tpms-tools-kuching': 'tool'}
 AREA_PHOTOS = ['0397', '0433', '0403', '0414', '0444', '0381', '0395', '0457', '0442', '0416', '0413', '0436']
+MP4 = {'zenith-station-1': 'zenith-station-1-v2', 'zenith-station-2': 'zenith-station-2', 'axia-abs-c0273': 'axia-abs-c0273-v2'}  # v2 = re-encoded under 1 MB (Bridge limit)
 VIDEOS = {'zenith-station-1': (540, 960), 'zenith-station-2': (540, 960), 'axia-abs-c0273': (640, 360)}
 
 PAGES = ([''] + ['services/'] + [s + '/' for s in ALL_SVC] + ['portfolio/'] + ['portfolio/' + x['slug'] + '/' for x in CASES['en']]
@@ -269,7 +270,7 @@ def video_tile(L, name, cap, wide=False):
     w, h = VIDEOS[name]
     poster = u(f'media/{name}-poster.webp')
     return (f'<figure class="vtile{" wide" if wide else ""}" style="margin:0"><div class="vbox"><img src="{poster}" width="{w}" height="{h}" alt="{E(cap)}" loading="lazy" decoding="async">'
-            f'<button type="button" class="vplay" data-video="{u("media/" + name + ".mp4")}" data-poster="{poster}" aria-label="{E(ui["video_play"])}: {E(cap)}"><span>{ico("play")}</span></button>'
+            f'<button type="button" class="vplay" data-video="{u("media/" + MP4[name] + ".mp4")}" data-poster="{poster}" aria-label="{E(ui["video_play"])}: {E(cap)}"><span>{ico("play")}</span></button>'
             f'<span class="vlabel">{logo()}ZATS</span></div><figcaption>{E(cap)}</figcaption></figure>')
 
 
@@ -310,7 +311,7 @@ def page_home(L):
     poster = 'media/zenith-station-1-poster.webp'
     hero = f'''<section class="hero">{CIRCUIT}<div class="wrap hero-grid">
 <div><h1>{E(h['h1'])}</h1><p class="lead">{E(h['lead'])}</p>{cta_row(L, h['wa'], 'hero', hero=True)}</div>
-<div class="stage"><div class="vcard"><video data-loop muted loop playsinline preload="none" poster="{u(poster)}" aria-label="{E(h['hero_vid_alt'])}" width="540" height="960"><source src="{u('media/zenith-station-1.mp4')}" type="video/mp4"></video><span class="vlabel">{logo()}ZATS</span></div>
+<div class="stage"><div class="vcard"><video data-loop muted loop playsinline preload="none" poster="{u(poster)}" aria-label="{E(h['hero_vid_alt'])}" width="540" height="960"><source src="{u('media/' + MP4['zenith-station-1'] + '.mp4')}" type="video/mp4"></video><span class="vlabel">{logo()}ZATS</span></div>
 <ul class="leads" aria-label="{E(h['leads_label'])}">{leads}</ul></div>
 </div></section>'''
     pads, panels = '', ''
@@ -339,7 +340,7 @@ def page_home(L):
     faq = f'''<section class="band band-sheet" id="faq"><div class="wrap"><div class="sec-head"><h2>{E(ui['faq_title'])}</h2></div>{faq_html(h['faq'])}</div></section>'''
     graph = [business_node(L), {'@type': 'WebSite', '@id': absu('') + '#site', 'name': FACTS['name'], 'url': absu(I18N.page_path(L, '')), 'inLanguage': L['hreflang']},
              {'@type': 'VideoObject', 'name': h['reel_caps']['zenith-station-1'], 'description': h['hero_vid_alt'], 'thumbnailUrl': absu('media/zenith-station-1-poster.webp'),
-              'contentUrl': absu('media/zenith-station-1.mp4'), 'uploadDate': '2026-11-30', 'duration': 'PT10S'}, faq_node(h['faq'])]
+              'contentUrl': absu('media/' + MP4['zenith-station-1'] + '.mp4'), 'uploadDate': '2026-11-30', 'duration': 'PT10S'}, faq_node(h['faq'])]
     body = f'''{header(L, '')}
 <main id="main">{hero}{board}{proof}{process}{reel_s}{why_s}{areas}{faq}{cta_band(L, h['wa'])}</main>
 {footer(L)}'''
@@ -448,7 +449,7 @@ def page_case(L, slug):
     if x.get('video'):
         w, hh = VIDEOS[x['video']]
         graph.append({'@type': 'VideoObject', 'name': x['name'], 'description': x['lead'], 'thumbnailUrl': absu(f'media/{x["video"]}-poster.webp'),
-                      'contentUrl': absu(f'media/{x["video"]}.mp4'), 'uploadDate': '2026-11-30'})
+                      'contentUrl': absu('media/' + MP4[x['video']] + '.mp4'), 'uploadDate': '2026-11-30'})
     tags = ''.join(f'<span>{E(t)}</span>' for t in x.get('tags', []))
     body = f'''{header(L, path)}
 <main id="main">
