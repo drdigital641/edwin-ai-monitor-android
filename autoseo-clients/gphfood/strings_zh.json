@@ -1,0 +1,878 @@
+{
+ "ui": {
+  "skip": "跳到主要内容",
+  "nav_home": "首页",
+  "nav_menu": "菜单",
+  "nav_takehome": "外带",
+  "nav_about": "我们的故事",
+  "nav_areas": "服务地区",
+  "nav_articles": "文章",
+  "nav_contact": "到店与订购",
+  "menu_open": "菜单",
+  "menu_close": "关闭菜单",
+  "lang_aria": "语言",
+  "crumb_aria": "面包屑导航",
+  "wa_btn": "WhatsApp 我们",
+  "wa_order": "WhatsApp 订购",
+  "wa_table": "来之前先 WhatsApp",
+  "call_btn": "致电 019-556 6523",
+  "call_short": "致电",
+  "directions": "导航前往",
+  "map_open": "在 Google Maps 打开",
+  "fb": "Facebook 专页",
+  "hours_h": "营业时间",
+  "hours_days": "星期二至星期日",
+  "hours_time": "上午11点至晚上10点",
+  "hours_closed": "每逢星期一休息",
+  "addr_h": "找到我们",
+  "talk_h": "订购与询问",
+  "more_h": "更多",
+  "wa_line": "WhatsApp 019-556 6523",
+  "footer_line": "柔佛 Taman Pulai Mutiara 的笨珍风味肉骨茶。",
+  "credit": "网站由 AutoSEO.my 制作",
+  "privacy": "隐私政策",
+  "play": "播放视频",
+  "close_video": "关闭视频",
+  "read": "阅读文章",
+  "see_page": "查看完整页面",
+  "faq_h": "大家常问的问题",
+  "related_h": "继续看看",
+  "search_label": "找菜式或页面",
+  "search_ph": "试试猪脚、药材包、酱汁",
+  "search_btn": "搜索",
+  "search_empty": "暂时还没有。欢迎 WhatsApp 我们询问。",
+  "search_all": "搜索完整菜单",
+  "reels_h": "直击我们的厨房",
+  "reels_p": "来自我们 Facebook 专页的短片。点击即可有声播放。",
+  "map_title": "前往笨珍风味 LNP Pontian Flavor 的地图，Taman Pulai Mutiara",
+  "area_way_h": "怎么来",
+  "area_why_h": "大家为什么特地来吃",
+  "published": "发布于",
+  "updated": "更新于",
+  "areas_list_h": "我们服务的地区",
+  "articles_more": "所有文章",
+  "wa_default": "你好笨珍风味 LNP Pontian Flavor，我想询问你们的肉骨茶。",
+  "wa_takehome": "你好笨珍风味 LNP Pontian Flavor，我想订外带菜式。今天有哪些？",
+  "wa_pack": "你好笨珍风味 LNP Pontian Flavor，我想订肉骨茶药材包。",
+  "wa_sauce": "你好笨珍风味 LNP Pontian Flavor，我想订卤肉酱汁。",
+  "wa_visit": "你好笨珍风味 LNP Pontian Flavor，我们要过去吃。现在有营业吗？",
+  "wa_area": "你好笨珍风味 LNP Pontian Flavor，我在 {area}。我想询问肉骨茶。",
+  "logo_alt": "笨珍风味 LNP Pontian Flavor 标志，Pulai Mutiara",
+  "brand_sub": "Pulai Mutiara"
+ },
+ "home": {
+  "title": "Pulai Mutiara 笨珍式肉骨茶 | 笨珍风味 LNP Pontian Flavor",
+  "desc": "柔佛 Taman Pulai Mutiara 的笨珍式砂煲肉骨茶。上午11点至晚上10点堂食（每逢星期一休息），外带药材包请 WhatsApp 019-556 6523。",
+  "h1": "Pulai Mutiara 的笨珍式肉骨茶",
+  "line": "砂煲药材汤头配软嫩排骨，热腾腾供应至晚上10点。",
+  "hero_alt": "笨珍风味 LNP Pontian Flavor 一锅热气腾腾的砂煲肉骨茶，有猪肉、金针菇和葱花",
+  "strip_open": "星期二至星期日营业，上午11点至晚上10点",
+  "strip_closed": "每逢星期一休息",
+  "strip_where": "柔佛 Taman Pulai Mutiara，81300",
+  "why_h": "大家为什么一吃再吃",
+  "why": [
+   {
+    "h": "传承下来的笨珍味道",
+    "p": "几位土生土长的笨珍年轻人，延续着父辈当年煮的味道。"
+   },
+   {
+    "h": "砂煲滚烫上桌",
+    "p": "药材汤头、排骨、香菇、金针菇和豆腐，配白饭和辣椒酱油。"
+   },
+   {
+    "h": "把美味带回家",
+    "p": "超过十款外带菜式，还有我们的卤肉酱汁和在家自己煮的药材包。"
+   }
+  ],
+  "menu_h": "店里吃什么，外带什么",
+  "menu_p": "往旁边滑动看看。每一项都有专页，WhatsApp 一点就到。",
+  "rail": [
+   {
+    "k": "bkt",
+    "t": "招牌砂煲肉骨茶",
+    "c": "堂食"
+   },
+   {
+    "k": "broth",
+    "t": "浓郁药材汤头、排骨和豆腐",
+    "c": "堂食"
+   },
+   {
+    "k": "poster",
+    "t": "外带菜式，加热即享",
+    "c": "外带"
+   },
+   {
+    "k": "pack",
+    "t": "肉骨茶药材包",
+    "c": "在家自己煮"
+   },
+   {
+    "k": "sauce",
+    "t": "LNP 卤肉酱汁，380克罐装",
+    "c": "外带"
+   },
+   {
+    "k": "table",
+    "t": "一煲上桌",
+    "c": "堂食"
+   }
+  ],
+  "ways_h": "三种方式享用肉骨茶",
+  "ways": [
+   {
+    "h": "堂食",
+    "p": "上午11点起欢迎直接来。热腾腾的砂煲、白饭和辣椒酱油，直接上桌。",
+    "cta": "directions"
+   },
+   {
+    "h": "外带",
+    "p": "加热即享的菜式，如猪脚、扣肉和我们的卤肉酱汁。",
+    "cta": "takehome"
+   },
+   {
+    "h": "WhatsApp 订购",
+    "p": "告诉我们您要什么。我们会回复哪些已备好以及怎么取货。",
+    "cta": "wa"
+   }
+  ],
+  "proof_h": "吃到碗底朝天",
+  "proof_p": "我们最爱的感谢，就是一个空空的砂煲。客人把汤喝得一滴不剩，是我们继续做下去的动力。",
+  "proof_alt": "吃完肉骨茶后，大理石桌上的空砂煲和碗",
+  "story_h": "新开始，笨珍味道不变",
+  "story_p": "我们坦白说，以前有做得不够好的地方。我们重新整顿，从店里的运作到服务客人的方式，重新出发。新开始，新态度，新服务。",
+  "story_link": "阅读我们的故事",
+  "story_alt": "笨珍风味 LNP Pontian Flavor 餐厅里的 LNP 壁画墙，Pulai Mutiara",
+  "visit_h": "欢迎来吃",
+  "visit_p": "我们在 No. 22, Jalan Pulai Mutiara 4/3。认住肉骨茶招牌就对了。",
+  "areas_h": "从附近过来吗？",
+  "areas_p": "我们在 Taman Pulai Mutiara，靠近 Kangkar Pulai、Taman Universiti 和士古来。",
+  "articles_h": "我们的厨房笔记",
+  "end_h": "肚子饿了吗？",
+  "end_p": "WhatsApp 我们问问有没有位子，或订外带。营业时间内我们都会回复。"
+ },
+ "pages": {
+  "menu/": {
+   "kind": "hub",
+   "title": "肉骨茶菜单与外带菜式 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "笨珍风味 LNP Pontian Flavor 菜单：堂食砂煲肉骨茶，以及外带菜式、卤肉酱汁和药材包。订购请 WhatsApp 019-556 6523。",
+   "h1": "我们的菜单",
+   "lead": "桌上有砂煲肉骨茶，也有可带走的笨珍家常菜。今天有什么现成的，欢迎 WhatsApp 询问。",
+   "img_alt": "砂煲肉骨茶，药材汤头配排骨",
+   "sections": [
+    {
+     "h2": "堂食：招牌砂煲",
+     "p": [
+      "我们的肉骨茶用砂煲上桌，还在滚着：药材汤头慢火熬煮，排骨和五花肉煮到软嫩，加上香菇、金针菇、豆腐和葱花。再来一碗白饭，把肉蘸上辣椒酱油。"
+     ],
+     "link": "bak-kut-teh-pulai-mutiara/",
+     "link_t": "认识我们的砂煲肉骨茶"
+    },
+    {
+     "h2": "外带：加热即享",
+     "p": [
+      "超过十款笨珍家常菜，真空包装。加热就是一桌菜，不用煮上好几个小时。"
+     ],
+     "link": "take-home-dishes/",
+     "link_t": "查看所有外带菜式"
+    },
+    {
+     "h2": "在家自己煮",
+     "p": [
+      "我们的肉骨茶药材包，让您在家也能煮出同样的汤头。我们的卤肉酱汁可用来做卤肉、卤蛋、卤鸡、拌面和淋饭。"
+     ],
+     "link": "bak-kut-teh-herbal-pack/",
+     "link_t": "药材包",
+     "link2": "braised-sauce/",
+     "link2_t": "卤肉酱汁"
+    }
+   ],
+   "faq": [
+    {
+     "q": "多少钱？",
+     "a": "今天的价钱请 WhatsApp 我们 019-556 6523。网站上不列出价钱。"
+    },
+    {
+     "q": "可以先订再过来吗？",
+     "a": "可以。WhatsApp 告诉我们您要什么、几点到，我们会回复。"
+    }
+   ],
+   "cta_h": "准备好订购了吗？",
+   "cta_p": "用 WhatsApp 告诉我们您要什么。",
+   "wa": "wa_default"
+  },
+  "bak-kut-teh-pulai-mutiara/": {
+   "kind": "service",
+   "title": "柔佛 Pulai Mutiara 砂煲肉骨茶 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "Taman Pulai Mutiara 的笨珍式砂煲肉骨茶：药材汤头、软嫩排骨、豆腐和金针菇。上午11点至晚上10点营业，每逢星期一休息。",
+   "h1": "Pulai Mutiara 的砂煲肉骨茶",
+   "lead": "热腾腾的药材汤头，软嫩的猪肉，再来一碗白饭，就是笨珍人家的煮法。",
+   "img_alt": "笨珍风味 LNP Pontian Flavor 供应的砂煲肉骨茶，有猪肉、金针菇、豆腐和葱花",
+   "sections": [
+    {
+     "h2": "砂煲里有什么",
+     "p": [
+      "汤头慢火熬煮，让药材和猪肉的味道融合。上桌时还在冒烟，装在黑色砂煲里。"
+     ],
+     "list": [
+      "排骨和五花肉，煮到软嫩",
+      "香菇和金针菇",
+      "豆腐",
+      "面上撒葱花",
+      "白饭和辣椒酱油另上"
+     ]
+    },
+    {
+     "h2": "为什么吃得出笨珍味",
+     "p": [
+      "笨珍风味 LNP Pontian Flavor 由几位土生土长的笨珍年轻人创立。食谱延续父辈当年煮的味道，所以汤头吃起来是家的味道，不是连锁店的味道。"
+     ]
+    },
+    {
+     "h2": "什么时候来",
+     "p": [
+      "我们星期二至星期日上午11点至晚上10点营业，每逢星期一休息。午餐、晚一点的晚餐，或者一家人朋友聚餐，都欢迎。"
+     ],
+     "img": "dining-room",
+     "img_alt": "笨珍风味 LNP Pontian Flavor 的餐厅，墙上有 LNP 壁画"
+    },
+    {
+     "h2": "人多一起来？",
+     "p": [
+      "来之前先 WhatsApp 我们，我们好把位子准备好。告诉我们几个人和几点到。"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "店在哪里？",
+     "a": "No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor。"
+    },
+    {
+     "q": "星期一有营业吗？",
+     "a": "没有。我们每逢星期一休息，星期二至星期日上午11点至晚上10点营业。"
+    },
+    {
+     "q": "一煲多少钱？",
+     "a": "价钱不在网站上列出。WhatsApp 019-556 6523，我们会告诉您。"
+    }
+   ],
+   "cta_h": "要来吃吗？",
+   "cta_p": "WhatsApp 告诉我们人数和时间。",
+   "wa": "wa_visit"
+  },
+  "take-home-dishes/": {
+   "kind": "product",
+   "title": "外带菜式：加热即享的笨珍家常菜 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "黑胡椒猪脚、梅菜扣肉、亚参辣鱼等等。笨珍风味 LNP Pontian Flavor 加热即享的外带菜式，WhatsApp 订购。",
+   "h1": "笨珍外带家常菜",
+   "lead": "超过十款家常菜，加热即享。WhatsApp 订购后来取货。",
+   "img_alt": "笨珍风味 LNP Pontian Flavor 外带菜式海报，有猪脚、扣肉、亚参辣鱼和鸡翅",
+   "sections": [
+    {
+     "h2": "再忙也值得吃好的",
+     "p": [
+      "我们的外带菜式带着笨珍家常味：加热、上桌，不用在炉头忙上几个小时，就是一桌菜。包装上标明不含防腐剂、不含人工色素。"
+     ]
+    },
+    {
+     "h2": "外带菜式列表",
+     "p": [
+      "今天有哪些现成的，欢迎 WhatsApp 询问。"
+     ],
+     "takehome": true
+    },
+    {
+     "h2": "怎么订",
+     "list": [
+      "WhatsApp 019-556 6523，告诉我们您要的菜式",
+      "我们确认有哪些以及几时可以取货",
+      "到 Taman Pulai Mutiara 的店里取货"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "有送货吗？",
+     "a": "有些订单我们可以送。请 WhatsApp 告诉我们您的地区，我们会告知可以怎么安排。"
+    },
+    {
+     "q": "每道菜多少钱？",
+     "a": "价钱请 WhatsApp 询问。网站上不列出价钱。"
+    }
+   ],
+   "cta_h": "今晚想带几道回家？",
+   "cta_p": "用 WhatsApp 把您的清单发给我们。",
+   "wa": "wa_takehome"
+  },
+  "bak-kut-teh-herbal-pack/": {
+   "kind": "product",
+   "title": "在家煮肉骨茶药材包 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "用笨珍风味 LNP Pontian Flavor 的药材包，在家煮笨珍式肉骨茶。配饭、配面或配云吞都好。WhatsApp 019-556 6523 订购。",
+   "h1": "肉骨茶药材包",
+   "lead": "同样的笨珍汤头，在自己家的厨房煮出来。",
+   "img_alt": "手上拿着真空包装的 LNP 肉骨茶药材包",
+   "sections": [
+    {
+     "h2": "我们的汤头，您的厨房",
+     "p": [
+      "药材包让您在家煮我们的肉骨茶，吃到店里那个熟悉的味道。加入自己的猪肉，慢火熬煮就能上桌。"
+     ]
+    },
+    {
+     "h2": "大家的吃法",
+     "list": [
+      "配一碗白饭",
+      "配面",
+      "配云吞，是我们一位客人喜欢的吃法"
+     ]
+    },
+    {
+     "h2": "订购与取货",
+     "p": [
+      "WhatsApp 告诉我们您要几包。可以到店里取货，也可以问问我们能不能寄到您的地区。"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "怎么煮？",
+     "a": "WhatsApp 我们，我们会告诉您店里是怎么煮的。"
+    },
+    {
+     "q": "可以寄给我吗？",
+     "a": "有些客人我们可以寄药材包。请先 WhatsApp 告诉我们您的地区。"
+    }
+   ],
+   "cta_h": "想在家煮来吃吗？",
+   "cta_p": "用 WhatsApp 订您的药材包。",
+   "wa": "wa_pack"
+  },
+  "braised-sauce/": {
+   "kind": "product",
+   "title": "LNP 卤肉酱汁，380克罐装 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "笨珍风味 LNP Pontian Flavor 的卤肉酱汁，可用来做卤肉、卤蛋、卤鸡、拌面和淋饭。380克罐装。WhatsApp 019-556 6523 订购。",
+   "h1": "LNP 卤肉酱汁",
+   "lead": "一罐在手，卤肉、卤蛋、卤鸡、拌面、淋饭都可以。",
+   "img_alt": "两罐笨珍风味 LNP Pontian Flavor 卤肉酱汁，380克",
+   "sections": [
+    {
+     "h2": "这是什么",
+     "p": [
+      "我们的卤肉酱汁，装在380克的罐子里。不需要一长串材料，就能让家常菜有浓郁的卤味。"
+     ]
+    },
+    {
+     "h2": "可以煮什么",
+     "list": [
+      "卤肉",
+      "卤蛋",
+      "卤鸡",
+      "焖肉",
+      "拌面",
+      "淋饭"
+     ]
+    },
+    {
+     "h2": "怎么订",
+     "p": [
+      "WhatsApp 告诉我们您要几罐。我们会告知有没有货以及几时可以取货。"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "一罐有多大？",
+     "a": "我们拍照的那罐是380克。"
+    },
+    {
+     "q": "多少钱？",
+     "a": "价钱和库存请 WhatsApp 询问。"
+    }
+   ],
+   "cta_h": "订单里加一罐",
+   "cta_p": "WhatsApp 告诉我们您要几罐。",
+   "wa": "wa_sauce"
+  },
+  "about/": {
+   "kind": "about",
+   "title": "我们的故事：传承笨珍味道的年轻人 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "笨珍风味 LNP Pontian Flavor 由几位笨珍年轻人创立，延续父辈的肉骨茶。如今在 Taman Pulai Mutiara 重新出发。",
+   "h1": "我们的故事",
+   "lead": "笨珍的味道，由笨珍人传承。",
+   "img_alt": "夜晚的笨珍风味 LNP Pontian Flavor 店面，挂着肉骨茶招牌",
+   "sections": [
+    {
+     "h2": "名字的由来",
+     "p": [
+      "笨珍风味，指的就是笨珍的味道。最初是几位土生土长的笨珍年轻人的想法，要延续父辈那一代的手艺。"
+     ],
+     "img": "mural-wall",
+     "img_alt": "餐厅墙上的肉骨茶故事壁画和 LNP 标志"
+    },
+    {
+     "h2": "新的开始",
+     "p": [
+      "我们坦白说，以前有做得不够好的地方。我们停下来，重新整顿，再重新出发，从店里的运作、对待客人的方式，到每一个小细节。新开始，新态度，新服务。"
+     ],
+     "img": "were-back",
+     "img_alt": "笨珍风味 LNP Pontian Flavor 的 We're Back 海报，有一煲肉骨茶"
+    },
+    {
+     "h2": "墙上的壁画",
+     "p": [
+      "我们的餐厅墙上有一幅手绘壁画，画的是肉骨茶的故事，还有我们的甘榜屋 LNP 标志。"
+     ]
+    },
+    {
+     "h2": "我们是谁",
+     "p": [
+      "LNP PONTIAN FLAVOR SDN. BHD. 经营位于 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara 的餐厅，也制作我们的外带菜式和酱汁。"
+     ]
+    }
+   ],
+   "faq": [],
+   "cta_h": "来尝尝吧",
+   "cta_p": "星期二至星期日营业，上午11点至晚上10点。",
+   "wa": "wa_visit"
+  },
+  "contact/": {
+   "kind": "contact",
+   "title": "到店与订购：地址、营业时间、WhatsApp | 笨珍风味 LNP Pontian Flavor",
+   "desc": "笨珍风味 LNP Pontian Flavor，No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor。上午11点至晚上10点营业，每逢星期一休息。WhatsApp 019-556 6523。",
+   "h1": "到店与订购",
+   "lead": "WhatsApp 是最快联络到我们的方式。",
+   "img_alt": "Taman Pulai Mutiara 的笨珍风味 LNP Pontian Flavor 店面",
+   "sections": [
+    {
+     "h2": "订外带或药材包",
+     "list": [
+      "WhatsApp 019-556 6523，告诉我们您要什么",
+      "我们会回复哪些已备好以及几时可以取货",
+      "想寄到您的地区，也可以问我们"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "可以订位吗？",
+     "a": "WhatsApp 告诉我们人数和时间，我们会回复。"
+    },
+    {
+     "q": "要用哪个号码？",
+     "a": "WhatsApp 和来电都用 019-556 6523。这是我们店唯一的号码。"
+    }
+   ],
+   "cta_h": "现在就留言给我们",
+   "cta_p": "营业时间内我们都会回复。",
+   "wa": "wa_default"
+  },
+  "areas/": {
+   "kind": "areas_hub",
+   "title": "您附近的肉骨茶：Pulai Mutiara 周边地区 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "在 Kangkar Pulai、Taman Universiti、士古来、Mutiara Rini、Bukit Indah、Nusa Bestari 或依斯干达公主城附近找肉骨茶？笨珍风味 LNP Pontian Flavor 就在附近。",
+   "h1": "您附近的肉骨茶",
+   "lead": "我们在 Taman Pulai Mutiara。以下是我们的客人来自的几个地区。",
+   "img_alt": "笨珍风味 LNP Pontian Flavor 桌上的砂煲肉骨茶",
+   "sections": [],
+   "faq": [],
+   "cta_h": "不确定有多远？",
+   "cta_p": "点导航，或 WhatsApp 我们。",
+   "wa": "wa_default"
+  },
+  "articles/": {
+   "kind": "articles_hub",
+   "title": "文章：肉骨茶、外带菜式和我们的故事 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "来自 Pulai Mutiara 笨珍风味 LNP Pontian Flavor 的笔记：我们的砂煲肉骨茶、药材包、卤肉酱汁、外带菜式和新的开始。",
+   "h1": "文章",
+   "lead": "来自我们 Taman Pulai Mutiara 厨房的短篇笔记。",
+   "img_alt": "砂煲肉骨茶",
+   "sections": [],
+   "faq": [],
+   "cta_h": "有问题吗？",
+   "cta_p": "营业时间内随时 WhatsApp 我们。",
+   "wa": "wa_default"
+  },
+  "privacy/": {
+   "kind": "privacy",
+   "title": "隐私政策 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "笨珍风味 LNP Pontian Flavor 如何根据马来西亚2010年个人资料保护法令（PDPA 2010）处理您通过 WhatsApp 或来电提供的资料。",
+   "h1": "",
+   "lead": "",
+   "img_alt": "",
+   "sections": [],
+   "faq": [],
+   "cta_h": "",
+   "cta_p": "",
+   "wa": "wa_default"
+  }
+ },
+ "areas": {
+  "kangkar-pulai": {
+   "area": "Kangkar Pulai 和 Taman Sri Pulai",
+   "title": "Kangkar Pulai 和 Sri Pulai 附近的肉骨茶 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "Kangkar Pulai 和 Taman Sri Pulai 附近的肉骨茶：Taman Pulai Mutiara 的笨珍式砂煲，几分钟车程。上午11点至晚上10点营业，每逢星期一休息。",
+   "h1": "Kangkar Pulai 和 Sri Pulai 附近的肉骨茶",
+   "intro": "Taman Pulai Mutiara 就在 Pulai 这一带，所以 Kangkar Pulai 和 Taman Sri Pulai 是我们最近的邻居。开一小段车，就有热腾腾的砂煲等您。",
+   "way": "在 Waze 或 Google Maps 输入 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara。我们在那排店屋，有肉骨茶招牌。",
+   "why": [
+    "Pulai 一家大小最近的笨珍式砂煲",
+    "营业到晚上10点，下班后吃晚餐刚好",
+    "回家路上顺便取外带菜式"
+   ],
+   "body": "我们很多客人住在 Pulai 各个花园。可以一家人来吃晚餐，也可以 WhatsApp 订外带，下班回家路上取货。",
+   "faq": [
+    {
+     "q": "从 Sri Pulai 特地过来吃晚餐值得吗？",
+     "a": "很近的，而且砂煲星期二至星期日上午11点至晚上10点都热腾腾供应。"
+    }
+   ]
+  },
+  "taman-universiti": {
+   "area": "Taman Universiti 和 UTM 士古来",
+   "title": "Taman Universiti 和 UTM 附近的肉骨茶 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "Taman Universiti 和 UTM 士古来附近的肉骨茶。Taman Pulai Mutiara 的笨珍式砂煲，营业到晚上10点，每逢星期一休息。WhatsApp 019-556 6523。",
+   "h1": "Taman Universiti 和 UTM 附近的肉骨茶",
+   "intro": "在 UTM 和 Taman Universiti 一带读书或工作吗？我们的砂煲肉骨茶，开车一下就到 Taman Pulai Mutiara。",
+   "way": "往 Pulai 方向开，地图输入 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara。",
+   "why": [
+    "忙了一天，坐下来好好吃一顿有饭的正餐",
+    "营业到晚上10点，晚课和晚班都赶得及",
+    "约朋友一起分享一煲"
+   ],
+   "body": "一煲滚烫的肉骨茶，就是用来分享的。下课或下班后约几个朋友，另点白饭，把排骨蘸上辣椒酱油。",
+   "faq": [
+    {
+     "q": "一群朋友晚一点来可以吗？",
+     "a": "我们晚上10点关门。来之前请先 WhatsApp 告诉我们人数。"
+    }
+   ]
+  },
+  "skudai": {
+   "area": "士古来",
+   "title": "柔佛士古来附近的肉骨茶 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "在士古来附近找肉骨茶？笨珍风味 LNP Pontian Flavor 在 Taman Pulai Mutiara 供应笨珍式砂煲，上午11点至晚上10点营业，每逢星期一休息。",
+   "h1": "士古来附近的肉骨茶",
+   "intro": "从士古来过来，Taman Pulai Mutiara 开车很方便，午餐晚餐都合适。我们用砂煲，按笨珍的方式煮肉骨茶。",
+   "way": "在 Waze 或 Google Maps 搜索 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara，跟着导航到我们的店屋。",
+   "why": [
+    "连锁店吃不到的笨珍家传食谱",
+    "上午11点起供应午餐，晚餐到晚上10点",
+    "外带包让您一整个星期都有得吃"
+   ],
+   "body": "士古来吃的地方很多。我们煮的是父辈传下来的笨珍肉骨茶，还有外带菜式，来的时候可以顺便多买一些。",
+   "faq": [
+    {
+     "q": "可以订外带再来取吗？",
+     "a": "可以。WhatsApp 019-556 6523，发给我们清单和取货时间。"
+    }
+   ]
+  },
+  "mutiara-rini": {
+   "area": "Mutiara Rini 和 Lima Kedai",
+   "title": "Mutiara Rini 和 Lima Kedai 附近的肉骨茶 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "Mutiara Rini 和 Lima Kedai 附近的肉骨茶：Taman Pulai Mutiara 的笨珍式砂煲。堂食，或 WhatsApp 019-556 6523 订外带。",
+   "h1": "Mutiara Rini 和 Lima Kedai 附近的肉骨茶",
+   "intro": "对 Mutiara Rini 和 Lima Kedai 的家庭来说，Taman Pulai Mutiara 够近，周末午餐或平日晚餐都方便。",
+   "way": "往 Pulai 方向开，地图输入 No. 22, Jalan Pulai Mutiara 4/3。认住肉骨茶招牌就对了。",
+   "why": [
+    "砂煲保温，一家人慢慢吃也不会凉",
+    "周末也营业：星期六和星期日上午11点至晚上10点",
+    "想在家煮的话，有药材包"
+   ],
+   "body": "带一家大小来吃砂煲，或者买药材包，在下雨的傍晚在家煮同样的汤头。",
+   "faq": [
+    {
+     "q": "星期日有营业吗？",
+     "a": "有，上午11点至晚上10点。我们只有星期一休息。"
+    }
+   ]
+  },
+  "bukit-indah": {
+   "area": "Bukit Indah 和 Taman Perling",
+   "title": "Bukit Indah 和 Perling 附近的肉骨茶 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "Bukit Indah 和 Taman Perling 的肉骨茶：Taman Pulai Mutiara 的笨珍式砂煲，还有可 WhatsApp 019-556 6523 订购的外带菜式。",
+   "h1": "Bukit Indah 和 Perling 附近的肉骨茶",
+   "intro": "住在 Bukit Indah 或 Taman Perling 吗？开车来 Taman Pulai Mutiara 吃砂煲，或者订外带菜式，带回家给一家人享用。",
+   "way": "在 Waze 或 Google Maps 输入 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor。",
+   "why": [
+    "为了笨珍家传食谱，这趟车程值得",
+    "WhatsApp 订外带，一站取货",
+    "卤肉酱汁，让您一整个星期轻松煮"
+   ],
+   "body": "既然晚上要开这趟车，就让它更值得：在这里吃一煲，再带几包加热即享的菜式和一罐卤肉酱汁回家。",
+   "faq": [
+    {
+     "q": "可以送到 Bukit Indah 吗？",
+     "a": "有些订单我们可以送。请先 WhatsApp 告诉我们您的地区，我们会告知可以怎么安排。"
+    }
+   ]
+  },
+  "nusa-bestari": {
+   "area": "Nusa Bestari 和 Sutera Utama",
+   "title": "Nusa Bestari 和 Sutera Utama 附近的肉骨茶 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "Nusa Bestari 和 Sutera Utama 附近的肉骨茶：Taman Pulai Mutiara 的笨珍式砂煲。营业到晚上10点，每逢星期一休息。",
+   "h1": "Nusa Bestari 和 Sutera Utama 附近的肉骨茶",
+   "intro": "在 Nusa Bestari 或 Sutera Utama 一带约朋友吗？不如改到 Taman Pulai Mutiara 吃砂煲晚餐。",
+   "way": "地图输入 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara。认住肉骨茶招牌就对了。",
+   "why": [
+    "三五好友轻松聚餐的好地方",
+    "营业到晚上10点",
+    "汤好喝到客人都喝光"
+   ],
+   "body": "我们的客人常常几个人一起来分享一煲。来之前先 WhatsApp 我们，我们好把位子准备好。",
+   "faq": [
+    {
+     "q": "需要订位吗？",
+     "a": "一般不用，但人多的话，请 WhatsApp 告诉我们时间和人数。"
+    }
+   ]
+  },
+  "iskandar-puteri": {
+   "area": "依斯干达公主城和振林山",
+   "title": "依斯干达公主城和振林山附近的肉骨茶 | 笨珍风味 LNP Pontian Flavor",
+   "desc": "依斯干达公主城和振林山的肉骨茶：Taman Pulai Mutiara 的笨珍式砂煲，还有药材包和外带菜式，WhatsApp 订购。",
+   "h1": "依斯干达公主城和振林山附近的肉骨茶",
+   "intro": "Taman Pulai Mutiara 也算在依斯干达公主城一带。从振林山这边过来，吃砂煲晚餐很方便。",
+   "way": "在 Waze 或 Google Maps 搜索 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara。",
+   "why": [
+    "不用大老远开去笨珍，也吃得到笨珍味道",
+    "外带菜式和药材包，可以多买一些备着",
+    "星期二至星期日营业到晚上10点"
+   ],
+   "body": "为了吃肉骨茶特地去笨珍，路途遥远。我们把这个味道带近一点：在这里吃，或者带药材包和加热即享的菜式回家，吃一整个星期。",
+   "faq": [
+    {
+     "q": "和笨珍的味道一样吗？",
+     "a": "我们的师傅在笨珍长大，延续父辈的食谱。来尝尝就知道。"
+    }
+   ]
+  }
+ },
+ "articles": {
+  "we-are-back-pulai-mutiara": {
+   "date": "2026-11-19",
+   "img": "were-back",
+   "title": "我们回来了：笨珍风味 LNP Pontian Flavor 在 Pulai Mutiara 新开始",
+   "desc": "笨珍风味 LNP Pontian Flavor 在 Taman Pulai Mutiara 重新开业，新开始，新态度，新服务。看看什么变了，什么没变。",
+   "h1": "我们回来了：Pulai Mutiara 新开始",
+   "img_alt": "We're Back 海报，有一煲笨珍风味 LNP Pontian Flavor 的肉骨茶",
+   "lead": "新开始，新态度，新服务。笨珍的味道不变。",
+   "body": [
+    {
+     "h2": "为什么重新开始",
+     "p": [
+      "我们想对客人坦白。以前，我们有做得不够好的地方。与其掩饰，我们选择停下来，重新整顿，再重新出发。",
+      "这意味着检视每一样东西：店里怎么运作、怎么在桌边服务您，还有让一顿饭吃得舒心的小细节。"
+     ]
+    },
+    {
+     "h2": "不变的是什么",
+     "p": [
+      "食谱不变。笨珍风味 LNP Pontian Flavor 是由几位土生土长的笨珍年轻人开始的，延续父辈的手艺。您今天吃到的砂煲肉骨茶，就是同一个笨珍味道。"
+     ]
+    },
+    {
+     "h2": "您会发现",
+     "list": [
+      "店里每天的运作更妥当",
+      "更好的态度，更好的桌边服务",
+      "每一个小细节都更用心"
+     ]
+    },
+    {
+     "h2": "欢迎来亲自看看",
+     "p": [
+      "我们在 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara，星期二至星期日上午11点至晚上10点营业，每逢星期一休息。感谢每一位已经回来和我们一起吃饭的客人。"
+     ]
+    }
+   ]
+  },
+  "pontian-style-claypot-bak-kut-teh": {
+   "date": "2026-11-22",
+   "img": "claypot-broth",
+   "title": "我们的砂煲肉骨茶，笨珍味道在哪里",
+   "desc": "走进笨珍风味 LNP Pontian Flavor 的砂煲：慢火熬煮的药材汤头、软嫩排骨、豆腐和金针菇，配白饭和辣椒酱油。柔佛 Pulai Mutiara。",
+   "h1": "我们的砂煲肉骨茶，笨珍味道在哪里",
+   "img_alt": "砂煲肉骨茶特写，有药材汤头、猪肉和金针菇",
+   "lead": "热腾腾上桌，浓郁的药材汤头，肉软到骨头都容易脱开。",
+   "body": [
+    {
+     "h2": "一切从汤头开始",
+     "p": [
+      "我们的汤头慢火熬煮，直到药材香和猪肉味融合在一起。目标是浓郁却顺口，最后带一丝淡淡的甘甜。"
+     ]
+    },
+    {
+     "h2": "煮到软嫩",
+     "p": [
+      "我们挑选排骨和五花肉，煮到软嫩入味。在砂煲里，它们和香菇、金针菇、豆腐，还有一把葱花一起。"
+     ]
+    },
+    {
+     "h2": "为什么用砂煲",
+     "p": [
+      "砂煲从第一口到最后一口都保持滚烫，一家人慢慢吃也不会凉。"
+     ]
+    },
+    {
+     "h2": "怎么吃",
+     "list": [
+      "先单独喝一匙汤",
+      "夹起肉，蘸辣椒酱油",
+      "舀一点汤淋在饭上",
+      "汤不够就叫加汤"
+     ]
+    },
+    {
+     "h2": "哪里吃得到",
+     "p": [
+      "欢迎来 No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara，星期二至星期日，上午11点至晚上10点。人多的话，来之前请 WhatsApp 019-556 6523。"
+     ]
+    }
+   ]
+  },
+  "cook-bak-kut-teh-at-home-herbal-pack": {
+   "date": "2026-11-23",
+   "img": "herbal-packs",
+   "title": "用我们的药材包在家煮肉骨茶",
+   "desc": "笨珍风味 LNP Pontian Flavor 的肉骨茶药材包，让您在家煮出我们的汤头。配饭、配面或配云吞都好。WhatsApp 019-556 6523 订购。",
+   "h1": "用我们的药材包在家煮肉骨茶",
+   "img_alt": "真空包装的 LNP 肉骨茶药材包",
+   "lead": "店里那个熟悉的味道，在自己家的厨房煮出来。",
+   "body": [
+    {
+     "h2": "为什么做药材包",
+     "p": [
+      "不是每个人都能每个星期来 Taman Pulai Mutiara。药材包让您在家煮一锅我们的笨珍式肉骨茶，想吃的时候就有熟悉的味道。"
+     ]
+    },
+    {
+     "h2": "需要准备什么",
+     "list": [
+      "一包 LNP 肉骨茶药材包",
+      "您选的猪肉",
+      "水和一个锅",
+      "配着吃的白饭、面或云吞"
+     ]
+    },
+    {
+     "h2": "客人的吃法",
+     "p": [
+      "有一位客人说打算配云吞吃。其他人就简简单单配白饭，或者午餐煮成汤面。"
+     ]
+    },
+    {
+     "h2": "怎么买",
+     "p": [
+      "WhatsApp 019-556 6523，告诉我们您要几包。可以到店里取货，也可以问问能不能寄到您的地区。我们会告诉您店里是怎么煮的。"
+     ]
+    }
+   ]
+  },
+  "lnp-braised-sauce-ideas": {
+   "date": "2026-11-22",
+   "img": "braised-sauce-jars",
+   "title": "在家用 LNP 卤肉酱汁的六种简单做法",
+   "desc": "卤肉、卤蛋、卤鸡、焖肉、拌面和淋饭：用笨珍风味 LNP Pontian Flavor 卤肉酱汁（380克罐装）做六道简单家常菜。",
+   "h1": "LNP 卤肉酱汁的六种简单用法",
+   "img_alt": "桌上两罐 LNP 卤肉酱汁",
+   "lead": "一罐在手，煮出多餐家常菜。",
+   "body": [
+    {
+     "h2": "认识这一罐",
+     "p": [
+      "我们的卤肉酱汁，装在380克的罐子里。不用一长串材料，就能快速煮出浓郁的卤味。"
+     ]
+    },
+    {
+     "h2": "1. 卤肉",
+     "p": [
+      "把猪肉煎香，加入酱汁和一些水，卤到软嫩。"
+     ]
+    },
+    {
+     "h2": "2. 卤蛋",
+     "p": [
+      "把煮熟的蛋放进酱汁里焖煮，再浸一会儿，颜色和味道就会渗透进去。"
+     ]
+    },
+    {
+     "h2": "3. 卤鸡",
+     "p": [
+      "鸡块很入味。用小火慢煮，肉才会保持嫩滑多汁。"
+     ]
+    },
+    {
+     "h2": "4. 焖肉",
+     "p": [
+      "把它当作炉头上慢火焖肉的底料。"
+     ]
+    },
+    {
+     "h2": "5. 拌面",
+     "p": [
+      "热面淋上一匙酱汁，就是快速的一餐午餐。"
+     ]
+    },
+    {
+     "h2": "6. 淋饭",
+     "p": [
+      "淋在白饭上，再加一颗蛋。"
+     ]
+    },
+    {
+     "h2": "订一罐",
+     "p": [
+      "WhatsApp 019-556 6523 询问库存，以及到 Taman Pulai Mutiara 取货。"
+     ]
+    }
+   ]
+  },
+  "pontian-take-home-dishes": {
+   "date": "2026-11-20",
+   "img": "takehome-poster",
+   "title": "我们的外带菜式：加热即享的笨珍家常菜",
+   "desc": "黑胡椒猪脚、梅菜扣肉、亚参辣鱼、南乳炸肉等等：笨珍风味 LNP Pontian Flavor 的外带菜式。WhatsApp 订购。",
+   "h1": "我们的外带菜式：加热即享的笨珍家常菜",
+   "img_alt": "笨珍风味 LNP Pontian Flavor 外带菜式海报",
+   "lead": "不用自己煮出一整桌菜。",
+   "body": [
+    {
+     "h2": "再忙也有好味道",
+     "p": [
+      "我们做外带菜式，是为了没时间煮饭的傍晚。每一道都是笨珍家常食谱，加热就能上桌。"
+     ]
+    },
+    {
+     "h2": "一家大小的最爱",
+     "list": [
+      "黑胡椒猪脚",
+      "梅菜扣肉",
+      "芋头扣肉",
+      "亚参辣鱼",
+      "南乳炸肉",
+      "虾酱鸡翅"
+     ]
+    },
+    {
+     "h2": "厨房里还有",
+     "list": [
+      "焖鸡脚",
+      "当归胡椒猪肚汤",
+      "药材绍兴醉鸡腿",
+      "香菇栗子焖鸭腿",
+      "潮州虾",
+      "卤肉酱汁和肉骨茶药材包"
+     ]
+    },
+    {
+     "h2": "怎么订",
+     "p": [
+      "WhatsApp 019-556 6523，告诉我们您要的菜式。我们会确认哪些已备好，以及几时可以到 Taman Pulai Mutiara 取货。"
+     ]
+    }
+   ]
+  }
+ }
+}

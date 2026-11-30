@@ -1,0 +1,878 @@
+{
+ "ui": {
+  "skip": "Terus ke kandungan",
+  "nav_home": "Utama",
+  "nav_menu": "Menu",
+  "nav_takehome": "Bawa pulang",
+  "nav_about": "Kisah kami",
+  "nav_areas": "Kawasan",
+  "nav_articles": "Artikel",
+  "nav_contact": "Singgah & tempah",
+  "menu_open": "Menu",
+  "menu_close": "Tutup menu",
+  "lang_aria": "Bahasa",
+  "crumb_aria": "Jejak halaman",
+  "wa_btn": "WhatsApp kami",
+  "wa_order": "Tempah melalui WhatsApp",
+  "wa_table": "WhatsApp sebelum datang",
+  "call_btn": "Hubungi 019-556 6523",
+  "call_short": "Hubungi",
+  "directions": "Dapatkan arah",
+  "map_open": "Buka dalam Google Maps",
+  "fb": "Laman Facebook",
+  "hours_h": "Waktu operasi",
+  "hours_days": "Selasa hingga Ahad",
+  "hours_time": "11:00 pagi hingga 10:00 malam",
+  "hours_closed": "Tutup setiap hari Isnin",
+  "addr_h": "Cari kami",
+  "talk_h": "Tempah dan bertanya",
+  "more_h": "Lagi",
+  "wa_line": "WhatsApp 019-556 6523",
+  "footer_line": "Bak kut teh gaya Pontian di Taman Pulai Mutiara, Johor.",
+  "credit": "Laman web oleh AutoSEO.my",
+  "privacy": "Privasi",
+  "play": "Main video",
+  "close_video": "Tutup video",
+  "read": "Baca artikel",
+  "see_page": "Lihat halaman penuh",
+  "faq_h": "Soalan lazim",
+  "related_h": "Terokai lagi",
+  "search_label": "Cari hidangan atau halaman",
+  "search_ph": "Cuba kaki babi, paket herba, sos",
+  "search_btn": "Cari",
+  "search_empty": "Belum ada dalam senarai. WhatsApp kami dan tanya.",
+  "search_all": "Cari dalam seluruh menu",
+  "reels_h": "Terus dari dapur kami",
+  "reels_p": "Klip pendek dari laman Facebook kami. Ketik untuk main dengan bunyi.",
+  "map_title": "Peta ke LNP Pontian Flavor, Taman Pulai Mutiara",
+  "area_way_h": "Cara ke sini",
+  "area_why_h": "Kenapa orang sanggup datang",
+  "published": "Diterbitkan",
+  "updated": "Dikemas kini",
+  "areas_list_h": "Kawasan yang kami layani",
+  "articles_more": "Semua artikel",
+  "wa_default": "Hi LNP Pontian Flavor, saya ingin bertanya tentang bak kut teh anda.",
+  "wa_takehome": "Hi LNP Pontian Flavor, saya ingin menempah hidangan bawa pulang. Apa yang ada hari ini?",
+  "wa_pack": "Hi LNP Pontian Flavor, saya ingin menempah paket herba bak kut teh.",
+  "wa_sauce": "Hi LNP Pontian Flavor, saya ingin menempah sos braised.",
+  "wa_visit": "Hi LNP Pontian Flavor, kami nak datang makan. Adakah kedai buka sekarang?",
+  "wa_area": "Hi LNP Pontian Flavor, saya di {area}. Saya ingin bertanya tentang bak kut teh.",
+  "logo_alt": "Logo LNP Pontian Flavor 笨珍风味, Pulai Mutiara",
+  "brand_sub": "Pulai Mutiara"
+ },
+ "home": {
+  "title": "Bak Kut Teh Gaya Pontian di Pulai Mutiara | LNP Pontian Flavor",
+  "desc": "Bak kut teh periuk tanah cara Pontian di Taman Pulai Mutiara, Johor. Makan di kedai 11:00 pagi hingga 10:00 malam (tutup Isnin), atau WhatsApp 019-556 6523 untuk paket bawa pulang.",
+  "h1": "Bak kut teh gaya Pontian di Pulai Mutiara",
+  "line": "Sup herba periuk tanah dan tulang rusuk yang empuk, dihidang panas hingga 10:00 malam.",
+  "hero_alt": "Periuk tanah bak kut teh yang berasap dengan daging babi, enoki dan daun bawang di LNP Pontian Flavor",
+  "strip_open": "Buka Selasa hingga Ahad, 11:00 pagi hingga 10:00 malam",
+  "strip_closed": "Tutup hari Isnin",
+  "strip_where": "Taman Pulai Mutiara, 81300 Johor",
+  "why_h": "Kenapa pelanggan datang lagi",
+  "why": [
+   {
+    "h": "Resipi Pontian yang diteruskan",
+    "p": "Beberapa anak muda dari Pontian, lahir dan dibesarkan di sana, meneruskan masakan ayah mereka."
+   },
+   {
+    "h": "Dihidang mendidih dalam periuk tanah",
+    "p": "Sup herba, tulang rusuk babi, cendawan, enoki dan tauhu, bersama nasi dan sos soya cili di tepi."
+   },
+   {
+    "h": "Bawa pulang citarasa kami",
+    "p": "Lebih daripada sepuluh hidangan bawa pulang, sos braised kami dan satu paket herba untuk dimasak di rumah."
+   }
+  ],
+  "menu_h": "Apa nak makan di sini, dan apa nak bawa pulang",
+  "menu_p": "Leret untuk lihat. Setiap hidangan ada halamannya sendiri, dan WhatsApp hanya satu ketikan.",
+  "rail": [
+   {
+    "k": "bkt",
+    "t": "Bak kut teh periuk tanah istimewa",
+    "c": "Makan di kedai"
+   },
+   {
+    "k": "broth",
+    "t": "Sup herba pekat, tulang rusuk dan tauhu",
+    "c": "Makan di kedai"
+   },
+   {
+    "k": "poster",
+    "t": "Hidangan bawa pulang, panaskan dan makan",
+    "c": "Bawa pulang"
+   },
+   {
+    "k": "pack",
+    "t": "Paket herba bak kut teh",
+    "c": "Masak di rumah"
+   },
+   {
+    "k": "sauce",
+    "t": "Sos braised LNP, balang 380 g",
+    "c": "Bawa pulang"
+   },
+   {
+    "k": "table",
+    "t": "Satu periuk tanah untuk meja anda",
+    "c": "Makan di kedai"
+   }
+  ],
+  "ways_h": "Tiga cara menikmati bak kut teh kami",
+  "ways": [
+   {
+    "h": "Makan di kedai",
+    "p": "Datang terus dari 11:00 pagi. Periuk tanah panas, nasi dan sos soya cili di meja anda.",
+    "cta": "directions"
+   },
+   {
+    "h": "Bawa pulang",
+    "p": "Hidangan panaskan dan makan seperti kaki babi, babi braised dan sos braised kami.",
+    "cta": "takehome"
+   },
+   {
+    "h": "Tempah melalui WhatsApp",
+    "p": "Mesej kami apa yang anda mahu. Kami balas dengan apa yang sedia dan cara mengambilnya.",
+    "cta": "wa"
+   }
+  ],
+  "proof_h": "Mangkuk licin dijilat",
+  "proof_p": "Ucapan terima kasih yang paling kami suka ialah periuk tanah yang kosong. Pelanggan yang menghabiskan setiap titik sup itulah yang memberi kami semangat.",
+  "proof_alt": "Periuk tanah dan mangkuk kosong di atas meja marmar selepas makan bak kut teh",
+  "story_h": "Permulaan baharu, citarasa Pontian yang sama",
+  "story_p": "Kami berterus terang: dahulu kami ada kekurangan. Kami menyusun semula, daripada cara kami menguruskan kedai hingga cara kami melayan anda, dan bermula semula. Permulaan baharu, sikap baharu, layanan baharu.",
+  "story_link": "Baca kisah kami",
+  "story_alt": "Dinding mural LNP di ruang makan LNP Pontian Flavor, Pulai Mutiara",
+  "visit_h": "Mari makan",
+  "visit_p": "Cari kami di No. 22, Jalan Pulai Mutiara 4/3. Cari papan tanda Bak Kut Teh.",
+  "areas_h": "Datang dari kawasan berdekatan?",
+  "areas_p": "Kami di Taman Pulai Mutiara, dekat dengan Kangkar Pulai, Taman Universiti dan Skudai.",
+  "articles_h": "Dari buku catatan dapur kami",
+  "end_h": "Dah lapar?",
+  "end_p": "WhatsApp kami untuk semak meja atau tempah bawa pulang. Kami balas semasa waktu operasi."
+ },
+ "pages": {
+  "menu/": {
+   "kind": "hub",
+   "title": "Menu Bak Kut Teh dan Hidangan Bawa Pulang | LNP Pontian Flavor",
+   "desc": "Menu LNP Pontian Flavor: bak kut teh periuk tanah untuk makan di kedai, serta hidangan bawa pulang, sos braised dan paket herba. WhatsApp 019-556 6523 untuk menempah.",
+   "h1": "Menu kami",
+   "lead": "Bak kut teh periuk tanah di meja, dan hidangan rumah Pontian untuk dibawa pulang. Tanya di WhatsApp apa yang sedia hari ini.",
+   "img_alt": "Bak kut teh periuk tanah dengan sup herba dan tulang rusuk babi",
+   "sections": [
+    {
+     "h2": "Makan di kedai: periuk tanah istimewa",
+     "p": [
+      "Bak kut teh kami sampai ke meja dalam periuk tanah, masih mendidih: sup herba yang direneh perlahan, tulang rusuk dan perut babi yang dimasak hingga empuk, cendawan, enoki, tauhu dan daun bawang. Tambah semangkuk nasi dan cecah daging dalam sos soya cili."
+     ],
+     "link": "bak-kut-teh-pulai-mutiara/",
+     "link_t": "Tentang bak kut teh periuk tanah kami"
+    },
+    {
+     "h2": "Bawa pulang: panaskan dan nikmati",
+     "p": [
+      "Lebih daripada sepuluh hidangan rumah Pontian dalam pek berkedap. Panaskan, dan meja anda sudah penuh tanpa perlu memasak berjam-jam."
+     ],
+     "link": "take-home-dishes/",
+     "link_t": "Lihat semua hidangan bawa pulang"
+    },
+    {
+     "h2": "Masak sendiri",
+     "p": [
+      "Paket herba bak kut teh kami membolehkan anda memasak sup yang sama di rumah. Sos braised kami sesuai untuk babi braised, telur, ayam, mi dan nasi."
+     ],
+     "link": "bak-kut-teh-herbal-pack/",
+     "link_t": "Paket herba",
+     "link2": "braised-sauce/",
+     "link2_t": "Sos braised"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Berapa harganya?",
+     "a": "Sila WhatsApp kami di 019-556 6523 untuk harga hari ini. Kami tidak menyenaraikan harga di laman web."
+    },
+    {
+     "q": "Boleh tempah sebelum sampai?",
+     "a": "Boleh. WhatsApp kami apa yang anda mahu dan bila anda datang, dan kami akan membalas."
+    }
+   ],
+   "cta_h": "Sedia untuk menempah?",
+   "cta_p": "Beritahu kami apa yang anda mahu di WhatsApp.",
+   "wa": "wa_default"
+  },
+  "bak-kut-teh-pulai-mutiara/": {
+   "kind": "service",
+   "title": "Bak Kut Teh Periuk Tanah di Pulai Mutiara, Johor | LNP Pontian Flavor",
+   "desc": "Bak kut teh periuk tanah gaya Pontian di Taman Pulai Mutiara: sup herba, tulang rusuk empuk, tauhu dan enoki. Buka 11:00 pagi hingga 10:00 malam, tutup Isnin.",
+   "h1": "Bak kut teh periuk tanah di Pulai Mutiara",
+   "lead": "Sup herba panas, daging babi yang empuk dan semangkuk nasi, seperti cara keluarga Pontian memasaknya.",
+   "img_alt": "Bak kut teh periuk tanah dengan daging babi, enoki, tauhu dan daun bawang yang dihidang di LNP Pontian Flavor",
+   "sections": [
+    {
+     "h2": "Apa yang ada dalam periuk tanah",
+     "p": [
+      "Sup direneh perlahan supaya herba dan daging babi sebati. Ia sampai ke meja anda masih berasap dalam periuk tanah hitam."
+     ],
+     "list": [
+      "Tulang rusuk dan perut babi, dimasak hingga lembut",
+      "Cendawan dan enoki",
+      "Tauhu",
+      "Daun bawang di atas",
+      "Nasi dan sos soya cili di tepi"
+     ]
+    },
+    {
+     "h2": "Kenapa rasanya seperti Pontian",
+     "p": [
+      "LNP Pontian Flavor dimulakan oleh beberapa anak muda dari Pontian yang lahir dan dibesarkan di sana. Resipi ini meneruskan masakan ayah mereka, jadi rasa supnya seperti masakan rumah, bukan seperti rangkaian restoran."
+     ]
+    },
+    {
+     "h2": "Bila nak datang",
+     "p": [
+      "Kami buka Selasa hingga Ahad dari 11:00 pagi hingga 10:00 malam dan tutup setiap hari Isnin. Datanglah untuk makan tengah hari, makan malam lewat, atau meja bersama keluarga dan kawan-kawan."
+     ],
+     "img": "dining-room",
+     "img_alt": "Ruang makan LNP Pontian Flavor dengan dinding mural LNP"
+    },
+    {
+     "h2": "Datang berkumpulan?",
+     "p": [
+      "WhatsApp kami sebelum datang supaya kami boleh sediakan meja. Beritahu kami berapa orang dan pukul berapa."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Di mana kedai ini?",
+     "a": "No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor."
+    },
+    {
+     "q": "Adakah anda buka pada hari Isnin?",
+     "a": "Tidak. Kami tutup setiap hari Isnin dan buka Selasa hingga Ahad, 11:00 pagi hingga 10:00 malam."
+    },
+    {
+     "q": "Berapa harga satu periuk tanah?",
+     "a": "Harga tiada di laman web. WhatsApp 019-556 6523 dan kami akan beritahu."
+    }
+   ],
+   "cta_h": "Nak datang makan?",
+   "cta_p": "WhatsApp kami bilangan orang dan waktu anda.",
+   "wa": "wa_visit"
+  },
+  "take-home-dishes/": {
+   "kind": "product",
+   "title": "Hidangan Bawa Pulang: Masakan Rumah Pontian, Panaskan dan Makan | LNP Pontian Flavor",
+   "desc": "Kaki babi lada hitam, babi braised dengan sayur awet, ikan asam dan banyak lagi. Hidangan bawa pulang panaskan dan makan dari LNP Pontian Flavor. Tempah melalui WhatsApp.",
+   "h1": "Hidangan bawa pulang dari Pontian",
+   "lead": "Lebih daripada sepuluh hidangan rumah, sedia untuk dipanaskan. Tempah melalui WhatsApp dan ambil sendiri.",
+   "img_alt": "Poster hidangan bawa pulang LNP Pontian Flavor dengan kaki babi, babi braised, ikan asam dan kepak ayam",
+   "sections": [
+    {
+     "h2": "Hari sibuk pun layak makan sedap",
+     "p": [
+      "Pek kami membawa citarasa masakan rumah Pontian: panaskan, hidang dan meja anda sudah penuh tanpa berjam-jam di dapur. Pembungkusan kami tertera bebas bahan pengawet dan tiada pewarna tiruan."
+     ]
+    },
+    {
+     "h2": "Senarai bawa pulang",
+     "p": [
+      "Tanya di WhatsApp yang mana satu sedia hari ini."
+     ],
+     "takehome": true
+    },
+    {
+     "h2": "Cara menempah",
+     "list": [
+      "WhatsApp 019-556 6523 dengan hidangan yang anda mahu",
+      "Kami sahkan apa yang ada dan bila anda boleh mengambilnya",
+      "Ambil di kedai di Taman Pulai Mutiara"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Ada penghantaran?",
+     "a": "Kami ada menghantar sesetengah tempahan. Sila WhatsApp kawasan anda dan kami akan beritahu apa yang boleh kami lakukan."
+    },
+    {
+     "q": "Berapa harga setiap hidangan?",
+     "a": "Sila WhatsApp kami untuk harga. Kami tidak menyenaraikannya di laman web."
+    }
+   ],
+   "cta_h": "Nak beberapa untuk malam ini?",
+   "cta_p": "Hantar senarai anda di WhatsApp.",
+   "wa": "wa_takehome"
+  },
+  "bak-kut-teh-herbal-pack/": {
+   "kind": "product",
+   "title": "Paket Herba Bak Kut Teh untuk Dimasak di Rumah | LNP Pontian Flavor",
+   "desc": "Masak bak kut teh gaya Pontian di rumah dengan paket herba LNP Pontian Flavor. Sedap dengan nasi, mi atau wantan. Tempah di WhatsApp 019-556 6523.",
+   "h1": "Paket herba bak kut teh",
+   "lead": "Sup Pontian yang sama, dimasak di dapur anda sendiri.",
+   "img_alt": "Paket herba bak kut teh LNP berpek vakum dipegang di tangan",
+   "sections": [
+    {
+     "h2": "Sup kami, dapur anda",
+     "p": [
+      "Paket herba membolehkan anda memasak bak kut teh kami di rumah dan mendapat rasa yang anda kenal di kedai. Tambah daging babi anda sendiri, reneh dan hidang."
+     ]
+    },
+    {
+     "h2": "Cara orang menikmatinya",
+     "list": [
+      "Dengan semangkuk nasi",
+      "Dengan mi",
+      "Dengan wantan, seperti yang digemari salah seorang pelanggan kami"
+     ]
+    },
+    {
+     "h2": "Tempah dan ambil",
+     "p": [
+      "WhatsApp kami berapa paket yang anda mahu. Ambil di kedai, atau tanya kami sama ada boleh dihantar ke kawasan anda."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Macam mana nak masak?",
+     "a": "WhatsApp kami dan kami akan kongsikan cara kami memasaknya di kedai."
+    },
+    {
+     "q": "Boleh hantar kepada saya?",
+     "a": "Kami menghantar paket herba kepada sesetengah pelanggan. Beritahu kawasan anda di WhatsApp dahulu."
+    }
+   ],
+   "cta_h": "Nak masak sendiri di rumah?",
+   "cta_p": "Tempah paket herba anda di WhatsApp.",
+   "wa": "wa_pack"
+  },
+  "braised-sauce/": {
+   "kind": "product",
+   "title": "Sos Braised LNP (Sos Lu Rou), Balang 380 g | LNP Pontian Flavor",
+   "desc": "Sos braised LNP Pontian Flavor untuk babi braised, telur, ayam, mi dan nasi. Balang 380 g. Tempah di WhatsApp 019-556 6523.",
+   "h1": "Sos braised LNP",
+   "lead": "Satu balang untuk babi braised, telur, ayam, mi dan nasi.",
+   "img_alt": "Dua balang sos braised LNP Pontian Flavor, 380 g",
+   "sections": [
+    {
+     "h2": "Apa dia",
+     "p": [
+      "卤肉酱汁 kami, sos braised yang kami botolkan dalam balang 380 g. Ia memberi rasa braised yang pekat kepada masakan rumah tanpa senarai bahan yang panjang."
+     ]
+    },
+    {
+     "h2": "Boleh masak apa dengannya",
+     "list": [
+      "Babi braised",
+      "Telur braised",
+      "Ayam braised",
+      "Daging stew",
+      "Mi gaul",
+      "Atas nasi"
+     ]
+    },
+    {
+     "h2": "Cara menempah",
+     "p": [
+      "WhatsApp kami berapa balang yang anda perlukan. Kami akan beritahu apa yang ada dan bila boleh diambil."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Berapa besar satu balang?",
+     "a": "Balang yang kami ambil gambar ialah 380 g."
+    },
+    {
+     "q": "Berapa harganya?",
+     "a": "Sila WhatsApp kami untuk harga dan stok."
+    }
+   ],
+   "cta_h": "Tambah satu balang pada tempahan anda",
+   "cta_p": "WhatsApp kami berapa balang yang anda perlukan.",
+   "wa": "wa_sauce"
+  },
+  "about/": {
+   "kind": "about",
+   "title": "Kisah Kami: Tukang Masak Muda Pontian Meneruskan Warisan | LNP Pontian Flavor",
+   "desc": "LNP Pontian Flavor dimulakan oleh anak muda Pontian yang meneruskan bak kut teh ayah mereka. Kini kembali dengan permulaan baharu di Taman Pulai Mutiara.",
+   "h1": "Kisah kami",
+   "lead": "Citarasa Pontian, diteruskan oleh orang Pontian.",
+   "img_alt": "Hadapan kedai LNP Pontian Flavor pada waktu malam dengan papan tanda Bak Kut Teh",
+   "sections": [
+    {
+     "h2": "Dari mana nama ini datang",
+     "p": [
+      "笨珍风味 bermaksud citarasa Pontian. Ia bermula daripada idea beberapa anak muda dari Pontian yang lahir dan dibesarkan di sana, meneruskan masakan generasi ayah mereka."
+     ],
+     "img": "mural-wall",
+     "img_alt": "Mural kisah bak kut teh dengan logo LNP di dinding ruang makan kami"
+    },
+    {
+     "h2": "Permulaan baharu",
+     "p": [
+      "Kami akan berterus terang: dahulu kami ada kekurangan. Kami berhenti, menyusun semula dan bermula semula, daripada cara kami menguruskan kedai dan melayan pelanggan hingga setiap perincian kecil. Permulaan baharu, sikap baharu, layanan baharu."
+     ],
+     "img": "were-back",
+     "img_alt": "Poster We're Back dari LNP Pontian Flavor dengan periuk tanah bak kut teh"
+    },
+    {
+     "h2": "Mural di dinding kami",
+     "p": [
+      "Ruang makan kami ada mural lukisan tangan, kisah bak kut teh, bersama logo LNP berbentuk rumah kampung."
+     ]
+    },
+    {
+     "h2": "Siapa kami",
+     "p": [
+      "LNP PONTIAN FLAVOR SDN. BHD. menjalankan restoran di No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, dan membuat hidangan bawa pulang serta sos kami."
+     ]
+    }
+   ],
+   "faq": [],
+   "cta_h": "Mari rasa sendiri",
+   "cta_p": "Buka Selasa hingga Ahad, 11:00 pagi hingga 10:00 malam.",
+   "wa": "wa_visit"
+  },
+  "contact/": {
+   "kind": "contact",
+   "title": "Singgah dan Tempah: Alamat, Waktu, WhatsApp | LNP Pontian Flavor",
+   "desc": "LNP Pontian Flavor, No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor. Buka 11:00 pagi hingga 10:00 malam, tutup Isnin. WhatsApp 019-556 6523.",
+   "h1": "Singgah dan tempah",
+   "lead": "WhatsApp ialah cara paling cepat untuk menghubungi kami.",
+   "img_alt": "Hadapan kedai LNP Pontian Flavor di Taman Pulai Mutiara",
+   "sections": [
+    {
+     "h2": "Untuk menempah bawa pulang atau paket herba",
+     "list": [
+      "WhatsApp 019-556 6523 dengan apa yang anda mahu",
+      "Kami balas dengan apa yang sedia dan bila boleh diambil",
+      "Tanya kami tentang penghantaran ke kawasan anda"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Adakah anda terima tempahan meja?",
+     "a": "WhatsApp kami bilangan orang dan waktu anda, dan kami akan membalas."
+    },
+    {
+     "q": "Nombor mana yang patut saya guna?",
+     "a": "019-556 6523 untuk WhatsApp dan panggilan. Itu satu-satunya nombor kedai kami."
+    }
+   ],
+   "cta_h": "Mesej kami sekarang",
+   "cta_p": "Kami balas semasa waktu operasi.",
+   "wa": "wa_default"
+  },
+  "areas/": {
+   "kind": "areas_hub",
+   "title": "Bak Kut Teh Berdekatan Anda: Kawasan Sekitar Pulai Mutiara | LNP Pontian Flavor",
+   "desc": "Cari bak kut teh berdekatan Kangkar Pulai, Taman Universiti, Skudai, Mutiara Rini, Bukit Indah, Nusa Bestari atau Iskandar Puteri? LNP Pontian Flavor tidak jauh.",
+   "h1": "Bak kut teh berdekatan anda",
+   "lead": "Kami di Taman Pulai Mutiara. Inilah kawasan perumahan tempat pelanggan kami datang.",
+   "img_alt": "Bak kut teh periuk tanah di atas meja di LNP Pontian Flavor",
+   "sections": [],
+   "faq": [],
+   "cta_h": "Tak pasti jauh mana?",
+   "cta_p": "Ketik arah atau WhatsApp kami.",
+   "wa": "wa_default"
+  },
+  "articles/": {
+   "kind": "articles_hub",
+   "title": "Artikel: Bak Kut Teh, Hidangan Bawa Pulang dan Kisah Kami | LNP Pontian Flavor",
+   "desc": "Catatan dari LNP Pontian Flavor di Pulai Mutiara: bak kut teh periuk tanah kami, paket herba, sos braised, hidangan bawa pulang dan permulaan baharu kami.",
+   "h1": "Artikel",
+   "lead": "Catatan ringkas dari dapur kami di Taman Pulai Mutiara.",
+   "img_alt": "Bak kut teh periuk tanah",
+   "sections": [],
+   "faq": [],
+   "cta_h": "Ada soalan?",
+   "cta_p": "WhatsApp kami bila-bila masa semasa waktu operasi.",
+   "wa": "wa_default"
+  },
+  "privacy/": {
+   "kind": "privacy",
+   "title": "Privasi | LNP Pontian Flavor",
+   "desc": "Cara LNP Pontian Flavor mengendalikan maklumat yang anda kongsi apabila anda WhatsApp atau menelefon kami, di bawah PDPA 2010 Malaysia.",
+   "h1": "",
+   "lead": "",
+   "img_alt": "",
+   "sections": [],
+   "faq": [],
+   "cta_h": "",
+   "cta_p": "",
+   "wa": "wa_default"
+  }
+ },
+ "areas": {
+  "kangkar-pulai": {
+   "area": "Kangkar Pulai dan Taman Sri Pulai",
+   "title": "Bak Kut Teh dekat Kangkar Pulai dan Sri Pulai | LNP Pontian Flavor",
+   "desc": "Bak kut teh dekat Kangkar Pulai dan Taman Sri Pulai: periuk tanah gaya Pontian di Taman Pulai Mutiara, hanya beberapa minit. Buka 11:00 pagi hingga 10:00 malam, tutup Isnin.",
+   "h1": "Bak kut teh dekat Kangkar Pulai dan Sri Pulai",
+   "intro": "Taman Pulai Mutiara terletak di sebelah Pulai, jadi Kangkar Pulai dan Taman Sri Pulai ialah jiran terdekat kami. Periuk tanah panas hanya sekejap memandu.",
+   "way": "Tetapkan Waze atau Google Maps ke No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Kami di barisan kedai dengan papan tanda Bak Kut Teh.",
+   "why": [
+    "Periuk tanah gaya Pontian paling dekat untuk keluarga Pulai",
+    "Buka hingga 10:00 malam untuk makan malam lewat selepas kerja",
+    "Ambil hidangan bawa pulang dalam perjalanan pulang"
+   ],
+   "body": "Ramai pelanggan kami tinggal dalam taman-taman perumahan di Pulai. Datanglah makan malam bersama keluarga, atau WhatsApp tempahan bawa pulang anda dan ambil dalam perjalanan pulang dari kerja.",
+   "faq": [
+    {
+     "q": "Berbaloikah datang dari Sri Pulai semata-mata untuk makan malam?",
+     "a": "Ia dekat, dan periuk tanah dihidang panas dari 11:00 pagi hingga 10:00 malam, Selasa hingga Ahad."
+    }
+   ]
+  },
+  "taman-universiti": {
+   "area": "Taman Universiti dan UTM Skudai",
+   "title": "Bak Kut Teh dekat Taman Universiti dan UTM | LNP Pontian Flavor",
+   "desc": "Bak kut teh dekat Taman Universiti dan UTM Skudai. Periuk tanah gaya Pontian di Taman Pulai Mutiara, buka hingga 10:00 malam, tutup Isnin. WhatsApp 019-556 6523.",
+   "h1": "Bak kut teh dekat Taman Universiti dan UTM",
+   "intro": "Belajar atau bekerja sekitar UTM dan Taman Universiti? Bak kut teh periuk tanah kami hanya sekejap memandu ke Taman Pulai Mutiara.",
+   "way": "Memandu ke arah Pulai dan tetapkan peta anda ke No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara.",
+   "why": [
+    "Hidangan duduk makan dengan nasi yang mengenyangkan untuk hari yang panjang",
+    "Buka hingga 10:00 malam untuk kuliah lewat dan syif lewat",
+    "Bawa kawan-kawan untuk berkongsi satu periuk tanah"
+   ],
+   "body": "Periuk tanah yang mendidih memang sesuai untuk dikongsi. Ajak beberapa kawan selepas kuliah atau kerja, pesan nasi di tepi dan cecah tulang rusuk dalam sos soya cili.",
+   "faq": [
+    {
+     "q": "Boleh sekumpulan kawan datang lewat?",
+     "a": "Kami tutup pada 10:00 malam. WhatsApp kami bilangan orang sebelum anda datang."
+    }
+   ]
+  },
+  "skudai": {
+   "area": "Skudai",
+   "title": "Bak Kut Teh dekat Skudai, Johor | LNP Pontian Flavor",
+   "desc": "Cari bak kut teh dekat Skudai? LNP Pontian Flavor menghidangkan periuk tanah gaya Pontian di Taman Pulai Mutiara, 11:00 pagi hingga 10:00 malam, tutup Isnin.",
+   "h1": "Bak kut teh dekat Skudai",
+   "intro": "Dari Skudai, Taman Pulai Mutiara mudah dituju untuk makan tengah hari atau makan malam. Kami masak bak kut teh cara Pontian, dalam periuk tanah.",
+   "way": "Cari No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara di Waze atau Google Maps dan ikut sehingga ke kedai kami.",
+   "why": [
+    "Resipi keluarga Pontian yang tidak akan anda jumpa di rangkaian restoran",
+    "Makan tengah hari dari 11:00 pagi, makan malam hingga 10:00 malam",
+    "Pek bawa pulang untuk baki minggu ini"
+   ],
+   "body": "Skudai ada banyak tempat makan. Kami yang memasak bak kut teh Pontian resipi ayah kami, dengan hidangan bawa pulang yang boleh anda simpan stok semasa berada di sini.",
+   "faq": [
+    {
+     "q": "Boleh saya tempah hidangan bawa pulang dan ambil sendiri?",
+     "a": "Boleh. WhatsApp 019-556 6523 dengan senarai anda dan waktu mengambil."
+    }
+   ]
+  },
+  "mutiara-rini": {
+   "area": "Mutiara Rini dan Lima Kedai",
+   "title": "Bak Kut Teh dekat Mutiara Rini dan Lima Kedai | LNP Pontian Flavor",
+   "desc": "Bak kut teh dekat Mutiara Rini dan Lima Kedai: periuk tanah gaya Pontian di Taman Pulai Mutiara. Makan di kedai atau WhatsApp 019-556 6523 untuk bawa pulang.",
+   "h1": "Bak kut teh dekat Mutiara Rini dan Lima Kedai",
+   "intro": "Bagi keluarga di Mutiara Rini dan Lima Kedai, Taman Pulai Mutiara cukup dekat untuk makan tengah hari hujung minggu atau makan malam hari bekerja.",
+   "way": "Menuju ke arah Pulai dan tetapkan peta anda ke No. 22, Jalan Pulai Mutiara 4/3. Cari papan tanda Bak Kut Teh.",
+   "why": [
+    "Periuk tanah yang kekal panas sepanjang makan keluarga yang lama",
+    "Buka hujung minggu: Sabtu dan Ahad 11:00 pagi hingga 10:00 malam",
+    "Paket herba jika anda lebih suka masak di rumah"
+   ],
+   "body": "Bawa seluruh keluarga untuk satu periuk tanah, atau beli paket herba dan masak sup yang sama di rumah pada petang hujan.",
+   "faq": [
+    {
+     "q": "Adakah anda buka pada hari Ahad?",
+     "a": "Ya, 11:00 pagi hingga 10:00 malam. Kami hanya tutup pada hari Isnin."
+    }
+   ]
+  },
+  "bukit-indah": {
+   "area": "Bukit Indah dan Taman Perling",
+   "title": "Bak Kut Teh dekat Bukit Indah dan Perling | LNP Pontian Flavor",
+   "desc": "Bak kut teh untuk Bukit Indah dan Taman Perling: periuk tanah gaya Pontian di Taman Pulai Mutiara, serta hidangan bawa pulang yang boleh ditempah di WhatsApp 019-556 6523.",
+   "h1": "Bak kut teh dekat Bukit Indah dan Perling",
+   "intro": "Tinggal di Bukit Indah atau Taman Perling? Datanglah ke Taman Pulai Mutiara untuk periuk tanah, atau tempah hidangan bawa pulang untuk meja keluarga.",
+   "way": "Tetapkan Waze atau Google Maps ke No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, 81300 Johor.",
+   "why": [
+    "Berbaloi memandu untuk resipi keluarga Pontian",
+    "Tempah bawa pulang di WhatsApp dan ambil sekali jalan",
+    "Sos braised untuk masakan rumah yang mudah sepanjang minggu"
+   ],
+   "body": "Kalau memandu sudah jadi sebahagian daripada malam anda, biar berbaloi: makan periuk tanah di sini, kemudian bawa pulang beberapa pek panaskan dan makan serta sebalang sos braised.",
+   "faq": [
+    {
+     "q": "Boleh hantar makanan ke Bukit Indah?",
+     "a": "Kami ada menghantar sesetengah tempahan. WhatsApp kawasan anda dahulu dan kami akan beritahu apa yang boleh kami lakukan."
+    }
+   ]
+  },
+  "nusa-bestari": {
+   "area": "Nusa Bestari dan Sutera Utama",
+   "title": "Bak Kut Teh dekat Nusa Bestari dan Sutera Utama | LNP Pontian Flavor",
+   "desc": "Bak kut teh dekat Nusa Bestari dan Sutera Utama: periuk tanah gaya Pontian di Taman Pulai Mutiara. Buka hingga 10:00 malam, tutup Isnin.",
+   "h1": "Bak kut teh dekat Nusa Bestari dan Sutera Utama",
+   "intro": "Berjumpa kawan sekitar Nusa Bestari atau Sutera Utama? Jadikan ia makan malam periuk tanah di Taman Pulai Mutiara.",
+   "way": "Tetapkan peta anda ke No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara. Cari papan tanda Bak Kut Teh.",
+   "why": [
+    "Tempat santai untuk makan bersama tiga atau lima kawan",
+    "Buka hingga 10:00 malam",
+    "Mangkuk yang sedap sampai pelanggan habiskan supnya"
+   ],
+   "body": "Pelanggan kami selalunya datang dalam kumpulan kecil untuk berkongsi satu periuk tanah. WhatsApp kami sebelum datang supaya kami boleh sediakan meja anda.",
+   "faq": [
+    {
+     "q": "Perlukah saya tempah?",
+     "a": "Biasanya tidak perlu, tetapi untuk kumpulan sila WhatsApp kami waktu dan bilangan orang."
+    }
+   ]
+  },
+  "iskandar-puteri": {
+   "area": "Iskandar Puteri dan Gelang Patah",
+   "title": "Bak Kut Teh dekat Iskandar Puteri dan Gelang Patah | LNP Pontian Flavor",
+   "desc": "Bak kut teh untuk Iskandar Puteri dan Gelang Patah: periuk tanah gaya Pontian di Taman Pulai Mutiara, serta paket herba dan hidangan bawa pulang melalui WhatsApp.",
+   "h1": "Bak kut teh dekat Iskandar Puteri dan Gelang Patah",
+   "intro": "Taman Pulai Mutiara sebahagian daripada kawasan Iskandar Puteri yang lebih luas. Dari sebelah Gelang Patah, mudah sahaja untuk makan malam periuk tanah.",
+   "way": "Cari No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara di Waze atau Google Maps.",
+   "why": [
+    "Rasa Pontian tanpa perlu memandu jauh ke Pontian",
+    "Hidangan bawa pulang dan paket herba untuk simpan stok",
+    "Buka Selasa hingga Ahad hingga 10:00 malam"
+   ],
+   "body": "Pontian jauh untuk dituju demi bak kut teh. Kami bawa rasa itu lebih dekat: makan di sini, atau bawa pulang paket herba dan hidangan panaskan dan makan untuk seminggu.",
+   "faq": [
+    {
+     "q": "Adakah rasanya sama seperti di Pontian?",
+     "a": "Tukang masak kami membesar di Pontian dan meneruskan resipi ayah mereka. Datang dan nilai sendiri."
+    }
+   ]
+  }
+ },
+ "articles": {
+  "we-are-back-pulai-mutiara": {
+   "date": "2026-11-19",
+   "img": "were-back",
+   "title": "Kami Kembali: Permulaan Baharu LNP Pontian Flavor di Pulai Mutiara",
+   "desc": "LNP Pontian Flavor dibuka semula di Taman Pulai Mutiara dengan permulaan baharu, sikap baharu dan layanan baharu. Inilah yang berubah dan yang kekal sama.",
+   "h1": "Kami kembali: permulaan baharu di Pulai Mutiara",
+   "img_alt": "Poster We're Back dengan periuk tanah bak kut teh dari LNP Pontian Flavor",
+   "lead": "Permulaan baharu, sikap baharu, layanan baharu. Citarasa Pontian tetap sama.",
+   "body": [
+    {
+     "h2": "Kenapa kami bermula semula",
+     "p": [
+      "Kami mahu berterus terang dengan pelanggan. Dahulu, kami ada kekurangan. Daripada menyembunyikannya, kami memilih untuk berhenti, menyusun semula dan bermula semula.",
+      "Itu bermakna menilai semuanya: cara kedai diuruskan, cara kami melayan anda di meja, dan perincian kecil yang membuatkan sesuatu hidangan terasa tepat."
+     ]
+    },
+    {
+     "h2": "Apa yang kekal sama",
+     "p": [
+      "Resipinya tidak berubah. LNP Pontian Flavor bermula dengan beberapa anak muda dari Pontian, lahir dan dibesarkan di sana, meneruskan masakan ayah mereka. Bak kut teh periuk tanah yang anda dapat hari ini ialah citarasa Pontian yang sama."
+     ]
+    },
+    {
+     "h2": "Apa yang akan anda perasan",
+     "list": [
+      "Pengurusan kedai yang lebih baik, hari demi hari",
+      "Sikap yang lebih baik dan layanan yang lebih baik di meja anda",
+      "Lebih berhati-hati dalam setiap perincian kecil"
+     ]
+    },
+    {
+     "h2": "Mari lihat sendiri",
+     "p": [
+      "Kami di No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, buka Selasa hingga Ahad dari 11:00 pagi hingga 10:00 malam dan tutup setiap hari Isnin. Terima kasih kepada semua yang sudah kembali makan bersama kami."
+     ]
+    }
+   ]
+  },
+  "pontian-style-claypot-bak-kut-teh": {
+   "date": "2026-11-22",
+   "img": "claypot-broth",
+   "title": "Apa Yang Menjadikan Bak Kut Teh Periuk Tanah Kami Gaya Pontian",
+   "desc": "Di dalam periuk tanah LNP Pontian Flavor: sup herba yang direneh perlahan, tulang rusuk empuk, tauhu dan enoki, bersama nasi dan sos soya cili. Pulai Mutiara, Johor.",
+   "h1": "Apa yang menjadikan bak kut teh periuk tanah kami gaya Pontian",
+   "img_alt": "Gambar dekat periuk tanah bak kut teh dengan sup herba, daging babi dan enoki",
+   "lead": "Panas ke meja, sup herba yang pekat, dan daging yang empuk hingga mudah tanggal dari tulang.",
+   "body": [
+    {
+     "h2": "Ia bermula dengan sup",
+     "p": [
+      "Sup kami direneh perlahan hingga aroma herba dan daging babi sebati. Matlamatnya ialah sup yang pekat tetapi lembut, dengan manis yang halus di hujungnya."
+     ]
+    },
+    {
+     "h2": "Dimasak hingga empuk",
+     "p": [
+      "Kami pilih tulang rusuk dan perut babi dan masak hingga lembut dan penuh rasa. Dalam periuk tanah, ia bersama cendawan, enoki, tauhu dan segenggam daun bawang."
+     ]
+    },
+    {
+     "h2": "Kenapa periuk tanah",
+     "p": [
+      "Periuk tanah mengekalkan semuanya panas dari suapan pertama hingga yang terakhir, jadi makan keluarga yang panjang tidak pernah menjadi sejuk."
+     ]
+    },
+    {
+     "h2": "Cara menikmatinya",
+     "list": [
+      "Mulakan dengan sesudu sup sahaja",
+      "Ambil daging, cecah dalam sos soya cili",
+      "Tuang sedikit sup ke atas nasi anda",
+      "Minta tambah sup jika perlu"
+     ]
+    },
+    {
+     "h2": "Di mana nak cuba",
+     "p": [
+      "Datang ke No. 22, Jalan Pulai Mutiara 4/3, Taman Pulai Mutiara, Selasa hingga Ahad, 11:00 pagi hingga 10:00 malam. Untuk kumpulan, WhatsApp 019-556 6523 sebelum datang."
+     ]
+    }
+   ]
+  },
+  "cook-bak-kut-teh-at-home-herbal-pack": {
+   "date": "2026-11-23",
+   "img": "herbal-packs",
+   "title": "Masak Bak Kut Teh di Rumah dengan Paket Herba Kami",
+   "desc": "Paket herba bak kut teh LNP Pontian Flavor membolehkan anda memasak sup kami di rumah. Makan dengan nasi, mi atau wantan. Tempah di WhatsApp 019-556 6523.",
+   "h1": "Masak bak kut teh di rumah dengan paket herba kami",
+   "img_alt": "Paket herba bak kut teh LNP, berpek vakum",
+   "lead": "Citarasa yang anda kenal dari kedai kami, di dapur anda sendiri.",
+   "body": [
+    {
+     "h2": "Kenapa kami buat paket herba",
+     "p": [
+      "Bukan semua orang boleh datang ke Taman Pulai Mutiara setiap minggu. Paket herba kami membolehkan anda memasak sepot bak kut teh gaya Pontian kami di rumah, supaya rasa yang dikenali ada bila-bila masa anda mahu."
+     ]
+    },
+    {
+     "h2": "Apa yang anda perlukan",
+     "list": [
+      "Satu paket herba bak kut teh LNP",
+      "Daging babi pilihan anda",
+      "Air dan sebuah periuk",
+      "Nasi, mi atau wantan sebagai teman"
+     ]
+    },
+    {
+     "h2": "Idea daripada pelanggan kami",
+     "p": [
+      "Seorang pelanggan memberitahu kami dia bercadang makan dengan wantan. Yang lain makan cara mudah dengan nasi, atau jadikan mi sup untuk makan tengah hari."
+     ]
+    },
+    {
+     "h2": "Cara mendapatkannya",
+     "p": [
+      "WhatsApp 019-556 6523 dengan berapa paket yang anda mahu. Ambil di kedai, atau tanya sama ada kami boleh hantar ke kawasan anda. Kami akan beritahu cara kami memasaknya di kedai."
+     ]
+    }
+   ]
+  },
+  "lnp-braised-sauce-ideas": {
+   "date": "2026-11-22",
+   "img": "braised-sauce-jars",
+   "title": "Enam Cara Mudah Guna Sos Braised LNP di Rumah",
+   "desc": "Babi braised, telur, ayam, daging stew, mi kuah kering dan nasi: enam hidangan rumah yang mudah dengan sos braised LNP Pontian Flavor (balang 380 g).",
+   "h1": "Enam cara mudah guna sos braised LNP",
+   "img_alt": "Dua balang sos braised LNP di atas meja",
+   "lead": "Satu balang, banyak hidangan di rumah.",
+   "body": [
+    {
+     "h2": "Kenali balang ini",
+     "p": [
+      "Sos braised kami, 卤肉酱汁, datang dalam balang 380 g. Ia jalan pintas ke rasa braised yang pekat tanpa senarai bahan yang panjang."
+     ]
+    },
+    {
+     "h2": "1. Babi braised",
+     "p": [
+      "Perangkan daging babi, masukkan sos dan sedikit air, dan biar ia dibraised hingga empuk."
+     ]
+    },
+    {
+     "h2": "2. Telur braised",
+     "p": [
+      "Reneh telur rebus dalam sos dan biarkan terendam supaya warna dan rasa meresap hingga ke dalam."
+     ]
+    },
+    {
+     "h2": "3. Ayam braised",
+     "p": [
+      "Potongan ayam menyerap sos dengan baik. Masak dengan api perlahan supaya dagingnya kekal juicy."
+     ]
+    },
+    {
+     "h2": "4. Daging stew",
+     "p": [
+      "Gunakannya sebagai asas untuk stew perlahan di atas dapur."
+     ]
+    },
+    {
+     "h2": "5. Mi gaul",
+     "p": [
+      "Sesudu sos di atas mi panas jadi makan tengah hari yang pantas."
+     ]
+    },
+    {
+     "h2": "6. Atas nasi",
+     "p": [
+      "Sudukan di atas nasi putih dengan telur di atasnya."
+     ]
+    },
+    {
+     "h2": "Tempah satu balang",
+     "p": [
+      "WhatsApp 019-556 6523 untuk bertanya tentang stok dan pengambilan di Taman Pulai Mutiara."
+     ]
+    }
+   ]
+  },
+  "pontian-take-home-dishes": {
+   "date": "2026-11-20",
+   "img": "takehome-poster",
+   "title": "Hidangan Bawa Pulang Kami: Masakan Rumah Pontian, Panaskan dan Makan",
+   "desc": "Kaki babi lada hitam, babi braised dengan sayur awet, ikan asam, babi nam yu dan banyak lagi: hidangan bawa pulang LNP Pontian Flavor. Tempah melalui WhatsApp.",
+   "h1": "Hidangan bawa pulang kami: masakan rumah Pontian, panaskan dan makan",
+   "img_alt": "Poster hidangan bawa pulang LNP Pontian Flavor",
+   "lead": "Tak perlu masak satu meja penuh sendiri.",
+   "body": [
+    {
+     "h2": "Hidup sibuk, makan sedap",
+     "p": [
+      "Kami hasilkan senarai bawa pulang ini untuk petang bila tiada masa memasak. Setiap hidangan ialah resipi rumah Pontian yang anda hanya perlu panaskan dan hidang."
+     ]
+    },
+    {
+     "h2": "Kegemaran keluarga",
+     "list": [
+      "Kaki babi lada hitam",
+      "Babi braised dengan sayur awet (梅菜扣肉)",
+      "Perut babi braised dengan keladi (芋头扣肉)",
+      "Asam tou shad (亚参辣鱼)",
+      "Babi goreng nam yu (南乳炸肉)",
+      "Kepak ayam belacan (虾酱鸡翅)"
+     ]
+    },
+    {
+     "h2": "Lagi dari dapur kami",
+     "list": [
+      "Kaki ayam braised",
+      "Sup perut babi dengan dang gui dan lada sulah",
+      "Peha ayam mabuk Shaoxing herba",
+      "Peha itik braised dengan cendawan dan buah berangan",
+      "Udang Teochew",
+      "Sos braised dan paket herba bak kut teh"
+     ]
+    },
+    {
+     "h2": "Cara menempah",
+     "p": [
+      "WhatsApp 019-556 6523 dengan hidangan yang anda mahu. Kami akan sahkan apa yang sedia dan bila anda boleh mengambilnya di Taman Pulai Mutiara."
+     ]
+    }
+   ]
+  }
+ }
+}
