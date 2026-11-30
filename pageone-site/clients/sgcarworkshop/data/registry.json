@@ -6685,5 +6685,68 @@
   "mobile": "+6593828499",
   "status": "built",
   "date": "2026-11-29"
+ },
+ {
+  "place_id": "ChIJD2MrSnQQ2jERB5_Bx7YAqNI",
+  "slug": "nh-auto-pte-ltd",
+  "name_norm": "nh auto",
+  "postal_code": "627546",
+  "mobile": "+6592971160",
+  "status": "built",
+  "date": "2026-11-30"
+ },
+ {
+  "place_id": "ChIJd2o2CuEX2jERWnStoVwWLVo",
+  "slug": "monster-tune",
+  "name_norm": "monster tune",
+  "postal_code": "417800",
+  "mobile": "+6597846614",
+  "status": "built",
+  "date": "2026-11-30"
+ },
+ {
+  "place_id": "ChIJT0AEgOEX2jERoEawNx6loCk",
+  "slug": "365-automotive-pte-ltd",
+  "name_norm": "365 automotive",
+  "postal_code": "417800",
+  "mobile": "+6587264381",
+  "status": "built",
+  "date": "2026-11-30"
+ },
+ {
+  "place_id": "ChIJ4ZFgDgAX2jERKIsuJ-quCh4",
+  "slug": "kiraly-motor-autobay",
+  "name_norm": "kiraly motor autobay",
+  "postal_code": "417883",
+  "mobile": "+6588492744",
+  "status": "built",
+  "date": "2026-11-30"
+ },
+ {
+  "place_id": "ChIJ7Sdw7-4X2jERqsc7TLJ0xL8",
+  "slug": "667-racing-trading",
+  "name_norm": "667 racing trading",
+  "postal_code": "417883",
+  "mobile": "+6596777707",
+  "status": "built",
+  "date": "2026-11-30"
+ },
+ {
+  "place_id": "ChIJCYPTl-EX2jERI7atP_JNLDU",
+  "slug": "sl-motor-repair",
+  "name_norm": "sl motor repair",
+  "postal_code": "417883",
+  "mobile": "+6597613530",
+  "status": "built",
+  "date": "2026-11-30"
+ },
+ {
+  "place_id": "ChIJqf4CpSgR2jER0s5sWxRerJU",
+  "slug": "castrol-service-frents-autocare",
+  "name_norm": "castrol service frents autocare",
+  "postal_code": "619775",
+  "mobile": "+6582828083",
+  "status": "built",
+  "date": "2026-11-30"
  }
 ]

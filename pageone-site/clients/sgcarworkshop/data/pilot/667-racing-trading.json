@@ -1,0 +1,41 @@
+{
+ "lede": "667 Racing Trading is a car accessories and repair workshop at 1 Kaki Bukit Ave 6, #01-80 (Autobay @ Kaki Bukit).",
+ "chips": [
+  "Accessories",
+  "Wiring",
+  "Car repair"
+ ],
+ "services": [
+  "Car camera installation",
+  "Lighting and wiring work",
+  "Windscreen chip repair",
+  "Car modifications",
+  "Interior and exterior refresh"
+ ],
+ "themes": "Customers on Google Maps mention neat car camera and accessory installs, windscreen chip repair, wiring work, practical upgrade advice and no hard selling.",
+ "faqs": [
+  [
+   "What does 667 Racing Trading do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Car camera installation",
+  "Windscreen repair",
+  "Car repair",
+  "Modifications"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "Services customers mention on Google Maps. Ask the workshop for its full list.",
+ "specialties": [
+  "Car accessories and electrical installs"
+ ],
+ "makes": [],
+ "makes_note": "Not listed on its public pages. Ask the workshop about your car."
+}

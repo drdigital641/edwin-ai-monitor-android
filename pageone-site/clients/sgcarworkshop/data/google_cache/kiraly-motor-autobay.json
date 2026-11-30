@@ -1,0 +1,22 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 5,
+ "userRatingCount": 3,
+ "websiteUri": null,
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": null,
+ "review_count_seen": 3,
+ "review_themes": "Customers on Google Maps mention a warning-light fault diagnosed after other visits, clear WhatsApp quotes, original parts with no hidden cost, and a test drive before deciding what to replace.",
+ "fetched_at": "2026-11-30",
+ "place_id": "ChIJ4ZFgDgAX2jERKIsuJ-quCh4",
+ "source": "google_places"
+}

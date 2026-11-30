@@ -1459,7 +1459,15 @@
   "swept": "2026-11-12",
   "listings": 7,
   "new": 7,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 6,
+    "new": 1,
+    "paid": 1
+   }
+  }
  },
  "r03c05": {
   "bbox": [
@@ -1471,7 +1479,15 @@
   "swept": "2026-11-12",
   "listings": 2,
   "new": 2,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
+   }
+  }
  },
  "r03c06": {
   "bbox": [
@@ -1523,7 +1539,15 @@
   "swept": "2026-11-12",
   "listings": 1,
   "new": 1,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
+   }
+  }
  },
  "r03c09": {
   "bbox": [
@@ -1555,7 +1579,15 @@
   "swept": "2026-11-12",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r03c11": {
   "bbox": [
@@ -1587,7 +1619,15 @@
   "swept": "2026-11-12",
   "listings": 40,
   "new": 40,
-  "paid": 2
+  "paid": 2,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 24,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r03c13": {
   "bbox": [
@@ -1599,7 +1639,15 @@
   "swept": "2026-11-12",
   "listings": 8,
   "new": 8,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 5,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r03c14": {
   "bbox": [
@@ -1631,7 +1679,15 @@
   "swept": "2026-11-12",
   "listings": 5,
   "new": 5,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 2,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r03c16": {
   "bbox": [
@@ -1643,7 +1699,15 @@
   "swept": "2026-11-12",
   "listings": 5,
   "new": 5,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 5,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r03c17": {
   "bbox": [
@@ -1655,7 +1719,15 @@
   "swept": "2026-11-12",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r03c18": {
   "bbox": [
@@ -1667,7 +1739,15 @@
   "swept": "2026-11-12",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r03c19": {
   "bbox": [
@@ -1679,7 +1759,15 @@
   "swept": "2026-11-12",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r03c20": {
   "bbox": [
@@ -1691,7 +1779,15 @@
   "swept": "2026-11-12",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r03c21": {
   "bbox": [
@@ -1703,7 +1799,15 @@
   "swept": "2026-11-12",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r03c22": {
   "bbox": [
@@ -1715,7 +1819,15 @@
   "swept": "2026-11-12",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c00": {
   "bbox": [
@@ -1727,7 +1839,15 @@
   "swept": "2026-11-12",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c01": {
   "bbox": [
@@ -1759,7 +1879,15 @@
   "swept": "2026-11-12",
   "listings": 11,
   "new": 10,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 8,
+    "new": 1,
+    "paid": 1
+   }
+  }
  },
  "r04c03": {
   "bbox": [
@@ -1771,7 +1899,15 @@
   "swept": "2026-11-13",
   "listings": 15,
   "new": 15,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c04": {
   "bbox": [
@@ -1853,7 +1989,15 @@
   "swept": "2026-11-13",
   "listings": 1,
   "new": 1,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c09": {
   "bbox": [
@@ -1865,7 +2009,15 @@
   "swept": "2026-11-15",
   "listings": 7,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 7,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c10": {
   "bbox": [
@@ -1877,7 +2029,15 @@
   "swept": "2026-11-13",
   "listings": 1,
   "new": 1,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c11": {
   "bbox": [
@@ -1889,7 +2049,15 @@
   "swept": "2026-11-13",
   "listings": 11,
   "new": 11,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 5,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c12": {
   "bbox": [
@@ -1901,7 +2069,15 @@
   "swept": "2026-11-15",
   "listings": 9,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 7,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c13": {
   "bbox": [
@@ -1963,7 +2139,15 @@
   "swept": "2026-11-13",
   "listings": 3,
   "new": 3,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c17": {
   "bbox": [
@@ -1975,7 +2159,15 @@
   "swept": "2026-11-13",
   "listings": 7,
   "new": 7,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c18": {
   "bbox": [
@@ -1987,7 +2179,15 @@
   "swept": "2026-11-13",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c19": {
   "bbox": [
@@ -1999,7 +2199,15 @@
   "swept": "2026-11-13",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c20": {
   "bbox": [
@@ -2011,7 +2219,15 @@
   "swept": "2026-11-13",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c21": {
   "bbox": [
@@ -2023,7 +2239,15 @@
   "swept": "2026-11-13",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c22": {
   "bbox": [
@@ -2035,7 +2259,15 @@
   "swept": "2026-11-13",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c00": {
   "bbox": [
@@ -2047,7 +2279,15 @@
   "swept": "2026-11-13",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c01": {
   "bbox": [
@@ -2059,7 +2299,15 @@
   "swept": "2026-11-13",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c02": {
   "bbox": [
@@ -2071,7 +2319,15 @@
   "swept": "2026-11-13",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c03": {
   "bbox": [
@@ -2083,7 +2339,15 @@
   "swept": "2026-11-13",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c04": {
   "bbox": [
@@ -2115,7 +2379,15 @@
   "swept": "2026-11-13",
   "listings": 5,
   "new": 5,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c06": {
   "bbox": [
@@ -2127,7 +2399,15 @@
   "swept": "2026-11-13",
   "listings": 6,
   "new": 6,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 4,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c07": {
   "bbox": [
@@ -2169,7 +2449,15 @@
   "swept": "2026-11-13",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c10": {
   "bbox": [
@@ -2181,7 +2469,15 @@
   "swept": "2026-11-13",
   "listings": 1,
   "new": 1,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c11": {
   "bbox": [
@@ -2193,7 +2489,15 @@
   "swept": "2026-11-13",
   "listings": 16,
   "new": 16,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c12": {
   "bbox": [
@@ -2225,7 +2529,15 @@
   "swept": "2026-11-13",
   "listings": 9,
   "new": 9,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 2,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c14": {
   "bbox": [
@@ -2297,7 +2609,15 @@
   "swept": "2026-11-15",
   "listings": 4,
   "new": 1,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c19": {
   "bbox": [
@@ -2309,7 +2629,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c20": {
   "bbox": [
@@ -2321,7 +2649,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c21": {
   "bbox": [
@@ -2333,7 +2669,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c22": {
   "bbox": [
@@ -2345,7 +2689,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c00": {
   "bbox": [
@@ -2357,7 +2709,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c01": {
   "bbox": [
@@ -2369,7 +2729,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c02": {
   "bbox": [
@@ -2381,7 +2749,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c03": {
   "bbox": [
@@ -2393,7 +2769,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c04": {
   "bbox": [
@@ -2405,7 +2789,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c05": {
   "bbox": [
@@ -2417,7 +2809,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c06": {
   "bbox": [
@@ -2429,7 +2829,15 @@
   "swept": "2026-11-15",
   "listings": 1,
   "new": 1,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
+   }
+  }
  },
  "r06c07": {
   "bbox": [
@@ -2461,7 +2869,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c09": {
   "bbox": [
@@ -2473,7 +2889,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c10": {
   "bbox": [
@@ -2485,7 +2909,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11": {
   "bbox": [
@@ -2557,7 +2989,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c16": {
   "bbox": [
@@ -2589,7 +3029,15 @@
   "swept": "2026-11-15",
   "listings": 4,
   "new": 4,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 3,
+    "new": 1,
+    "paid": 1
+   }
+  }
  },
  "r06c18": {
   "bbox": [
@@ -2601,7 +3049,15 @@
   "swept": "2026-11-11",
   "listings": 6,
   "new": 5,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 4,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c19": {
   "bbox": [
@@ -2613,7 +3069,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c20": {
   "bbox": [
@@ -2625,7 +3089,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c21": {
   "bbox": [
@@ -2637,7 +3109,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c22": {
   "bbox": [
@@ -2649,7 +3129,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r07c00": {
   "bbox": [
@@ -2661,7 +3149,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r07c01": {
   "bbox": [
@@ -2673,7 +3169,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r07c02": {
   "bbox": [
@@ -2685,7 +3189,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r07c03": {
   "bbox": [
@@ -2697,7 +3209,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r07c04": {
   "bbox": [
@@ -2709,7 +3229,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r07c05": {
   "bbox": [
@@ -2721,7 +3249,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r07c06": {
   "bbox": [
@@ -2773,7 +3309,15 @@
   "swept": "2026-11-15",
   "listings": 3,
   "new": 3,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 1,
+    "new": 1,
+    "paid": 1
+   }
+  }
  },
  "r07c09": {
   "bbox": [
@@ -2785,7 +3329,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r07c10": {
   "bbox": [
@@ -2797,7 +3349,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r07c11": {
   "bbox": [
@@ -2829,7 +3389,15 @@
   "swept": "2026-11-15",
   "listings": 1,
   "new": 1,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r07c13": {
   "bbox": [
@@ -4125,7 +4693,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c15c": {
   "bbox": [
@@ -4137,7 +4713,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c15d": {
   "bbox": [
@@ -4149,7 +4733,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c15aa": {
   "bbox": [
@@ -4191,7 +4783,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c15ad": {
   "bbox": [
@@ -4213,7 +4813,15 @@
   "swept": "2026-11-04",
   "listings": 2,
   "new": 2,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 2,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c15aab": {
   "bbox": [
@@ -4225,7 +4833,15 @@
   "swept": "2026-11-04",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c15aac": {
   "bbox": [
@@ -4247,7 +4863,15 @@
   "swept": "2026-11-15",
   "listings": 3,
   "new": 3,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c15aaca": {
   "bbox": [
@@ -4279,7 +4903,15 @@
   "swept": "2026-11-04",
   "listings": 8,
   "new": 8,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 5,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c15aacc": {
   "bbox": [
@@ -4291,7 +4923,15 @@
   "swept": "2026-11-04",
   "listings": 5,
   "new": 5,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 4,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c15aacd": {
   "bbox": [
@@ -4353,7 +4993,15 @@
   "swept": "2026-11-06",
   "listings": 3,
   "new": 3,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c07d": {
   "bbox": [
@@ -4395,7 +5043,15 @@
   "swept": "2026-11-06",
   "listings": 2,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 2,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c07bc": {
   "bbox": [
@@ -4407,7 +5063,15 @@
   "swept": "2026-11-06",
   "listings": 1,
   "new": 1,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
+   }
+  }
  },
  "r05c07bd": {
   "bbox": [
@@ -4419,7 +5083,15 @@
   "swept": "2026-11-06",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c07baa": {
   "bbox": [
@@ -4431,7 +5103,15 @@
   "swept": "2026-11-06",
   "listings": 8,
   "new": 6,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 7,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c07bab": {
   "bbox": [
@@ -4805,7 +5485,15 @@
   "swept": "2026-11-06",
   "listings": 4,
   "new": 4,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11b": {
   "bbox": [
@@ -4847,7 +5535,15 @@
   "swept": "2026-11-06",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11ba": {
   "bbox": [
@@ -4869,7 +5565,15 @@
   "swept": "2026-11-06",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11bc": {
   "bbox": [
@@ -4891,7 +5595,15 @@
   "swept": "2026-11-06",
   "listings": 1,
   "new": 1,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11baa": {
   "bbox": [
@@ -4903,7 +5615,15 @@
   "swept": "2026-11-06",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11bab": {
   "bbox": [
@@ -4915,7 +5635,15 @@
   "swept": "2026-11-06",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11bac": {
   "bbox": [
@@ -4927,7 +5655,15 @@
   "swept": "2026-11-06",
   "listings": 3,
   "new": 3,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 3,
+    "new": 1,
+    "paid": 1
+   }
+  }
  },
  "r06c11bad": {
   "bbox": [
@@ -4969,7 +5705,15 @@
   "swept": "2026-11-06",
   "listings": 5,
   "new": 5,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 5,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11badc": {
   "bbox": [
@@ -5021,7 +5765,15 @@
   "swept": "2026-11-06",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11bcb": {
   "bbox": [
@@ -5043,7 +5795,15 @@
   "swept": "2026-11-06",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11bcd": {
   "bbox": [
@@ -5055,7 +5815,15 @@
   "swept": "2026-11-06",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11bcba": {
   "bbox": [
@@ -5089,7 +5857,15 @@
   "swept": "2026-11-06",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11bcbd": {
   "bbox": [
@@ -5101,7 +5877,15 @@
   "swept": "2026-11-06",
   "listings": 2,
   "new": 2,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 2,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11bcbba": {
   "bbox": [
@@ -5113,7 +5897,15 @@
   "swept": "2026-11-06",
   "listings": 2,
   "new": 2,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 2,
+    "new": 2,
+    "paid": 1
+   }
+  }
  },
  "r06c11bcbbb": {
   "bbox": [
@@ -5125,7 +5917,15 @@
   "swept": "2026-11-06",
   "listings": 5,
   "new": 4,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 5,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11bcbbc": {
   "bbox": [
@@ -5137,7 +5937,15 @@
   "swept": "2026-11-06",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c11bcbbd": {
   "bbox": [
@@ -5189,7 +5997,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c15add": {
   "bbox": [
@@ -5201,7 +6017,15 @@
   "swept": "2026-11-15",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c15adaa": {
   "bbox": [
@@ -5213,7 +6037,15 @@
   "swept": "2026-11-06",
   "listings": 16,
   "new": 16,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 15,
+    "new": 2,
+    "paid": 1
+   }
+  }
  },
  "r05c15adab": {
   "bbox": [
@@ -5225,7 +6057,15 @@
   "swept": "2026-11-06",
   "listings": 13,
   "new": 8,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 16,
+    "new": 3,
+    "paid": 1
+   }
+  }
  },
  "r05c15adac": {
   "bbox": [
@@ -5237,7 +6077,15 @@
   "swept": "2026-11-06",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c15adad": {
   "bbox": [
@@ -5353,7 +6201,15 @@
   "swept": "2026-11-07",
   "listings": 7,
   "new": 6,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 6,
+    "new": 2,
+    "paid": 1
+   }
+  }
  },
  "r04c14c": {
   "bbox": [
@@ -5385,7 +6241,15 @@
   "swept": "2026-11-07",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c14cb": {
   "bbox": [
@@ -5417,7 +6281,15 @@
   "swept": "2026-11-07",
   "listings": 1,
   "new": 1,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c14cd": {
   "bbox": [
@@ -5469,7 +6341,15 @@
   "swept": "2026-11-07",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c14dc": {
   "bbox": [
@@ -5521,7 +6401,15 @@
   "swept": "2026-11-07",
   "listings": 4,
   "new": 4,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 4,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c04b": {
   "bbox": [
@@ -5533,7 +6421,15 @@
   "swept": "2026-11-07",
   "listings": 1,
   "new": 1,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 3,
+    "new": 2,
+    "paid": 1
+   }
+  }
  },
  "r04c04c": {
   "bbox": [
@@ -5575,7 +6471,15 @@
   "swept": "2026-11-07",
   "listings": 11,
   "new": 11,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 10,
+    "new": 2,
+    "paid": 1
+   }
+  }
  },
  "r04c04db": {
   "bbox": [
@@ -5587,7 +6491,15 @@
   "swept": "2026-11-07",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r04c04dc": {
   "bbox": [
@@ -5801,7 +6713,15 @@
   "swept": "2026-11-08",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r07c13aabb": {
   "bbox": [
@@ -5813,7 +6733,15 @@
   "swept": "2026-11-08",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r07c13aabc": {
   "bbox": [
@@ -5825,7 +6753,15 @@
   "swept": "2026-11-08",
   "listings": 7,
   "new": 4,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 8,
+    "new": 1,
+    "paid": 1
+   }
+  }
  },
  "r07c13aabd": {
   "bbox": [
@@ -6129,7 +7065,15 @@
   "swept": "2026-11-13",
   "listings": 13,
   "new": 13,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 2,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c14d": {
   "bbox": [
@@ -6201,7 +7145,15 @@
   "swept": "2026-11-13",
   "listings": 5,
   "new": 5,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r05c14bd": {
   "bbox": [
@@ -6213,7 +7165,15 @@
   "swept": "2026-11-13",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c12a": {
   "bbox": [
@@ -6225,7 +7185,15 @@
   "swept": "2026-11-10",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c12b": {
   "bbox": [
@@ -6237,7 +7205,15 @@
   "swept": "2026-11-10",
   "listings": 10,
   "new": 10,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 5,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c12c": {
   "bbox": [
@@ -6249,7 +7225,15 @@
   "swept": "2026-11-10",
   "listings": 0,
   "new": 0,
-  "paid": 0
+  "paid": 0,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   }
+  }
  },
  "r06c12d": {
   "bbox": [
@@ -6325,6 +7309,14 @@
   "swept": "2026-11-10",
   "listings": 3,
   "new": 1,
-  "paid": 1
+  "paid": 1,
+  "q": {
+   "car servicing": {
+    "swept": "2026-11-30",
+    "listings": 2,
+    "new": 0,
+    "paid": 0
+   }
+  }
  }
 }

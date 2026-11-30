@@ -2,7 +2,7 @@
 
 > A directory of car workshops and car services in Singapore, run by Page One Singapore. Entries use details from the business or its public listing. Estate pages rank workshops only where there are at least 8 with 20 or more Google ratings, by rating and number of ratings together; paid Featured workshops are never ranked. No rating or review markup.
 
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 ## Services
 - [Spray painting and bodywork](https://sgcarworkshop.sg/services/spray-painting-bodywork/): Respray, colour change and body kit work in a spray booth.
@@ -36,7 +36,7 @@ Last updated: 2026-11-29
 
 ## Estates and industrial areas
 - [Ang Mo Kio Industrial Park 2](https://sgcarworkshop.sg/areas/amk-industrial-park-2/): Ang Mo Kio Industrial Park 2 is an industrial estate in Ang Mo Kio, including the AMK AutoPoint motor building, with workshops serving the north-east. 38 listings.
-- [Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/): Kaki Bukit is an industrial estate in the East region, around Kaki Bukit Avenue 4 and 6 and Kaki Bukit Road 2 and 4, with many workshops, trade units and parts suppliers. 152 listings.
+- [Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/): Kaki Bukit is an industrial estate in the East region, around Kaki Bukit Avenue 4 and 6 and Kaki Bukit Road 2 and 4, with many workshops, trade units and parts suppliers. 156 listings.
 - [Sin Ming Industrial Estate](https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/): Sin Ming Industrial Estate, including Sin Ming Drive and the Sin Ming AutoCity and Autocare buildings, is in the middle of Singapore near Bishan. 43 listings.
 - [Upper Thomson Road](https://sgcarworkshop.sg/areas/upper-thomson-road/): Upper Thomson Road runs north through Thomson past Sin Ming towards Lower Peirce, with car service centres at its petrol stations. 2 listings.
 - [Toh Guan Road East and Enterprise Hub](https://sgcarworkshop.sg/areas/toh-guan-enterprise-hub/): Toh Guan Road East and the Enterprise Hub industrial building are in the West region, near Jurong East. 40 listings.
@@ -123,6 +123,7 @@ Last updated: 2026-11-29
 - [3K AutoCare @ Taman Jurong](https://sgcarworkshop.sg/workshops/3k-autocare-taman-jurong/): Car aircon repair, Basic listing, Toh Guan and Jurong East
 - [4forwheel Auto](https://sgcarworkshop.sg/workshops/4forwheel-auto/): General servicing and repair, Basic listing, Kaki Bukit
 - [5D Solutions](https://sgcarworkshop.sg/workshops/5d-solutions/): General servicing and repair, Basic listing, Jurong West
+- [667 Racing Trading](https://sgcarworkshop.sg/workshops/667-racing-trading/): General servicing and repair, Basic listing, Kaki Bukit
 - [7 Garage](https://sgcarworkshop.sg/workshops/7-garage/): General servicing and repair, Basic listing, Yishun
 - [73 Automechanica](https://sgcarworkshop.sg/workshops/73-automechanica/): General servicing and repair, Basic listing, Ang Mo Kio
 - [8337 Premium Motorworks](https://sgcarworkshop.sg/workshops/8337-premium-motorworks/): General servicing and repair, Basic listing, Woodlands
@@ -346,6 +347,7 @@ Last updated: 2026-11-29
 - [KHY Motors](https://sgcarworkshop.sg/workshops/khy-motors/): General servicing and repair, Basic listing, Sin Ming and Bishan
 - [Kim Wah Seng Auto Services](https://sgcarworkshop.sg/workshops/kim-wah-seng-auto-services/): General servicing and repair, Basic listing, Defu and Hougang
 - [KIRALY AUTOMOBILE @ Premier](https://sgcarworkshop.sg/workshops/kiraly-automobile-premier/): General servicing and repair, Basic listing, Kaki Bukit
+- [KIRALY MOTOR @ Autobay](https://sgcarworkshop.sg/workshops/kiraly-motor-autobay/): General servicing and repair, Basic listing, Kaki Bukit
 - [KK AUTO M&E](https://sgcarworkshop.sg/workshops/kk-auto-m-e/): General servicing and repair, Basic listing, Changi and Loyang
 - [KK Garage](https://sgcarworkshop.sg/workshops/kk-garage/): General servicing and repair, Basic listing, Kaki Bukit
 - [Koi Motor Works](https://sgcarworkshop.sg/workshops/koi-motor-works/): General servicing and repair, Basic listing, Sin Ming and Bishan
@@ -400,6 +402,7 @@ Last updated: 2026-11-29
 - [Mobil Yap Seng Motor Service & Trading](https://sgcarworkshop.sg/workshops/mobil-yap-seng-motor-service-trading/): General servicing and repair, Basic listing, Bukit Batok
 - [Modtronic](https://sgcarworkshop.sg/workshops/modtronic/): General servicing and repair, Basic listing, Kaki Bukit
 - [Mohamed Automobile](https://sgcarworkshop.sg/workshops/mohamed-automobile/): General servicing and repair, Basic listing, Woodlands
+- [Monster Tune](https://sgcarworkshop.sg/workshops/monster-tune/): General servicing and repair, Basic listing, Kaki Bukit
 - [MOTORICARZ GARAGE](https://sgcarworkshop.sg/workshops/motoricarz-garage/): General servicing and repair, Basic listing, Ubi
 - [Motoserv Car Service Centre @Bukit Batok](https://sgcarworkshop.sg/workshops/motoserv-car-service-centre-bukit-batok/): General servicing and repair, Basic listing, Bukit Batok
 - [Motoserv Car Service Centre @Sembawang](https://sgcarworkshop.sg/workshops/motoserv-car-service-centre-sembawang/): General servicing and repair, Basic listing, Yishun
@@ -487,6 +490,7 @@ Last updated: 2026-11-29
 - [SK Garage](https://sgcarworkshop.sg/workshops/sk-garage/): General servicing and repair, Basic listing, Jurong West
 - [SK Garage Motorsports](https://sgcarworkshop.sg/workshops/sk-garage-motorsports/): General servicing and repair, Basic listing, Jurong West
 - [SkyRex Exhaust Specialist](https://sgcarworkshop.sg/workshops/skyrex-exhaust-specialist/): General servicing and repair, Basic listing, Kaki Bukit
+- [SL Motor Repair](https://sgcarworkshop.sg/workshops/sl-motor-repair/): General servicing and repair, Basic listing, Kaki Bukit
 - [Smart Garage](https://sgcarworkshop.sg/workshops/smart-garage/): General servicing and repair, Basic listing, Kaki Bukit
 - [Soon Huat Autoserv](https://sgcarworkshop.sg/workshops/soon-huat-autoserv/): General servicing and repair, Basic listing, Toh Guan and Jurong East
 - [Soon Kim Motor Workshop](https://sgcarworkshop.sg/workshops/soon-kim-motor-workshop/): General servicing and repair, Verified listing, Ang Mo Kio

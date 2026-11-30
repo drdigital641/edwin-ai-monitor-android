@@ -1,0 +1,41 @@
+{
+ "lede": "Monster Tune is a car tuning and repair workshop at 25 Kaki Bukit Road 4, #06-37 Synergy @ Kaki Bukit.",
+ "chips": [
+  "ECU tuning",
+  "Dyno",
+  "Spray painting"
+ ],
+ "services": [
+  "ECU and gearbox (TCU) tuning",
+  "Dyno testing",
+  "Diagnostics and tune correction",
+  "Performance parts fitting",
+  "Car spray painting"
+ ],
+ "themes": "Customers on Google Maps mention ECU and gearbox tuning with dyno results, fixing problems left by earlier tunes, smooth daily drivability after tuning, and a full colour change spray job with clear colour advice.",
+ "faqs": [
+  [
+   "What does Monster Tune do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "ECU tuning",
+  "Fault diagnosis",
+  "Spray painting"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "Services customers mention on Google Maps. Ask the workshop for its full list.",
+ "specialties": [
+  "ECU and TCU tuning",
+  "Performance upgrades"
+ ],
+ "makes": [],
+ "makes_note": "Not listed on its public pages. Ask the workshop about your car."
+}
