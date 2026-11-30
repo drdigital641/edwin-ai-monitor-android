@@ -48,6 +48,7 @@ for slug, p, poster, fy in [('we-are-back-pulai-mutiara', 'p29', True, .5), ('po
     im = src(p)
     hero = fit(im, 3, 2, 1200) if poster else crop_ratio(im, 3, 2, fy=fy).resize((1200, 800), Image.LANCZOS)
     hero.save(os.path.join(ART, slug + '.webp'), 'WEBP', quality=78, method=6)
+    hero.resize((600, 400), Image.LANCZOS).save(os.path.join(ART, slug + '-card.webp'), 'WEBP', quality=78, method=6)  # light card thumb for hubs and related lists
     og = fit(im, 1200, 630, 1200) if poster else crop_ratio(im, 1200, 630, fy=fy).resize((1200, 630), Image.LANCZOS)
     og.save(os.path.join(ART, slug + '.jpg'), 'JPEG', quality=80, optimize=True, progressive=True)
     assert os.path.getsize(os.path.join(ART, slug + '.jpg')) < 300_000

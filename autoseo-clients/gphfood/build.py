@@ -322,17 +322,19 @@ def reels(c):
     return f'<section class="sec reels-sec"><div class="wrap"><h2>{E(c.ui["reels_h"])}</h2><p class="sub">{E(c.ui["reels_p"])}</p><ul class="reels">{lis}</ul></div></section>'
 
 
-def art_pic(c, k, alt, sizes, eager=False):
-    """An article's own image (img/articles/<slug>.webp, 1200x800); the Bridge image gate wants one per article."""
+def art_pic(c, k, alt, sizes, eager=False, card=False):
+    """An article's own image (img/articles/<slug>.webp, 1200x800); the Bridge image gate wants one per article and no reuse
+    on other pages, so cards use the separate 600x400 thumb <slug>-card.webp."""
     load = 'fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"'
-    return f'<img src="{c.u(f"img/articles/{k}.webp")}" width="1200" height="800" alt="{E(alt)}" {load}>'
+    f, w, h = (f'{k}-card', 600, 400) if card else (k, 1200, 800)
+    return f'<img src="{c.u(f"img/articles/{f}.webp")}" width="{w}" height="{h}" alt="{E(alt)}" {load}>'
 
 
 def art_cards(c, keys, hub=False):
     lis = ''
     for k in keys:
         a = c.s['articles'][k]
-        lis += (f'<li><a class="acard" href="{c.lu(f"articles/{k}/")}"><span class="fr">{art_pic(c, k, a["img_alt"], "")}</span>'
+        lis += (f'<li><a class="acard" href="{c.lu(f"articles/{k}/")}"><span class="fr">{art_pic(c, k, a["img_alt"], "", card=True)}</span>'
                 f'<span class="ab"><time datetime="{a["date"]}">{a["date"]}</time><b>{E(a["h1"])}</b><span>{E(a["desc"])}</span></span></a></li>')
     return f'<ul class="acards"{" id=\"articles-list\"" if hub else ""}>{lis}</ul>'
 
@@ -538,7 +540,7 @@ def search_index(L):
     for a in AREAS:
         items.append({'t': 'page', 'n': s['areas'][a]['h1'], 'u': rel(f'areas/bak-kut-teh-{a}/'), 'c': s['ui']['nav_areas']})
     for a in ARTS:
-        items.append({'t': 'article', 'n': s['articles'][a]['h1'], 'u': rel(f'articles/{a}/'), 'i': c.u(f'img/articles/{a}.webp')})
+        items.append({'t': 'article', 'n': s['articles'][a]['h1'], 'u': rel(f'articles/{a}/'), 'i': c.u(f'img/articles/{a}-card.webp')})
     return json.dumps({'v': 1, 'items': items}, ensure_ascii=False, separators=(',', ':'))
 
 
