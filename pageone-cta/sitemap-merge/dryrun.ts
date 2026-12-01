@@ -1,0 +1,26 @@
+// DRY RUN (no writes): builds tonight's sitemap.xml and llms.txt with the patched publisher code from the GET-only live copies.
+import { sitemapXml, llmsTxt } from '/tmp/smd/app/base44/shared/pageoneArticles.ts';
+import { pageMeta, parseSitemap, sgToday } from '/tmp/smd/app/base44/shared/pageoneSitemapMerge.ts';
+const L = '/tmp/smd/live/';
+const list = (await Deno.readTextFile('/tmp/smd/ctl.tsv')).trim().split('\n').map((l) => { const [slug, published_date, updated_date, h1, excerpt] = l.split('\t'); return { slug, published_date, updated_date, h1, title: h1, excerpt, status: 'published' }; });
+const slugs = (await Deno.readTextFile('/tmp/smd/pages.txt')).split('\n').map((l) => /^articles\/([^/]+)\/index\.html$/.exec(l.trim())?.[1]).filter(Boolean) as string[];
+const ctl = new Set(list.map((a) => a.slug));
+const pages: Record<string, any> = {};
+for (const s of slugs) if (!ctl.has(s)) pages[s] = pageMeta(s, await Deno.readTextFile(`${L}articles/${s}/index.html`));
+const snap = { sitemap: parseSitemap(await Deno.readTextFile(L + 'sitemap.xml')), articleSlugs: slugs, pages };
+const today = sgToday();
+const xml = sitemapXml(list, snap, today), llms = llmsTxt(list, snap, today);
+await Deno.writeTextFile('/tmp/smd/would-be-sitemap.xml', xml);
+await Deno.writeTextFile('/tmp/smd/would-be-llms.txt', llms);
+const ent = parseSitemap(xml), locs = ent.map((e) => e.loc);
+console.log('today SGT', today, '| controller', list.length, '| live article folders', slugs.length, '| runner pages', Object.keys(pages).length);
+console.log('runner meta', JSON.stringify(Object.values(pages).map((p: any) => [p.slug, p.published])));
+console.log('would-be <url> count', ent.length, '| unique', new Set(locs).size, '| /articles/<slug>/', locs.filter((l) => /\/articles\/[^/]+\/$/.test(l)).length, '| live count', snap.sitemap.length);
+console.log('TARGET', JSON.stringify(ent.find((e) => e.loc.endsWith('/seo-landing-page-next-to-existing-website-singapore/'))));
+const liveMap = new Map(snap.sitemap.map((e) => [e.loc, e.lastmod]));
+const newMap = new Map(ent.map((e) => [e.loc, e.lastmod]));
+for (const [l, m] of liveMap) if (!newMap.has(l)) console.log('DROPPED', l, m); else if (newMap.get(l) !== m) console.log('LASTMOD', l, m, '->', newMap.get(l));
+for (const [l, m] of newMap) if (!liveMap.has(l)) console.log('ADDED', l, m);
+for (const s of slugs) if (!newMap.has(`https://pageonesingapore.com/articles/${s}/`)) console.log('MISSING live slug', s);
+const liveLlms = await Deno.readTextFile(L + 'llms.txt');
+console.log('llms live article lines', (liveLlms.match(/^- \[.*\/articles\//gm) || []).length, '| would-be', (llms.match(/^- \[.*\/articles\//gm) || []).length, '| has target', llms.includes('/articles/seo-landing-page-next-to-existing-website-singapore/'));
