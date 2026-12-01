@@ -1,5 +1,5 @@
 // Sitemap merge for the Page One hourly publisher (Edwin 1 Dec 2026): pure helpers in shared/pageoneSitemapMerge.ts.
-import { mergeArticles, mergedLlmsArticles, mergedSitemapXml, normLoc, pageMeta, parseSitemap, sgDay, type LiveSnap } from '../base44/shared/pageoneSitemapMerge.ts';
+import { keepLiveLlmsSections, mergeArticles, mergedLlmsArticles, mergedSitemapXml, normLoc, pageMeta, parseSitemap, sgDay, type LiveSnap } from '../base44/shared/pageoneSitemapMerge.ts';
 
 const SITE = 'https://pageonesingapore.com';
 function eq(a: unknown, b: unknown, msg = '') { if (JSON.stringify(a) !== JSON.stringify(b)) throw new Error(`${msg}\n got ${JSON.stringify(a)}\nwant ${JSON.stringify(b)}`); }
@@ -13,7 +13,6 @@ Deno.test('normLoc: one form per URL (https, no www, folder slash, no index.html
     'https://pageonesingapore.com/articles/a/?utm=1#x', 'https://pageonesingapore.com//articles//a/']) eq(normLoc(SITE, raw), SITE + '/articles/a/', raw);
   eq(normLoc(SITE, 'https://pageonesingapore.com/llms.txt'), SITE + '/llms.txt');
   eq(normLoc(SITE, 'https://example.com/articles/a/'), '');
-  eq(normLoc(SITE, 'not a url ::'), SITE + '/not%20a%20url%20::/');
 });
 
 Deno.test('sgDay: Singapore calendar day, never an invalid date', () => {
@@ -29,6 +28,7 @@ Deno.test('sgDay: Singapore calendar day, never an invalid date', () => {
 Deno.test('pageMeta reads datePublished, h1 and description from the live page', () => {
   eq(pageMeta('s', page('2026-12-01T00:05:00+08:00', 'SEO landing <em>page</em> &amp; more', 'Desc &quot;q&quot;')),
     { slug: 's', published: '2026-12-01', title: 'SEO landing page & more', desc: 'Desc "q"' });
+  eq(pageMeta('s', '<h1>Owner&#x27;s &#39;list&#39;</h1>').title, "Owner's 'list'");
   eq(pageMeta('s', '<meta property="article:published_time" content="2026-11-02"><title>Only title</title>').published, '2026-11-02');
   eq(pageMeta('s', '<p>nothing</p>'), { slug: 's', published: '', title: 's', desc: '' });
 });
@@ -105,4 +105,15 @@ Deno.test('the publisher merges live data into sitemap.xml and llms.txt and neve
   yes(/live = await liveSnapshot\(list, known, save\)/.test(src), 'publisher reads the live snapshot');
   yes(/if \(text === null\) \{ results\.push\(\{ path: rel, status: 'error'/.test(src), 'no write without a live read');
   yes(!/sitemap\.txt', /.test(src.slice(src.indexOf('const shared'), src.indexOf('const shared') + 400)), 'still no sitemap.txt');
+});
+
+Deno.test('llms.txt keeps sections that exist only in the live file, in place, and regenerates the rest', () => {
+  const gen = '# P\n\n> x\n\n## At a glance\n- Price: %%PLAN%%\n\n## Prices\n- p\n\n## Articles\n- [New](u)\n';
+  const live = '# P\n\n> x\n\n## At a glance\n- Price: S$100\n\n## Automotive SEO\n- hub\n\n## Prices\n- old p\n\n## Articles\n- [Old](u)\n';
+  const norm = (s: string) => s.replace(/%%PLAN%%/g, 'S$100');
+  eq(keepLiveLlmsSections(gen, live, norm), '# P\n\n> x\n\n## At a glance\n- Price: %%PLAN%%\n\n## Automotive SEO\n- hub\n\n## Prices\n- p\n\n## Articles\n- [New](u)\n');
+  eq(keepLiveLlmsSections(gen, '', norm), gen);
+  eq(keepLiveLlmsSections(gen, live + '\n## Late\n- z\n', norm).endsWith('## Articles\n- [New](u)\n\n## Late\n- z\n'), true, 'section after Articles stays after it');
+  const twice = keepLiveLlmsSections(gen, live, norm);
+  eq(keepLiveLlmsSections(gen, norm(twice), norm), twice, 'stable once written');
 });

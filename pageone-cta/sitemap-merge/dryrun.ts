@@ -7,7 +7,7 @@ const slugs = (await Deno.readTextFile('/tmp/smd/pages.txt')).split('\n').map((l
 const ctl = new Set(list.map((a) => a.slug));
 const pages: Record<string, any> = {};
 for (const s of slugs) if (!ctl.has(s)) pages[s] = pageMeta(s, await Deno.readTextFile(`${L}articles/${s}/index.html`));
-const snap = { sitemap: parseSitemap(await Deno.readTextFile(L + 'sitemap.xml')), articleSlugs: slugs, pages };
+const snap = { sitemap: parseSitemap(await Deno.readTextFile(L + 'sitemap.xml')), articleSlugs: slugs, pages, llms: await Deno.readTextFile(L + 'llms.txt') };
 const today = sgToday();
 const xml = sitemapXml(list, snap, today), llms = llmsTxt(list, snap, today);
 await Deno.writeTextFile('/tmp/smd/would-be-sitemap.xml', xml);
@@ -24,3 +24,6 @@ for (const [l, m] of newMap) if (!liveMap.has(l)) console.log('ADDED', l, m);
 for (const s of slugs) if (!newMap.has(`https://pageonesingapore.com/articles/${s}/`)) console.log('MISSING live slug', s);
 const liveLlms = await Deno.readTextFile(L + 'llms.txt');
 console.log('llms live article lines', (liveLlms.match(/^- \[.*\/articles\//gm) || []).length, '| would-be', (llms.match(/^- \[.*\/articles\//gm) || []).length, '| has target', llms.includes('/articles/seo-landing-page-next-to-existing-website-singapore/'));
+const { priced } = await import('/tmp/smd/app/base44/shared/pageoneArticles.ts') as any;
+const snap2 = { ...snap, sitemap: parseSitemap(xml), llms: (priced ? priced(llms) : llms.replace(/%%PLAN%%/g, 'S$100')) };
+console.log('second run identical: sitemap', sitemapXml(list, snap2, today) === xml, '| llms', llmsTxt(list, snap2, today) === llms);

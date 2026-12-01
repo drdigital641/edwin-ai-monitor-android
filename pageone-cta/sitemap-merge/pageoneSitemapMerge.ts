@@ -16,7 +16,8 @@ export type SmEntry = { loc: string; lastmod: string; priority: string };
 export type LiveArticle = { slug: string; published: string; title: string; desc: string };
 // sitemap: the live sitemap.xml entries; articleSlugs: folders under live articles/; pages: meta read from
 // articles/<slug>/index.html for slugs the Controller does not know (null = folder without a page).
-export type LiveSnap = { sitemap: SmEntry[]; articleSlugs: string[]; pages: Record<string, LiveArticle | null> };
+// llms: the live llms.txt (sections added there by hand, e.g. "## Automotive SEO", are kept).
+export type LiveSnap = { sitemap: SmEntry[]; articleSlugs: string[]; pages: Record<string, LiveArticle | null>; llms?: string };
 export type CtlArticle = { slug: string; published: string; lastmod: string; title: string; desc: string };
 export type MergedArticle = { slug: string; published: string; lastmod: string; title: string; desc: string; runner: boolean };
 
@@ -69,7 +70,9 @@ export function parseSitemap(xml: string): SmEntry[] {
   return out;
 }
 
-const unhtml = (s: string) => s.replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"')
+const cp = (n: number) => (n > 0 && n < 0x110000 ? String.fromCodePoint(n) : '');
+const unhtml = (s: string) => s.replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').replace(/&apos;/g, "'").replace(/&quot;/g, '"')
+  .replace(/&#(\d+);/g, (_, n) => cp(+n)).replace(/&#x([0-9a-f]+);/gi, (_, h) => cp(parseInt(h, 16)))
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 
 function metaContent(html: string, key: string): string {
@@ -133,4 +136,29 @@ export function mergedSitemapXml(site: string, statics: [string, string, string]
 
 export function mergedLlmsArticles(site: string, arts: MergedArticle[]): string {
   return arts.slice(0, 100).map((a) => `- [${a.title}](${site}/articles/${a.slug}/): ${String(a.desc || '').replace(/\s+/g, ' ').trim()}`).join('\n');
+}
+
+// llms.txt: the generated text wins for every section it has (its "## Articles" list is the merged one), but a section
+// that exists only in the live file (added by hand, e.g. "## Automotive SEO" on 22 Nov 2026) is kept, right after the
+// live section it follows. norm() maps generated headings to their live form (price placeholder) before comparing.
+export function keepLiveLlmsSections(gen: string, live: string, norm: (s: string) => string = (s) => s): string {
+  if (!String(live || '').trim()) return gen;
+  const split = (t: string) => t.split(/^(?=## )/m).map((body) => ({ head: body.startsWith('## ') ? body.slice(3, (body + '\n').indexOf('\n')) : '', body }));
+  const key = (h: string) => norm(h).replace(/\s+/g, ' ').trim().toLowerCase();
+  const g = split(gen), l = split(live);
+  const gKeys = new Set(g.map((x) => key(x.head)));
+  const slots: string[][] = g.map(() => []);
+  for (let i = 0; i < l.length; i++) {
+    if (!l[i].head || gKeys.has(key(l[i].head))) continue;
+    let j = i - 1;
+    while (j > 0 && !gKeys.has(key(l[j].head))) j--;
+    const at = j < 0 ? 0 : Math.max(0, g.findIndex((x) => key(x.head) === key(l[j].head)));
+    slots[at].push(l[i].body.endsWith('\n') ? l[i].body : l[i].body + '\n');
+  }
+  let out = '';
+  g.forEach((x, k) => {
+    out += x.body;
+    for (const extra of slots[k]) out += (out.endsWith('\n\n') ? '' : out.endsWith('\n') ? '\n' : '\n\n') + extra;
+  });
+  return out;
 }

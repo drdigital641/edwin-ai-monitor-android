@@ -9,7 +9,7 @@ def rep(old, new, count=1):
     s = s.replace(old, new)
 rep("import { readFile, writeFile, sha256, BridgeError, backupTgz, deleteSitemapTxt } from './bridgeOps.ts';",
     "import { readFile, writeFile, sha256, BridgeError, backupTgz, deleteSitemapTxt, listDir } from './bridgeOps.ts';\n"
-    "import { type CtlArticle, type LiveArticle, type LiveSnap, mergeArticles, mergedLlmsArticles, mergedSitemapXml, pageMeta, parseSitemap, sgToday } from './pageoneSitemapMerge.ts';")
+    "import { type CtlArticle, type LiveArticle, type LiveSnap, keepLiveLlmsSections, mergeArticles, mergedLlmsArticles, mergedSitemapXml, pageMeta, parseSitemap, sgToday } from './pageoneSitemapMerge.ts';")
 old_sm = s[s.index('function sitemapXml(list: any[]) {'):s.index('async function currentSha(rel: string)')]
 new_sm = '''// Controller articles in the shape the live merge needs (pageoneSitemapMerge.ts).
 function ctlArticles(list: any[]): CtlArticle[] {
@@ -25,10 +25,11 @@ export function sitemapXml(list: any[], live: LiveSnap, today = sgToday()) {
   return mergedSitemapXml(SITE, statics, mergeArticles(SITE, ctlArticles(list), live, today), live, today);
 }
 
+// llms.txt: generated sections + the merged article list; sections that exist only in the live file are kept.
 export function llmsTxt(list: any[], live: LiveSnap, today = sgToday()) {
   const arts = mergeArticles(SITE, ctlArticles(list), live, today);
-  if (!arts.length) return LLMS_BASE;
-  return LLMS_BASE + '\\n## Articles\\n' + mergedLlmsArticles(SITE, arts) + '\\n';
+  const gen = arts.length ? LLMS_BASE + '\\n## Articles\\n' + mergedLlmsArticles(SITE, arts) + '\\n' : LLMS_BASE;
+  return keepLiveLlmsSections(gen, live.llms || '', priced);
 }
 
 '''
@@ -42,11 +43,14 @@ rep('''async function currentSha(rel: string): Promise<string | null> {
 
 // What is live, for the sitemap merge: sitemap.xml, the articles/ folders, and (only for slugs the Controller does not
 // know) each page's own datePublished, title and description. Page reads are cached per folder mtime in
-// PageOnePublishState ('live:<slug>'), so a normal hourly run costs 2 Bridge reads. Any read error throws, and the
+// PageOnePublishState ('live:<slug>'), so a normal hourly run costs 3 Bridge reads (sitemap.xml, llms.txt, the folder list). Any read error throws, and the
 // caller then leaves sitemap.xml and llms.txt as they are instead of writing a shorter list.
 async function liveSnapshot(list: any[], known: Map<string, any>, save: (key: string, value: any) => Promise<unknown>): Promise<LiveSnap> {
   let smText = '';
   try { const r: any = await readFile(SITE_KEY, 'sitemap.xml'); smText = String(r.content || ''); }
+  catch (e) { if (!(e instanceof BridgeError && e.status === 404)) throw e; }
+  let llms = '';
+  try { const r: any = await readFile(SITE_KEY, 'llms.txt'); llms = String(r.content || ''); }
   catch (e) { if (!(e instanceof BridgeError && e.status === 404)) throw e; }
   const dir: any = await listDir(SITE_KEY, 'articles');
   const folders = (dir?.entries || []).filter((e: any) => e.type === 'folder' && !e.belongsToSite && slugOk(String(e.name)));
@@ -65,7 +69,7 @@ async function liveSnapshot(list: any[], known: Map<string, any>, save: (key: st
     known.set(key, value);
     await save(key, value);
   }
-  return { sitemap: parseSitemap(smText), articleSlugs: folders.map((f: any) => String(f.name)), pages };
+  return { sitemap: parseSitemap(smText), articleSlugs: folders.map((f: any) => String(f.name)), pages, llms };
 }
 ''')
 rep('''  const shared: [string, string][] = [
