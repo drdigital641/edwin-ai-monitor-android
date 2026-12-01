@@ -6748,5 +6748,77 @@
   "mobile": "+6582828083",
   "status": "built",
   "date": "2026-11-30"
+ },
+ {
+  "place_id": "ChIJS6z6FUkX2jER3RzXKPt2psE",
+  "slug": "ahyi-ngs-automotive",
+  "name_norm": "ahyi ngs automotive",
+  "postal_code": "568047",
+  "mobile": "+6589789635",
+  "status": "built",
+  "date": "2026-12-01"
+ },
+ {
+  "place_id": "ChIJQfH6vFgW2jER1xAFQMlflIM",
+  "slug": "kenny-wheel-alignment",
+  "name_norm": "kenny wheel alignment",
+  "postal_code": "568047",
+  "mobile": "+6590921015",
+  "status": "built",
+  "date": "2026-12-01"
+ },
+ {
+  "place_id": "ChIJobD6HgET2jERRvk2LGYiMAo",
+  "slug": "garage-28-motorsport-pte-ltd",
+  "name_norm": "garage 28 motorsport",
+  "postal_code": "737869",
+  "mobile": "+6581551761",
+  "status": "built",
+  "date": "2026-12-01"
+ },
+ {
+  "place_id": "ChIJdfc04O8X2jERfvXQLCtb5eg",
+  "slug": "cs-motorwerkz",
+  "name_norm": "cs motorwerkz",
+  "postal_code": "417800",
+  "mobile": "+6598433000",
+  "status": "built",
+  "date": "2026-12-01"
+ },
+ {
+  "place_id": "ChIJvcChI1YX2jERPK1i0f6HnDs",
+  "slug": "absolute-pro-performance",
+  "name_norm": "absolute pro performance",
+  "postal_code": "417807",
+  "mobile": "+6580822282",
+  "status": "built",
+  "date": "2026-12-01"
+ },
+ {
+  "place_id": "ChIJBc4PmQUX2jER1FXpcd1FqDU",
+  "slug": "xhq-auto",
+  "name_norm": "xhq auto",
+  "postal_code": "415875",
+  "mobile": "+6596944886",
+  "status": "built",
+  "date": "2026-12-01"
+ },
+ {
+  "place_id": "ChIJUxNSCj0X2jERGAdpzI5lIi8",
+  "slug": "fast-werkz-garage",
+  "name_norm": "fast werkz garage",
+  "postal_code": "415875",
+  "mobile": "+6582900041",
+  "status": "built",
+  "date": "2026-12-01"
+ },
+ {
+  "place_id": "ChIJAweaPmEX2jER-sA4Fedbu6A",
+  "slug": "ys-motoring",
+  "name_norm": "ys motoring",
+  "postal_code": "415875",
+  "mobile": "+6589539833",
+  "status": "built",
+  "date": "2026-12-01"
  }
 ]

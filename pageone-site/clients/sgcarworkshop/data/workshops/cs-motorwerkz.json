@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "cs-motorwerkz",
+ "place_id": "ChIJdfc04O8X2jERfvXQLCtb5eg",
+ "place_id_checked_at": "2026-12-01",
+ "name": "CS Motorwerkz",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-01",
+ "address": {
+  "block": "",
+  "street": "25 Kaki Bukit Rd 4, #06-58",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "417800",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-01",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6598433000",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-01"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-01"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-01",
+ "last_verified_at": "2026-12-01",
+ "collector_version": "agent-v5",
+ "estate": "kaki-bukit-industrial-estate",
+ "planning_area": "Bedok",
+ "region": "east",
+ "lat": 1.3397704,
+ "lng": 103.9105804,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-01",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 5,
+  "count": 3,
+  "checked": "2026-12-01",
+  "source": "Google Places",
+  "source_date": "2026-12-01"
+ }
+}

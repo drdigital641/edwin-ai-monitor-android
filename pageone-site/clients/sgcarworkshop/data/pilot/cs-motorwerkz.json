@@ -1,0 +1,35 @@
+{
+ "lede": "CS Motorwerkz is a car repair workshop at 25 Kaki Bukit Rd 4, #06-58.",
+ "chips": [
+  "Car repair",
+  "Servicing",
+  "Tyres"
+ ],
+ "services": [
+  "Car servicing",
+  "Parts check before replacement",
+  "Tyre replacement",
+  "General repair"
+ ],
+ "themes": "Customers on Google Maps mention parts being checked before anything is replaced, no hard selling, and help arranging new tyres.",
+ "faqs": [
+  [
+   "What does CS Motorwerkz do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Car servicing",
+  "Tyre replacement"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "Services customers mention on Google Maps. Ask the workshop for its full list.",
+ "makes": [],
+ "makes_note": "Not listed on its public pages. Ask the workshop about your car."
+}

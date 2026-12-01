@@ -1,0 +1,36 @@
+{
+ "lede": "AhYi NGS Automotive is a car repair workshop at #02-01 AMK Auto point.",
+ "chips": [
+  "Servicing",
+  "Diagnosis",
+  "Gearbox"
+ ],
+ "services": [
+  "Car servicing",
+  "Fault diagnosis",
+  "Transmission repair",
+  "General servicing and repair"
+ ],
+ "themes": "Customers on Google Maps mention detailed BMW servicing, a transmission fault diagnosed and explained in plain terms, a tricky fault sorted within about two hours, and after-sales support when needed.",
+ "faqs": [
+  [
+   "What does AhYi NGS Automotive do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Car servicing",
+  "Transmission repair",
+  "Fault diagnosis"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "Services customers mention on Google Maps. Ask the workshop for its full list.",
+ "makes": [],
+ "makes_note": "Not listed on its public pages. Ask the workshop about your car."
+}

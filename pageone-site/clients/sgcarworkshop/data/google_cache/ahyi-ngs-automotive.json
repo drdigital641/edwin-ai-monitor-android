@@ -1,0 +1,30 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "point_of_interest",
+  "service",
+  "establishment"
+ ],
+ "rating": 5,
+ "userRatingCount": 30,
+ "websiteUri": null,
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 9:00 AM – 11:00 PM",
+  "Tuesday: 9:00 AM – 11:00 PM",
+  "Wednesday: 9:00 AM – 11:00 PM",
+  "Thursday: 9:00 AM – 11:00 PM",
+  "Friday: 9:00 AM – 11:00 PM",
+  "Saturday: 9:00 AM – 11:00 PM",
+  "Sunday: 12:00 – 11:00 PM"
+ ],
+ "review_count_seen": 5,
+ "review_themes": "Customers on Google Maps mention detailed BMW servicing, a transmission fault diagnosed and explained in plain terms, a tricky fault sorted within about two hours, and after-sales support when needed.",
+ "fetched_at": "2026-12-01",
+ "place_id": "ChIJS6z6FUkX2jER3RzXKPt2psE",
+ "source": "google_places"
+}
