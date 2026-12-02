@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "seng-ann-auto-air-cond-service",
+ "place_id": "ChIJI8AbmSQX2jERRM3iqzvMmjM",
+ "place_id_checked_at": "2026-12-02",
+ "name": "Seng Ann Auto Air-Cond Service",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-02",
+ "address": {
+  "block": "",
+  "street": "160 Sin Ming Dr, #03-12 Sin Ming Auto City",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "575722",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-02",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6593830011",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-02"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-02"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-02",
+ "last_verified_at": "2026-12-02",
+ "collector_version": "agent-v5",
+ "hold": "hold: complaints (details in the private hold notes)",
+ "hold_code": "complaints",
+ "held_on": "2026-12-03",
+ "estate": "sin-ming-industrial-estate",
+ "region": "central",
+ "planning_area": "Bishan"
+}

@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "l27-auto-service",
+ "place_id": "ChIJj3m6IpIX2jERqNoV0d5o5iU",
+ "place_id_checked_at": "2026-12-02",
+ "name": "L27 Auto Service",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-02",
+ "address": {
+  "block": "",
+  "street": "10 Kaki Bukit Rd 2",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "417868",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-02",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6589562727",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-02"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-02"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-02",
+ "last_verified_at": "2026-12-02",
+ "collector_version": "agent-v5",
+ "estate": "kaki-bukit-industrial-estate",
+ "planning_area": "Bedok",
+ "region": "east",
+ "lat": 1.3389147,
+ "lng": 103.8995195,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-02",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 5,
+  "count": 1,
+  "checked": "2026-12-02",
+  "source": "Google Places",
+  "source_date": "2026-12-02"
+ }
+}

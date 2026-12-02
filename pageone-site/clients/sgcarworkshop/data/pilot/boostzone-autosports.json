@@ -1,0 +1,36 @@
+{
+ "lede": "Boostzone Autosports is a car repair workshop at 9 Sin Ming Industrial Estate Sector C, #01-48. Its Google Maps listing shows opening hours and customer ratings.",
+ "chips": [
+  "Car repair",
+  "Alignment",
+  "Tyres"
+ ],
+ "services": [
+  "Wheel alignment",
+  "Tyre change",
+  "ABS and steering fault diagnosis",
+  "General servicing and repair"
+ ],
+ "themes": "Customers on Google Maps mention wheel alignment and tyre changes, quick diagnosis and repair of ABS and steering warning faults, clear advice without pushy selling, and follow-up checks after the job.",
+ "faqs": [
+  [
+   "What does Boostzone Autosports do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Wheel alignment",
+  "Tyre change",
+  "ABS fault diagnosis and repair"
+ ],
+ "card_rules": "2026-11-05",
+ "makes": [],
+ "makes_note": "Not listed on its public pages. Ask the workshop about your car.",
+ "services_note": "Services customers mention on Google Maps. Ask the workshop for its full list."
+}

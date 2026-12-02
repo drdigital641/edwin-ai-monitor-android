@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "ac-master-auto-tech",
+ "place_id": "ChIJ0QDKERIb2jERVc-a5_CUL8s",
+ "place_id_checked_at": "2026-12-02",
+ "name": "Ac master auto tech",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-02",
+ "address": {
+  "block": "",
+  "street": "Bukit Merah Lane 3, #01-91",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "159719",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-02",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6596956984",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-02"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-02"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-02",
+ "last_verified_at": "2026-12-02",
+ "collector_version": "agent-v5",
+ "estate": "bukit-merah-lane-3",
+ "planning_area": "Bukit Merah",
+ "region": "central",
+ "lat": 1.2853927,
+ "lng": 103.8051893,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-02",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": null,
+  "count": null,
+  "checked": "2026-12-02",
+  "source": "Google Places",
+  "source_date": "2026-12-02"
+ }
+}

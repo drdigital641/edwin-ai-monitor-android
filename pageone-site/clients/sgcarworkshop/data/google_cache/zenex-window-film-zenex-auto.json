@@ -1,0 +1,37 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "point_of_interest",
+  "service",
+  "establishment"
+ ],
+ "rating": 5,
+ "userRatingCount": 66,
+ "websiteUri": "https://www.zenexwindowfilm.com/",
+ "paymentOptions": {
+  "acceptsCreditCards": true,
+  "acceptsDebitCards": true,
+  "acceptsNfc": true
+ },
+ "parkingOptions": {
+  "freeParkingLot": true,
+  "freeGarageParking": true
+ },
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 9:30 AM – 5:30 PM",
+  "Tuesday: 9:30 AM – 5:30 PM",
+  "Wednesday: 9:30 AM – 5:30 PM",
+  "Thursday: 9:30 AM – 5:30 PM",
+  "Friday: 9:30 AM – 5:30 PM",
+  "Saturday: 9:30 AM – 5:30 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 5,
+ "review_themes": "Customers on Google Maps mention solar film that keeps the cabin cooler under the sun, clear advice on film choice, removal of old tint, and checks that the new tint meets LTA rules.",
+ "fetched_at": "2026-12-02",
+ "place_id": "ChIJ4dYeIQA92jERo5wL8TnWohg",
+ "source": "google_places"
+}

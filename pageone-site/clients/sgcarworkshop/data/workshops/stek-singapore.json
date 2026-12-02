@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "stek-singapore",
+ "place_id": "ChIJq4-ZTSUV2jERtkGYeave2Ec",
+ "place_id_checked_at": "2026-12-02",
+ "name": "STEK Singapore",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-02",
+ "address": {
+  "block": "",
+  "street": "11 Yishun Industrial Street 1, #01-112 North Spring BizHub",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "768089",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-02",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6581610131",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-02"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-02"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-02",
+ "last_verified_at": "2026-12-02",
+ "collector_version": "agent-v5",
+ "hold": "hold: duplicate (details in the private hold notes)",
+ "hold_code": "duplicate",
+ "held_on": "2026-12-03",
+ "estate": "yishun-industrial-street-1",
+ "region": "north",
+ "planning_area": "Yishun"
+}
