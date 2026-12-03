@@ -30,8 +30,8 @@ OUT = os.environ.get('RC_OUT', os.path.join(HERE, 'site'))
 SLUG = 'rc-design-build'
 DOMAIN = 'commercialfitout.sg'   # Edwin 24 Oct 2026 12:08 UTC (no DNS yet on 24 Oct)
 LIVE = True            # True only after Edwin's go-ahead and every PENDING item is confirmed
-WA_NUMBER = '6586594553'  # Edwin 24 Oct 2026
-PHONE_DISPLAY = '+65 8659 4553'
+WA_NUMBER = '6591675289'  # Edwin 24 Oct 2026
+PHONE_DISPLAY = '+65 9167 5289'
 ADDR_TEXT = '113 Eunos Ave 3, #04, Gordon Ind Building, Singapore 409838'  # Edwin 25 Oct 2026; floor only, no unit (Edwin 4 Nov 2026)
 ADDR_HTML = '113 Eunos Ave 3, #04<br>Gordon Ind Building<br>Singapore 409838'
 PREVIEW = 'https://pageonesingapore.com/preview/%s/' % SLUG
@@ -878,8 +878,8 @@ def build_static():
 <li><strong>Priorities</strong>: what must be right on day one, and what can wait.</li></ol>
 <p><b>No job is too small.</b> A single wall, room, counter or repair is welcome. Just ask.</p>
 <p class="note">Not sure where to begin? Read <a href="/guides/how-to-brief-a-shop-fit-out/">how to brief a shop fit-out</a> first.</p>''' % (PHONE_DISPLAY, E(w), WA_SVG, PHONE_DISPLAY, ADDR_TEXT)
-    simple('/contact/', 'Contact SG Commercial Fitout | WhatsApp +65 8659 4553', 'WhatsApp SG Commercial Fitout at +65 8659 4553 about your shop, office, F&B or salon space. Send your floor plan, unit photos and opening date.',
-           'Contact us', 'Contact', 'WhatsApp SG Commercial Fitout at +65 8659 4553. No job is too small, so enquiries are welcome. Send a floor plan, a few photos of the unit, what the space is for and your target date, and we will discuss your scope.',
+    simple('/contact/', 'Contact SG Commercial Fitout | WhatsApp +65 9167 5289', 'WhatsApp SG Commercial Fitout at +65 9167 5289 about your shop, office, F&B or salon space. Send your floor plan, unit photos and opening date.',
+           'Contact us', 'Contact', 'WhatsApp SG Commercial Fitout at +65 9167 5289. No job is too small, so enquiries are welcome. Send a floor plan, a few photos of the unit, what the space is for and your target date, and we will discuss your scope.',
            contact, [('/contact/', 'Contact')], 'office-reception', 'Office reception with a curved oak counter (AI design concept)',
            [{'@type': 'ContactPage', 'name': 'Contact SG Commercial Fitout', 'url': abs_url('/contact/')}])
     privacy = '''<p>Last updated 24 October 2026.</p>
