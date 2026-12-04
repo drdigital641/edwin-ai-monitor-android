@@ -1,0 +1,18 @@
+{
+ "keyfile": [
+  406,
+  "<head><title>Not Acceptable!</title></he"
+ ],
+ "https://api.indexnow.org/indexnow": [
+  200,
+  ""
+ ],
+ "https://www.bing.com/indexnow": [
+  200,
+  ""
+ ],
+ "https://yandex.com/indexnow": [
+  202,
+  "{\n  \"success\":true\n}"
+ ]
+}
