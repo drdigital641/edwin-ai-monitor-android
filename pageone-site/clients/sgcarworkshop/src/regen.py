@@ -51,8 +51,16 @@ def stage(job):
 
 
 def _results(path):
+    """Accepts a saved dry run or sync result ({body: {would_change | results}}) or a plain list; paths lose the site prefix."""
     d = json.load(open(path))
-    return d if isinstance(d, list) else d.get('results', [])
+    if isinstance(d, dict):
+        d = d.get('body', d)
+        d = d.get('would_change') or d.get('results') or []
+    for r in d:
+        r['path'] = r['path'].replace('preview/sgcarworkshop/', '', 1)
+        if r.get('live') == 'update':
+            r['status'] = 'update'
+    return d
 
 
 def check(path):
