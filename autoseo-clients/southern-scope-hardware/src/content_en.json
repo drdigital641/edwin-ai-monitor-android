@@ -1,0 +1,496 @@
+{
+ "ui": {
+  "skip": "Skip to content",
+  "menu": "Menu",
+  "lang_aria": "Language",
+  "home": "Home",
+  "nav_tools": "Tools",
+  "nav_machinery": "Machinery",
+  "nav_hardware": "Hardware",
+  "nav_areas": "Areas",
+  "nav_about": "About",
+  "nav_faq": "FAQ",
+  "nav_contact": "Visit us",
+  "call": "Call 07-353 1658",
+  "call_short": "Call us",
+  "call_aria": "Call Southern Scope Hardware on 07-353 1658",
+  "map": "Open in Google Maps",
+  "waze": "Open in Waze",
+  "open_now": "Open now",
+  "closed_now": "Closed now",
+  "closes": "closes",
+  "opens": "opens",
+  "today": "today",
+  "tomorrow": "tomorrow",
+  "days": {
+   "mon": "Monday",
+   "tue": "Tuesday",
+   "wed": "Wednesday",
+   "thu": "Thursday",
+   "fri": "Friday",
+   "sat": "Saturday",
+   "sun": "Sunday"
+  },
+  "closed": "Closed",
+  "hours_h": "Opening hours",
+  "hours_note": "Times from the shop's Google listing. Public holiday hours can differ, so call before a special trip.",
+  "address_label": "Address",
+  "phone_label": "Phone",
+  "footer_shop": "The shop",
+  "footer_site": "This site",
+  "footer_line": "Hardware, tools and hardware machinery in Taman Johor Jaya, Johor Bahru.",
+  "breadcrumb": "Breadcrumb",
+  "related": "More from the shop",
+  "faq_h": "Questions people ask",
+  "cta_h2": "Not sure if we have it? Call before you drive.",
+  "cta_p": "Tell us the item, size and what it is for. We will check and tell you straight.",
+  "areas_from": "Coming from",
+  "area_services_h": "What you can come in for",
+  "area_route_h": "Getting here",
+  "area_tips_h": "Save yourself a wasted trip",
+  "search_label": "Search this site",
+  "search_ph": "Try: drill, ladder, spanner, hours",
+  "search_none": "Nothing found. Call us and ask instead.",
+  "updated": "Facts checked"
+ },
+ "home": {
+  "title": "Hardware & Tools Shop in Taman Johor Jaya, JB | Southern Scope",
+  "desc": "Southern Scope Hardware, 40 Jalan Bakawali 37, Taman Johor Jaya, Johor Bahru. Hand tools, power tools and hardware machinery. Open Mon to Sat. Call 07-353 1658.",
+  "h1": "Hardware & tools in Taman Johor Jaya",
+  "line": "A neighbourhood hardware shop in Johor Bahru. Call, check, come in.",
+  "drawers_h2": "Pull the drawer you need",
+  "drawers_p": "Three counters, one shop. Pick what you came for and read what to bring so you leave with the right part the first time.",
+  "board_h2": "Before you leave the house",
+  "board_items": [
+   "Check today's hours on the board on this page. Saturday closes at 12:45pm and Sunday is closed.",
+   "Call 07-353 1658 with the item name, size and brand if you know it.",
+   "Bring the old part, a clear photo or the measurements. It saves a second trip.",
+   "Say what the job is. The right answer for a home fix and a site job is often different."
+  ],
+  "why_h2": "Why a neighbourhood hardware shop still makes sense",
+  "why_paras": [
+   "A big store sells you a box. A neighbourhood hardware shop helps you finish the job. When something breaks halfway through a repair, you want a counter close to home where you can show the part, ask a question and get an honest answer.",
+   "Southern Scope Hardware Sdn. Bhd. sits on Jalan Bakawali 37 in Taman Johor Jaya, on the east side of Johor Bahru. That makes it a short drive for homeowners, contractors and workshops in the neighbourhoods around it."
+  ],
+  "visit_h2": "Find the shop",
+  "visit_p": "40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru, Johor.",
+  "areas_h2": "Customers come in from around Johor Jaya",
+  "areas_p": "If you are within a short drive of Taman Johor Jaya, the shop is close enough for a quick run during a job.",
+  "faq": [
+   {
+    "q": "Where is Southern Scope Hardware?",
+    "a": "At 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru, Johor. Use the Google Maps or Waze buttons on this page for directions."
+   },
+   {
+    "q": "What are the opening hours?",
+    "a": "Monday to Friday 9am to 5pm, Saturday 9am to 12:45pm, closed on Sunday. Public holiday hours can differ, so call before a special trip."
+   },
+   {
+    "q": "How do I check if an item is in stock?",
+    "a": "Call 07-353 1658 and give the item name, size, brand and what it is for. That is the quickest way to know before you drive over."
+   },
+   {
+    "q": "Do you have a WhatsApp number?",
+    "a": "Not on this site yet. Please call 07-353 1658 for now."
+   }
+  ]
+ },
+ "services": [
+  {
+   "slug": "tools",
+   "name": "Hand tools & power tools",
+   "drawer": "Tools",
+   "short": "Spanners, drivers, measuring, cutting and power tools for home and trade jobs.",
+   "title": "Hand & Power Tools in Johor Jaya, JB | Southern Scope",
+   "desc": "Looking for hand tools or power tools near Taman Johor Jaya, Johor Bahru? How to pick the right tool, what to bring, and how to check stock first. Call 07-353 1658.",
+   "h1": "Hand tools and power tools in Taman Johor Jaya",
+   "lead": "Tools are listed for the shop in business directories. Call first to check the exact tool, size and brand, then come in and see it in your hand.",
+   "sections": [
+    {
+     "h2": "Choosing a hand tool that fits the job",
+     "paras": [
+      "Most hand-tool trouble starts with the wrong size. A spanner that is one size too big rounds a bolt head in seconds, and a screwdriver tip that does not fill the screw slot slips and strips it.",
+      "Before you buy, check three things: the size system (metric millimetres or imperial inches), the drive or tip type, and how much force the job needs. A light household fix and a rusted bolt under a car are very different jobs, even when the size is the same."
+     ],
+     "list": [
+      "Spanners and sockets: count the size stamped on the old bolt head, or measure across the flats.",
+      "Screwdrivers and bits: match the tip (flat, Phillips, Pozidriv, hex, Torx) to the screw head. A photo helps.",
+      "Pliers and cutters: say what you are gripping or cutting (wire, cable tie, sheet, pipe).",
+      "Measuring and marking: say the length and accuracy you need, for example a tape for a room or a square for a cut."
+     ]
+    },
+    {
+     "h2": "Power tools: questions to answer before you buy",
+     "paras": [
+      "A power tool is a bigger spend, so it pays to decide what you need before you look at models. Tell us at the counter how often you will use it and on what material.",
+      "Corded tools suit a fixed workshop with power close by. Cordless tools suit jobs around the house or on site, but you also need to think about the battery and charger, and whether you already own tools on the same battery system."
+     ],
+     "list": [
+      "Material: concrete, brick, tile, wood, metal or plastic. Drilling concrete needs a hammer action and masonry bits.",
+      "Frequency: once in a while at home, or every day on site.",
+      "Power source: corded, or cordless with which battery.",
+      "Accessories: bits, blades and discs that match the tool and the material."
+     ]
+    },
+    {
+     "h2": "Use tools safely",
+     "paras": [
+      "Most workshop injuries come from a worn tool, a missing guard or skipped eye protection. Replace cracked handles and worn bits, keep guards on grinders and saws, and wear eye protection whenever you drill, cut or grind."
+     ],
+     "list": [
+      "Unplug or remove the battery before changing a bit or blade.",
+      "Clamp small work pieces instead of holding them by hand.",
+      "Let a hot disc or bit cool before you touch it."
+     ]
+    }
+   ],
+   "bring_h2": "What to bring to the counter",
+   "bring": [
+    "The old tool or the bolt, screw or part it has to fit",
+    "A clear photo of the job and any size markings",
+    "Measurements in millimetres if you can",
+    "The brand of your battery if you already own cordless tools"
+   ],
+   "faq": [
+    {
+     "q": "Which tool brands do you carry?",
+     "a": "Ranges change, so please call 07-353 1658 and ask for the brand you want. We would rather tell you what is on the shelf today than list something that is not."
+    },
+    {
+     "q": "Can you tell me the size I need?",
+     "a": "Bring the old part or a measurement and we can help you match it at the counter."
+    },
+    {
+     "q": "Do you sell tools for trade use?",
+     "a": "Tell us the job and how often you use the tool, and ask about suitable options when you call."
+    }
+   ]
+  },
+  {
+   "slug": "machinery",
+   "name": "Hardware machinery",
+   "drawer": "Machinery",
+   "short": "Ask about machinery for workshops, sites and small factories near Johor Jaya.",
+   "title": "Hardware Machinery Supplier in Johor Jaya, JB | Southern Scope",
+   "desc": "Hardware machinery near Taman Johor Jaya, Johor Bahru. What to have ready when you ask about a machine, and how to compare options. Call Southern Scope on 07-353 1658.",
+   "h1": "Hardware machinery in Johor Bahru",
+   "lead": "Southern Scope Hardware is listed under hardware machinery. Machines are a bigger decision, so here is what to have ready when you call.",
+   "sections": [
+    {
+     "h2": "Start with the job, not the machine",
+     "paras": [
+      "The best way to ask about any machine is to describe the work: what material, how much of it, how often and where it will be used. Two machines that look the same on paper can behave very differently under daily load.",
+      "Write down the size of the work piece, the output you need per day and who will run the machine. This turns a vague enquiry into an answer you can act on."
+     ],
+     "list": [
+      "Material and size of the work piece",
+      "How many hours a day the machine will run",
+      "Where it will stand: workshop floor, site or factory line",
+      "Who will operate it and their experience"
+     ]
+    },
+    {
+     "h2": "Check the power supply first",
+     "paras": [
+      "Many machines need more power than a normal household socket can safely give. Check whether your site has single-phase or three-phase supply, and the rating of the socket or isolator the machine will use. If you are unsure, ask your electrician before you buy.",
+      "Also measure the floor space and the doorway. A machine that cannot get through the door or has no space around it to work safely is the wrong machine."
+     ],
+     "list": [
+      "Single-phase or three-phase supply",
+      "Socket or isolator rating",
+      "Floor space plus working space around the machine",
+      "Door width and access for delivery"
+     ]
+    },
+    {
+     "h2": "Plan for consumables and upkeep",
+     "paras": [
+      "Every machine needs consumables and care: blades, discs, belts, oil, filters or brushes depending on the type. When you compare options, ask what the machine uses, how often it needs replacing and whether those parts are easy to get in JB.",
+      "Keep the manual, follow the service intervals and fix small noises early. A machine that is looked after lasts longer and is safer to run."
+     ]
+    }
+   ],
+   "bring_h2": "Have this ready when you call",
+   "bring": [
+    "A short description of the job and the material",
+    "Your power supply type, if you know it",
+    "The floor space you have",
+    "A photo or model plate of your current machine if you are replacing one"
+   ],
+   "faq": [
+    {
+     "q": "Which machines can I ask about?",
+     "a": "Call 07-353 1658, describe the job and ask what is available. We do not list specific machines on this site because stock changes."
+    },
+    {
+     "q": "Do you deliver or install machines?",
+     "a": "Please ask when you call. We do not list delivery or installation on this site until it is confirmed."
+    },
+    {
+     "q": "I am replacing an old machine. What should I bring?",
+     "a": "A photo of the model plate and the machine, plus what you liked and did not like about it."
+    }
+   ]
+  },
+  {
+   "slug": "hardware",
+   "name": "Everyday hardware",
+   "drawer": "Hardware",
+   "short": "The small parts that stop a job halfway. Bring the old one and match it here.",
+   "title": "Hardware Shop Near Me, Taman Johor Jaya JB | Southern Scope",
+   "desc": "Everyday hardware in Taman Johor Jaya, Johor Bahru: how to match screws, bolts, fittings and parts first time. Open Mon to Sat. Call 07-353 1658 before you come.",
+   "h1": "Everyday hardware shop in Taman Johor Jaya",
+   "lead": "When a small part stops a job, you need a shop close by. Bring the old part, ask at the counter, and get back to work.",
+   "sections": [
+    {
+     "h2": "Match the part the first time",
+     "paras": [
+      "Small hardware is all about matching. A screw that is a few millimetres too long can go through the other side, and a bolt with the wrong thread will not tighten at all.",
+      "The easiest way is to bring the old part with you. If that is not possible, take a photo next to a ruler, and note the length, the diameter and the head type."
+     ],
+     "list": [
+      "Screws and bolts: length, diameter, thread and head type",
+      "Washers and nuts: inner size to match the bolt",
+      "Hinges, brackets and fixings: count the holes and measure the spacing",
+      "Anything that holds weight: tell us what it is holding"
+     ]
+    },
+    {
+     "h2": "Fixing into concrete, brick, wood or board",
+     "paras": [
+      "What you are fixing into matters as much as what you are hanging. Concrete and brick walls need the right drill bit and wall plug; wood needs a pilot hole for big screws; plasterboard and thin board need fixings made for hollow walls.",
+      "Tell us the wall or surface and the weight of what you are hanging. That decides the fixing, not the other way round."
+     ]
+    },
+    {
+     "h2": "For contractors and workshops",
+     "paras": [
+      "If you are buying for a job rather than a single fix, call ahead with the list and quantities. It gives the counter time to check and saves you waiting on site.",
+      "Keep a photo list of the parts you use often. Next time, a quick call with the photo is all it takes."
+     ]
+    }
+   ],
+   "bring_h2": "What to bring",
+   "bring": [
+    "The old part, or a photo next to a ruler",
+    "Length and diameter in millimetres",
+    "What the part is fixing into, and what it holds",
+    "Quantities if you are buying for a job"
+   ],
+   "faq": [
+    {
+     "q": "Do you sell in small quantities?",
+     "a": "Please ask when you call. Tell us how many you need and we will tell you how it is sold."
+    },
+    {
+     "q": "Can I come in without knowing the exact size?",
+     "a": "Yes. Bring the old part or a clear photo with a ruler next to it and ask at the counter."
+    },
+    {
+     "q": "Are you open on Sunday?",
+     "a": "No. Monday to Friday 9am to 5pm, Saturday 9am to 12:45pm."
+    }
+   ]
+  }
+ ],
+ "about": {
+  "title": "About Southern Scope Hardware, Taman Johor Jaya JB",
+  "desc": "Southern Scope Hardware Sdn. Bhd. is a hardware shop at 40 Jalan Bakawali 37, Taman Johor Jaya, Johor Bahru. Tools, hardware machinery and everyday hardware.",
+  "h1": "About Southern Scope Hardware",
+  "paras": [
+   "Southern Scope Hardware Sdn. Bhd. is a hardware shop in Taman Johor Jaya, on the east side of Johor Bahru. The shop is listed for hardware, tools and hardware machinery, and serves homeowners, tradespeople and workshops in the surrounding neighbourhoods.",
+   "This site keeps things simple: the shop's real address, phone and opening hours, plus practical guides on what to bring so you get the right item the first time.",
+   "We only publish facts we can confirm. You will not find made-up prices, brands or reviews here. If you want to know whether an item is in stock today, the fastest answer is a phone call."
+  ],
+  "facts_h2": "Shop facts",
+  "facts": [
+   [
+    "Registered name",
+    "Southern Scope Hardware Sdn. Bhd."
+   ],
+   [
+    "Type of shop",
+    "Hardware store"
+   ],
+   [
+    "Address",
+    "40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru, Johor"
+   ],
+   [
+    "Phone",
+    "07-353 1658"
+   ]
+  ]
+ },
+ "contact": {
+  "title": "Visit Southern Scope Hardware: Hours & Directions, Johor Jaya",
+  "desc": "Opening hours, address and directions for Southern Scope Hardware, 40 Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru. Call 07-353 1658.",
+  "h1": "Visit the shop",
+  "lead": "Check the hours, call ahead with what you need, then use Maps or Waze to get here.",
+  "tips_h2": "Make the trip count",
+  "tips": [
+   "Call 07-353 1658 first if you need a specific size, brand or quantity.",
+   "Saturday is a short day: the shop closes at 12:45pm.",
+   "Bring the old part or a photo with a ruler next to it."
+  ]
+ },
+ "faq_page": {
+  "title": "FAQ: Southern Scope Hardware, Taman Johor Jaya JB",
+  "desc": "Answers about Southern Scope Hardware in Taman Johor Jaya, Johor Bahru: hours, location, stock checks, tools, machinery and everyday hardware.",
+  "h1": "Questions about the shop",
+  "groups": [
+   {
+    "h2": "Visiting",
+    "items": [
+     {
+      "q": "Where exactly is the shop?",
+      "a": "40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru, Johor."
+     },
+     {
+      "q": "What are the opening hours?",
+      "a": "Monday to Friday 9am to 5pm, Saturday 9am to 12:45pm, closed on Sunday."
+     },
+     {
+      "q": "Are you open on public holidays?",
+      "a": "Holiday hours can differ. Please call 07-353 1658 before you come."
+     }
+    ]
+   },
+   {
+    "h2": "Buying",
+    "items": [
+     {
+      "q": "How do I check stock before I come?",
+      "a": "Call 07-353 1658 with the item, size, brand and what it is for."
+     },
+     {
+      "q": "Why are there no prices on this site?",
+      "a": "Prices change with stock and supply, so we do not publish them. Ask when you call."
+     },
+     {
+      "q": "Do you list brands?",
+      "a": "Not on this site, because ranges change. Ask for the brand you want when you call."
+     }
+    ]
+   },
+   {
+    "h2": "Getting the right part",
+    "items": [
+     {
+      "q": "I do not know the size I need. Can you help?",
+      "a": "Bring the old part, or a clear photo with a ruler next to it, and ask at the counter."
+     },
+     {
+      "q": "What should I tell you about a machine I need?",
+      "a": "The job, the material, how often it will run, your power supply and the floor space."
+     }
+    ]
+   }
+  ]
+ },
+ "areas_hub": {
+  "title": "Hardware Shop Near Permas, Molek, Masai & Austin | Southern Scope",
+  "desc": "Southern Scope Hardware in Taman Johor Jaya is a short drive from Permas Jaya, Taman Molek, Mount Austin, Plentong, Masai, Taman Daya, Tebrau and Pasir Gudang.",
+  "h1": "A hardware shop close to these neighbourhoods",
+  "lead": "The shop is in Taman Johor Jaya. These are some of the nearby areas customers drive in from."
+ },
+ "areas": [
+  {
+   "slug": "permas-jaya",
+   "area": "Permas Jaya",
+   "distance_km": 5,
+   "title": "Hardware Shop Near Permas Jaya, JB | Southern Scope",
+   "desc": "Hardware, tools and hardware machinery near Permas Jaya at Southern Scope Hardware, Taman Johor Jaya. Call 07-353 1658 to check stock before you drive over.",
+   "h1": "Hardware shop near Permas Jaya",
+   "intro": "Permas Jaya sits just south of Taman Johor Jaya, so Southern Scope Hardware is a quick drive when a home fix in your condo or terrace house needs a part you do not have.",
+   "route": "Head north from Permas Jaya towards Taman Johor Jaya and set Google Maps or Waze to 40, Jalan Bakawali 37.",
+   "tip": "Many Permas Jaya homes are high-rise units. Note your wall type (concrete or board) before buying fixings."
+  },
+  {
+   "slug": "taman-molek",
+   "area": "Taman Molek",
+   "distance_km": 4,
+   "title": "Hardware Shop Near Taman Molek, JB | Southern Scope",
+   "desc": "Hardware and tools near Taman Molek at Southern Scope Hardware, Taman Johor Jaya, Johor Bahru. Open Mon to Sat. Call 07-353 1658 before you come.",
+   "h1": "Hardware shop near Taman Molek",
+   "intro": "Taman Molek is a neighbour of Taman Johor Jaya, which puts Southern Scope Hardware within easy reach for weekday repairs and Saturday-morning jobs around the house.",
+   "route": "Set Google Maps or Waze to 40, Jalan Bakawali 37, Taman Johor Jaya. Remember the shop closes at 12:45pm on Saturday.",
+   "tip": "Doing a Saturday job? Call before 12pm so you are not racing the closing time."
+  },
+  {
+   "slug": "mount-austin",
+   "area": "Mount Austin",
+   "distance_km": 6,
+   "title": "Hardware Shop Near Mount Austin, JB | Southern Scope",
+   "desc": "Looking for a hardware shop near Mount Austin? Southern Scope Hardware in Taman Johor Jaya has tools and hardware machinery. Call 07-353 1658.",
+   "h1": "Hardware shop near Mount Austin",
+   "intro": "From Mount Austin, Southern Scope Hardware in Taman Johor Jaya is a short drive south, handy for renovation touch-ups, shop fit-outs and household repairs.",
+   "route": "Use Google Maps or Waze with the address 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru.",
+   "tip": "For renovation jobs, call ahead with your list and quantities so the counter can check before you arrive."
+  },
+  {
+   "slug": "plentong",
+   "area": "Plentong",
+   "distance_km": 5,
+   "title": "Hardware Shop Near Plentong, JB | Southern Scope",
+   "desc": "Hardware, tools and hardware machinery near Plentong at Southern Scope Hardware, Taman Johor Jaya, Johor Bahru. Call 07-353 1658 to check first.",
+   "h1": "Hardware shop near Plentong",
+   "intro": "Plentong's workshops and light-industry units often need tools and machinery advice at short notice, and Southern Scope Hardware in Taman Johor Jaya is close by.",
+   "route": "Set Google Maps or Waze to 40, Jalan Bakawali 37, Taman Johor Jaya.",
+   "tip": "Replacing a workshop machine? Bring a photo of the model plate and know your power supply."
+  },
+  {
+   "slug": "masai",
+   "area": "Masai",
+   "distance_km": 10,
+   "title": "Hardware Shop Near Masai, Johor | Southern Scope",
+   "desc": "Southern Scope Hardware in Taman Johor Jaya, JB serves customers from Masai: tools, hardware machinery and everyday hardware. Call 07-353 1658.",
+   "h1": "Hardware shop for customers from Masai",
+   "intro": "Coming in from Masai, a phone call first makes the drive to Taman Johor Jaya worthwhile: check the item, then pick it up at Southern Scope Hardware.",
+   "route": "Head west towards Johor Bahru and set Google Maps or Waze to 40, Jalan Bakawali 37, Taman Johor Jaya.",
+   "tip": "Ask for everything on your list in one call so one trip covers the job."
+  },
+  {
+   "slug": "taman-daya",
+   "area": "Taman Daya",
+   "distance_km": 7,
+   "title": "Hardware Shop Near Taman Daya, JB | Southern Scope",
+   "desc": "Hardware and tools near Taman Daya at Southern Scope Hardware, Taman Johor Jaya, Johor Bahru. Open Mon to Sat. Call 07-353 1658.",
+   "h1": "Hardware shop near Taman Daya",
+   "intro": "For Taman Daya households and small businesses, Southern Scope Hardware in Taman Johor Jaya is a nearby option for tools and the small parts that keep repairs moving.",
+   "route": "Use Google Maps or Waze with the address 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru.",
+   "tip": "Bring the old part. Matching it at the counter beats guessing a size."
+  },
+  {
+   "slug": "tebrau",
+   "area": "Tebrau",
+   "distance_km": 6,
+   "title": "Hardware Shop Near Tebrau, JB | Southern Scope",
+   "desc": "Southern Scope Hardware in Taman Johor Jaya is close to Tebrau: hand tools, power tools and hardware machinery. Call 07-353 1658 to check stock.",
+   "h1": "Hardware shop near Tebrau",
+   "intro": "Tebrau residents and businesses can reach Southern Scope Hardware in Taman Johor Jaya quickly, whether it is a power tool question or a single missing bolt.",
+   "route": "Set Google Maps or Waze to 40, Jalan Bakawali 37, Taman Johor Jaya.",
+   "tip": "Buying a power tool? Know the material you will drill or cut, and the battery brand you already own."
+  },
+  {
+   "slug": "pasir-gudang",
+   "area": "Pasir Gudang",
+   "distance_km": 18,
+   "title": "Hardware Shop for Pasir Gudang | Southern Scope, Johor Jaya",
+   "desc": "Southern Scope Hardware in Taman Johor Jaya serves customers from Pasir Gudang: tools and hardware machinery. Call 07-353 1658 before the drive.",
+   "h1": "Hardware machinery and tools for Pasir Gudang customers",
+   "intro": "Pasir Gudang's factories and contractors can call Southern Scope Hardware in Taman Johor Jaya about tools and hardware machinery before making the drive into Johor Bahru.",
+   "route": "Drive towards Johor Bahru and set Google Maps or Waze to 40, Jalan Bakawali 37, Taman Johor Jaya.",
+   "tip": "For machinery, have the job, material, daily hours and power supply ready when you call."
+  }
+ ],
+ "privacy": {
+  "title": "Privacy | Southern Scope Hardware",
+  "desc": "How Southern Scope Hardware's website handles your information under Malaysia's PDPA 2010."
+ },
+ "e404": {
+  "title": "Page not found | Southern Scope Hardware",
+  "h1": "That drawer is empty",
+  "p": "The page you wanted is not here. Try the links below or call the shop on 07-353 1658."
+ }
+}

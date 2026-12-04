@@ -1,0 +1,496 @@
+{
+ "ui": {
+  "skip": "跳至内容",
+  "menu": "菜单",
+  "lang_aria": "语言",
+  "home": "首页",
+  "nav_tools": "工具",
+  "nav_machinery": "机械",
+  "nav_hardware": "五金",
+  "nav_areas": "服务区域",
+  "nav_about": "关于我们",
+  "nav_faq": "常见问题",
+  "nav_contact": "来店资讯",
+  "call": "致电 07-353 1658",
+  "call_short": "致电我们",
+  "call_aria": "致电 Southern Scope Hardware，号码 07-353 1658",
+  "map": "在 Google Maps 中打开",
+  "waze": "在 Waze 中打开",
+  "open_now": "现在营业",
+  "closed_now": "现在休息",
+  "closes": "关门",
+  "opens": "开门",
+  "today": "今天",
+  "tomorrow": "明天",
+  "days": {
+   "mon": "星期一",
+   "tue": "星期二",
+   "wed": "星期三",
+   "thu": "星期四",
+   "fri": "星期五",
+   "sat": "星期六",
+   "sun": "星期日"
+  },
+  "closed": "休息",
+  "hours_h": "营业时间",
+  "hours_note": "时间来自店铺的 Google 商家资料。公共假期的营业时间可能不同，特意前来前请先致电。",
+  "address_label": "地址",
+  "phone_label": "电话",
+  "footer_shop": "店铺",
+  "footer_site": "本网站",
+  "footer_line": "专营五金、工具和五金机械，位于 Taman Johor Jaya, Johor Bahru。",
+  "breadcrumb": "页面路径",
+  "related": "店里的更多内容",
+  "faq_h": "大家常问的问题",
+  "cta_h2": "不确定有没有货？出门前先致电。",
+  "cta_p": "告诉我们物品、尺寸和用途。我们会帮您查看，并直接告诉您结果。",
+  "areas_from": "来自",
+  "area_services_h": "您可以来这里办的事",
+  "area_route_h": "如何前来",
+  "area_tips_h": "避免白跑一趟",
+  "search_label": "搜索本网站",
+  "search_ph": "例如：钻头、梯子、扳手、营业时间",
+  "search_none": "找不到结果。请致电我们直接询问。",
+  "updated": "资料已核实"
+ },
+ "home": {
+  "title": "Taman Johor Jaya 五金工具店，JB | Southern Scope",
+  "desc": "Southern Scope Hardware，地址 40 Jalan Bakawali 37, Taman Johor Jaya, Johor Bahru。供应手工具、电动工具和五金机械。星期一至星期六营业。电话 07-353 1658。",
+  "h1": "Taman Johor Jaya 的五金与工具",
+  "line": "位于 Johor Bahru 的街坊五金店。致电、查询、到店。",
+  "drawers_h2": "选择您需要的部分",
+  "drawers_p": "三个柜台，一间店。选择您要找的东西，阅读需要带什么，第一次就能带走正确的零件。",
+  "board_h2": "出门前",
+  "board_items": [
+   "请在本页的看板上查看今天的营业时间。星期六下午 12:45 关门，星期日休息。",
+   "致电 07-353 1658，告诉我们物品名称、尺寸，如果知道的话也请提供品牌。",
+   "带上旧零件、清晰的照片或尺寸。这样可以省去第二趟。",
+   "告诉我们要做什么工作。家居维修和工地工程所需的答案通常不同。"
+  ],
+  "why_h2": "为什么街坊五金店仍然有用",
+  "why_paras": [
+   "大型商店卖给您的是一个盒子。街坊五金店则帮您把工作完成。维修到一半出了问题时，您需要一个离家近的柜台，可以拿出零件给店员看、提问，并得到诚实的答复。",
+   "Southern Scope Hardware Sdn. Bhd. 位于 Taman Johor Jaya 的 Jalan Bakawali 37，在 Johor Bahru 东部。附近社区的屋主、承包商和工作坊开车很快就能到。"
+  ],
+  "visit_h2": "找到店铺",
+  "visit_p": "40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru, Johor.",
+  "areas_h2": "顾客来自 Johor Jaya 周边",
+  "areas_p": "如果您住在 Taman Johor Jaya 附近，开车很快就能到，工作途中顺路拿点东西很方便。",
+  "faq": [
+   {
+    "q": "Southern Scope Hardware 在哪里？",
+    "a": "地址：40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru, Johor。请使用本页的 Google Maps 或 Waze 按钮获取路线。"
+   },
+   {
+    "q": "营业时间是什么？",
+    "a": "星期一至星期五早上 9 点至下午 5 点，星期六早上 9 点至下午 12:45，星期日休息。公共假期的时间可能不同，特意前来前请先致电。"
+   },
+   {
+    "q": "怎么查询货品是否有库存？",
+    "a": "请致电 07-353 1658，告诉我们物品名称、尺寸、品牌和用途。这是出门前最快的确认方式。"
+   },
+   {
+    "q": "有 WhatsApp 号码吗？",
+    "a": "本网站暂未提供。目前请致电 07-353 1658。"
+   }
+  ]
+ },
+ "services": [
+  {
+   "slug": "tools",
+   "name": "手工具与电动工具",
+   "drawer": "工具",
+   "short": "适用于家居和专业工作的扳手、螺丝批、量具、切割工具和电动工具。",
+   "title": "Johor Jaya 手动与电动工具，JB | Southern Scope",
+   "desc": "在 Taman Johor Jaya, Johor Bahru 附近寻找手工具或电动工具？了解如何选对工具、需要带什么，以及如何先查询库存。电话 07-353 1658。",
+   "h1": "Taman Johor Jaya 的手工具与电动工具",
+   "lead": "这些工具已列在商业目录中。请先致电确认确切的工具、尺寸和品牌，然后到店亲手看看。",
+   "sections": [
+    {
+     "h2": "选择适合工作的手工具",
+     "paras": [
+      "手工具的大多数问题都源于尺寸不对。大一号的扳手几秒钟就能把螺栓头磨圆，螺丝批头如果没有完全卡进螺丝槽，就会打滑并把螺丝弄坏。",
+      "购买前请确认三件事：尺寸制式（公制毫米或英制英寸）、驱动或刀头类型，以及工作所需的力道。即使尺寸相同，家居轻度维修和汽车底下生锈的螺栓，也是完全不同的工作。"
+     ],
+     "list": [
+      "扳手和套筒：数一数旧螺栓头上的尺寸，或量取对边距离。",
+      "螺丝批和批头：将刀头（一字、Phillips、Pozidriv、六角、Torx）与螺丝头对应。附上照片会有帮助。",
+      "钳子和剪刀：说明您要夹或剪的是什么（电线、扎带、铁皮、水管）。",
+      "量度与划线：说明您需要的长度和精度，例如房间用的卷尺，或切割用的角尺。"
+     ]
+    },
+    {
+     "h2": "电动工具：购买前需要回答的问题",
+     "paras": [
+      "电动工具的花费较大，因此在看型号之前先决定需求会更划算。请在柜台告诉我们您会多常使用，以及用于什么材料。",
+      "有线工具适合电源就近的固定工场。无线工具适合家中或工地的工作，但您也要考虑电池和充电器，以及您是否已经拥有同一电池系统的工具。"
+     ],
+     "list": [
+      "材料：混凝土、砖、瓷砖、木材、金属或塑料。钻混凝土需要冲击功能和石材钻头。",
+      "使用频率：偶尔在家中使用，还是每天在工地使用。",
+      "电源：有线，或无线并说明电池型号。",
+      "配件：与工具和材料相配的钻头、刀片和砂轮片。"
+     ]
+    },
+    {
+     "h2": "安全使用工具",
+     "paras": [
+      "工场内的伤害大多来自磨损的工具、缺少的防护罩或没有戴护目镜。请更换破裂的手柄和磨损的钻头，保持研磨机和锯具上的防护罩，钻孔、切割或打磨时务必戴上护目镜。"
+     ],
+     "list": [
+      "更换钻头或刀片前，先拔掉电源或取出电池。",
+      "小型工件请用夹具固定，不要用手拿着。",
+      "让发热的砂轮片或钻头冷却后再触摸。"
+     ]
+    }
+   ],
+   "bring_h2": "到柜台时请带上",
+   "bring": [
+    "旧工具，或需要配对的螺栓、螺丝或零件",
+    "工作的清晰照片和任何尺寸标记",
+    "如果可以，请提供毫米单位的尺寸",
+    "如果您已有无线工具，请提供电池品牌"
+   ],
+   "faq": [
+    {
+     "q": "您卖哪些工具品牌？",
+     "a": "产品系列会变动，请致电 07-353 1658 并询问您想要的品牌。与其列出没有的东西，我们更愿意告诉您今天架上有什么。"
+    },
+    {
+     "q": "您能告诉我需要的尺寸吗？",
+     "a": "请带上旧零件或测量数据，我们可以在柜台帮您配对。"
+    },
+    {
+     "q": "您卖专业用的工具吗？",
+     "a": "请告诉我们工作内容和使用频率，致电时询问合适的选择。"
+    }
+   ]
+  },
+  {
+   "slug": "machinery",
+   "name": "五金机械",
+   "drawer": "机械",
+   "short": "欢迎咨询 Johor Jaya 附近工场、工地和小型工厂所需的机械。",
+   "title": "Johor Jaya 五金机械供应商，JB | Southern Scope",
+   "desc": "Taman Johor Jaya, Johor Bahru 附近的五金机械。询问机器时需要准备什么，以及如何比较不同选择。请致电 Southern Scope，电话 07-353 1658。",
+   "h1": "Johor Bahru 的五金机械",
+   "lead": "Southern Scope Hardware 列在五金机械项下。机器属于较大的决定，因此以下是您致电时需要准备的内容。",
+   "sections": [
+    {
+     "h2": "从工作开始，而不是从机器开始",
+     "paras": [
+      "询问任何机器的最佳方式，是描述工作内容：加工什么材料、数量多少、多久一次，以及在哪里使用。纸上看起来相同的两台机器，在日常负荷下的表现可能截然不同。",
+      "请记下工件尺寸、每天需要的产量，以及由谁来操作机器。这样您的询问就会变成可以据此行动的答案。"
+     ],
+     "list": [
+      "材料和工件尺寸",
+      "机器每天运行多少小时",
+      "放在哪里：工场地面、工地或生产线",
+      "由谁操作，以及他们的经验"
+     ]
+    },
+    {
+     "h2": "先检查电源",
+     "paras": [
+      "许多机器需要的电力超过一般家用插座能安全提供的量。请确认您的工地是单相还是三相电源，以及机器将使用的插座或隔离开关的额定值。如果不确定，请在购买前咨询电工。",
+      "也请量度地面空间和门口宽度。无法通过门口，或周围没有足够空间安全操作的机器，就是不适合的机器。"
+     ],
+     "list": [
+      "单相或三相电源",
+      "插座或隔离开关的额定值",
+      "地面空间，加上机器周围的工作空间",
+      "门宽和送货通道"
+     ]
+    },
+    {
+     "h2": "规划耗材与保养",
+     "paras": [
+      "每台机器都需要耗材和保养：视类型而定，可能包括刀片、砂轮片、皮带、油、滤网或碳刷。比较不同选择时，请询问机器使用什么耗材、多久需要更换，以及这些零件在 JB 是否容易买到。",
+      "保留说明书，按照保养周期进行保养，并尽早处理细小的异响。保养得当的机器寿命更长，操作也更安全。"
+     ]
+    }
+   ],
+   "bring_h2": "致电时请先准备好",
+   "bring": [
+    "工作和材料的简短描述",
+    "您的电源类型（如果知道）",
+    "您可用的地面空间",
+    "如果是更换旧机器，请提供目前机器的照片或铭牌"
+   ],
+   "faq": [
+    {
+     "q": "我可以咨询哪些机器？",
+     "a": "请致电 07-353 1658，描述工作内容并询问有什么可用。由于库存会变动，本网站不列出具体机器。"
+    },
+    {
+     "q": "你们提供送货或安装服务吗？",
+     "a": "请在致电时询问。在确认之前，本网站不会列出送货或安装服务。"
+    },
+    {
+     "q": "我要更换旧机器，应该带什么？",
+     "a": "机器及其铭牌的照片，以及您喜欢和不喜欢它的哪些地方。"
+    }
+   ]
+  },
+  {
+   "slug": "hardware",
+   "name": "日常五金",
+   "drawer": "五金",
+   "short": "让工作中途停顿的小零件。带上旧的，在这里配对。",
+   "title": "Taman Johor Jaya 五金店，JB | Southern Scope",
+   "desc": "Taman Johor Jaya, Johor Bahru 的日常五金：如何一次配对成功的螺丝、螺栓、配件和零件。星期一至星期六营业。到店前请先致电 07-353 1658。",
+   "h1": "Taman Johor Jaya 的日常五金店",
+   "lead": "当小零件导致工作停顿时，您需要附近的店铺。带上旧零件，在柜台询问，然后继续工作。",
+   "sections": [
+    {
+     "h2": "一次就配对正确的零件",
+     "paras": [
+      "小五金的关键在于配对。比预期长几毫米的螺丝可能会穿透另一面，而螺纹不对的螺栓根本无法拧紧。",
+      "最简单的方法是带上旧零件。如果无法带上，请在尺子旁边拍一张照片，并记下长度、直径和头部类型。"
+     ],
+     "list": [
+      "螺丝和螺栓：长度、直径、螺纹和头部类型",
+      "垫圈和螺母：内径需与螺栓相配",
+      "铰链、支架和固定件：数一数孔位，并量度孔距",
+      "任何承重的部件：请告诉我们它要承受什么"
+     ]
+    },
+    {
+     "h2": "固定到混凝土、砖、木材或板材上",
+     "paras": [
+      "您要固定的材料与您要挂的东西同样重要。混凝土和砖墙需要合适的钻头和膨胀螺塞；木材在使用大螺丝时需要先钻导孔；石膏板和薄板则需要专为空心墙设计的固定件。",
+      "请告诉我们墙面或表面的材质，以及您要挂的东西的重量。这决定了应该用什么固定件，而不是反过来。"
+     ]
+    },
+    {
+     "h2": "适用于承包商和工场",
+     "paras": [
+      "如果您是为某项工作而购买，而不只是单次维修，请先致电并提供清单和数量。这样柜台就有时间查询，您也不用在工地等待。",
+      "请保留一份您常用零件的照片清单。下次只需一个简短电话，附上照片即可。"
+     ]
+    }
+   ],
+   "bring_h2": "请带上",
+   "bring": [
+    "旧零件，或在尺子旁边的照片",
+    "长度和直径（毫米）",
+    "零件要固定到什么上面，以及它要承受什么",
+    "如果是为某项工作购买，请提供数量"
+   ],
+   "faq": [
+    {
+     "q": "你们接受小数量购买吗？",
+     "a": "请在致电时询问。告诉我们您需要多少，我们会告诉您如何出售。"
+    },
+    {
+     "q": "我不知道确切尺寸，可以直接前来吗？",
+     "a": "可以。请带上旧零件，或拍一张清晰的照片，并在旁边放一把尺子，然后在柜台询问。"
+    },
+    {
+     "q": "星期日营业吗？",
+     "a": "不营业。星期一至星期五早上 9 点至下午 5 点，星期六早上 9 点至下午 12:45。"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "title": "关于 Southern Scope Hardware，Taman Johor Jaya JB",
+  "desc": "Southern Scope Hardware Sdn. Bhd. 是位于 40 Jalan Bakawali 37, Taman Johor Jaya, Johor Bahru 的五金店，供应工具、五金机械和日常五金。",
+  "h1": "关于 Southern Scope Hardware",
+  "paras": [
+   "Southern Scope Hardware Sdn. Bhd. 是位于 Taman Johor Jaya 的五金店，地处 Johor Bahru 东区。本店经营五金、工具和五金机械，服务周边街区的屋主、技工和工场。",
+   "本网站保持简单：提供店铺真实的地址、电话和营业时间，以及关于带什么东西才能第一次就买对的实用指南。",
+   "我们只发布能够核实的资料。这里不会有虚构的价格、品牌或评价。如果您想知道某件物品今天是否有货，最快的方法是致电。"
+  ],
+  "facts_h2": "店铺资料",
+  "facts": [
+   [
+    "注册名称",
+    "Southern Scope Hardware Sdn. Bhd."
+   ],
+   [
+    "店铺类型",
+    "五金店"
+   ],
+   [
+    "地址",
+    "40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru, Johor"
+   ],
+   [
+    "电话",
+    "07-353 1658"
+   ]
+  ]
+ },
+ "contact": {
+  "title": "到访 Southern Scope Hardware：营业时间与路线，Johor Jaya",
+  "desc": "Southern Scope Hardware 的营业时间、地址和路线，地址为 40 Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru。电话 07-353 1658。",
+  "h1": "到店参观",
+  "lead": "请先查看营业时间，把需要的东西致电确认，然后使用 Maps 或 Waze 前来。",
+  "tips_h2": "让这趟行程有收获",
+  "tips": [
+   "如果您需要特定尺寸、品牌或数量，请先致电 07-353 1658。",
+   "星期六营业时间较短：店铺下午 12:45 关门。",
+   "带上旧零件，或附有尺子的照片。"
+  ]
+ },
+ "faq_page": {
+  "title": "常见问题：Southern Scope Hardware，Taman Johor Jaya JB",
+  "desc": "关于 Taman Johor Jaya, Johor Bahru 的 Southern Scope Hardware 的解答：营业时间、位置、库存查询、工具、机械和日常五金。",
+  "h1": "关于店铺的问题",
+  "groups": [
+   {
+    "h2": "到访",
+    "items": [
+     {
+      "q": "店铺确切位置在哪里？",
+      "a": "40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru, Johor。"
+     },
+     {
+      "q": "营业时间是什么？",
+      "a": "星期一至星期五早上 9 点至下午 5 点，星期六早上 9 点至下午 12:45，星期日休息。"
+     },
+     {
+      "q": "公共假期会营业吗？",
+      "a": "假期时间可能不同。请在前来前致电 07-353 1658。"
+     }
+    ]
+   },
+   {
+    "h2": "购买",
+    "items": [
+     {
+      "q": "来店前如何查询库存？",
+      "a": "请致电 07-353 1658，告知物品、尺寸、品牌和用途。"
+     },
+     {
+      "q": "为什么本网站没有价格？",
+      "a": "价格会随库存和供应变动，因此我们不公布。请致电询问。"
+     },
+     {
+      "q": "你们有列出品牌吗？",
+      "a": "本网站没有，因为产品系列会变动。致电时请询问您想要的品牌。"
+     }
+    ]
+   },
+   {
+    "h2": "取得正确的零件",
+    "items": [
+     {
+      "q": "我不知道需要的尺寸，能帮忙吗？",
+      "a": "请带上旧零件，或附有尺子的清晰照片，然后在柜台询问。"
+     },
+     {
+      "q": "我需要机器，应该告诉你们什么？",
+      "a": "工作内容、材料、每天运行多久、您的电源和地面空间。"
+     }
+    ]
+   }
+  ]
+ },
+ "areas_hub": {
+  "title": "Permas、Molek、Masai 与 Austin 附近的五金店 | Southern Scope",
+  "desc": "Taman Johor Jaya 的 Southern Scope Hardware 距离 Permas Jaya、Taman Molek、Mount Austin、Plentong、Masai、Taman Daya、Tebrau 和 Pasir Gudang 只有短短车程。",
+  "h1": "这些街区附近的五金店",
+  "lead": "本店位于 Taman Johor Jaya。以下是顾客驾车前来的一些附近地区。"
+ },
+ "areas": [
+  {
+   "slug": "permas-jaya",
+   "area": "Permas Jaya",
+   "distance_km": 5,
+   "title": "Permas Jaya 附近的五金店，JB | Southern Scope",
+   "desc": "Southern Scope Hardware 位于 Taman Johor Jaya，服务 Permas Jaya 附近的顾客：五金、工具和五金机械。出发前请致电 07-353 1658 查询库存。",
+   "h1": "Permas Jaya 附近的五金店",
+   "intro": "Permas Jaya 紧邻 Taman Johor Jaya 南面，因此当您的公寓或排屋维修需要的零件手边没有时，Southern Scope Hardware 开车很快就能到。",
+   "route": "从 Permas Jaya 向北开往 Taman Johor Jaya，并将 Google Maps 或 Waze 设定为 40, Jalan Bakawali 37。",
+   "tip": "Permas Jaya 有很多是高层住宅单位。购买固定件前，请先确认墙体类型（混凝土或板材）。"
+  },
+  {
+   "slug": "taman-molek",
+   "area": "Taman Molek",
+   "distance_km": 4,
+   "title": "Taman Molek 附近的五金店，JB | Southern Scope",
+   "desc": "Taman Molek 附近的五金和工具，由 Taman Johor Jaya, Johor Bahru 的 Southern Scope Hardware 提供。星期一至星期六营业。到店前请先致电 07-353 1658。",
+   "h1": "Taman Molek 附近的五金店",
+   "intro": "Taman Molek 与 Taman Johor Jaya 相邻，因此 Southern Scope Hardware 很方便前往，无论是平日的维修，还是周六上午在家中的小工程都适合。",
+   "route": "将 Google Maps 或 Waze 设定为 40, Jalan Bakawali 37, Taman Johor Jaya。请记得店铺周六下午 12:45 关门。",
+   "tip": "周六要做工程？请在中午 12 点前致电，免得赶在关门前匆忙。"
+  },
+  {
+   "slug": "mount-austin",
+   "area": "Mount Austin",
+   "distance_km": 6,
+   "title": "Mount Austin 附近的五金店，JB | Southern Scope",
+   "desc": "在找 Mount Austin 附近的五金店？位于 Taman Johor Jaya 的 Southern Scope Hardware 有工具和五金机械。电话 07-353 1658。",
+   "h1": "Mount Austin 附近的五金店",
+   "intro": "从 Mount Austin 出发，位于 Taman Johor Jaya 的 Southern Scope Hardware 向南驾车即可到达，适合装修收尾、店铺装修和家居维修。",
+   "route": "使用 Google Maps 或 Waze，输入地址 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru。",
+   "tip": "装修工程请先致电，并附上清单和数量，这样柜台可以在您到达前先查询。"
+  },
+  {
+   "slug": "plentong",
+   "area": "Plentong",
+   "distance_km": 5,
+   "title": "Plentong 附近的五金店，JB | Southern Scope",
+   "desc": "Plentong 附近的五金、工具和五金机械，由 Taman Johor Jaya, Johor Bahru 的 Southern Scope Hardware 提供。出发前请致电 07-353 1658 确认。",
+   "h1": "Plentong 附近的五金店",
+   "intro": "Plentong 的工场和轻工业单位常需要在短时间内获得工具和机械建议，而位于 Taman Johor Jaya 的 Southern Scope Hardware 就在附近。",
+   "route": "将 Google Maps 或 Waze 设定为 40, Jalan Bakawali 37, Taman Johor Jaya。",
+   "tip": "要更换工场机器？请带上机器铭牌的照片，并确认您的电源。"
+  },
+  {
+   "slug": "masai",
+   "area": "Masai",
+   "distance_km": 10,
+   "title": "Masai 附近的五金店，Johor | Southern Scope",
+   "desc": "Taman Johor Jaya, JB 的 Southern Scope Hardware 服务来自 Masai 的顾客：工具、五金机械和日常五金。开车前请致电 07-353 1658。",
+   "h1": "为 Masai 顾客服务的五金店",
+   "intro": "如果从 Masai 出发，先致电会让前往 Taman Johor Jaya 的行程更有价值：先确认物品，再到 Southern Scope Hardware 取货。",
+   "route": "向西开往 Johor Bahru，并将 Google Maps 或 Waze 设定为 40, Jalan Bakawali 37, Taman Johor Jaya。",
+   "tip": "一次致电询问清单上的所有物品，这样一趟就能完成工作。"
+  },
+  {
+   "slug": "taman-daya",
+   "area": "Taman Daya",
+   "distance_km": 7,
+   "title": "Taman Daya 附近的五金店，JB | Southern Scope",
+   "desc": "Taman Daya 附近的五金和工具，由 Taman Johor Jaya, Johor Bahru 的 Southern Scope Hardware 提供。星期一至星期六营业。电话 07-353 1658。",
+   "h1": "Taman Daya 附近的五金店",
+   "intro": "对于 Taman Daya 的家庭和小型生意来说，位于 Taman Johor Jaya 的 Southern Scope Hardware 是附近的选择，可提供工具以及让维修顺利进行的小零件。",
+   "route": "使用 Google Maps 或 Waze，输入地址 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru。",
+   "tip": "带上旧零件。在柜台配对，比凭感觉猜尺寸更可靠。"
+  },
+  {
+   "slug": "tebrau",
+   "area": "Tebrau",
+   "distance_km": 6,
+   "title": "Tebrau 附近的五金店，JB | Southern Scope",
+   "desc": "位于 Taman Johor Jaya 的 Southern Scope Hardware 靠近 Tebrau：手工具、电动工具和五金机械。电话 07-353 1658 查询库存。",
+   "h1": "Tebrau 附近的五金店",
+   "intro": "Tebrau 的居民和生意人可以快速到达位于 Taman Johor Jaya 的 Southern Scope Hardware，无论是电动工具的问题，还是缺少一个螺栓。",
+   "route": "将 Google Maps 或 Waze 设定为 40, Jalan Bakawali 37, Taman Johor Jaya。",
+   "tip": "购买电动工具？请先了解您要钻或切割的材料，以及您已拥有的电池品牌。"
+  },
+  {
+   "slug": "pasir-gudang",
+   "area": "Pasir Gudang",
+   "distance_km": 18,
+   "title": "Pasir Gudang 的五金店 | Southern Scope, Johor Jaya",
+   "desc": "位于 Taman Johor Jaya 的 Southern Scope Hardware 服务来自 Pasir Gudang 的顾客：工具和五金机械。开车前请致电 07-353 1658。",
+   "h1": "为 Pasir Gudang 顾客提供的五金机械与工具",
+   "intro": "Pasir Gudang 的工厂和承包商可以在驾车前往 Johor Bahru 之前，先致电位于 Taman Johor Jaya 的 Southern Scope Hardware，咨询工具和五金机械。",
+   "route": "驾车前往 Johor Bahru，并将 Google Maps 或 Waze 设定为 40, Jalan Bakawali 37, Taman Johor Jaya。",
+   "tip": "选购机器时，致电前请先准备好工作内容、材料、每日运行时间和电源。"
+  }
+ ],
+ "privacy": {
+  "title": "私隐政策 | Southern Scope Hardware",
+  "desc": "Southern Scope Hardware 网站依据马来西亚 2010 年个人资料保护法（PDPA）处理您资料的方式。"
+ },
+ "e404": {
+  "title": "页面不存在 | Southern Scope Hardware",
+  "h1": "这个抽屉是空的",
+  "p": "您要找的页面不在这里。请试试下方的链接，或致电店铺 07-353 1658。"
+ }
+}

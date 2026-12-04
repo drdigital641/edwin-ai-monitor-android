@@ -1,0 +1,496 @@
+{
+ "ui": {
+  "skip": "Langkau ke kandungan",
+  "menu": "Menu",
+  "lang_aria": "Bahasa",
+  "home": "Laman utama",
+  "nav_tools": "Peralatan",
+  "nav_machinery": "Jentera",
+  "nav_hardware": "Perkakasan",
+  "nav_areas": "Kawasan",
+  "nav_about": "Tentang",
+  "nav_faq": "Soalan lazim",
+  "nav_contact": "Lawati kami",
+  "call": "Telefon 07-353 1658",
+  "call_short": "Telefon kami",
+  "call_aria": "Telefon Southern Scope Hardware di 07-353 1658",
+  "map": "Buka dalam Google Maps",
+  "waze": "Buka dalam Waze",
+  "open_now": "Buka sekarang",
+  "closed_now": "Tutup sekarang",
+  "closes": "tutup",
+  "opens": "buka",
+  "today": "hari ini",
+  "tomorrow": "esok",
+  "days": {
+   "mon": "Isnin",
+   "tue": "Selasa",
+   "wed": "Rabu",
+   "thu": "Khamis",
+   "fri": "Jumaat",
+   "sat": "Sabtu",
+   "sun": "Ahad"
+  },
+  "closed": "Tutup",
+  "hours_h": "Waktu operasi",
+  "hours_note": "Waktu diambil dari senarai Google kedai. Waktu cuti umum mungkin berbeza, jadi telefon dahulu sebelum datang khas.",
+  "address_label": "Alamat",
+  "phone_label": "Telefon",
+  "footer_shop": "Kedai",
+  "footer_site": "Laman ini",
+  "footer_line": "Perkakasan, peralatan dan jentera perkakasan di Taman Johor Jaya, Johor Bahru.",
+  "breadcrumb": "Laluan halaman",
+  "related": "Lagi daripada kedai",
+  "faq_h": "Soalan yang sering ditanya",
+  "cta_h2": "Tidak pasti kami ada atau tidak? Telefon dahulu sebelum memandu.",
+  "cta_p": "Beritahu kami barangnya, saiznya dan kegunaannya. Kami akan semak dan beritahu anda dengan jujur.",
+  "areas_from": "Datang dari",
+  "area_services_h": "Apa yang boleh anda dapatkan di sini",
+  "area_route_h": "Cara ke sini",
+  "area_tips_h": "Elakkan perjalanan yang sia-sia",
+  "search_label": "Cari dalam laman ini",
+  "search_ph": "Cuba: gerudi, tangga, spanar, waktu",
+  "search_none": "Tiada hasil. Sila telefon kami dan tanya terus.",
+  "updated": "Fakta telah disemak"
+ },
+ "home": {
+  "title": "Kedai Perkakasan & Peralatan di Taman Johor Jaya, JB | Southern Scope",
+  "desc": "Southern Scope Hardware, 40 Jalan Bakawali 37, Taman Johor Jaya, Johor Bahru. Peralatan tangan, peralatan kuasa dan jentera perkakasan. Buka Isnin hingga Sabtu. Telefon 07-353 1658.",
+  "h1": "Perkakasan & peralatan di Taman Johor Jaya",
+  "line": "Kedai perkakasan kejiranan di Johor Bahru. Telefon, semak, kemudian datang.",
+  "drawers_h2": "Pilih bahagian yang anda perlukan",
+  "drawers_p": "Tiga kaunter, satu kedai. Pilih apa yang anda cari dan baca apa yang perlu dibawa supaya anda pulang dengan alat yang betul dari kali pertama.",
+  "board_h2": "Sebelum anda keluar rumah",
+  "board_items": [
+   "Semak waktu operasi hari ini pada papan di halaman ini. Sabtu tutup pada 12:45 tengah hari dan Ahad tutup.",
+   "Telefon 07-353 1658 dengan nama barang, saiz dan jenama jika anda tahu.",
+   "Bawa bahagian lama, gambar yang jelas atau ukurannya. Ini menjimatkan satu lagi perjalanan.",
+   "Beritahu kerja yang hendak dibuat. Jawapan yang betul untuk pembaikan rumah dan kerja tapak selalunya berbeza."
+  ],
+  "why_h2": "Mengapa kedai perkakasan kejiranan masih penting",
+  "why_paras": [
+   "Kedai besar menjual anda sekotak. Kedai perkakasan kejiranan membantu anda menyiapkan kerja. Apabila sesuatu rosak di tengah-tengah pembaikan, anda perlukan kaunter yang dekat dengan rumah, tempat anda boleh tunjuk bahagian, bertanya soalan dan mendapat jawapan yang jujur.",
+   "Southern Scope Hardware Sdn. Bhd. terletak di Jalan Bakawali 37, Taman Johor Jaya, di sebelah timur Johor Bahru. Ini menjadikannya dekat untuk pemilik rumah, kontraktor dan bengkel di kawasan sekitarnya."
+  ],
+  "visit_h2": "Cari kedai",
+  "visit_p": "40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru, Johor.",
+  "areas_h2": "Pelanggan datang dari sekitar Johor Jaya",
+  "areas_p": "Jika anda berada dalam jarak memandu yang singkat dari Taman Johor Jaya, kedai ini cukup dekat untuk singgah sebentar semasa kerja.",
+  "faq": [
+   {
+    "q": "Di manakah Southern Scope Hardware?",
+    "a": "Di 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru, Johor. Gunakan butang Google Maps atau Waze di halaman ini untuk arah."
+   },
+   {
+    "q": "Apakah waktu operasinya?",
+    "a": "Isnin hingga Jumaat 9 pagi hingga 5 petang, Sabtu 9 pagi hingga 12:45 tengah hari, tutup pada Ahad. Waktu cuti umum mungkin berbeza, jadi telefon sebelum datang khas."
+   },
+   {
+    "q": "Bagaimana saya nak semak sama ada barang ada dalam stok?",
+    "a": "Telefon 07-353 1658 dan beri nama barang, saiz, jenama serta kegunaannya. Ini cara terpantas untuk tahu sebelum anda memandu ke sini."
+   },
+   {
+    "q": "Adakah anda ada nombor WhatsApp?",
+    "a": "Belum ada di laman ini. Sila telefon 07-353 1658 buat masa ini."
+   }
+  ]
+ },
+ "services": [
+  {
+   "slug": "tools",
+   "name": "Peralatan tangan & peralatan kuasa",
+   "drawer": "Peralatan",
+   "short": "Spanar, pemutar skru, alat ukur, alat pemotong dan peralatan kuasa untuk kerja rumah dan kerja profesional.",
+   "title": "Peralatan Tangan & Kuasa di Johor Jaya, JB | Southern Scope",
+   "desc": "Mencari peralatan tangan atau peralatan kuasa berhampiran Taman Johor Jaya, Johor Bahru? Cara memilih alat yang betul, apa yang perlu dibawa, dan cara semak stok dahulu. Telefon 07-353 1658.",
+   "h1": "Peralatan tangan dan peralatan kuasa di Taman Johor Jaya",
+   "lead": "Peralatan disenaraikan untuk kedai ini dalam direktori perniagaan. Telefon dahulu untuk semak alat, saiz dan jenama yang tepat, kemudian datang dan lihat sendiri.",
+   "sections": [
+    {
+     "h2": "Memilih alat tangan yang sesuai dengan kerja",
+     "paras": [
+      "Kebanyakan masalah alat tangan bermula dengan saiz yang salah. Spanar yang lebih besar satu saiz akan membulatkan kepala bolt dalam beberapa saat, dan hujung pemutar skru yang tidak memenuhi alur skru akan tergelincir dan merosakkan skru.",
+      "Sebelum membeli, semak tiga perkara: sistem saiz (milimeter metrik atau inci imperial), jenis pemacu atau hujung, dan berapa banyak daya yang diperlukan kerja. Kerja pembaikan rumah yang ringan dan bolt berkarat di bawah kereta adalah dua kerja yang sangat berbeza, walaupun saiznya sama."
+     ],
+     "list": [
+      "Spanar dan soket: kira saiz yang tertera pada kepala bolt lama, atau ukur merentasi bahagian rata.",
+      "Pemutar skru dan mata bit: padankan hujung (rata, Phillips, Pozidriv, heksagon, Torx) dengan kepala skru. Gambar membantu.",
+      "Pengapit dan pemotong: beritahu apa yang anda genggam atau potong (wayar, tali ikat kabel, kepingan, paip).",
+      "Pengukur dan penanda: beritahu panjang dan ketepatan yang anda perlukan, contohnya pita ukur untuk bilik atau segi sama untuk potongan."
+     ]
+    },
+    {
+     "h2": "Peralatan kuasa: soalan yang perlu dijawab sebelum membeli",
+     "paras": [
+      "Peralatan kuasa adalah perbelanjaan yang lebih besar, jadi lebih baik tentukan apa yang anda perlukan sebelum melihat model. Beritahu kami di kaunter berapa kerap anda akan menggunakannya dan pada bahan apa.",
+      "Alat berwayar sesuai untuk bengkel tetap yang berdekatan dengan bekalan elektrik. Alat tanpa wayar sesuai untuk kerja di sekitar rumah atau di tapak, tetapi anda juga perlu fikirkan bateri dan pengecas, serta sama ada anda sudah memiliki alat pada sistem bateri yang sama."
+     ],
+     "list": [
+      "Bahan: konkrit, bata, jubin, kayu, logam atau plastik. Menggerudi konkrit memerlukan fungsi hentaman dan mata bit batu.",
+      "Kekerapan: sekali-sekala di rumah, atau setiap hari di tapak.",
+      "Sumber kuasa: berwayar, atau tanpa wayar dengan bateri jenis apa.",
+      "Aksesori: mata bit, bilah dan cakera yang sepadan dengan alat dan bahan."
+     ]
+    },
+    {
+     "h2": "Gunakan alat dengan selamat",
+     "paras": [
+      "Kebanyakan kecederaan di bengkel berpunca daripada alat yang haus, pelindung yang hilang atau tidak memakai pelindung mata. Gantikan pemegang yang retak dan mata bit yang haus, pastikan pelindung kekal pada pengisar dan gergaji, dan pakai pelindung mata setiap kali anda menggerudi, memotong atau mengisar."
+     ],
+     "list": [
+      "Cabut palam atau keluarkan bateri sebelum menukar mata bit atau bilah.",
+      "Kepitkan kerja kecil dan jangan pegang dengan tangan.",
+      "Biarkan cakera atau mata bit yang panas sejuk sebelum disentuh."
+     ]
+    }
+   ],
+   "bring_h2": "Apa yang perlu dibawa ke kaunter",
+   "bring": [
+    "Alat lama atau bolt, skru atau bahagian yang perlu dipadankan",
+    "Gambar jelas kerja dan sebarang tanda saiz",
+    "Ukuran dalam milimeter jika boleh",
+    "Jenama bateri anda jika anda sudah memiliki alat tanpa wayar"
+   ],
+   "faq": [
+    {
+     "q": "Jenama alat apa yang anda bawa?",
+     "a": "Pilihan sentiasa berubah, jadi sila telefon 07-353 1658 dan minta jenama yang anda mahukan. Kami lebih suka memberitahu apa yang ada di rak hari ini daripada menyenaraikan sesuatu yang tiada."
+    },
+    {
+     "q": "Bolehkah anda beritahu saiz yang saya perlukan?",
+     "a": "Bawa bahagian lama atau ukuran, dan kami boleh bantu padankan di kaunter."
+    },
+    {
+     "q": "Adakah anda menjual alat untuk kegunaan profesional?",
+     "a": "Beritahu kami kerjanya dan berapa kerap anda menggunakan alat itu, dan tanya tentang pilihan yang sesuai semasa anda telefon."
+    }
+   ]
+  },
+  {
+   "slug": "machinery",
+   "name": "Jentera perkakasan",
+   "drawer": "Jentera",
+   "short": "Tanya tentang jentera untuk bengkel, tapak dan kilang kecil berhampiran Johor Jaya.",
+   "title": "Pembekal Jentera Perkakasan di Johor Jaya, JB | Southern Scope",
+   "desc": "Jentera perkakasan berhampiran Taman Johor Jaya, Johor Bahru. Apa yang perlu disediakan apabila anda bertanya tentang mesin, dan cara membandingkan pilihan. Telefon Southern Scope di 07-353 1658.",
+   "h1": "Jentera perkakasan di Johor Bahru",
+   "lead": "Southern Scope Hardware disenaraikan di bawah jentera perkakasan. Mesin adalah keputusan yang lebih besar, jadi inilah yang perlu anda sediakan apabila menelefon.",
+   "sections": [
+    {
+     "h2": "Mulakan dengan kerja, bukan mesin",
+     "paras": [
+      "Cara terbaik untuk bertanya tentang mana-mana mesin ialah dengan menerangkan kerjanya: bahan apa, berapa banyak, berapa kerap dan di mana ia akan digunakan. Dua mesin yang kelihatan sama di atas kertas boleh berkelakuan sangat berbeza di bawah beban harian.",
+      "Catat saiz bahan kerja, output yang anda perlukan setiap hari dan siapa yang akan mengendalikan mesin. Ini menukarkan pertanyaan yang kabur kepada jawapan yang boleh anda gunakan."
+     ],
+     "list": [
+      "Bahan dan saiz bahan kerja",
+      "Berapa jam sehari mesin akan beroperasi",
+      "Di mana ia akan diletakkan: lantai bengkel, tapak atau talian kilang",
+      "Siapa yang akan mengendalikannya dan pengalaman mereka"
+     ]
+    },
+    {
+     "h2": "Semak bekalan kuasa dahulu",
+     "paras": [
+      "Banyak mesin memerlukan kuasa lebih daripada yang dapat dibekalkan dengan selamat oleh soket rumah biasa. Semak sama ada tapak anda mempunyai bekalan fasa tunggal atau tiga fasa, dan kadar soket atau pemutus litar yang akan digunakan mesin. Jika anda tidak pasti, tanya juruelektrik anda sebelum membeli.",
+      "Ukur juga ruang lantai dan pintu. Mesin yang tidak dapat melepasi pintu atau tidak mempunyai ruang di sekelilingnya untuk bekerja dengan selamat adalah mesin yang salah."
+     ],
+     "list": [
+      "Bekalan fasa tunggal atau tiga fasa",
+      "Kadar soket atau pemutus litar",
+      "Ruang lantai ditambah ruang bekerja di sekeliling mesin",
+      "Lebar pintu dan laluan untuk penghantaran"
+     ]
+    },
+    {
+     "h2": "Rancang untuk bahan habis pakai dan penyelenggaraan",
+     "paras": [
+      "Setiap mesin memerlukan bahan habis pakai dan penjagaan: bilah, cakera, tali sawat, minyak, penapis atau berus bergantung pada jenisnya. Apabila anda membandingkan pilihan, tanya apa yang digunakan mesin, berapa kerap ia perlu diganti dan sama ada alat gantinya mudah didapati di JB.",
+      "Simpan manual, ikut selang servis dan baiki bunyi kecil lebih awal. Mesin yang dijaga dengan baik lebih tahan lama dan lebih selamat digunakan."
+     ]
+    }
+   ],
+   "bring_h2": "Sediakan ini semasa anda menelefon",
+   "bring": [
+    "Penerangan ringkas tentang kerja dan bahannya",
+    "Jenis bekalan kuasa anda, jika anda tahu",
+    "Ruang lantai yang anda ada",
+    "Gambar atau plat model mesin semasa anda jika anda mahu menggantikannya"
+   ],
+   "faq": [
+    {
+     "q": "Mesin apa yang boleh saya tanya?",
+     "a": "Telefon 07-353 1658, terangkan kerjanya dan tanya apa yang ada. Kami tidak menyenaraikan mesin tertentu di laman ini kerana stok sentiasa berubah."
+    },
+    {
+     "q": "Adakah anda menghantar atau memasang mesin?",
+     "a": "Sila tanya semasa anda telefon. Kami tidak menyenaraikan penghantaran atau pemasangan di laman ini sehingga ia disahkan."
+    },
+    {
+     "q": "Saya mahu menggantikan mesin lama. Apa yang perlu saya bawa?",
+     "a": "Gambar plat model dan mesin itu, serta perkara yang anda suka dan tidak suka tentangnya."
+    }
+   ]
+  },
+  {
+   "slug": "hardware",
+   "name": "Perkakasan harian",
+   "drawer": "Perkakasan",
+   "short": "Bahagian kecil yang menghentikan kerja di tengah jalan. Bawa yang lama dan padankan di sini.",
+   "title": "Kedai Perkakasan di Taman Johor Jaya, JB | Southern Scope",
+   "desc": "Perkakasan harian di Taman Johor Jaya, Johor Bahru: cara memadankan skru, bolt, kelengkapan dan bahagian dari kali pertama. Buka Isnin hingga Sabtu. Telefon 07-353 1658 sebelum datang.",
+   "h1": "Kedai perkakasan harian di Taman Johor Jaya",
+   "lead": "Apabila bahagian kecil menghentikan kerja, anda perlukan kedai yang dekat. Bawa bahagian lama, tanya di kaunter, dan teruskan kerja anda.",
+   "sections": [
+    {
+     "h2": "Padankan bahagian dari kali pertama",
+     "paras": [
+      "Perkakasan kecil bergantung pada padanan. Skru yang beberapa milimeter terlalu panjang boleh menembusi sebelah lain, dan bolt dengan ulir yang salah tidak akan dapat diketatkan langsung.",
+      "Cara paling mudah ialah bawa bahagian lama bersama anda. Jika tidak boleh, ambil gambar di sebelah pembaris, dan catat panjang, diameter dan jenis kepala."
+     ],
+     "list": [
+      "Skru dan bolt: panjang, diameter, ulir dan jenis kepala",
+      "Gelang dan nat: saiz dalam untuk sepadan dengan bolt",
+      "Engsel, pendakap dan pengikat: kira lubang dan ukur jarak antaranya",
+      "Apa sahaja yang menanggung berat: beritahu kami apa yang ia pegang"
+     ]
+    },
+    {
+     "h2": "Pemasangan ke dalam konkrit, bata, kayu atau papan",
+     "paras": [
+      "Bahan yang anda pasang sama penting dengan apa yang anda gantung. Dinding konkrit dan bata memerlukan mata bit dan palam dinding yang betul; kayu memerlukan lubang perintis untuk skru besar; papan gipsum dan papan nipis memerlukan pengikat yang direka untuk dinding berongga.",
+      "Beritahu kami dinding atau permukaannya dan berat barang yang akan digantung. Itu yang menentukan pengikat, bukan sebaliknya."
+     ]
+    },
+    {
+     "h2": "Untuk kontraktor dan bengkel",
+     "paras": [
+      "Jika anda membeli untuk satu kerja dan bukan untuk satu pembaikan kecil, telefon lebih awal dengan senarai dan kuantiti. Ini memberi masa kepada kaunter untuk menyemak dan menjimatkan masa anda menunggu di tapak.",
+      "Simpan senarai gambar bahagian yang kerap anda gunakan. Lain kali, satu panggilan ringkas bersama gambar sudah memadai."
+     ]
+    }
+   ],
+   "bring_h2": "Apa yang perlu dibawa",
+   "bring": [
+    "Bahagian lama, atau gambar di sebelah pembaris",
+    "Panjang dan diameter dalam milimeter",
+    "Bahagian itu dipasang pada apa dan apa yang ia pegang",
+    "Kuantiti jika anda membeli untuk satu kerja"
+   ],
+   "faq": [
+    {
+     "q": "Adakah anda menjual dalam kuantiti kecil?",
+     "a": "Sila tanya semasa anda telefon. Beritahu kami berapa banyak yang anda perlukan dan kami akan beritahu cara ia dijual."
+    },
+    {
+     "q": "Bolehkah saya datang tanpa tahu saiz tepat?",
+     "a": "Boleh. Bawa bahagian lama atau gambar yang jelas dengan pembaris di sebelahnya dan tanya di kaunter."
+    },
+    {
+     "q": "Adakah anda buka pada hari Ahad?",
+     "a": "Tidak. Isnin hingga Jumaat 9 pagi hingga 5 petang, Sabtu 9 pagi hingga 12:45 tengah hari."
+    }
+   ]
+  }
+ ],
+ "about": {
+  "title": "Tentang Southern Scope Hardware, Taman Johor Jaya JB",
+  "desc": "Southern Scope Hardware Sdn. Bhd. ialah kedai perkakasan di 40 Jalan Bakawali 37, Taman Johor Jaya, Johor Bahru. Peralatan, jentera perkakasan dan perkakasan harian.",
+  "h1": "Tentang Southern Scope Hardware",
+  "paras": [
+   "Southern Scope Hardware Sdn. Bhd. ialah kedai perkakasan di Taman Johor Jaya, di sebelah timur Johor Bahru. Kedai ini disenaraikan untuk perkakasan, peralatan dan jentera perkakasan, dan melayani pemilik rumah, tukang dan bengkel di kawasan kejiranan sekitar.",
+   "Laman ini kekal ringkas: alamat sebenar kedai, telefon dan waktu operasi, serta panduan praktikal tentang apa yang perlu dibawa supaya anda mendapat barang yang betul dari kali pertama.",
+   "Kami hanya menyiarkan fakta yang boleh kami sahkan. Anda tidak akan menemui harga, jenama atau ulasan rekaan di sini. Jika anda mahu tahu sama ada sesuatu barang ada dalam stok hari ini, jawapan terpantas ialah panggilan telefon."
+  ],
+  "facts_h2": "Fakta kedai",
+  "facts": [
+   [
+    "Nama berdaftar",
+    "Southern Scope Hardware Sdn. Bhd."
+   ],
+   [
+    "Jenis kedai",
+    "Kedai perkakasan"
+   ],
+   [
+    "Alamat",
+    "40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru, Johor"
+   ],
+   [
+    "Telefon",
+    "07-353 1658"
+   ]
+  ]
+ },
+ "contact": {
+  "title": "Lawati Southern Scope Hardware: Waktu & Arah, Johor Jaya",
+  "desc": "Waktu operasi, alamat dan arah untuk Southern Scope Hardware, 40 Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru. Telefon 07-353 1658.",
+  "h1": "Lawati kedai",
+  "lead": "Semak waktu operasi, telefon dahulu dengan apa yang anda perlukan, kemudian guna Maps atau Waze untuk sampai ke sini.",
+  "tips_h2": "Pastikan perjalanan anda berbaloi",
+  "tips": [
+   "Telefon 07-353 1658 dahulu jika anda perlukan saiz, jenama atau kuantiti tertentu.",
+   "Sabtu ialah hari yang pendek: kedai tutup pada 12:45 tengah hari.",
+   "Bawa bahagian lama atau gambar dengan pembaris di sebelahnya."
+  ]
+ },
+ "faq_page": {
+  "title": "Soalan lazim: Southern Scope Hardware, Taman Johor Jaya JB",
+  "desc": "Jawapan tentang Southern Scope Hardware di Taman Johor Jaya, Johor Bahru: waktu, lokasi, semakan stok, peralatan, jentera dan perkakasan harian.",
+  "h1": "Soalan tentang kedai",
+  "groups": [
+   {
+    "h2": "Melawat",
+    "items": [
+     {
+      "q": "Di mana tepatnya kedai ini?",
+      "a": "40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru, Johor."
+     },
+     {
+      "q": "Apakah waktu operasinya?",
+      "a": "Isnin hingga Jumaat 9 pagi hingga 5 petang, Sabtu 9 pagi hingga 12:45 tengah hari, tutup pada Ahad."
+     },
+     {
+      "q": "Adakah anda buka pada cuti umum?",
+      "a": "Waktu cuti mungkin berbeza. Sila telefon 07-353 1658 sebelum datang."
+     }
+    ]
+   },
+   {
+    "h2": "Membeli",
+    "items": [
+     {
+      "q": "Bagaimana saya semak stok sebelum datang?",
+      "a": "Telefon 07-353 1658 dengan barang, saiz, jenama dan kegunaannya."
+     },
+     {
+      "q": "Kenapa tiada harga di laman ini?",
+      "a": "Harga berubah mengikut stok dan bekalan, jadi kami tidak menyiarkannya. Tanya semasa anda telefon."
+     },
+     {
+      "q": "Adakah anda menyenaraikan jenama?",
+      "a": "Tidak di laman ini, kerana pilihan sentiasa berubah. Tanya jenama yang anda mahukan semasa anda telefon."
+     }
+    ]
+   },
+   {
+    "h2": "Mendapatkan bahagian yang betul",
+    "items": [
+     {
+      "q": "Saya tidak tahu saiz yang saya perlukan. Bolehkah anda membantu?",
+      "a": "Bawa bahagian lama, atau gambar yang jelas dengan pembaris di sebelahnya, dan tanya di kaunter."
+     },
+     {
+      "q": "Apa yang perlu saya beritahu tentang mesin yang saya perlukan?",
+      "a": "Kerjanya, bahannya, berapa kerap ia akan beroperasi, bekalan kuasa anda dan ruang lantai."
+     }
+    ]
+   }
+  ]
+ },
+ "areas_hub": {
+  "title": "Perkakasan Dekat Permas, Molek, Masai & Austin | Southern Scope",
+  "desc": "Southern Scope Hardware di Taman Johor Jaya hanya perjalanan singkat dari Permas Jaya, Taman Molek, Mount Austin, Plentong, Masai, Taman Daya, Tebrau dan Pasir Gudang.",
+  "h1": "Kedai perkakasan yang dekat dengan kawasan kejiranan ini",
+  "lead": "Kedai ini terletak di Taman Johor Jaya. Berikut ialah beberapa kawasan berdekatan tempat pelanggan memandu datang."
+ },
+ "areas": [
+  {
+   "slug": "permas-jaya",
+   "area": "Permas Jaya",
+   "distance_km": 5,
+   "title": "Kedai Perkakasan Dekat Permas Jaya, JB | Southern Scope",
+   "desc": "Perkakasan, peralatan dan jentera perkakasan berhampiran Permas Jaya di Southern Scope Hardware, Taman Johor Jaya. Telefon 07-353 1658 untuk semak stok sebelum memandu ke sini.",
+   "h1": "Kedai perkakasan berhampiran Permas Jaya",
+   "intro": "Permas Jaya terletak betul-betul di selatan Taman Johor Jaya, jadi Southern Scope Hardware hanya perjalanan singkat apabila pembaikan di kondo atau rumah teres anda memerlukan bahagian yang tiada di rumah.",
+   "route": "Pandu ke utara dari Permas Jaya menuju Taman Johor Jaya dan tetapkan Google Maps atau Waze ke 40, Jalan Bakawali 37.",
+   "tip": "Ramai rumah di Permas Jaya ialah unit bertingkat tinggi. Catat jenis dinding anda (konkrit atau papan) sebelum membeli pengikat."
+  },
+  {
+   "slug": "taman-molek",
+   "area": "Taman Molek",
+   "distance_km": 4,
+   "title": "Kedai Perkakasan Dekat Taman Molek, JB | Southern Scope",
+   "desc": "Perkakasan dan peralatan berhampiran Taman Molek di Southern Scope Hardware, Taman Johor Jaya, Johor Bahru. Buka Isnin hingga Sabtu. Telefon 07-353 1658 sebelum datang.",
+   "h1": "Kedai perkakasan berhampiran Taman Molek",
+   "intro": "Taman Molek ialah jiran Taman Johor Jaya, yang menjadikan Southern Scope Hardware mudah dicapai untuk pembaikan hari bekerja dan kerja di sekitar rumah pada pagi Sabtu.",
+   "route": "Tetapkan Google Maps atau Waze ke 40, Jalan Bakawali 37, Taman Johor Jaya. Ingat, kedai tutup pada 12:45 tengah hari pada hari Sabtu.",
+   "tip": "Ada kerja pada hari Sabtu? Telefon sebelum 12 tengah hari supaya anda tidak tergesa-gesa dengan waktu tutup."
+  },
+  {
+   "slug": "mount-austin",
+   "area": "Mount Austin",
+   "distance_km": 6,
+   "title": "Kedai Perkakasan Dekat Mount Austin, JB | Southern Scope",
+   "desc": "Mencari kedai perkakasan berhampiran Mount Austin? Southern Scope Hardware di Taman Johor Jaya mempunyai peralatan dan jentera perkakasan. Telefon 07-353 1658.",
+   "h1": "Kedai perkakasan berhampiran Mount Austin",
+   "intro": "Dari Mount Austin, Southern Scope Hardware di Taman Johor Jaya hanya perjalanan singkat ke selatan, sesuai untuk sentuhan akhir pengubahsuaian, kerja hiasan kedai dan pembaikan rumah.",
+   "route": "Guna Google Maps atau Waze dengan alamat 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru.",
+   "tip": "Untuk kerja pengubahsuaian, telefon lebih awal dengan senarai dan kuantiti anda supaya kaunter boleh semak sebelum anda tiba."
+  },
+  {
+   "slug": "plentong",
+   "area": "Plentong",
+   "distance_km": 5,
+   "title": "Kedai Perkakasan Dekat Plentong, JB | Southern Scope",
+   "desc": "Perkakasan, peralatan dan jentera perkakasan berhampiran Plentong di Southern Scope Hardware, Taman Johor Jaya, Johor Bahru. Telefon 07-353 1658 untuk semak dahulu.",
+   "h1": "Kedai perkakasan berhampiran Plentong",
+   "intro": "Bengkel dan unit industri ringan di Plentong sering memerlukan nasihat tentang peralatan dan mesin dalam tempoh yang singkat, dan Southern Scope Hardware di Taman Johor Jaya terletak berdekatan.",
+   "route": "Tetapkan Google Maps atau Waze ke 40, Jalan Bakawali 37, Taman Johor Jaya.",
+   "tip": "Menggantikan mesin bengkel? Bawa gambar plat model dan ketahui bekalan kuasa anda."
+  },
+  {
+   "slug": "masai",
+   "area": "Masai",
+   "distance_km": 10,
+   "title": "Kedai Perkakasan Dekat Masai, Johor | Southern Scope",
+   "desc": "Southern Scope Hardware di Taman Johor Jaya, JB melayani pelanggan dari Masai: peralatan, jentera perkakasan dan perkakasan harian. Telefon 07-353 1658 sebelum memandu ke sini.",
+   "h1": "Kedai perkakasan untuk pelanggan dari Masai",
+   "intro": "Jika datang dari Masai, telefon dahulu supaya perjalanan ke Taman Johor Jaya berbaloi: semak barangnya, kemudian ambil di Southern Scope Hardware.",
+   "route": "Pandu ke barat menuju Johor Bahru dan tetapkan Google Maps atau Waze ke 40, Jalan Bakawali 37, Taman Johor Jaya.",
+   "tip": "Minta semua barang dalam senarai anda dalam satu panggilan supaya satu perjalanan sahaja cukup untuk menyiapkan kerja."
+  },
+  {
+   "slug": "taman-daya",
+   "area": "Taman Daya",
+   "distance_km": 7,
+   "title": "Kedai Perkakasan Dekat Taman Daya, JB | Southern Scope",
+   "desc": "Perkakasan dan peralatan berhampiran Taman Daya di Southern Scope Hardware, Taman Johor Jaya, Johor Bahru. Buka Isnin hingga Sabtu. Telefon 07-353 1658.",
+   "h1": "Kedai perkakasan berhampiran Taman Daya",
+   "intro": "Untuk isi rumah dan perniagaan kecil di Taman Daya, Southern Scope Hardware di Taman Johor Jaya ialah pilihan yang dekat untuk peralatan dan bahagian kecil yang membolehkan pembaikan terus berjalan.",
+   "route": "Guna Google Maps atau Waze dengan alamat 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru.",
+   "tip": "Bawa bahagian lama. Memadankannya di kaunter lebih baik daripada meneka saiz."
+  },
+  {
+   "slug": "tebrau",
+   "area": "Tebrau",
+   "distance_km": 6,
+   "title": "Kedai Perkakasan Dekat Tebrau, JB | Southern Scope",
+   "desc": "Southern Scope Hardware di Taman Johor Jaya dekat dengan Tebrau: peralatan tangan, peralatan kuasa dan jentera perkakasan. Telefon 07-353 1658 untuk semak stok.",
+   "h1": "Kedai perkakasan berhampiran Tebrau",
+   "intro": "Penduduk dan perniagaan di Tebrau boleh sampai ke Southern Scope Hardware di Taman Johor Jaya dengan cepat, sama ada soalan tentang peralatan kuasa atau satu bolt yang hilang.",
+   "route": "Tetapkan Google Maps atau Waze ke 40, Jalan Bakawali 37, Taman Johor Jaya.",
+   "tip": "Membeli peralatan kuasa? Ketahui bahan yang akan anda gerudi atau potong, dan jenama bateri yang sudah anda miliki."
+  },
+  {
+   "slug": "pasir-gudang",
+   "area": "Pasir Gudang",
+   "distance_km": 18,
+   "title": "Kedai Perkakasan untuk Pasir Gudang | Southern Scope, Johor Jaya",
+   "desc": "Southern Scope Hardware di Taman Johor Jaya melayani pelanggan dari Pasir Gudang: peralatan dan jentera perkakasan. Telefon 07-353 1658 sebelum memandu ke sini.",
+   "h1": "Jentera dan peralatan perkakasan untuk pelanggan Pasir Gudang",
+   "intro": "Kilang dan kontraktor di Pasir Gudang boleh menelefon Southern Scope Hardware di Taman Johor Jaya tentang peralatan dan jentera perkakasan sebelum memandu ke Johor Bahru.",
+   "route": "Pandu menuju Johor Bahru dan tetapkan Google Maps atau Waze ke 40, Jalan Bakawali 37, Taman Johor Jaya.",
+   "tip": "Untuk jentera, sediakan kerja, bahan, waktu harian dan bekalan kuasa anda apabila menelefon."
+  }
+ ],
+ "privacy": {
+  "title": "Privasi | Southern Scope Hardware",
+  "desc": "Cara laman web Southern Scope Hardware mengendalikan maklumat anda di bawah PDPA 2010 Malaysia."
+ },
+ "e404": {
+  "title": "Halaman tidak dijumpai | Southern Scope Hardware",
+  "h1": "Laci itu kosong",
+  "p": "Halaman yang anda cari tiada di sini. Cuba pautan di bawah atau telefon kedai di 07-353 1658."
+ }
+}

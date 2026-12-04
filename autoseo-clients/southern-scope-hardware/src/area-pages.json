@@ -1,0 +1,343 @@
+{
+ "client_id": "southern-scope-hardware",
+ "country": "MY",
+ "translations_required": true,
+ "pages": [
+  {
+   "slug": "permas-jaya",
+   "url_path": "areas/permas-jaya/",
+   "service": "Hardware shop",
+   "area": "Permas Jaya",
+   "distance_km": 5,
+   "title": "Hardware Shop Near Permas Jaya, JB | Southern Scope",
+   "meta_description": "Hardware, tools and hardware machinery near Permas Jaya at Southern Scope Hardware, Taman Johor Jaya. Call 07-353 1658 to check stock before you drive over.",
+   "h1": "Hardware shop near Permas Jaya",
+   "intro": "Permas Jaya sits just south of Taman Johor Jaya, so Southern Scope Hardware is a quick drive when a home fix in your condo or terrace house needs a part you do not have.",
+   "directions": "Head north from Permas Jaya towards Taman Johor Jaya and set Google Maps or Waze to 40, Jalan Bakawali 37.",
+   "services_offered": [
+    "tools",
+    "machinery",
+    "hardware"
+   ],
+   "whatsapp_text": "Hardware shop near Permas Jaya",
+   "translations": {
+    "ms": {
+     "slug": "permas-jaya",
+     "area": "Permas Jaya",
+     "distance_km": 5,
+     "title": "Kedai Perkakasan Dekat Permas Jaya, JB | Southern Scope",
+     "desc": "Perkakasan, peralatan dan jentera perkakasan berhampiran Permas Jaya di Southern Scope Hardware, Taman Johor Jaya. Telefon 07-353 1658 untuk semak stok sebelum memandu ke sini.",
+     "h1": "Kedai perkakasan berhampiran Permas Jaya",
+     "intro": "Permas Jaya terletak betul-betul di selatan Taman Johor Jaya, jadi Southern Scope Hardware hanya perjalanan singkat apabila pembaikan di kondo atau rumah teres anda memerlukan bahagian yang tiada di rumah.",
+     "route": "Pandu ke utara dari Permas Jaya menuju Taman Johor Jaya dan tetapkan Google Maps atau Waze ke 40, Jalan Bakawali 37.",
+     "tip": "Ramai rumah di Permas Jaya ialah unit bertingkat tinggi. Catat jenis dinding anda (konkrit atau papan) sebelum membeli pengikat."
+    },
+    "zh": {
+     "slug": "permas-jaya",
+     "area": "Permas Jaya",
+     "distance_km": 5,
+     "title": "Permas Jaya 附近的五金店，JB | Southern Scope",
+     "desc": "Southern Scope Hardware 位于 Taman Johor Jaya，服务 Permas Jaya 附近的顾客：五金、工具和五金机械。出发前请致电 07-353 1658 查询库存。",
+     "h1": "Permas Jaya 附近的五金店",
+     "intro": "Permas Jaya 紧邻 Taman Johor Jaya 南面，因此当您的公寓或排屋维修需要的零件手边没有时，Southern Scope Hardware 开车很快就能到。",
+     "route": "从 Permas Jaya 向北开往 Taman Johor Jaya，并将 Google Maps 或 Waze 设定为 40, Jalan Bakawali 37。",
+     "tip": "Permas Jaya 有很多是高层住宅单位。购买固定件前，请先确认墙体类型（混凝土或板材）。"
+    }
+   }
+  },
+  {
+   "slug": "taman-molek",
+   "url_path": "areas/taman-molek/",
+   "service": "Hardware shop",
+   "area": "Taman Molek",
+   "distance_km": 4,
+   "title": "Hardware Shop Near Taman Molek, JB | Southern Scope",
+   "meta_description": "Hardware and tools near Taman Molek at Southern Scope Hardware, Taman Johor Jaya, Johor Bahru. Open Mon to Sat. Call 07-353 1658 before you come.",
+   "h1": "Hardware shop near Taman Molek",
+   "intro": "Taman Molek is a neighbour of Taman Johor Jaya, which puts Southern Scope Hardware within easy reach for weekday repairs and Saturday-morning jobs around the house.",
+   "directions": "Set Google Maps or Waze to 40, Jalan Bakawali 37, Taman Johor Jaya. Remember the shop closes at 12:45pm on Saturday.",
+   "services_offered": [
+    "tools",
+    "machinery",
+    "hardware"
+   ],
+   "whatsapp_text": "Hardware shop near Taman Molek",
+   "translations": {
+    "ms": {
+     "slug": "taman-molek",
+     "area": "Taman Molek",
+     "distance_km": 4,
+     "title": "Kedai Perkakasan Dekat Taman Molek, JB | Southern Scope",
+     "desc": "Perkakasan dan peralatan berhampiran Taman Molek di Southern Scope Hardware, Taman Johor Jaya, Johor Bahru. Buka Isnin hingga Sabtu. Telefon 07-353 1658 sebelum datang.",
+     "h1": "Kedai perkakasan berhampiran Taman Molek",
+     "intro": "Taman Molek ialah jiran Taman Johor Jaya, yang menjadikan Southern Scope Hardware mudah dicapai untuk pembaikan hari bekerja dan kerja di sekitar rumah pada pagi Sabtu.",
+     "route": "Tetapkan Google Maps atau Waze ke 40, Jalan Bakawali 37, Taman Johor Jaya. Ingat, kedai tutup pada 12:45 tengah hari pada hari Sabtu.",
+     "tip": "Ada kerja pada hari Sabtu? Telefon sebelum 12 tengah hari supaya anda tidak tergesa-gesa dengan waktu tutup."
+    },
+    "zh": {
+     "slug": "taman-molek",
+     "area": "Taman Molek",
+     "distance_km": 4,
+     "title": "Taman Molek 附近的五金店，JB | Southern Scope",
+     "desc": "Taman Molek 附近的五金和工具，由 Taman Johor Jaya, Johor Bahru 的 Southern Scope Hardware 提供。星期一至星期六营业。到店前请先致电 07-353 1658。",
+     "h1": "Taman Molek 附近的五金店",
+     "intro": "Taman Molek 与 Taman Johor Jaya 相邻，因此 Southern Scope Hardware 很方便前往，无论是平日的维修，还是周六上午在家中的小工程都适合。",
+     "route": "将 Google Maps 或 Waze 设定为 40, Jalan Bakawali 37, Taman Johor Jaya。请记得店铺周六下午 12:45 关门。",
+     "tip": "周六要做工程？请在中午 12 点前致电，免得赶在关门前匆忙。"
+    }
+   }
+  },
+  {
+   "slug": "mount-austin",
+   "url_path": "areas/mount-austin/",
+   "service": "Hardware shop",
+   "area": "Mount Austin",
+   "distance_km": 6,
+   "title": "Hardware Shop Near Mount Austin, JB | Southern Scope",
+   "meta_description": "Looking for a hardware shop near Mount Austin? Southern Scope Hardware in Taman Johor Jaya has tools and hardware machinery. Call 07-353 1658.",
+   "h1": "Hardware shop near Mount Austin",
+   "intro": "From Mount Austin, Southern Scope Hardware in Taman Johor Jaya is a short drive south, handy for renovation touch-ups, shop fit-outs and household repairs.",
+   "directions": "Use Google Maps or Waze with the address 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru.",
+   "services_offered": [
+    "tools",
+    "machinery",
+    "hardware"
+   ],
+   "whatsapp_text": "Hardware shop near Mount Austin",
+   "translations": {
+    "ms": {
+     "slug": "mount-austin",
+     "area": "Mount Austin",
+     "distance_km": 6,
+     "title": "Kedai Perkakasan Dekat Mount Austin, JB | Southern Scope",
+     "desc": "Mencari kedai perkakasan berhampiran Mount Austin? Southern Scope Hardware di Taman Johor Jaya mempunyai peralatan dan jentera perkakasan. Telefon 07-353 1658.",
+     "h1": "Kedai perkakasan berhampiran Mount Austin",
+     "intro": "Dari Mount Austin, Southern Scope Hardware di Taman Johor Jaya hanya perjalanan singkat ke selatan, sesuai untuk sentuhan akhir pengubahsuaian, kerja hiasan kedai dan pembaikan rumah.",
+     "route": "Guna Google Maps atau Waze dengan alamat 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru.",
+     "tip": "Untuk kerja pengubahsuaian, telefon lebih awal dengan senarai dan kuantiti anda supaya kaunter boleh semak sebelum anda tiba."
+    },
+    "zh": {
+     "slug": "mount-austin",
+     "area": "Mount Austin",
+     "distance_km": 6,
+     "title": "Mount Austin 附近的五金店，JB | Southern Scope",
+     "desc": "在找 Mount Austin 附近的五金店？位于 Taman Johor Jaya 的 Southern Scope Hardware 有工具和五金机械。电话 07-353 1658。",
+     "h1": "Mount Austin 附近的五金店",
+     "intro": "从 Mount Austin 出发，位于 Taman Johor Jaya 的 Southern Scope Hardware 向南驾车即可到达，适合装修收尾、店铺装修和家居维修。",
+     "route": "使用 Google Maps 或 Waze，输入地址 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru。",
+     "tip": "装修工程请先致电，并附上清单和数量，这样柜台可以在您到达前先查询。"
+    }
+   }
+  },
+  {
+   "slug": "plentong",
+   "url_path": "areas/plentong/",
+   "service": "Hardware shop",
+   "area": "Plentong",
+   "distance_km": 5,
+   "title": "Hardware Shop Near Plentong, JB | Southern Scope",
+   "meta_description": "Hardware, tools and hardware machinery near Plentong at Southern Scope Hardware, Taman Johor Jaya, Johor Bahru. Call 07-353 1658 to check first.",
+   "h1": "Hardware shop near Plentong",
+   "intro": "Plentong's workshops and light-industry units often need tools and machinery advice at short notice, and Southern Scope Hardware in Taman Johor Jaya is close by.",
+   "directions": "Set Google Maps or Waze to 40, Jalan Bakawali 37, Taman Johor Jaya.",
+   "services_offered": [
+    "tools",
+    "machinery",
+    "hardware"
+   ],
+   "whatsapp_text": "Hardware shop near Plentong",
+   "translations": {
+    "ms": {
+     "slug": "plentong",
+     "area": "Plentong",
+     "distance_km": 5,
+     "title": "Kedai Perkakasan Dekat Plentong, JB | Southern Scope",
+     "desc": "Perkakasan, peralatan dan jentera perkakasan berhampiran Plentong di Southern Scope Hardware, Taman Johor Jaya, Johor Bahru. Telefon 07-353 1658 untuk semak dahulu.",
+     "h1": "Kedai perkakasan berhampiran Plentong",
+     "intro": "Bengkel dan unit industri ringan di Plentong sering memerlukan nasihat tentang peralatan dan mesin dalam tempoh yang singkat, dan Southern Scope Hardware di Taman Johor Jaya terletak berdekatan.",
+     "route": "Tetapkan Google Maps atau Waze ke 40, Jalan Bakawali 37, Taman Johor Jaya.",
+     "tip": "Menggantikan mesin bengkel? Bawa gambar plat model dan ketahui bekalan kuasa anda."
+    },
+    "zh": {
+     "slug": "plentong",
+     "area": "Plentong",
+     "distance_km": 5,
+     "title": "Plentong 附近的五金店，JB | Southern Scope",
+     "desc": "Plentong 附近的五金、工具和五金机械，由 Taman Johor Jaya, Johor Bahru 的 Southern Scope Hardware 提供。出发前请致电 07-353 1658 确认。",
+     "h1": "Plentong 附近的五金店",
+     "intro": "Plentong 的工场和轻工业单位常需要在短时间内获得工具和机械建议，而位于 Taman Johor Jaya 的 Southern Scope Hardware 就在附近。",
+     "route": "将 Google Maps 或 Waze 设定为 40, Jalan Bakawali 37, Taman Johor Jaya。",
+     "tip": "要更换工场机器？请带上机器铭牌的照片，并确认您的电源。"
+    }
+   }
+  },
+  {
+   "slug": "masai",
+   "url_path": "areas/masai/",
+   "service": "Hardware shop",
+   "area": "Masai",
+   "distance_km": 10,
+   "title": "Hardware Shop Near Masai, Johor | Southern Scope",
+   "meta_description": "Southern Scope Hardware in Taman Johor Jaya, JB serves customers from Masai: tools, hardware machinery and everyday hardware. Call 07-353 1658.",
+   "h1": "Hardware shop for customers from Masai",
+   "intro": "Coming in from Masai, a phone call first makes the drive to Taman Johor Jaya worthwhile: check the item, then pick it up at Southern Scope Hardware.",
+   "directions": "Head west towards Johor Bahru and set Google Maps or Waze to 40, Jalan Bakawali 37, Taman Johor Jaya.",
+   "services_offered": [
+    "tools",
+    "machinery",
+    "hardware"
+   ],
+   "whatsapp_text": "Hardware shop for customers from Masai",
+   "translations": {
+    "ms": {
+     "slug": "masai",
+     "area": "Masai",
+     "distance_km": 10,
+     "title": "Kedai Perkakasan Dekat Masai, Johor | Southern Scope",
+     "desc": "Southern Scope Hardware di Taman Johor Jaya, JB melayani pelanggan dari Masai: peralatan, jentera perkakasan dan perkakasan harian. Telefon 07-353 1658 sebelum memandu ke sini.",
+     "h1": "Kedai perkakasan untuk pelanggan dari Masai",
+     "intro": "Jika datang dari Masai, telefon dahulu supaya perjalanan ke Taman Johor Jaya berbaloi: semak barangnya, kemudian ambil di Southern Scope Hardware.",
+     "route": "Pandu ke barat menuju Johor Bahru dan tetapkan Google Maps atau Waze ke 40, Jalan Bakawali 37, Taman Johor Jaya.",
+     "tip": "Minta semua barang dalam senarai anda dalam satu panggilan supaya satu perjalanan sahaja cukup untuk menyiapkan kerja."
+    },
+    "zh": {
+     "slug": "masai",
+     "area": "Masai",
+     "distance_km": 10,
+     "title": "Masai 附近的五金店，Johor | Southern Scope",
+     "desc": "Taman Johor Jaya, JB 的 Southern Scope Hardware 服务来自 Masai 的顾客：工具、五金机械和日常五金。开车前请致电 07-353 1658。",
+     "h1": "为 Masai 顾客服务的五金店",
+     "intro": "如果从 Masai 出发，先致电会让前往 Taman Johor Jaya 的行程更有价值：先确认物品，再到 Southern Scope Hardware 取货。",
+     "route": "向西开往 Johor Bahru，并将 Google Maps 或 Waze 设定为 40, Jalan Bakawali 37, Taman Johor Jaya。",
+     "tip": "一次致电询问清单上的所有物品，这样一趟就能完成工作。"
+    }
+   }
+  },
+  {
+   "slug": "taman-daya",
+   "url_path": "areas/taman-daya/",
+   "service": "Hardware shop",
+   "area": "Taman Daya",
+   "distance_km": 7,
+   "title": "Hardware Shop Near Taman Daya, JB | Southern Scope",
+   "meta_description": "Hardware and tools near Taman Daya at Southern Scope Hardware, Taman Johor Jaya, Johor Bahru. Open Mon to Sat. Call 07-353 1658.",
+   "h1": "Hardware shop near Taman Daya",
+   "intro": "For Taman Daya households and small businesses, Southern Scope Hardware in Taman Johor Jaya is a nearby option for tools and the small parts that keep repairs moving.",
+   "directions": "Use Google Maps or Waze with the address 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru.",
+   "services_offered": [
+    "tools",
+    "machinery",
+    "hardware"
+   ],
+   "whatsapp_text": "Hardware shop near Taman Daya",
+   "translations": {
+    "ms": {
+     "slug": "taman-daya",
+     "area": "Taman Daya",
+     "distance_km": 7,
+     "title": "Kedai Perkakasan Dekat Taman Daya, JB | Southern Scope",
+     "desc": "Perkakasan dan peralatan berhampiran Taman Daya di Southern Scope Hardware, Taman Johor Jaya, Johor Bahru. Buka Isnin hingga Sabtu. Telefon 07-353 1658.",
+     "h1": "Kedai perkakasan berhampiran Taman Daya",
+     "intro": "Untuk isi rumah dan perniagaan kecil di Taman Daya, Southern Scope Hardware di Taman Johor Jaya ialah pilihan yang dekat untuk peralatan dan bahagian kecil yang membolehkan pembaikan terus berjalan.",
+     "route": "Guna Google Maps atau Waze dengan alamat 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru.",
+     "tip": "Bawa bahagian lama. Memadankannya di kaunter lebih baik daripada meneka saiz."
+    },
+    "zh": {
+     "slug": "taman-daya",
+     "area": "Taman Daya",
+     "distance_km": 7,
+     "title": "Taman Daya 附近的五金店，JB | Southern Scope",
+     "desc": "Taman Daya 附近的五金和工具，由 Taman Johor Jaya, Johor Bahru 的 Southern Scope Hardware 提供。星期一至星期六营业。电话 07-353 1658。",
+     "h1": "Taman Daya 附近的五金店",
+     "intro": "对于 Taman Daya 的家庭和小型生意来说，位于 Taman Johor Jaya 的 Southern Scope Hardware 是附近的选择，可提供工具以及让维修顺利进行的小零件。",
+     "route": "使用 Google Maps 或 Waze，输入地址 40, Jalan Bakawali 37, Taman Johor Jaya, 81100 Johor Bahru。",
+     "tip": "带上旧零件。在柜台配对，比凭感觉猜尺寸更可靠。"
+    }
+   }
+  },
+  {
+   "slug": "tebrau",
+   "url_path": "areas/tebrau/",
+   "service": "Hardware shop",
+   "area": "Tebrau",
+   "distance_km": 6,
+   "title": "Hardware Shop Near Tebrau, JB | Southern Scope",
+   "meta_description": "Southern Scope Hardware in Taman Johor Jaya is close to Tebrau: hand tools, power tools and hardware machinery. Call 07-353 1658 to check stock.",
+   "h1": "Hardware shop near Tebrau",
+   "intro": "Tebrau residents and businesses can reach Southern Scope Hardware in Taman Johor Jaya quickly, whether it is a power tool question or a single missing bolt.",
+   "directions": "Set Google Maps or Waze to 40, Jalan Bakawali 37, Taman Johor Jaya.",
+   "services_offered": [
+    "tools",
+    "machinery",
+    "hardware"
+   ],
+   "whatsapp_text": "Hardware shop near Tebrau",
+   "translations": {
+    "ms": {
+     "slug": "tebrau",
+     "area": "Tebrau",
+     "distance_km": 6,
+     "title": "Kedai Perkakasan Dekat Tebrau, JB | Southern Scope",
+     "desc": "Southern Scope Hardware di Taman Johor Jaya dekat dengan Tebrau: peralatan tangan, peralatan kuasa dan jentera perkakasan. Telefon 07-353 1658 untuk semak stok.",
+     "h1": "Kedai perkakasan berhampiran Tebrau",
+     "intro": "Penduduk dan perniagaan di Tebrau boleh sampai ke Southern Scope Hardware di Taman Johor Jaya dengan cepat, sama ada soalan tentang peralatan kuasa atau satu bolt yang hilang.",
+     "route": "Tetapkan Google Maps atau Waze ke 40, Jalan Bakawali 37, Taman Johor Jaya.",
+     "tip": "Membeli peralatan kuasa? Ketahui bahan yang akan anda gerudi atau potong, dan jenama bateri yang sudah anda miliki."
+    },
+    "zh": {
+     "slug": "tebrau",
+     "area": "Tebrau",
+     "distance_km": 6,
+     "title": "Tebrau 附近的五金店，JB | Southern Scope",
+     "desc": "位于 Taman Johor Jaya 的 Southern Scope Hardware 靠近 Tebrau：手工具、电动工具和五金机械。电话 07-353 1658 查询库存。",
+     "h1": "Tebrau 附近的五金店",
+     "intro": "Tebrau 的居民和生意人可以快速到达位于 Taman Johor Jaya 的 Southern Scope Hardware，无论是电动工具的问题，还是缺少一个螺栓。",
+     "route": "将 Google Maps 或 Waze 设定为 40, Jalan Bakawali 37, Taman Johor Jaya。",
+     "tip": "购买电动工具？请先了解您要钻或切割的材料，以及您已拥有的电池品牌。"
+    }
+   }
+  },
+  {
+   "slug": "pasir-gudang",
+   "url_path": "areas/pasir-gudang/",
+   "service": "Hardware shop",
+   "area": "Pasir Gudang",
+   "distance_km": 18,
+   "title": "Hardware Shop for Pasir Gudang | Southern Scope, Johor Jaya",
+   "meta_description": "Southern Scope Hardware in Taman Johor Jaya serves customers from Pasir Gudang: tools and hardware machinery. Call 07-353 1658 before the drive.",
+   "h1": "Hardware machinery and tools for Pasir Gudang customers",
+   "intro": "Pasir Gudang's factories and contractors can call Southern Scope Hardware in Taman Johor Jaya about tools and hardware machinery before making the drive into Johor Bahru.",
+   "directions": "Drive towards Johor Bahru and set Google Maps or Waze to 40, Jalan Bakawali 37, Taman Johor Jaya.",
+   "services_offered": [
+    "tools",
+    "machinery",
+    "hardware"
+   ],
+   "whatsapp_text": "Hardware machinery and tools for Pasir Gudang customers",
+   "translations": {
+    "ms": {
+     "slug": "pasir-gudang",
+     "area": "Pasir Gudang",
+     "distance_km": 18,
+     "title": "Kedai Perkakasan untuk Pasir Gudang | Southern Scope, Johor Jaya",
+     "desc": "Southern Scope Hardware di Taman Johor Jaya melayani pelanggan dari Pasir Gudang: peralatan dan jentera perkakasan. Telefon 07-353 1658 sebelum memandu ke sini.",
+     "h1": "Jentera dan peralatan perkakasan untuk pelanggan Pasir Gudang",
+     "intro": "Kilang dan kontraktor di Pasir Gudang boleh menelefon Southern Scope Hardware di Taman Johor Jaya tentang peralatan dan jentera perkakasan sebelum memandu ke Johor Bahru.",
+     "route": "Pandu menuju Johor Bahru dan tetapkan Google Maps atau Waze ke 40, Jalan Bakawali 37, Taman Johor Jaya.",
+     "tip": "Untuk jentera, sediakan kerja, bahan, waktu harian dan bekalan kuasa anda apabila menelefon."
+    },
+    "zh": {
+     "slug": "pasir-gudang",
+     "area": "Pasir Gudang",
+     "distance_km": 18,
+     "title": "Pasir Gudang 的五金店 | Southern Scope, Johor Jaya",
+     "desc": "位于 Taman Johor Jaya 的 Southern Scope Hardware 服务来自 Pasir Gudang 的顾客：工具和五金机械。开车前请致电 07-353 1658。",
+     "h1": "为 Pasir Gudang 顾客提供的五金机械与工具",
+     "intro": "Pasir Gudang 的工厂和承包商可以在驾车前往 Johor Bahru 之前，先致电位于 Taman Johor Jaya 的 Southern Scope Hardware，咨询工具和五金机械。",
+     "route": "驾车前往 Johor Bahru，并将 Google Maps 或 Waze 设定为 40, Jalan Bakawali 37, Taman Johor Jaya。",
+     "tip": "选购机器时，致电前请先准备好工作内容、材料、每日运行时间和电源。"
+    }
+   }
+  }
+ ]
+}
