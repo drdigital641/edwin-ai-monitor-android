@@ -516,7 +516,7 @@ def page_area(L, slug):
 def page_articles(L):
     c = L['code']; m = C[c]; ui = m.UI; h = m.ARTICLES_HUB
     trail = [('', ui['home']), ('articles/', ui['articles'])]
-    cards = ''.join(f'''<li><a class="g-card" href="{lp(L, 'articles/' + a['slug'] + '/')}">{art_img(a['slug'], '', sizes='(min-width: 960px) 360px, 90vw')}
+    cards = ''.join(f'''<li><a class="g-card" href="{lp(L, 'articles/' + a['slug'] + '/')}">{art_img(a['slug'], '', sizes='(min-width: 960px) 360px, 90vw') if not os.environ.get('HUB_INTERIM') else pic(a['img'], '', sizes='(min-width: 960px) 360px, 90vw')}
 <span class="g-t">{E(a['h1'])}</span><span class="g-p">{E(a['lead'])}</span><span class="g-l">{E(ui['read'])}</span></a></li>''' for a in m.ARTICLES)
     graph = [business_node(L), crumbs_node(L, trail), {'@type': 'CollectionPage', 'name': h['h1'], 'url': absu(I18N.page_path(L, 'articles/'))}]
     body = f'''{header(L, 'articles/')}
