@@ -1,0 +1,101 @@
+{
+ "skip": "Langkau ke kandungan",
+ "menu": "Menu",
+ "lang_aria": "Bahasa",
+ "brand_sub": "Mercedes-Benz & BMW, Kota Damansara",
+ "nav_services": "Servis",
+ "nav_mercedes": "Mercedes-Benz",
+ "nav_bmw": "BMW",
+ "nav_areas": "Kawasan",
+ "nav_about": "Tentang Kami",
+ "nav_faq": "Soalan Lazim",
+ "nav_contact": "Hubungi",
+ "home": "Laman Utama",
+ "wa_btn": "WhatsApp kami",
+ "wa_long": "WhatsApp bengkel",
+ "call_btn": "Telefon",
+ "call_long": "Telefon 03-6151 8369",
+ "wa_default": "Hai Prominent Autotech, saya ingin menempah kereta saya. Model dan tahun kereta:",
+ "open_days": "Buka Isnin hingga Sabtu",
+ "since": "Sejak 2010",
+ "where": "Kota Damansara, PJ",
+ "plan_caption": "Lukisan salah satu daripada 10 bay kerja kami yang dilengkapi pengangkat.",
+ "plan_label": "Lukisan dari atas sebuah kereta di atas pengangkat dalam bay bengkel yang ditanda",
+ "brands_h2": "Dibina khusus untuk dua jenama Jerman",
+ "brands_p": "Kami pakar dalam Mercedes-Benz dan BMW. Kami juga menjaga kereta benua lain dan kereta Jepun.",
+ "brand_go": "Lihat cara kami menyervisnya",
+ "services_h2": "Apa yang kami kendalikan",
+ "services_p": "Pilih kerja yang paling dekat dengan masalah anda. Setiap halaman menerangkan apa yang kami periksa dan bagaimana lawatan berjalan.",
+ "all_services": "Semua servis",
+ "proof_h2": "Bengkel lengkap di bawah satu bumbung",
+ "proof_big": "10",
+ "proof_big_label": "bay kerja dengan pengangkat",
+ "proof_p": "Kira-kira 20,000 kaki persegi ruang bina, 20 petak parkir dan ruang rehat berhawa dingin sementara anda menunggu.",
+ "creds": [
+  [
+   "Juruteknik Diagnostik Bertauliah Mercedes-Benz",
+   "Dalam pasukan teknikal kami"
+  ],
+  [
+   "Latihan Kelayakan Pakar Maybach",
+   "Jerman"
+  ],
+  [
+   "Juara, Pertandingan Kemahiran Mercedes-Benz Malaysia",
+   "2008"
+  ],
+  [
+   "Juara, TOC Skills Olympics",
+   "2009"
+  ]
+ ],
+ "why_h2": "Mengapa pemilik memandu ke sini dari seluruh Lembah Klang",
+ "steps_h2": "Bagaimana lawatan berjalan",
+ "areas_h2": "Pemilik datang kepada kami dari",
+ "areas_all": "Semua kawasan yang kami layani",
+ "visit_h2": "Cari bengkel",
+ "address_label": "Alamat",
+ "hours_label": "Waktu operasi",
+ "phone_label": "Telefon",
+ "days": [
+  [
+   "Isnin hingga Jumaat",
+   "8:30 pagi hingga 5:30 petang"
+  ],
+  [
+   "Sabtu",
+   "8:30 pagi hingga 3:00 petang"
+  ],
+  [
+   "Ahad dan cuti umum",
+   "Tutup"
+  ]
+ ],
+ "map_btn": "Papar peta",
+ "map_title": "Peta ke Prominent Autotech, Kota Damansara",
+ "directions": "Dapatkan arah",
+ "faq_h2": "Soalan yang sering ditanya pemilik",
+ "faq_all": "Semua soalan lazim",
+ "cta_h2": "Beritahu kami kereta dan gejalanya",
+ "cta_p": "Hantar model, tahun dan perkara yang anda perasan, dan penasihat servis akan menghubungi anda.",
+ "answer_label": "Ringkasnya",
+ "signs_h2": "Buat pemeriksaan jika anda perasan",
+ "process_h2": "Bagaimana kerja ini dijalankan",
+ "faqs_h2": "Soalan mengenai servis ini",
+ "side_h3": "Bercakap dengan penasihat servis",
+ "side_p": "WhatsApp model, tahun dan gejala. Kami memberi nasihat sebelum sebarang kerja bermula.",
+ "related": "Servis berkaitan",
+ "models_label": "Model yang kerap kami lihat",
+ "nearby_h2": "Servis untuk pemilik di kawasan ini",
+ "directions_h2": "Cara ke sini",
+ "landmarks_label": "Berhampiran",
+ "area_faqs_h2": "Soalan daripada pemilik berdekatan",
+ "about_side": "Lawati bengkel",
+ "before_h2": "Sebelum anda datang",
+ "km_away": "kira-kira {n} km dari sini",
+ "km_here": "kawasan asal kami",
+ "footer_services": "Servis",
+ "footer_site": "Bengkel",
+ "footer_note": "Pusat servis bebas. Mercedes-Benz dan BMW ialah tanda dagangan pemiliknya; kami bukan dealer yang diiktiraf.",
+ "privacy": "Privasi"
+}

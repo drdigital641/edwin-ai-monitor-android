@@ -1,0 +1,101 @@
+{
+ "skip": "Skip to content",
+ "menu": "Menu",
+ "lang_aria": "Language",
+ "brand_sub": "Mercedes-Benz & BMW, Kota Damansara",
+ "nav_services": "Services",
+ "nav_mercedes": "Mercedes-Benz",
+ "nav_bmw": "BMW",
+ "nav_areas": "Areas",
+ "nav_about": "About",
+ "nav_faq": "FAQ",
+ "nav_contact": "Contact",
+ "home": "Home",
+ "wa_btn": "WhatsApp us",
+ "wa_long": "WhatsApp the workshop",
+ "call_btn": "Call",
+ "call_long": "Call 03-6151 8369",
+ "wa_default": "Hi Prominent Autotech, I would like to book my car in. Car model and year:",
+ "open_days": "Open Monday to Saturday",
+ "since": "Since 2010",
+ "where": "Kota Damansara, PJ",
+ "plan_caption": "Drawing of one of our 10 working bays with hoists.",
+ "plan_label": "Top-down drawing of a car on a hoist inside a marked workshop bay",
+ "brands_h2": "Built around two German marques",
+ "brands_p": "We specialise in Mercedes-Benz and BMW. We also look after other continental and Japanese cars.",
+ "brand_go": "See how we service it",
+ "services_h2": "What we work on",
+ "services_p": "Pick the job closest to your problem. Each page explains what we check and how a visit goes.",
+ "all_services": "All services",
+ "proof_h2": "A full workshop under one roof",
+ "proof_big": "10",
+ "proof_big_label": "working bays with hoists",
+ "proof_p": "About 20,000 sq ft built up, 20 parking bays and an air-conditioned lounge while you wait.",
+ "creds": [
+  [
+   "Mercedes-Benz Certified Diagnostic Technician",
+   "On our technical team"
+  ],
+  [
+   "Maybach Specialist Qualification Training",
+   "Germany"
+  ],
+  [
+   "Champion, Mercedes-Benz Malaysia Skill Competition",
+   "2008"
+  ],
+  [
+   "Champion, TOC Skills Olympics",
+   "2009"
+  ]
+ ],
+ "why_h2": "Why owners drive in from across the Klang Valley",
+ "steps_h2": "How a visit goes",
+ "areas_h2": "Owners come to us from",
+ "areas_all": "All areas we serve",
+ "visit_h2": "Find the workshop",
+ "address_label": "Address",
+ "hours_label": "Opening hours",
+ "phone_label": "Phone",
+ "days": [
+  [
+   "Monday to Friday",
+   "8:30am to 5:30pm"
+  ],
+  [
+   "Saturday",
+   "8:30am to 3:00pm"
+  ],
+  [
+   "Sunday and public holidays",
+   "Closed"
+  ]
+ ],
+ "map_btn": "Show the map",
+ "map_title": "Map to Prominent Autotech, Kota Damansara",
+ "directions": "Get directions",
+ "faq_h2": "Questions owners ask",
+ "faq_all": "All FAQs",
+ "cta_h2": "Tell us the car and the symptom",
+ "cta_p": "Send the model, year and what you notice, and a service advisor will get back to you.",
+ "answer_label": "In short",
+ "signs_h2": "Book a check if you notice",
+ "process_h2": "How this job goes",
+ "faqs_h2": "Questions about this service",
+ "side_h3": "Talk to a service advisor",
+ "side_p": "WhatsApp the model, year and symptom. We advise before any work starts.",
+ "related": "Related services",
+ "models_label": "Models we commonly see",
+ "nearby_h2": "Services for owners in this area",
+ "directions_h2": "Getting here",
+ "landmarks_label": "Near",
+ "area_faqs_h2": "Questions from owners nearby",
+ "about_side": "Visit the workshop",
+ "before_h2": "Before you come in",
+ "km_away": "about {n} km away",
+ "km_here": "our home area",
+ "footer_services": "Services",
+ "footer_site": "Workshop",
+ "footer_note": "Independent service centre. Mercedes-Benz and BMW are trademarks of their owners; we are not an authorised dealer.",
+ "privacy": "Privacy"
+}

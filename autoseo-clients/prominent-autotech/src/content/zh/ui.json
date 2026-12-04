@@ -1,0 +1,101 @@
+{
+  "skip": "跳至内容",
+  "menu": "菜单",
+  "lang_aria": "语言",
+  "brand_sub": "Mercedes-Benz 与 BMW，Kota Damansara",
+  "nav_services": "服务项目",
+  "nav_mercedes": "Mercedes-Benz",
+  "nav_bmw": "BMW",
+  "nav_areas": "服务区域",
+  "nav_about": "关于我们",
+  "nav_faq": "常见问题",
+  "nav_contact": "联络我们",
+  "home": "首页",
+  "wa_btn": "WhatsApp 联络我们",
+  "wa_long": "通过 WhatsApp 联络工作坊",
+  "call_btn": "致电",
+  "call_long": "致电 03-6151 8369",
+  "wa_default": "你好 Prominent Autotech，我想预约送车。车型和年份：",
+  "open_days": "周一至周六营业",
+  "since": "自 2010 年起",
+  "where": "Kota Damansara, PJ",
+  "plan_caption": "我们 10 个设有升降机的工位之一的平面图。",
+  "plan_label": "自上而下的平面图，显示一辆车停在标示清楚的工位内的升降机上",
+  "brands_h2": "专注两大德国品牌",
+  "brands_p": "我们专营 Mercedes-Benz 与 BMW，也照顾其他欧陆及日本车款。",
+  "brand_go": "查看我们的服务方式",
+  "services_h2": "我们处理的项目",
+  "services_p": "请选择最贴近您问题的项目。每个页面都会说明我们检查什么，以及送修流程如何进行。",
+  "all_services": "所有服务",
+  "proof_h2": "一站式完整工作坊",
+  "proof_big": "10",
+  "proof_big_label": "设有升降机的工位",
+  "proof_p": "建筑面积约 20,000 平方英尺，设有 20 个停车位，以及供您等候时使用的冷气休息室。",
+  "creds": [
+    [
+      "Mercedes-Benz 认证诊断技师",
+      "本店技术团队成员"
+    ],
+    [
+      "Maybach 专业资格培训",
+      "德国"
+    ],
+    [
+      "Mercedes-Benz 马来西亚技术比赛冠军",
+      "2008"
+    ],
+    [
+      "TOC 技能奥林匹克冠军",
+      "2009"
+    ]
+  ],
+  "why_h2": "为何车主从整个巴生谷前来",
+  "steps_h2": "送修流程",
+  "areas_h2": "车主来自以下地区",
+  "areas_all": "所有服务区域",
+  "visit_h2": "找到工作坊",
+  "address_label": "地址",
+  "hours_label": "营业时间",
+  "phone_label": "电话",
+  "days": [
+    [
+      "周一至周五",
+      "上午 8:30 至下午 5:30"
+    ],
+    [
+      "周六",
+      "上午 8:30 至下午 3:00"
+    ],
+    [
+      "周日及公共假期",
+      "休息"
+    ]
+  ],
+  "map_btn": "显示地图",
+  "map_title": "前往 Prominent Autotech（Kota Damansara）的地图",
+  "directions": "查看路线",
+  "faq_h2": "车主常问的问题",
+  "faq_all": "所有常见问题",
+  "cta_h2": "告诉我们车款和症状",
+  "cta_p": "请告诉我们车型、年份及您注意到的状况，服务顾问会与您联络。",
+  "answer_label": "简而言之",
+  "signs_h2": "如果您注意到以下情况，请预约检查",
+  "process_h2": "此项服务的流程",
+  "faqs_h2": "关于此服务的问题",
+  "side_h3": "咨询服务顾问",
+  "side_p": "请通过 WhatsApp 告诉我们车型、年份和症状。任何工作开始前，我们都会先给您建议。",
+  "related": "相关服务",
+  "models_label": "我们常见的车型",
+  "nearby_h2": "为此区域车主提供的服务",
+  "directions_h2": "如何前来",
+  "landmarks_label": "附近",
+  "area_faqs_h2": "附近车主的问题",
+  "about_side": "到访工作坊",
+  "before_h2": "来店之前",
+  "km_away": "距离约 {n} 公里",
+  "km_here": "我们所在的地区",
+  "footer_services": "服务项目",
+  "footer_site": "工作坊",
+  "footer_note": "独立维修中心。Mercedes-Benz 与 BMW 均为其各自所有人的商标；我们并非官方授权经销商。",
+  "privacy": "隐私政策"
+}

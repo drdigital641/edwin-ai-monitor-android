@@ -1,0 +1,263 @@
+{
+ "client_id": "prominent-autotech",
+ "country": "MY",
+ "domain": "autoseo.my",
+ "translations_required": true,
+ "business": {
+  "name": "Prominent Autotech Sdn Bhd",
+  "address": "8-E, Jalan Teknologi, Pusat Teknologi Sunsuria, PJU 5, Kota Damansara",
+  "town": "Kota Damansara",
+  "state": "Selangor",
+  "schema_type": "AutoRepair"
+ },
+ "pages": [
+  {
+   "slug": "kota-damansara",
+   "url_path": "areas/kota-damansara/",
+   "service": "Mercedes-Benz and BMW service",
+   "area": "Kota Damansara",
+   "distance_km": 0,
+   "title": "Mercedes & BMW Workshop in Kota Damansara",
+   "meta_description": "Independent Mercedes-Benz and BMW service centre in Pusat Teknologi Sunsuria, Kota Damansara. Dealer-level diagnostics, OE and OEM parts, 10 hoisted bays.",
+   "h1": "Mercedes & BMW workshop in Kota Damansara",
+   "intro": "Prominent Autotech is based in Kota Damansara, so if you live or work here, the workshop is already in your neighbourhood. We are an independent service centre inside Pusat Teknologi Sunsuria, and we have been working on Mercedes-Benz and BMW cars since 2010. You can drop in before work, leave the car for the day and collect it after, with a lounge available if you prefer to wait. Send us a WhatsApp message first so we know what to expect.",
+   "directions": "We are at 8-E, Jalan Teknologi, Pusat Teknologi Sunsuria, PJU 5, Kota Damansara, 47810 Petaling Jaya. From anywhere in Kota Damansara you are close by local roads, with Persiaran Surian as the main route through the township. Look for Jalan Teknologi inside the technology centre. There are 20 parking bays, so you can leave your car easily.",
+   "services_offered": [
+    "Mercedes and BMW servicing",
+    "Car diagnostics",
+    "Engine repair and overhaul",
+    "Gearbox repair and overhaul",
+    "Brakes and suspension",
+    "Alignment, tyres and rims",
+    "Car aircon service",
+    "Electrical and battery"
+   ],
+   "whatsapp_text": "Hi, I am in Kota Damansara and would like to book my car in for a check.",
+   "translations": {
+    "ms": {
+     "h1": "Bengkel Mercedes & BMW di Kota Damansara"
+    },
+    "zh": {
+     "h1": "Kota Damansara 的 Mercedes & BMW 工作坊"
+    }
+   }
+  },
+  {
+   "slug": "mutiara-damansara",
+   "url_path": "areas/mutiara-damansara/",
+   "service": "Mercedes-Benz and BMW service",
+   "area": "Mutiara Damansara",
+   "distance_km": 6,
+   "title": "Mercedes & BMW Workshop near Mutiara Damansara",
+   "meta_description": "Mercedes-Benz and BMW service centre about 6 km from Mutiara Damansara. Independent workshop with dealer-level diagnostics and OE or OEM parts.",
+   "h1": "Mercedes & BMW workshop near Mutiara Damansara",
+   "intro": "If you drive a Mercedes-Benz or BMW around Mutiara Damansara, you will want a workshop that knows these cars well. Prominent Autotech is an independent service centre in Kota Damansara, about 6 km away. We have worked on Mercedes-Benz and BMW models since 2010, with a team that trained locally and abroad and previously worked in authorised workshops.",
+   "directions": "We are about 6 km from Mutiara Damansara, at 8-E, Jalan Teknologi, Pusat Teknologi Sunsuria, PJU 5, Kota Damansara. You can join the Sprint Expressway or use the NKVE and then follow the signs into Kota Damansara. Once you reach the township, head for Jalan Teknologi inside the technology centre. Parking is easy, with 20 bays.",
+   "services_offered": [
+    "Mercedes and BMW servicing",
+    "Car diagnostics",
+    "Engine repair and overhaul",
+    "Gearbox repair and overhaul",
+    "Brakes and suspension",
+    "Alignment, tyres and rims",
+    "Car aircon service",
+    "Electrical and battery"
+   ],
+   "whatsapp_text": "Hi, I am from Mutiara Damansara and want to book a service for my Mercedes or BMW.",
+   "translations": {
+    "ms": {
+     "h1": "Bengkel Mercedes & BMW berhampiran Mutiara Damansara"
+    },
+    "zh": {
+     "h1": "Mutiara Damansara 附近的 Mercedes & BMW 工作坊"
+    }
+   }
+  },
+  {
+   "slug": "bandar-utama",
+   "url_path": "areas/bandar-utama/",
+   "service": "Mercedes-Benz and BMW service",
+   "area": "Bandar Utama",
+   "distance_km": 7,
+   "title": "Mercedes & BMW Workshop near Bandar Utama",
+   "meta_description": "Independent Mercedes-Benz and BMW service centre about 7 km from Bandar Utama, with dealer-level diagnostics, OE and OEM parts and a comfortable lounge.",
+   "h1": "Mercedes & BMW workshop near Bandar Utama",
+   "intro": "Bandar Utama is in Petaling Jaya. If you drive a Mercedes-Benz or BMW and want a specialist who is not a dealer, Prominent Autotech in Kota Damansara is about 7 km from you. We are an independent service centre, open since 2010, with technicians who focus on these two brands and a clear way of explaining what your car needs.",
+   "directions": "Kota Damansara is about 7 km from Bandar Utama. You can take the LDP (Lebuhraya Damansara-Puchong) or the Sprint Expressway and then continue towards Kota Damansara. Our address is 8-E, Jalan Teknologi, Pusat Teknologi Sunsuria, PJU 5. Check the route on your map app before you leave, because traffic changes through the day.",
+   "services_offered": [
+    "Mercedes and BMW servicing",
+    "Car diagnostics",
+    "Engine repair and overhaul",
+    "Gearbox repair and overhaul",
+    "Brakes and suspension",
+    "Alignment, tyres and rims",
+    "Car aircon service",
+    "Electrical and battery"
+   ],
+   "whatsapp_text": "Hi, I am in Bandar Utama and have a warning light on my car. Can I bring it in?",
+   "translations": {
+    "ms": {
+     "h1": "Bengkel Mercedes & BMW berhampiran Bandar Utama"
+    },
+    "zh": {
+     "h1": "Bandar Utama 附近的 Mercedes & BMW 工作坊"
+    }
+   }
+  },
+  {
+   "slug": "damansara-perdana",
+   "url_path": "areas/damansara-perdana/",
+   "service": "Mercedes-Benz and BMW service",
+   "area": "Damansara Perdana",
+   "distance_km": 5,
+   "title": "Mercedes & BMW Workshop near Damansara Perdana",
+   "meta_description": "Mercedes-Benz and BMW service centre about 5 km from Damansara Perdana. Independent workshop with dealer-level diagnostics and a waiting lounge.",
+   "h1": "Mercedes & BMW workshop near Damansara Perdana",
+   "intro": "Damansara Perdana is one of our nearest neighbours, so you can reach the workshop without a long detour. Prominent Autotech is an independent service centre in Kota Damansara and has looked after Mercedes-Benz and BMW cars since 2010. We also work on other continental and Japanese cars, but our focus is the two German brands, and our tools and training reflect that.",
+   "directions": "We are about 5 km from Damansara Perdana, at 8-E, Jalan Teknologi, Pusat Teknologi Sunsuria, PJU 5, Kota Damansara. The usual way is through Persiaran Surian towards the Kota Damansara area, or by the main roads that connect the two townships. Check your map app for the best route on the day, and we can guide you in on WhatsApp.",
+   "services_offered": [
+    "Mercedes and BMW servicing",
+    "Car diagnostics",
+    "Engine repair and overhaul",
+    "Gearbox repair and overhaul",
+    "Brakes and suspension",
+    "Alignment, tyres and rims",
+    "Car aircon service",
+    "Electrical and battery"
+   ],
+   "whatsapp_text": "Hi, I am in Damansara Perdana and would like to book my car for servicing.",
+   "translations": {
+    "ms": {
+     "h1": "Bengkel Mercedes & BMW berhampiran Damansara Perdana"
+    },
+    "zh": {
+     "h1": "Damansara Perdana 附近的 Mercedes & BMW 工作坊"
+    }
+   }
+  },
+  {
+   "slug": "sungai-buloh",
+   "url_path": "areas/sungai-buloh/",
+   "service": "Mercedes-Benz and BMW service",
+   "area": "Sungai Buloh",
+   "distance_km": 8,
+   "title": "Mercedes & BMW Workshop near Sungai Buloh",
+   "meta_description": "Mercedes-Benz and BMW service centre about 8 km from Sungai Buloh. Independent workshop with OE and OEM parts, dealer-level diagnostics and clear advice.",
+   "h1": "Mercedes & BMW workshop near Sungai Buloh",
+   "intro": "A long daily drive puts extra wear on brakes, tyres and suspension. If you drive a Mercedes-Benz or BMW, a specialist who knows these cars can catch small problems before they grow. Prominent Autotech in Kota Damansara is about 8 km from Sungai Buloh, and we have been serving European car owners since 2010 as an independent workshop.",
+   "directions": "We are about 8 km from Sungai Buloh. You can use the NKVE or the Guthrie Corridor Expressway to reach the Kota Damansara area, then follow signs to Pusat Teknologi Sunsuria. Our unit is 8-E, Jalan Teknologi, PJU 5. Check the live route on your phone, because the best option changes with traffic.",
+   "services_offered": [
+    "Mercedes and BMW servicing",
+    "Car diagnostics",
+    "Engine repair and overhaul",
+    "Gearbox repair and overhaul",
+    "Brakes and suspension",
+    "Alignment, tyres and rims",
+    "Car aircon service",
+    "Electrical and battery"
+   ],
+   "whatsapp_text": "Hi, I am in Sungai Buloh and my car needs a check. Can I book a slot?",
+   "translations": {
+    "ms": {
+     "h1": "Bengkel Mercedes & BMW berhampiran Sungai Buloh"
+    },
+    "zh": {
+     "h1": "Sungai Buloh 附近的 Mercedes & BMW 工作坊"
+    }
+   }
+  },
+  {
+   "slug": "desa-parkcity-kepong",
+   "url_path": "areas/desa-parkcity-kepong/",
+   "service": "Mercedes-Benz and BMW service",
+   "area": "Desa ParkCity and Kepong",
+   "distance_km": 11,
+   "title": "Mercedes & BMW Workshop near Desa ParkCity, Kepong",
+   "meta_description": "Independent Mercedes-Benz and BMW service centre about 11 km from Desa ParkCity and Kepong. Dealer-level diagnostics, OE and OEM parts, WhatsApp booking.",
+   "h1": "Mercedes & BMW workshop near Desa ParkCity and Kepong",
+   "intro": "If you live in Desa ParkCity or Kepong, you can choose a workshop that specialises in Mercedes-Benz and BMW. Prominent Autotech is an independent service centre in Kota Damansara, about 11 km away. We have run since 2010, with technicians who trained locally and abroad and previously worked in authorised workshops. If you drive a German family car, a single specialist workshop can be worth the drive.",
+   "directions": "We are about 11 km from Desa ParkCity and Kepong, at 8-E, Jalan Teknologi, Pusat Teknologi Sunsuria, PJU 5, Kota Damansara. Depending on your start point, the Sprint Expressway and the NKVE are the usual roads towards Kota Damansara. Check your map app before leaving, and WhatsApp us if you need help finding the unit.",
+   "services_offered": [
+    "Mercedes and BMW servicing",
+    "Car diagnostics",
+    "Engine repair and overhaul",
+    "Gearbox repair and overhaul",
+    "Brakes and suspension",
+    "Alignment, tyres and rims",
+    "Car aircon service",
+    "Electrical and battery"
+   ],
+   "whatsapp_text": "Hi, I am from Desa ParkCity and would like to book my Mercedes or BMW in.",
+   "translations": {
+    "ms": {
+     "h1": "Bengkel Mercedes & BMW berhampiran Desa ParkCity dan Kepong"
+    },
+    "zh": {
+     "h1": "Desa ParkCity 与 Kepong 附近的 Mercedes & BMW 工作坊"
+    }
+   }
+  },
+  {
+   "slug": "ttdi",
+   "url_path": "areas/ttdi/",
+   "service": "Mercedes-Benz and BMW service",
+   "area": "Taman Tun Dr Ismail",
+   "distance_km": 10,
+   "title": "Mercedes & BMW Workshop near Taman Tun Dr Ismail",
+   "meta_description": "Mercedes-Benz and BMW service centre about 10 km from TTDI. Independent workshop with dealer-level diagnostics, OE and OEM parts and clear advice.",
+   "h1": "Mercedes & BMW workshop near Taman Tun Dr Ismail",
+   "intro": "Taman Tun Dr Ismail, or TTDI, is an established neighbourhood. If you have kept your Mercedes-Benz or BMW for years, it still needs careful maintenance and a workshop that does not rush to replace parts. Prominent Autotech in Kota Damansara is about 10 km from TTDI. We are independent, open since 2010, and we explain every option before you approve work.",
+   "directions": "We are about 10 km from TTDI, at 8-E, Jalan Teknologi, Pusat Teknologi Sunsuria, PJU 5, Kota Damansara. You can take the Sprint Expressway or the LDP towards Kota Damansara. Because traffic on these roads varies, we do not promise a drive time. Look at your map app before you leave, and send us a WhatsApp message if you need directions.",
+   "services_offered": [
+    "Mercedes and BMW servicing",
+    "Car diagnostics",
+    "Engine repair and overhaul",
+    "Gearbox repair and overhaul",
+    "Brakes and suspension",
+    "Alignment, tyres and rims",
+    "Car aircon service",
+    "Electrical and battery"
+   ],
+   "whatsapp_text": "Hi, I am in TTDI and have an older Mercedes or BMW that needs a check.",
+   "translations": {
+    "ms": {
+     "h1": "Bengkel Mercedes & BMW berhampiran Taman Tun Dr Ismail"
+    },
+    "zh": {
+     "h1": "Taman Tun Dr Ismail 附近的 Mercedes & BMW 工作坊"
+    }
+   }
+  },
+  {
+   "slug": "shah-alam",
+   "url_path": "areas/shah-alam/",
+   "service": "Mercedes-Benz and BMW service",
+   "area": "Shah Alam",
+   "distance_km": 16,
+   "title": "Mercedes & BMW Workshop near Shah Alam",
+   "meta_description": "Independent Mercedes-Benz and BMW service centre about 16 km from Shah Alam. Dealer-level diagnostics, OE and OEM parts, 10 hoisted bays and a lounge.",
+   "h1": "Mercedes & BMW workshop near Shah Alam",
+   "intro": "If you drive a Mercedes-Benz or BMW in Shah Alam, you can choose a specialist rather than a general workshop. Prominent Autotech is an independent service centre in Kota Damansara, about 16 km from Shah Alam. We have worked on these cars since 2010 and keep investing in equipment, tools and skills. For Shah Alam owners, a longer drive can be worth it when the workshop knows the car.",
+   "directions": "We are about 16 km from Shah Alam, at 8-E, Jalan Teknologi, Pusat Teknologi Sunsuria, PJU 5, Kota Damansara. Depending on where you start, you can use the NKVE, the Guthrie Corridor Expressway or DASH to reach the Kota Damansara area. Check live conditions on your map app before leaving. WhatsApp us if you want help with the final turns.",
+   "services_offered": [
+    "Mercedes and BMW servicing",
+    "Car diagnostics",
+    "Engine repair and overhaul",
+    "Gearbox repair and overhaul",
+    "Brakes and suspension",
+    "Alignment, tyres and rims",
+    "Car aircon service",
+    "Electrical and battery"
+   ],
+   "whatsapp_text": "Hi, I am coming from Shah Alam and would like to book my car for a service.",
+   "translations": {
+    "ms": {
+     "h1": "Bengkel Mercedes & BMW berhampiran Shah Alam"
+    },
+    "zh": {
+     "h1": "Shah Alam 附近的 Mercedes & BMW 工作坊"
+    }
+   }
+  }
+ ]
+}
