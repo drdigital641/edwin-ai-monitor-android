@@ -37,7 +37,7 @@ UI = {
     'related': '相关服务',
     'on_this_page': '本页内容',
     'faq_h': '车主常问的问题',
-    'illustrative': '示意图，并非我们修车厂的照片',
+    'illustrative': '照片来自我们的 Google 商家页面',
     'prev': '上一则',
     'next': '下一则',
     'slide': '查看评价',
@@ -102,7 +102,7 @@ SERVICES = [
     {
         'slug': 'car-diagnostics-kuala-lumpur',
         'icon': 'scan',
-        'img': 'diagnostic-laptop-scan',
+        'img': 'shopfront',
         'name': '汽车电脑诊断',
         'notice': '故障灯亮起、引擎抖动、时有时无的故障',
         'we_do': '电脑扫描、实时数据、线路与传感器测试',
@@ -111,7 +111,7 @@ SERVICES = [
         'desc': 'Desa Tun Razak 汽车电脑诊断。读取故障码和实时数据，实测找出真正原因，再动手维修。电话 03-9174 3700。',
         'h1': '吉隆坡汽车电脑诊断',
         'lead': '故障码告诉您该往哪里查，却没有说该换什么。我们会一直测试，直到查明为止。',
-        'img_alt': '技师在连接着汽车的电脑上查看实时车辆数据',
+        'img_alt': '位于 Desa Tun Razak, Jalan 6/118c 的 AR Protechnic 修车厂门面，门口有等待维修的车辆',
         'sections': [
             ('什么才是完整的诊断', [
                 '现代汽车由好几个电脑控制：引擎、变速箱、ABS、安全气囊、车身电路等。出问题时，它们会储存故障码，并持续传出传感器的实时读数。',
@@ -148,7 +148,7 @@ SERVICES = [
     {
         'slug': 'car-repair-kuala-lumpur',
         'icon': 'wrench',
-        'img': 'engine-bay-check',
+        'img': 'workshop-floor',
         'name': '疑难车故障维修',
         'notice': '别处修过后又重现的问题',
         'we_do': '追查根本原因，修理，再次测试',
@@ -157,7 +157,7 @@ SERVICES = [
         'desc': '吉隆坡 Desa Tun Razak 汽车维修，专门处理别处修过又重现的顽固故障。先找根本原因，再修理。电话 03-9174 3700。',
         'h1': '别人修不好的汽车问题',
         'lead': '如果您的车去过别的修车厂，回来还是同样的故障，请从这里开始。',
-        'img_alt': '技师在工作灯下用万用表测试引擎线路',
+        'img_alt': 'AR Protechnic 修车厂内部：一辆拆开维修的车，团队正在工作',
         'sections': [
             ('怎么都修不好的问题', [
                 '有些故障很简单：零件磨损、症状明显、很快修好。有些故障却会躲起来。车子在修车厂里一切正常，上了高速公路又出状况；故障灯清掉一星期后又亮；换了新零件却毫无改变。',
@@ -194,7 +194,7 @@ SERVICES = [
     {
         'slug': 'car-servicing-kuala-lumpur',
         'icon': 'oil',
-        'img': 'routine-servicing',
+        'img': 'inside-check',
         'name': '汽车保养',
         'notice': '该保养了，或车子需要好好照顾',
         'we_do': '定期保养，并如实检查其余部分',
@@ -203,7 +203,7 @@ SERVICES = [
         'desc': '吉隆坡 Desa Tun Razak 汽车保养，并如实告诉您哪些现在要做、哪些可以稍后。电话 03-9174 3700。',
         'h1': '吉隆坡汽车保养',
         'lead': '保养是发现问题成本最低的时候。我们检查整辆车，不只是换机油。',
-        'img_alt': '技师在保养时于升高的车底排放引擎机油',
+        'img_alt': '技师在 AR Protechnic 修车厂检查顾客车辆的车内',
         'sections': [
             ('定期保养的用处', [
                 '吉隆坡的路况对车子很辛苦：塞车长时间怠速、短途行驶、炎热、大雨，还有频繁的走走停停。定期保养会更换在这些情况下损耗的油液和滤清器，也让技师有机会及早发现问题。',
@@ -239,7 +239,7 @@ SERVICES = [
     {
         'slug': 'continental-car-repair-kuala-lumpur',
         'icon': 'car',
-        'img': 'european-car-on-lift',
+        'img': 'mercedes-line-up',
         'name': 'Mercedes 与 BMW 维修',
         'notice': '德国车出了故障，或该保养了',
         'we_do': 'Mercedes 与 BMW 的电脑诊断和维修',
@@ -248,7 +248,7 @@ SERVICES = [
         'desc': '吉隆坡 Desa Tun Razak 的 Mercedes 与 BMW 维修、诊断和保养。电脑诊断，并提供物有所值的零件建议。电话 03-9174 3700。',
         'h1': '吉隆坡 Mercedes 与 BMW 维修',
         'lead': '德国车通过电脑“说话”。我们接上去，听它报告什么，再把问题修好。',
-        'img_alt': '轿车升上举升机，检查车底',
+        'img_alt': '三辆黑色 Mercedes-Benz 与 Porsche 停在修车厂外',
         'sections': [
             ('为什么欧陆车需要懂诊断的修车厂', [
                 'Mercedes 和 BMW 车款很依赖电子系统。引擎、变速箱、刹车、灯光和舒适配备，都由互相沟通的模块控制，所以一个零件不稳，可能在好几个地方触发警告。',
@@ -284,7 +284,7 @@ SERVICES = [
     {
         'slug': 'older-car-4x4-repair-kuala-lumpur',
         'icon': 'suv',
-        'img': 'older-4x4-service',
+        'img': 'suv-bay',
         'name': '旧车与四驱车',
         'notice': '想再开多年的旧车或四驱车',
         'we_do': '旧车维修与保养，包括 Land Cruiser',
@@ -293,7 +293,7 @@ SERVICES = [
         'desc': 'Desa Tun Razak 的旧车和四驱车（如 Toyota Land Cruiser）维修与保养，提供诚实的零件建议。电话 03-9174 3700。',
         'h1': '吉隆坡旧车与四驱车维修',
         'lead': '您很熟悉的旧车，往往值得继续开。我们帮您让它再跑多年。',
-        'img_alt': '一辆打开引擎盖的旧四驱车在修车厂接受检查',
+        'img_alt': 'Range Rover 与 Toyota Land Cruiser 停在 AR Protechnic 修车厂门口',
         'sections': [
             ('旧车需要有耐心的修车厂', [
                 '车子老了，毛病会累积：橡胶零件变硬、接头生锈、传感器漂移、旧的修理逐渐失效。几个小问题加起来，看起来像一个大问题。',
@@ -365,7 +365,7 @@ ABOUT = {
     'desc': 'AR Protechnic Sdn Bhd 是位于吉隆坡 Desa Tun Razak 的汽车维修与保养修车厂，以电脑诊断和处理疑难故障为人所知。',
     'h1': '关于 AR Protechnic',
     'lead': '一间吉隆坡的修车厂，为想要查出故障、而不是靠猜的车主而设。',
-    'img_alt': '修车厂老板在柜台向顾客展示一个磨损的汽车零件',
+    'img_alt': 'AR Protechnic 修车厂外的一辆顾客车辆',
     'sections': [
         ('我们是谁', 'AR Protechnic Sdn Bhd 是一间汽车维修与保养修车厂，地址是 16, Jalan 6/118c, Desa Tun Razak, 56100 Kuala Lumpur。顾客都称呼老板为 Ah Wai，许多顾客把名下每一辆车都交给我们。'),
         ('我们怎样工作', '我们先诊断，再修理。用电脑连接车子，读取各个电脑模块的报告，并测试线路、传感器和零件，直到确认原因。然后修理，并再次检查。'),
@@ -522,7 +522,7 @@ AREA_UI = {
 ARTICLES = [
     {
         'slug': 'check-engine-light-on-what-to-do',
-        'img': 'diagnostic-laptop-scan',
+        'img': 'inside-check',
         'title': '引擎故障灯亮了怎么办 | AR Protechnic',
         'desc': '在吉隆坡塞车时引擎故障灯亮了？常亮和闪烁各代表什么、可以先检查什么，以及何时该找修车厂。',
         'h1': '引擎故障灯亮了，接下来怎么办',
@@ -555,7 +555,7 @@ ARTICLES = [
     },
     {
         'slug': 'why-a-car-fault-keeps-coming-back',
-        'img': 'engine-bay-check',
+        'img': 'workshop-floor',
         'title': '修好后故障又重现的原因 | AR Protechnic',
         'desc': '付了维修费，同样的问题却又出现？汽车故障重现的常见原因，以及怎样确保下一次修理就是最后一次。',
         'h1': '汽车修好后故障又重现的原因',
@@ -587,7 +587,7 @@ ARTICLES = [
     },
     {
         'slug': 'keeping-an-older-car-running-in-kl',
-        'img': 'older-4x4-service',
+        'img': 'suv-bay',
         'title': '吉隆坡旧车保养小贴士 | AR Protechnic',
         'desc': '怎样让旧车或四驱车在吉隆坡的炎热和塞车中保持可靠：该检查什么、什么最先磨损，以及怎样合理安排维修。',
         'h1': '怎样让旧车在吉隆坡保持良好状态',

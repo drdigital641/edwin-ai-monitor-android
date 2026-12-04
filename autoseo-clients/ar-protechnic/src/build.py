@@ -32,7 +32,7 @@ EN = C['en']
 SVC_SLUGS = [s['slug'] for s in EN.SERVICES]
 AREA_SLUGS = [a['slug'] for a in EN.AREAS]
 ART_SLUGS = [a['slug'] for a in EN.ARTICLES]
-IMGS = ['diagnostic-laptop-scan', 'engine-bay-check', 'european-car-on-lift', 'older-4x4-service', 'routine-servicing', 'explaining-the-fix']
+IMGS = ['shopfront', 'workshop-floor', 'mercedes-line-up', 'suv-bay', 'inside-check', 'customer-car']
 
 PAGES = ([''] + ['services/'] + ['services/' + s + '/' for s in SVC_SLUGS] + ['reviews/', 'about/', 'faq/', 'contact/']
          + ['areas/'] + ['areas/' + s + '/' for s in AREA_SLUGS] + ['articles/'] + ['articles/' + s + '/' for s in ART_SLUGS]
@@ -71,7 +71,7 @@ def pic(name, alt, sizes='(min-width: 960px) 560px, 100vw', eager=False, cls='')
 
 def art_img(slug, alt, eager=False, sizes='(min-width: 960px) 560px, 100vw'):
     load = 'fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"'
-    return f'<img src="{u(f"images/articles/{slug}.jpg")}?v={V["art_" + slug]}" sizes="{sizes}" width="1024" height="1024" alt="{E(alt)}" {load}>'
+    return f'<img src="{u(f"images/articles/{slug}.webp")}?v={V["art_" + slug]}" sizes="{sizes}" width="1200" height="800" alt="{E(alt)}" {load}>'
 
 
 def figure(c, name, alt, eager=False, cls='shot'):
@@ -176,12 +176,12 @@ def ld(graph):
 def head(L, path, title, desc, graph, preload=None, art=None):
     tags = golive.head_tags(CFG, path, L['code'])
     if art:  # article pages share their own image (Bridge image gate)
-        aimg = absu(f'images/articles/{art}.jpg') + f'?v={V["art_" + art]}'
+        aimg = absu(f'images/articles/{art}.webp') + f'?v={V["art_" + art]}'
         tags = re.sub(r'((?:og:image|og:image:secure_url|twitter:image)" content=")[^"]+', lambda m: m.group(1) + aimg, tags)
-        tags = tags.replace('og:image:width" content="1200"', 'og:image:width" content="1024"').replace('og:image:height" content="630"', 'og:image:height" content="1024"')
+        tags = tags.replace('og:image:height" content="630"', 'og:image:height" content="800"').replace('og:image:type" content="image/jpeg"', 'og:image:type" content="image/webp"')
         preload = None
     pre = f'<link rel="preload" as="image" href="{u(f"images/p/{preload}-960.webp")}" imagesrcset="{u(f"images/p/{preload}-480.webp")} 480w, {u(f"images/p/{preload}-960.webp")} 960w" imagesizes="(min-width: 960px) 560px, 100vw" fetchpriority="high">\n' if preload else ''
-    art_pre = f'<link rel="preload" as="image" href="{u(f"images/articles/{art}.jpg")}?v={V["art_" + art]}" fetchpriority="high">\n' if art else ''
+    art_pre = f'<link rel="preload" as="image" href="{u(f"images/articles/{art}.webp")}?v={V["art_" + art]}" fetchpriority="high">\n' if art else ''
     return f'''<!doctype html>
 <html lang="{L['hreflang']}">
 <head>
@@ -318,21 +318,21 @@ def page_home(L):
     body = f'''{header(L, '')}
 <main id="main">
 <section class="hero"><div class="wrap hero-in">
-<div class="hero-vis"><figure class="hero-shot">{pic('diagnostic-laptop-scan', m.SERVICES[0]['img_alt'], eager=True, sizes='(min-width: 960px) 600px, 100vw')}
+<div class="hero-vis"><figure class="hero-shot">{pic('shopfront', m.SERVICES[0]['img_alt'], eager=True, sizes='(min-width: 960px) 600px, 100vw')}
 <figcaption>{E(ui['illustrative'])}</figcaption></figure>
-<div class="scope" role="img" aria-label="{E(h['trace_label'])}">{TRACE}<span class="scope-ok">{ico('check')}{E(h['trace_ok'])}</span></div></div>
+</div>
 <div class="hero-t"><h1>{E(h['h1'])}</h1><p class="sub">{E(h['sub'])}</p>{cta_row(L, 'hero', hero=True)}
 <p class="hero-meta">{ico('clock')}<span>{E(ui['mon_fri'])} 9-6 · {E(ui['sat'])} 9-3</span></p></div>
 </div></section>
 <section class="band band-paper"><div class="wrap split">
 <div><h2>{E(h['intro_h'])}</h2>{''.join(f'<p>{E(p)}</p>' for p in h['intro'])}</div>
-{figure(c, 'explaining-the-fix', m.ABOUT['img_alt'], cls='shot tilt')}
+{figure(c, 'customer-car', m.ABOUT['img_alt'], cls='shot tilt')}
 </div></section>
 <section class="band band-light" id="services"><div class="wrap"><h2>{E(h['sheet_h'])}</h2>{sheet_rows(L)}</div></section>
 <section class="band band-petrol"><div class="wrap"><h2>{E(h['process_h'])}</h2><ol class="steps">{process}</ol></div></section>
 <section class="band band-paper"><div class="wrap"><h2>{E(h['proof_h'])}</h2><p class="note">{E(h['proof_note'])}</p>{quotes(L)}</div></section>
 <section class="band band-light"><div class="wrap split split-rev">
-{figure(c, 'european-car-on-lift', svc(c, 'continental-car-repair-kuala-lumpur')['img_alt'], cls='shot')}
+{figure(c, 'mercedes-line-up', svc(c, 'continental-car-repair-kuala-lumpur')['img_alt'], cls='shot')}
 <div><h2>{E(h['cars_h'])}</h2><p>{E(h['cars'])}</p>
 <p><a class="tlink" href="{lp(L, 'services/continental-car-repair-kuala-lumpur/')}">{E(svc(c, 'continental-car-repair-kuala-lumpur')['name'])}</a>
 <a class="tlink" href="{lp(L, 'services/older-car-4x4-repair-kuala-lumpur/')}">{E(svc(c, 'older-car-4x4-repair-kuala-lumpur')['name'])}</a></p></div>
@@ -342,7 +342,7 @@ def page_home(L):
 {visit_block(L)}
 </main>
 {footer(L)}'''
-    return head(L, '', h['title'], h['desc'], graph, preload='diagnostic-laptop-scan') + body
+    return head(L, '', h['title'], h['desc'], graph, preload='shopfront') + body
 
 
 def visit_block(L):
@@ -425,7 +425,7 @@ def page_about(L):
     vals = [FACTS['name'], FACTS['category'] if c == 'en' else m.SERVICES_HUB['h1'], FACTS['address_line'], FACTS['phone_display'], None]
     facts = ''.join(f'<dt>{E(k)}</dt><dd>{E(v) if v else hours_html(c)}</dd>' for k, v in zip(rows, vals))
     body = f'''{header(L, 'about/')}
-<main id="main">{phero(L, trail, a['h1'], a['lead'], 'explaining-the-fix', a['img_alt'])}
+<main id="main">{phero(L, trail, a['h1'], a['lead'], 'customer-car', a['img_alt'])}
 <section class="band band-light"><div class="wrap doc"><article class="prose">{secs}</article>
 <aside class="side"><div class="side-box"><h2>{E(a['facts_h'])}</h2><dl class="facts">{facts}</dl></div></aside></div></section>
 <section class="band band-paper"><div class="wrap"><h2>{E(m.HOME['proof_h'])}</h2>{quotes(L)}</div></section>
@@ -433,7 +433,7 @@ def page_about(L):
 </main>
 {footer(L)}'''
     graph = [business_node(L), crumbs_node(L, trail), {'@type': 'AboutPage', 'url': absu(I18N.page_path(L, 'about/')), 'about': {'@id': golive.jsonld_id(CFG)}}]
-    return head(L, 'about/', a['title'], a['desc'], graph, preload='explaining-the-fix') + body
+    return head(L, 'about/', a['title'], a['desc'], graph, preload='customer-car') + body
 
 
 def page_faq(L):
@@ -536,7 +536,7 @@ def page_article(L, slug):
     secs = ''.join(f'<h2>{E(t)}</h2>' + ''.join(f'<p>{E(p)}</p>' for p in ps) for t, ps in a['sections'])
     graph = [business_node(L), crumbs_node(L, trail), faq_node(a['faqs']),
              {'@type': 'Article', 'headline': a['h1'], 'description': a['desc'], 'datePublished': a['date'], 'dateModified': a['date'],
-              'image': absu(f'images/articles/{slug}.jpg'), 'inLanguage': L['hreflang'], 'mainEntityOfPage': absu(I18N.page_path(L, path)),
+              'image': absu(f'images/articles/{slug}.webp'), 'inLanguage': L['hreflang'], 'mainEntityOfPage': absu(I18N.page_path(L, path)),
               'author': {'@id': golive.jsonld_id(CFG)}, 'publisher': {'@id': golive.jsonld_id(CFG)}}]
     body = f'''{header(L, path)}
 <main id="main">{phero(L, trail, a['h1'], a['lead'], alt=a['img_alt'] if a.get('img_alt') else s['img_alt'], art=slug)}
@@ -574,24 +574,37 @@ def page_404():
 
 
 # ---------------------------------------------------------------- assets
+def crop32(im):
+    w, h = im.size
+    if w * 2 > h * 3:  # wider than 3:2: trim the sides
+        cw = int(h * 3 / 2); x = (w - cw) // 2
+        return im.crop((x, 0, x + cw, h))
+    ch = int(w * 2 / 3); top = (h - ch) // 2
+    return im.crop((0, top, w, top + ch))
+
+
+ART_PHOTO = {'check-engine-light-on-what-to-do': 'inside-check', 'why-a-car-fault-keeps-coming-back': 'workshop-floor', 'keeping-an-older-car-running-in-kl': 'suv-bay'}
+
+
 def make_images():
     from PIL import Image, ImageDraw, ImageFont
     src = os.path.join(HERE, 'img-src')
     out = os.path.join(DIST, 'images', 'p'); os.makedirs(out, exist_ok=True)
     for n in IMGS:
         im = Image.open(os.path.join(src, n + '.jpg')).convert('RGB')
-        w, h = im.size; ch = int(w * 2 / 3); top = (h - ch) // 2
-        crop = im.crop((0, top, w, top + ch))
+        crop = crop32(im)
         for tw in (480, 960):
             crop.resize((tw, int(tw * 2 / 3)), Image.LANCZOS).save(os.path.join(out, f'{n}-{tw}.webp'), 'WEBP', quality=74, method=6)
-    # article images: own file per slug (Bridge image gate), 1024x1024 JPG exactly as Bridge hero_image made it (page CSS crops to 3:2)
+    # article images: own file per slug (Bridge image gate), a real Google listing photo saved as <slug>.webp
     ao = os.path.join(DIST, 'images', 'articles'); os.makedirs(ao, exist_ok=True)
-    for sl in ART_SLUGS:  # copied byte for byte: the Bridge already holds these exact files
-        shutil.copy(os.path.join(src, 'articles', sl + '.jpg'), os.path.join(ao, sl + '.jpg'))
+    for sl in ART_SLUGS:
+        im = Image.open(os.path.join(src, ART_PHOTO[sl] + '.jpg')).convert('RGB')
+        crop32(im).resize((1200, 800), Image.LANCZOS).save(os.path.join(ao, sl + '.webp'), 'WEBP', quality=78, method=6)
     # share image: JPG 1200x630, photo right, petrol panel left with the name (rule: JPG resolving on the preview host)
     og = Image.new('RGB', (1200, 630), (15, 76, 92))
-    ph = Image.open(os.path.join(src, 'diagnostic-laptop-scan.jpg')).convert('RGB')
-    ph = ph.resize((630, 630), Image.LANCZOS)
+    ph = Image.open(os.path.join(src, 'shopfront.jpg')).convert('RGB')
+    w, h = ph.size; x = (w - h) // 2 + int(w * 0.08)
+    ph = ph.crop((x, 0, x + h, h)).resize((630, 630), Image.LANCZOS)
     og.paste(ph, (570, 0))
     d = ImageDraw.Draw(og)
     d.rectangle([548, 0, 570, 630], fill=(242, 169, 0))
@@ -602,7 +615,7 @@ def make_images():
     d.text((60, 306), 'Desa Tun Razak, Kuala Lumpur', font=fs, fill=(244, 240, 232))
     d.text((60, 430), FACTS['phone_display'], font=fb, fill=(242, 169, 0))
     os.makedirs(os.path.join(DIST, 'images'), exist_ok=True)
-    og.save(os.path.join(DIST, 'images', 'og.jpg'), 'JPEG', quality=84, optimize=True, progressive=True)
+    og.save(os.path.join(DIST, 'images', 'og-shop.jpg'), 'JPEG', quality=84, optimize=True, progressive=True)
     # icons
     img = os.path.join(DIST, 'img'); os.makedirs(img, exist_ok=True)
     for size, name in ((180, 'apple-touch-icon.png'), (512, 'icon-512.png'), (192, 'icon-192.png')):
@@ -655,7 +668,7 @@ def main():
     open(os.path.join(DIST, 'p1-cta.js'), 'w').write(cta)
     V.update(css=vhash(os.path.join(DIST, 'site.css')), js=vhash(os.path.join(DIST, 'site.js')), cta=vhash(os.path.join(DIST, 'p1-cta.js')),
              fav=vhash(os.path.join(DIST, 'img/favicon.svg')), touch=vhash(os.path.join(DIST, 'img/apple-touch-icon.png')))
-    V.update({'art_' + sl: vhash(os.path.join(DIST, 'images', 'articles', sl + '.jpg')) for sl in ART_SLUGS})
+    V.update({'art_' + sl: vhash(os.path.join(DIST, 'images', 'articles', sl + '.webp')) for sl in ART_SLUGS})
     built = {}
     for L in LANGS:
         for p in PAGES:

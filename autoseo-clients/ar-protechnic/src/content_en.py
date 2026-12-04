@@ -38,7 +38,7 @@ UI = {
     'related': 'Related services',
     'on_this_page': 'On this page',
     'faq_h': 'Questions people ask',
-    'illustrative': 'Illustrative picture, not a photo of our workshop',
+    'illustrative': 'Photo from our Google listing',
     'prev': 'Previous',
     'next': 'Next',
     'slide': 'Show quote',
@@ -103,7 +103,7 @@ SERVICES = [
     {
         'slug': 'car-diagnostics-kuala-lumpur',
         'icon': 'scan',
-        'img': 'diagnostic-laptop-scan',
+        'img': 'shopfront',
         'name': 'Car diagnostics',
         'notice': 'A warning light, rough running, a fault that comes and goes',
         'we_do': 'Laptop scan, live data, wiring and sensor tests',
@@ -112,7 +112,7 @@ SERVICES = [
         'desc': 'Computer car diagnostics in Desa Tun Razak, KL. Fault codes, live data and real tests to find the actual cause before any repair. Call 03-9174 3700.',
         'h1': 'Car diagnostics in Kuala Lumpur',
         'lead': 'A fault code tells you where to look. It does not tell you what to replace. We test until we know.',
-        'img_alt': 'Mechanic reading live car data on a laptop connected to a car',
+        'img_alt': 'AR Protechnic workshop front on Jalan 6/118c, Desa Tun Razak, with cars waiting for repair',
         'sections': [
             ('What a proper diagnosis is', [
                 'Modern cars run on several computers: engine, gearbox, ABS, airbags, body electrics and more. When something goes wrong, they store fault codes and keep streaming live readings from their sensors.',
@@ -149,7 +149,7 @@ SERVICES = [
     {
         'slug': 'car-repair-kuala-lumpur',
         'icon': 'wrench',
-        'img': 'engine-bay-check',
+        'img': 'workshop-floor',
         'name': 'Hard-to-fix car problems',
         'notice': 'A problem that came back after another repair',
         'we_do': 'Trace the root cause, repair it, test it again',
@@ -158,7 +158,7 @@ SERVICES = [
         'desc': 'Car repair in Desa Tun Razak, Kuala Lumpur for stubborn faults that came back after other repairs. Root cause first, then the fix. Call 03-9174 3700.',
         'h1': 'Car repair for problems others could not fix',
         'lead': 'If your car went to another workshop and came back with the same fault, start here.',
-        'img_alt': 'Mechanic testing engine wiring with a multimeter under a work lamp',
+        'img_alt': 'Inside the AR Protechnic workshop: a car stripped down for repair, with the team at work',
         'sections': [
             ('The problem that will not go away', [
                 'Some faults are simple: a worn part, a clear symptom, a quick fix. Others hide. The car runs fine in the workshop and plays up on the highway. A warning light returns a week after it was cleared. A new part goes in and nothing changes.',
@@ -195,7 +195,7 @@ SERVICES = [
     {
         'slug': 'car-servicing-kuala-lumpur',
         'icon': 'oil',
-        'img': 'routine-servicing',
+        'img': 'inside-check',
         'name': 'Car servicing and maintenance',
         'notice': 'Service due, or the car simply needs looking after',
         'we_do': 'Regular servicing with an honest check of the rest',
@@ -204,7 +204,7 @@ SERVICES = [
         'desc': 'Car servicing and maintenance in Desa Tun Razak, Kuala Lumpur, with honest advice on what needs doing now and what can wait. Call 03-9174 3700.',
         'h1': 'Car servicing and maintenance in Kuala Lumpur',
         'lead': 'A service is the cheapest time to catch a problem. We look at the whole car, not just the oil.',
-        'img_alt': 'Mechanic draining engine oil under a raised car during a service',
+        'img_alt': 'A mechanic checking inside a customer car at the AR Protechnic workshop',
         'sections': [
             ('What regular maintenance is for', [
                 'Kuala Lumpur driving is hard on a car: long idling in traffic, short trips, heat, heavy rain and plenty of stop and go. Regular servicing replaces the fluids and filters that wear out under those conditions and gives a mechanic the chance to spot trouble early.',
@@ -240,7 +240,7 @@ SERVICES = [
     {
         'slug': 'continental-car-repair-kuala-lumpur',
         'icon': 'car',
-        'img': 'european-car-on-lift',
+        'img': 'mercedes-line-up',
         'name': 'Mercedes and BMW repair',
         'notice': 'A German car with a fault or a service due',
         'we_do': 'Laptop diagnostics and repair for Mercedes and BMW',
@@ -249,7 +249,7 @@ SERVICES = [
         'desc': 'Mercedes and BMW repair, diagnostics and servicing in Desa Tun Razak, Kuala Lumpur. Laptop diagnostics and value-for-money advice. Call 03-9174 3700.',
         'h1': 'Mercedes and BMW repair in Kuala Lumpur',
         'lead': 'German cars talk through their computers. We plug in, listen and fix what they report.',
-        'img_alt': 'Saloon car raised on a lift for underside checks',
+        'img_alt': 'Three black Mercedes-Benz and Porsche cars parked outside the workshop',
         'sections': [
             ('Why continental cars need a diagnostic workshop', [
                 'Mercedes and BMW models rely heavily on electronics. Engine, gearbox, brakes, lights and comfort features are run by modules that talk to each other, so one weak part can trigger warnings in several places.',
@@ -285,7 +285,7 @@ SERVICES = [
     {
         'slug': 'older-car-4x4-repair-kuala-lumpur',
         'icon': 'suv',
-        'img': 'older-4x4-service',
+        'img': 'suv-bay',
         'name': 'Older cars and 4x4s',
         'notice': 'An older car or 4x4 you want to keep for years',
         'we_do': 'Repairs and upkeep for older cars, including Land Cruisers',
@@ -294,7 +294,7 @@ SERVICES = [
         'desc': 'Repair and upkeep for older cars and 4x4s such as the Toyota Land Cruiser in Desa Tun Razak, KL. Honest parts advice. Call 03-9174 3700.',
         'h1': 'Older car and 4x4 repair in Kuala Lumpur',
         'lead': 'An older car you know well is often worth keeping. We help you keep it running for years.',
-        'img_alt': 'Older 4x4 with its bonnet open being checked in a workshop',
+        'img_alt': 'A Range Rover and a Toyota Land Cruiser parked at the AR Protechnic workshop door',
         'sections': [
             ('Older cars need a patient workshop', [
                 'As a car ages, faults stack up: rubber parts harden, connectors corrode, sensors drift and old repairs wear out. Several small problems can look like one big one.',
@@ -366,7 +366,7 @@ ABOUT = {
     'desc': 'AR Protechnic Sdn Bhd is a car repair and maintenance workshop in Desa Tun Razak, Kuala Lumpur, known for diagnostics and hard faults.',
     'h1': 'About AR Protechnic',
     'lead': 'A Kuala Lumpur workshop for drivers who want the fault found, not guessed.',
-    'img_alt': 'Workshop owner showing a customer a worn car part at the counter',
+    'img_alt': 'A customer car outside the AR Protechnic workshop',
     'sections': [
         ('Who we are', 'AR Protechnic Sdn Bhd is a car repair and maintenance workshop at 16, Jalan 6/118c, Desa Tun Razak, 56100 Kuala Lumpur. Customers know the boss as Ah Wai, and many of them come back to us with every car they own.'),
         ('How we work', 'We diagnose before we repair. A laptop connects to the car, we read what its computers report, and we test wiring, sensors and parts until the cause is confirmed. Then we repair it and check it again.'),
@@ -523,7 +523,7 @@ AREA_UI = {
 ARTICLES = [
     {
         'slug': 'check-engine-light-on-what-to-do',
-        'img': 'diagnostic-laptop-scan',
+        'img': 'inside-check',
         'title': 'Check Engine Light On? What to Do Next | AR Protechnic KL',
         'desc': 'Your check engine light came on in Kuala Lumpur traffic. What steady and flashing lights mean, what to check, and when to call a workshop.',
         'h1': 'Check engine light on: what to do next',
@@ -556,7 +556,7 @@ ARTICLES = [
     },
     {
         'slug': 'why-a-car-fault-keeps-coming-back',
-        'img': 'engine-bay-check',
+        'img': 'workshop-floor',
         'title': 'Why a Car Fault Keeps Coming Back After Repair | AR Protechnic',
         'desc': 'Paid for a repair and the same problem came back? The common reasons a car fault returns, and how to make sure the next fix is the last one.',
         'h1': 'Why a car fault keeps coming back after repair',
@@ -588,7 +588,7 @@ ARTICLES = [
     },
     {
         'slug': 'keeping-an-older-car-running-in-kl',
-        'img': 'older-4x4-service',
+        'img': 'suv-bay',
         'title': 'Keeping an Older Car Running Well in KL | AR Protechnic',
         'desc': 'How to keep an older car or 4x4 reliable in Kuala Lumpur heat and traffic: what to check, what wears first, and how to plan repairs sensibly.',
         'h1': 'Keeping an older car running well in KL',

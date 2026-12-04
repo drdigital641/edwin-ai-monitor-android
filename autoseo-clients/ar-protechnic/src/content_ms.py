@@ -37,7 +37,7 @@ UI = {
     'related': 'Perkhidmatan berkaitan',
     'on_this_page': 'Dalam halaman ini',
     'faq_h': 'Soalan yang sering ditanya',
-    'illustrative': 'Gambar ilustrasi, bukan foto bengkel kami',
+    'illustrative': 'Foto daripada senarai Google kami',
     'prev': 'Sebelum',
     'next': 'Seterusnya',
     'slide': 'Papar petikan',
@@ -102,7 +102,7 @@ SERVICES = [
     {
         'slug': 'car-diagnostics-kuala-lumpur',
         'icon': 'scan',
-        'img': 'diagnostic-laptop-scan',
+        'img': 'shopfront',
         'name': 'Diagnostik kereta',
         'notice': 'Lampu amaran, enjin kasar, kerosakan yang datang dan pergi',
         'we_do': 'Imbasan komputer riba, data langsung, ujian pendawaian dan penderia',
@@ -111,7 +111,7 @@ SERVICES = [
         'desc': 'Diagnostik kereta komputer di Desa Tun Razak, KL. Kod kerosakan, data langsung dan ujian sebenar untuk cari punca sebelum baiki. Hubungi 03-9174 3700.',
         'h1': 'Diagnostik kereta di Kuala Lumpur',
         'lead': 'Kod kerosakan hanya tunjuk di mana untuk mencari. Ia tidak beritahu apa yang perlu diganti. Kami uji sehingga kami pasti.',
-        'img_alt': 'Mekanik membaca data kereta secara langsung pada komputer riba yang disambung ke kereta',
+        'img_alt': 'Hadapan bengkel AR Protechnic di Jalan 6/118c, Desa Tun Razak, dengan kereta menunggu untuk dibaiki',
         'sections': [
             ('Apa itu diagnosis yang betul', [
                 'Kereta moden dikawal oleh beberapa komputer: enjin, gear, ABS, beg udara, elektrik badan dan banyak lagi. Apabila ada masalah, komputer ini menyimpan kod kerosakan dan terus menghantar bacaan langsung daripada penderianya.',
@@ -148,7 +148,7 @@ SERVICES = [
     {
         'slug': 'car-repair-kuala-lumpur',
         'icon': 'wrench',
-        'img': 'engine-bay-check',
+        'img': 'workshop-floor',
         'name': 'Masalah kereta yang sukar dibaiki',
         'notice': 'Masalah yang kembali selepas dibaiki di tempat lain',
         'we_do': 'Cari punca asal, baiki, uji semula',
@@ -157,7 +157,7 @@ SERVICES = [
         'desc': 'Baiki kereta di Desa Tun Razak, Kuala Lumpur untuk kerosakan degil yang kembali selepas dibaiki tempat lain. Punca dahulu, kemudian baiki. Hubungi 03-9174 3700.',
         'h1': 'Baiki kereta untuk masalah yang orang lain tak dapat selesaikan',
         'lead': 'Jika kereta anda pernah ke bengkel lain dan pulang dengan kerosakan yang sama, mulakan di sini.',
-        'img_alt': 'Mekanik menguji pendawaian enjin dengan multimeter di bawah lampu kerja',
+        'img_alt': 'Di dalam bengkel AR Protechnic: kereta dibuka untuk dibaiki, dengan pasukan sedang bekerja',
         'sections': [
             ('Masalah yang tak mahu hilang', [
                 'Sesetengah kerosakan mudah: komponen haus, gejala jelas, pembaikan cepat. Yang lain bersembunyi. Kereta berjalan elok di bengkel tetapi buat hal di lebuh raya. Lampu amaran kembali seminggu selepas dipadam. Komponen baru dipasang dan tiada apa berubah.',
@@ -194,7 +194,7 @@ SERVICES = [
     {
         'slug': 'car-servicing-kuala-lumpur',
         'icon': 'oil',
-        'img': 'routine-servicing',
+        'img': 'inside-check',
         'name': 'Servis dan penyelenggaraan kereta',
         'notice': 'Servis sudah tiba masa, atau kereta perlu dijaga',
         'we_do': 'Servis berkala dengan pemeriksaan jujur bahagian lain',
@@ -203,7 +203,7 @@ SERVICES = [
         'desc': 'Servis kereta di Desa Tun Razak, Kuala Lumpur, dengan nasihat jujur tentang apa yang perlu dibuat sekarang dan apa yang boleh ditunda. Hubungi 03-9174 3700.',
         'h1': 'Servis dan penyelenggaraan kereta di Kuala Lumpur',
         'lead': 'Servis ialah masa paling murah untuk mengesan masalah. Kami periksa seluruh kereta, bukan minyak enjin sahaja.',
-        'img_alt': 'Mekanik mengeluarkan minyak enjin di bawah kereta yang dinaikkan semasa servis',
+        'img_alt': 'Mekanik memeriksa bahagian dalam kereta pelanggan di bengkel AR Protechnic',
         'sections': [
             ('Untuk apa penyelenggaraan berkala', [
                 'Memandu di Kuala Lumpur membebankan kereta: idle lama dalam kesesakan, perjalanan pendek, cuaca panas, hujan lebat dan banyak berhenti dan jalan. Servis berkala menggantikan cecair dan penapis yang haus dalam keadaan itu dan memberi peluang kepada mekanik mengesan masalah awal.',
@@ -239,7 +239,7 @@ SERVICES = [
     {
         'slug': 'continental-car-repair-kuala-lumpur',
         'icon': 'car',
-        'img': 'european-car-on-lift',
+        'img': 'mercedes-line-up',
         'name': 'Baiki Mercedes dan BMW',
         'notice': 'Kereta Jerman dengan kerosakan atau servis sudah tiba masa',
         'we_do': 'Diagnostik komputer riba dan pembaikan untuk Mercedes dan BMW',
@@ -248,7 +248,7 @@ SERVICES = [
         'desc': 'Baiki, diagnostik dan servis Mercedes dan BMW di Desa Tun Razak, Kuala Lumpur. Diagnostik komputer riba dan nasihat berbaloi. Hubungi 03-9174 3700.',
         'h1': 'Baiki Mercedes dan BMW di Kuala Lumpur',
         'lead': 'Kereta Jerman bercakap melalui komputernya. Kami sambung, dengar dan baiki apa yang dilaporkan.',
-        'img_alt': 'Kereta sedan dinaikkan di atas lif untuk pemeriksaan bahagian bawah',
+        'img_alt': 'Tiga kereta hitam Mercedes-Benz dan Porsche diletakkan di luar bengkel',
         'sections': [
             ('Kenapa kereta Eropah perlukan bengkel diagnostik', [
                 'Model Mercedes dan BMW banyak bergantung pada elektronik. Enjin, gear, brek, lampu dan ciri keselesaan dikawal oleh modul yang saling berhubung, jadi satu komponen yang lemah boleh mencetuskan amaran di beberapa tempat.',
@@ -284,7 +284,7 @@ SERVICES = [
     {
         'slug': 'older-car-4x4-repair-kuala-lumpur',
         'icon': 'suv',
-        'img': 'older-4x4-service',
+        'img': 'suv-bay',
         'name': 'Kereta lama dan 4x4',
         'notice': 'Kereta lama atau 4x4 yang anda mahu simpan bertahun-tahun',
         'we_do': 'Pembaikan dan penyelenggaraan kereta lama, termasuk Land Cruiser',
@@ -293,7 +293,7 @@ SERVICES = [
         'desc': 'Baiki dan penyelenggaraan kereta lama dan 4x4 seperti Toyota Land Cruiser di Desa Tun Razak, KL. Nasihat komponen yang jujur. Hubungi 03-9174 3700.',
         'h1': 'Baiki kereta lama dan 4x4 di Kuala Lumpur',
         'lead': 'Kereta lama yang anda kenali selalunya berbaloi disimpan. Kami bantu anda terus menggunakannya bertahun-tahun.',
-        'img_alt': 'Kereta 4x4 lama dengan bonet terbuka sedang diperiksa di bengkel',
+        'img_alt': 'Range Rover dan Toyota Land Cruiser diletakkan di pintu bengkel AR Protechnic',
         'sections': [
             ('Kereta lama perlukan bengkel yang sabar', [
                 'Apabila kereta menjadi tua, kerosakan bertambah: komponen getah mengeras, penyambung berkarat, penderia menyimpang dan pembaikan lama haus. Beberapa masalah kecil boleh kelihatan seperti satu masalah besar.',
@@ -365,7 +365,7 @@ ABOUT = {
     'desc': 'AR Protechnic Sdn Bhd ialah bengkel baiki dan penyelenggaraan kereta di Desa Tun Razak, Kuala Lumpur, dikenali kerana diagnostik dan kerosakan sukar.',
     'h1': 'Tentang AR Protechnic',
     'lead': 'Bengkel Kuala Lumpur untuk pemandu yang mahu kerosakan dijumpai, bukan diteka.',
-    'img_alt': 'Pemilik bengkel menunjukkan komponen kereta yang haus kepada pelanggan di kaunter',
+    'img_alt': 'Kereta pelanggan di luar bengkel AR Protechnic',
     'sections': [
         ('Siapa kami', 'AR Protechnic Sdn Bhd ialah bengkel baiki dan penyelenggaraan kereta di 16, Jalan 6/118c, Desa Tun Razak, 56100 Kuala Lumpur. Pelanggan mengenali bos kami sebagai Ah Wai, dan ramai yang kembali kepada kami dengan setiap kereta yang mereka miliki.'),
         ('Cara kami bekerja', 'Kami diagnosis sebelum membaiki. Komputer riba disambung ke kereta, kami baca apa yang dilaporkan komputernya, dan kami uji pendawaian, penderia dan komponen sehingga punca disahkan. Kemudian kami baiki dan periksa semula.'),
@@ -522,7 +522,7 @@ AREA_UI = {
 ARTICLES = [
     {
         'slug': 'check-engine-light-on-what-to-do',
-        'img': 'diagnostic-laptop-scan',
+        'img': 'inside-check',
         'title': 'Lampu Enjin Menyala? Apa Perlu Dibuat | AR Protechnic KL',
         'desc': 'Lampu enjin menyala dalam trafik Kuala Lumpur. Maksud lampu statik dan berkelip, apa yang perlu diperiksa, dan bila perlu hubungi bengkel.',
         'h1': 'Lampu enjin menyala: apa perlu dibuat',
@@ -555,7 +555,7 @@ ARTICLES = [
     },
     {
         'slug': 'why-a-car-fault-keeps-coming-back',
-        'img': 'engine-bay-check',
+        'img': 'workshop-floor',
         'title': 'Kenapa Kerosakan Kereta Berulang? | AR Protechnic',
         'desc': 'Sudah bayar untuk pembaikan tetapi masalah sama kembali? Sebab biasa kerosakan kereta berulang, dan cara memastikan pembaikan seterusnya yang terakhir.',
         'h1': 'Kenapa kerosakan kereta berulang selepas dibaiki',
@@ -587,7 +587,7 @@ ARTICLES = [
     },
     {
         'slug': 'keeping-an-older-car-running-in-kl',
-        'img': 'older-4x4-service',
+        'img': 'suv-bay',
         'title': 'Jaga Kereta Lama Kekal Elok di KL | AR Protechnic',
         'desc': 'Cara memastikan kereta lama atau 4x4 kekal boleh dipercayai dalam cuaca panas dan trafik Kuala Lumpur: apa yang diperiksa dan cara merancang pembaikan.',
         'h1': 'Jaga kereta lama supaya kekal elok di KL',
