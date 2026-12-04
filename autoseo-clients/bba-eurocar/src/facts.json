@@ -1,0 +1,20 @@
+{
+  "_note": "Facts only. Sources: Facebook page BBAEuroCarMotorSport public meta (title, services line, SSM, 4 Dec 2026 Apify pull); phone printed on the shop signboard in the Facebook cover photo; street address from CariCari Listings (listings.caricari.my). WhatsApp on 017-961 4400 and the street address are NOT yet confirmed by the client: confirm before go-live. Hours unknown: never publish hours until confirmed.",
+  "slug": "bba-eurocar",
+  "name": "BBA EuroCar MotorSport",
+  "ssm": "202303091725 (RA0099248-P)",
+  "phone_display": "017-961 4400",
+  "phone_e164": "+60179614400",
+  "whatsapp": "60179614400",
+  "whatsapp_display": "017-961 4400",
+  "street": "85G, Jalan Industri 2, Kawasan Industri Bentong",
+  "postcode": "28700",
+  "city": "Bentong",
+  "state": "Pahang",
+  "address_line": "85G, Jalan Industri 2, Kawasan Industri Bentong, 28700 Bentong, Pahang",
+  "maps_query": "BBA EuroCar MotorSport, Jalan Industri 2, Kawasan Industri Bentong, 28700 Bentong, Pahang",
+  "facebook": "https://www.facebook.com/BBAEuroCarMotorSport",
+  "email": "",
+  "hours": "",
+  "future_live_domain": ""
+}
