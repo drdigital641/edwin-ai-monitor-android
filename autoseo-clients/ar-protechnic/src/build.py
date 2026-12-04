@@ -180,7 +180,13 @@ def head(L, path, title, desc, graph, preload=None, art=None):
         tags = re.sub(r'((?:og:image|og:image:secure_url|twitter:image)" content=")[^"]+', lambda m: m.group(1) + aimg, tags)
         tags = tags.replace('og:image:height" content="630"', 'og:image:height" content="800"').replace('og:image:type" content="image/jpeg"', 'og:image:type" content="image/webp"')
         preload = None
-    pre = f'<link rel="preload" as="image" href="{u(f"images/p/{preload}-960.webp")}" imagesrcset="{u(f"images/p/{preload}-480.webp")} 480w, {u(f"images/p/{preload}-960.webp")} 960w" imagesizes="(min-width: 960px) 560px, 100vw" fetchpriority="high">\n' if preload else ''
+    if preload == 'hero-cars':
+        pre = f'<link rel="preload" as="image" href="{u("images/p/hero-cars-960.webp")}" imagesrcset="{u("images/p/hero-cars-960.webp")} 960w, {u("images/p/hero-cars-1600.webp")} 1600w" imagesizes="100vw" fetchpriority="high">\n'
+        preload = None
+    else:
+        pre = ''
+    pre = pre or f'<link rel="preload" as="image" href="{u(f"images/p/{preload}-960.webp")}" imagesrcset="{u(f"images/p/{preload}-480.webp")} 480w, {u(f"images/p/{preload}-960.webp")} 960w" imagesizes="(min-width: 960px) 560px, 100vw" fetchpriority="high">\n' if preload else ''
+    home_css = f'\n<link rel="stylesheet" href="{u("home.css")}?v={V["home"]}">' if path == '' else ''
     art_pre = f'<link rel="preload" as="image" href="{u(f"images/articles/{art}.webp")}?v={V["art_" + art]}" fetchpriority="high">\n' if art else ''
     return f'''<!doctype html>
 <html lang="{L['hreflang']}">
@@ -203,7 +209,7 @@ def head(L, path, title, desc, graph, preload=None, art=None):
 <link rel="icon" href="{u('img/favicon.svg')}?v={V['fav']}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{u('img/apple-touch-icon.png')}?v={V['touch']}">
 <link rel="preload" href="{u('fonts/saira-700.woff2')}" as="font" type="font/woff2" crossorigin>
-{pre}{art_pre}<link rel="stylesheet" href="{u('site.css')}?v={V['css']}">
+{pre}{art_pre}<link rel="stylesheet" href="{u('site.css')}?v={V['css']}">{home_css}
 {ld(graph)}
 </head>
 <body class="lang-{L['code']}">
@@ -309,6 +315,9 @@ TRACE = '''<svg class="trace" viewBox="0 0 600 160" preserveAspectRatio="none" a
 
 
 # ---------------------------------------------------------------- pages
+GAL = {'en': ('Real photos', 'Inside the workshop'), 'ms': ('Foto sebenar', 'Di dalam bengkel kami'), 'zh': ('真实照片', '走进我们的修车厂')}
+
+
 def page_home(L):
     c = L['code']; m = C[c]; h = m.HOME; ui = m.UI
     process = ''.join(f'<li><span class="pn">{i + 1}</span><h3>{E(t)}</h3><p>{E(d)}</p></li>' for i, (t, d) in enumerate(h['process']))
@@ -317,17 +326,24 @@ def page_home(L):
     graph = [business_node(L), {'@type': 'WebSite', 'name': FACTS['short'], 'url': absu(I18N.page_path(L, '')), 'inLanguage': L['hreflang']}, faq_node(h['faq'])]
     body = f'''{header(L, '')}
 <main id="main">
-<section class="hero"><div class="wrap hero-in">
-<div class="hero-vis"><figure class="hero-shot">{pic('shopfront', m.SERVICES[0]['img_alt'], eager=True, sizes='(min-width: 960px) 600px, 100vw')}
-<figcaption>{E(ui['illustrative'])}</figcaption></figure>
-</div>
-<div class="hero-t"><h1>{E(h['h1'])}</h1><p class="sub">{E(h['sub'])}</p>{cta_row(L, 'hero', hero=True)}
-<p class="hero-meta">{ico('clock')}<span>{E(ui['mon_fri'])} 9-6 · {E(ui['sat'])} 9-3</span></p></div>
-</div></section>
+<section class="xhero"><div class="xhero-img"><img src="{u('images/p/hero-cars-960.webp')}" srcset="{u('images/p/hero-cars-960.webp')} 960w, {u('images/p/hero-cars-1600.webp')} 1600w" sizes="100vw" width="1600" height="900" alt="{E(m.SERVICES[3]['img_alt'])}" fetchpriority="high" decoding="async"></div>
+<div class="xhero-shade" aria-hidden="true"></div>
+<div class="wrap xhero-in"><p class="kicker">Desa Tun Razak · Kuala Lumpur</p>
+<h1>{E(h['h1'])}</h1><p class="sub">{E(h['sub'])}</p>{cta_row(L, 'hero', hero=True)}
+<p class="xhero-meta">{ico('clock')}<span>{E(ui['mon_fri'])} 9-6 · {E(ui['sat'])} 9-3</span></p>
+<ul class="xhero-chips" role="list">{''.join(f'<li><a href="{lp(L, 'services/' + x['slug'] + '/')}">{E(x['name'])}</a></li>' for x in m.SERVICES)}</ul></div>
+<p class="xhero-cap">{E(ui['illustrative'])}</p></section>
 <section class="band band-paper"><div class="wrap split">
 <div><h2>{E(h['intro_h'])}</h2>{''.join(f'<p>{E(p)}</p>' for p in h['intro'])}</div>
-{figure(c, 'customer-car', m.ABOUT['img_alt'], cls='shot tilt')}
+{figure(c, 'shopfront', m.SERVICES[0]['img_alt'], cls='shot tilt')}
 </div></section>
+<section class="band band-ink"><div class="wrap"><p class="kicker">{E(GAL[c][0])}</p><h2>{E(GAL[c][1])}</h2>
+<div class="gal">
+<figure class="g1">{pic('workshop-floor', m.SERVICES[1]['img_alt'], sizes='(min-width: 960px) 520px, 100vw')}</figure>
+<figure class="g2">{pic('inside-check', m.SERVICES[2]['img_alt'], sizes='(min-width: 960px) 360px, 50vw')}</figure>
+<figure class="g3">{pic('suv-bay', m.SERVICES[4]['img_alt'], sizes='(min-width: 960px) 360px, 50vw')}</figure>
+<figure class="g4">{pic('customer-car', m.ABOUT['img_alt'], sizes='(min-width: 960px) 720px, 100vw')}</figure>
+</div><p class="gal-note">{E(ui['illustrative'])}</p></div></section>
 <section class="band band-light" id="services"><div class="wrap"><h2>{E(h['sheet_h'])}</h2>{sheet_rows(L)}</div></section>
 <section class="band band-petrol"><div class="wrap"><h2>{E(h['process_h'])}</h2><ol class="steps">{process}</ol></div></section>
 <section class="band band-paper"><div class="wrap"><h2>{E(h['proof_h'])}</h2><p class="note">{E(h['proof_note'])}</p>{quotes(L)}</div></section>
@@ -342,7 +358,7 @@ def page_home(L):
 {visit_block(L)}
 </main>
 {footer(L)}'''
-    return head(L, '', h['title'], h['desc'], graph, preload='shopfront') + body
+    return head(L, '', h['title'], h['desc'], graph, preload='hero-cars') + body
 
 
 def visit_block(L):
@@ -595,6 +611,9 @@ def make_images():
         crop = crop32(im)
         for tw in (480, 960):
             crop.resize((tw, int(tw * 2 / 3)), Image.LANCZOS).save(os.path.join(out, f'{n}-{tw}.webp'), 'WEBP', quality=74, method=6)
+    hc = Image.open(os.path.join(src, 'mercedes-line-up.jpg')).convert('RGB')
+    for tw in (960, 1600):
+        hc.resize((tw, int(hc.size[1] * tw / hc.size[0])), Image.LANCZOS).save(os.path.join(out, f'hero-cars-{tw}.webp'), 'WEBP', quality=76, method=6)
     # article images: own file per slug (Bridge image gate), a real Google listing photo saved as <slug>.webp
     ao = os.path.join(DIST, 'images', 'articles'); os.makedirs(ao, exist_ok=True)
     for sl in ART_SLUGS:
@@ -661,12 +680,13 @@ def main():
     shutil.copytree(os.path.join(HERE, 'fonts'), os.path.join(DIST, 'fonts'))
     shutil.copy(os.path.join(HERE, 'site.css'), DIST)
     shutil.copy(os.path.join(HERE, 'site.js'), DIST)
+    shutil.copy(os.path.join(HERE, 'home.css'), DIST)
     make_images()
     cta = open('/mnt/project-files/templates/new-site-starter/p1-cta.js').read().replace("var SITE='SLUG'", "var SITE='ar-protechnic'")
     cta = re.sub(r'^/\*.*?\*/\s*', '/* tap counter */\n', cta, count=1, flags=re.S)  # white label: drop template header comment
     assert "var SITE='ar-protechnic'" in cta
     open(os.path.join(DIST, 'p1-cta.js'), 'w').write(cta)
-    V.update(css=vhash(os.path.join(DIST, 'site.css')), js=vhash(os.path.join(DIST, 'site.js')), cta=vhash(os.path.join(DIST, 'p1-cta.js')),
+    V.update(home=vhash(os.path.join(DIST, 'home.css')), css=vhash(os.path.join(DIST, 'site.css')), js=vhash(os.path.join(DIST, 'site.js')), cta=vhash(os.path.join(DIST, 'p1-cta.js')),
              fav=vhash(os.path.join(DIST, 'img/favicon.svg')), touch=vhash(os.path.join(DIST, 'img/apple-touch-icon.png')))
     V.update({'art_' + sl: vhash(os.path.join(DIST, 'images', 'articles', sl + '.webp')) for sl in ART_SLUGS})
     built = {}
