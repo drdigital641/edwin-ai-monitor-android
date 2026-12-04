@@ -1,0 +1,53 @@
+/* Page One revamp p1r.js: header, menu, hero search demo. Carousel glide copied from the reference carousel (Wrapstar ws.js). */
+(function(){var d=document;
+var h=d.querySelector('.p1r-h');if(h){var f=function(){h.classList.toggle('scrolled',scrollY>8)};f();addEventListener('scroll',f,{passive:true})}
+var mb=d.getElementById('p1r-menu'),dr=d.getElementById('p1r-drawer');
+if(mb&&dr){mb.addEventListener('click',function(){var o=dr.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');mb.textContent=o?'\u2715':'\u2630'});
+dr.addEventListener('click',function(e){if(e.target.closest('a')){dr.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.textContent='\u2630'}})}
+if(innerWidth>=900)[].forEach.call(d.querySelectorAll('.p1r-f details'),function(x){x.open=true});
+var y=d.getElementById('p1r-year');if(y)y.textContent=new Date().getFullYear();
+var s=d.querySelector('.serp');if(s){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var items=[].slice.call(s.querySelectorAll('li'));var me=s.querySelector('li.me');
+ function set(order){order.forEach(function(li,i){li.className=li.className.replace(/\bp\d\b/g,'').trim()+' p'+i;var p=li.querySelector('.pos');if(p)p.textContent='#'+(i+1)})}
+ if(rm){set([me].concat(items.filter(function(x){return x!==me})));s.classList.add('won');return}
+ var others=items.filter(function(x){return x!==me});
+ function run(){s.classList.remove('won','go');set([others[0],others[1],me]);void s.offsetWidth;s.classList.add('go');
+  setTimeout(function(){set([others[0],me,others[1]])},2300);
+  setTimeout(function(){set([me,others[0],others[1]]);s.classList.add('won')},3300);}
+ run();setInterval(run,9000)}
+})();
+/* continuous glide on carousels: loops, pauses only when held or swiped sideways; page scrolling never pauses it */
+(function(){var d=document;if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+function ready(f){d.readyState!=='loading'?f():d.addEventListener('DOMContentLoaded',f)}
+ready(function(){var rails=[];
+[].forEach.call(d.querySelectorAll('.glide'),function(r){
+  if(r.scrollWidth<=r.clientWidth+4)return;
+  var kids=[].slice.call(r.children);
+  kids.forEach(function(k){var c=k.cloneNode(true);c.setAttribute('aria-hidden','true');c.setAttribute('tabindex','-1');c.removeAttribute('id');
+    [].forEach.call(c.querySelectorAll('a,button'),function(a){a.setAttribute('tabindex','-1')});r.appendChild(c)});
+  r.classList.add('auto');
+  var o={r:r,pos:r.scrollLeft,hold:0,vis:false,half:0,speed:+(r.getAttribute('data-speed')||0.04)};
+  var measure=function(){o.half=r.children[kids.length].offsetLeft-r.children[0].offsetLeft};measure();addEventListener('resize',measure);
+  var hold=function(){o.hold=Date.now()+1500},sx=0,sy=0,touching=false,grab=false,tm=0;
+  r.addEventListener('touchstart',function(e){var t=e.touches[0];sx=t.clientX;sy=t.clientY;touching=true;grab=false;
+    clearTimeout(tm);tm=setTimeout(function(){if(touching){grab=true;o.hold=Infinity}},350)},{passive:true});
+  r.addEventListener('touchmove',function(e){var t=e.touches[0],dx=Math.abs(t.clientX-sx),dy=Math.abs(t.clientY-sy);
+    if(grab){if(dy>12&&dy>dx*1.5){grab=false;o.hold=0}return}
+    if(dx>8&&dx>dy){grab=true;o.hold=Infinity;clearTimeout(tm)}else if(dy>8){clearTimeout(tm)}},{passive:true});
+  var end=function(){touching=false;clearTimeout(tm);if(grab){grab=false;hold()}};
+  r.addEventListener('touchend',end,{passive:true});r.addEventListener('touchcancel',end,{passive:true});
+  r.addEventListener('mousedown',function(){o.hold=Infinity});addEventListener('mouseup',function(){if(o.hold===Infinity&&!touching)hold()});
+  r.addEventListener('wheel',function(e){if(Math.abs(e.deltaX)>Math.abs(e.deltaY))hold()},{passive:true});
+  r.addEventListener('focusin',hold);
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){o.vis=es[0].isIntersecting},{threshold:0}).observe(r);else o.vis=true;
+  rails.push(o)});
+if(!rails.length)return;
+var last=0;
+function tick(t){var dt=last?Math.min(64,t-last):16;last=t;
+  rails.forEach(function(o){var r=o.r;
+    if(!o.vis||d.hidden||Date.now()<o.hold){o.pos=r.scrollLeft;return}
+    o.pos+=dt*o.speed;
+    if(o.half&&o.pos>=o.half)o.pos-=o.half;
+    r.scrollLeft=o.pos});
+  requestAnimationFrame(tick)}
+requestAnimationFrame(tick)})})();
