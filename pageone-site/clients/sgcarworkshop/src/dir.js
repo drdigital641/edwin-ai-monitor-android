@@ -103,8 +103,8 @@ function track(a,c){try{
 var h=location.hostname.replace(/^www\./,''),site=h===LIVE_HOST?'sgcarworkshop':(h==='pageonesingapore.com'?'sgcarworkshop-test':'');
 if(!site)return;   /* live domain = real taps; the pageonesingapore.com preview = separate "test" taps; anything else is ignored */
 if(navigator.doNotTrack==='1'||window.doNotTrack==='1'||navigator.webdriver)return;
-var tier=a.getAttribute('data-tier'),m=/^(whatsapp|call)_dir_(.+)$|^(maps|directions|hours|closed_flag)_(.+)$/.exec(c);if(!tier||!m)return;
-var kind=m[1]||m[3],slug=m[2]||m[4],ua=navigator.userAgent;
+var tier=a.getAttribute('data-tier'),m=/^(whatsapp|call)_dir_(.+)$|^(maps|directions|hours|closed_flag)_(.+)$|^(owner_report|owner_wa)_(.+)$/.exec(c);if(!tier||!m)return;
+var kind=m[1]||m[3]||m[5],slug=m[2]||m[4]||m[6],ua=navigator.userAgent;
 /* Fields kept: which button (cta_type), which workshop (cta_label = slug), tier, page type and month (enquiry_ref), page, device. No referrer. A random per-visit id only (session_id). No visitor id, no IP, nothing about the person. */
 var body=JSON.stringify({entity:'CtaClick',site:site,session_id:keep(sessionStorage,'sgcw-sid'),page_path:location.pathname,
 referrer:'',device_type:/Mobi|Android|iPhone/i.test(ua)?'mobile':/iPad|Tablet/i.test(ua)?'tablet':'desktop',
@@ -118,6 +118,7 @@ if(!sent&&window.fetch){fetch(url,{method:'POST',credentials:'omit',keepalive:tr
 /* Owner sections on the list page: ?w=<slug> names the listing in the WhatsApp message to Page One (claim and removal). */
 (function(){var m=/[?&]w=([a-z0-9-]+)/.exec(location.search);if(!m)return;
 [['claim-wa','claim-for',function(n,b){return "Hi Page One, I'm from "+n+", about my "+b.getAttribute('data-site')+" listing.\n\n(From "+location.href.split('#')[0]+")"},'claim_'],
+ ['report-wa','report-for',function(n,b){return "Hi Page One, please send me the free monthly report for my "+b.getAttribute('data-site')+" listing: "+n+".\n\n(From "+location.href.split('#')[0]+")"},'owner_wa_'],
  ['remove-wa','remove-for',function(n,b){return "Hi Page One, please remove the "+n+" listing from "+b.getAttribute('data-site')+". I run this business.\n\n(From "+location.href.split('#')[0]+")"},'remove_']].forEach(function(c){
 var b=document.getElementById(c[0]);if(!b)return;var n;try{n=JSON.parse(b.getAttribute('data-names'))[m[1]]}catch(e){}if(!n)return;
 var f=document.getElementById(c[1]);if(f){f.querySelector('b').textContent=n;f.hidden=false}
@@ -132,3 +133,10 @@ var clr=t.querySelector('[data-clear]');if(clr)clr.addEventListener('click',func
 [].forEach.call(t.querySelectorAll('[data-f]'),function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-f');on[k]=!on[k];b.setAttribute('aria-pressed',on[k]?'true':'false');apply()})});
 var s=t.querySelector('[data-sort]');if(s)s.addEventListener('change',function(){var l=order.slice();if(s.value==='rating')l.sort(function(a,b){return (parseFloat(b.getAttribute('data-rating'))||0)-(parseFloat(a.getAttribute('data-rating'))||0)});
 var cta=g.querySelector('.card.list');l.forEach(function(c){g.insertBefore(c,cta)})})})();
+
+/* Owner report line on Basic workshop cards (Edwin approved 5 Dec 2026): added inside the claim box, links to /for-workshops/?w=<slug>#report. */
+(function(){var m=/\/workshops\/([a-z0-9-]+)\/$/.exec(location.pathname);if(!m)return;var box=document.querySelector('.claimbox');if(!box||box.querySelector('.ownrep'))return;
+var h=box.querySelector('h2'),p=document.createElement('p'),a=document.createElement('a');p.className='ownrep';
+p.appendChild(document.createTextNode('Run this workshop? See how many drivers found this page on Google. '));
+a.href='../../for-workshops/?w='+m[1]+'#report';a.setAttribute('data-cta','owner_report_'+m[1]);a.setAttribute('data-tier','owner');a.textContent='Get your free monthly report \u2192';
+p.appendChild(a);if(h&&h.nextSibling)box.insertBefore(p,h.nextSibling);else box.appendChild(p)})();

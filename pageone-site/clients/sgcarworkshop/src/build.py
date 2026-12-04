@@ -592,7 +592,7 @@ def home():
 <section id="regions"><div class="w"><h2>Browse by area</h2><ul class="tiles rg">{reg_tiles}</ul><h3 class="sub-h">Estates and industrial areas</h3><ul class="tiles est">{est_tiles}</ul></div></section>
 <section class="alt"><div class="w"><h2>How the listings work</h2>{tiers}</div></section>
 <section><div class="w nar"><h2>Questions</h2>{faq_html}</div></section>
-<section class="owner-sec"><div class="w"><p class="owner-note">For business owners: Own a car workshop? Basic listings are free. <a href="list-your-workshop/" data-cta="list_home">List or manage your workshop &rarr;</a></p></div></section>'''
+<section class="owner-sec"><div class="w"><p class="owner-note">For business owners: Own a car workshop? Basic listings are free. <a href="list-your-workshop/" data-cta="list_home">List or manage your workshop &rarr;</a> <a href="for-workshops/" data-cta="forworkshops_home">Free monthly report for owners &rarr;</a></p></div></section>'''
     ld = [
         {'@context': 'https://schema.org', '@type': 'WebSite', 'name': SITE_NAME, 'url': abs_url(''), 'inLanguage': 'en-SG'},
         dict({'@context': 'https://schema.org', '@type': 'Organization', '@id': abs_url('') + '#org', 'name': SITE_NAME, 'url': abs_url(''),
@@ -2653,6 +2653,54 @@ def list_page():
          body, [dict(crld, **{'@context': 'https://schema.org'})])
 
 
+def for_workshops_page():
+    """/for-workshops/ (Edwin approved 5 Dec 2026): inbound-only page for owners. Free monthly report on WhatsApp, then Featured,
+    Featured with own pages (Hon Win model) or an own website. No prices on the site (Edwin 1 Nov 2026 rule). ?w=<slug> names the
+    listing in the WhatsApp message (dir.js owner handler, data-cta owner_wa_<slug>)."""
+    depth = 1
+    cr, crld = crumbs(depth, [('For workshop owners', None)])
+    names = E(json.dumps({e['slug']: e['name'] for e in ENTRIES}), True)
+    generic = E(wa_link(PAGE_ONE_WA, "Hi Page One, please send me the free monthly report for my %s listing. Workshop name: \n\n(From %s)" % (SITE_NAME, BASE + 'for-workshops/')))
+    n = directory_count()
+    body = f'''<div class="w nar">{cr}
+<h1 style="margin-top:14px">Drivers are already looking for your workshop</h1>
+<p class="lede" style="font-size:1rem">Every day, drivers search Google for car workshops by name, by service and by area, and {E(SITE_NAME)} pages come up. In November 2026 Google showed our pages more than 34,000 times (Google Search Console). Your workshop is one of the {n} we list.</p>
+<section id="report" class="claim-sec"><h2>Get your free monthly report</h2>
+<p>Send us one WhatsApp and we send you a short report on your listing each month:</p>
+<ul class="tick">
+<li><b>How many times Google showed your listing</b>, and how many drivers clicked through.</li>
+<li><b>The searches that found you</b>, like your workshop name, your area or a job such as wheel alignment.</li>
+<li><b>How many drivers tapped WhatsApp or Call</b> on your listing.</li>
+<li><b>How your listing compares</b> with other workshops in your estate.</li>
+</ul>
+<p class="claim-for" id="report-for" hidden>Listing: <b></b></p>
+<a class="btn amber big" id="report-wa" href="{generic}" data-names="{names}" data-wa="{PAGE_ONE_WA}" data-site="{E(SITE_NAME)}" data-tier="owner" target="_blank" rel="noopener" data-cta="owner_wa_page">{WA_SVG} Send me my free report</a>
+<p class="fine">Free, with no contract. This WhatsApp is for workshop owners only. You start the chat; we never message workshops first.</p></section>
+<section><h2>Ways to get more customers</h2>
+<ul class="tick">
+<li><b>Free listing.</b> Claim it, correct your hours and WhatsApp, and add your own photos, services and brands. <a href="../list-your-workshop/">Claim your free listing</a>.</li>
+<li><b>Featured.</b> Your workshop in its own labelled Featured block at the top of your estate and service pages and in the Featured row on the homepage, with your own photos and the monthly report.</li>
+<li><b>Featured with your own pages.</b> Featured, plus a page for each of your main services and the areas you serve, and new articles every two days. See <a href="../workshops/hon-win-motor/">Hon Win Motor</a>, our first Featured workshop.</li>
+<li><b>Your own website.</b> A full website on your own domain, built and kept up for local Google search by Page One Singapore, the team behind {E(SITE_NAME)}.</li>
+</ul>
+<p>Ask us on WhatsApp for prices. We will show you your report first, so you can see what your listing already gets.</p></section>
+<section><h2>What we never do</h2>
+<ul class="tick">
+<li>We never sell rankings. Paid workshops are shown in a labelled Featured block, never ranked ahead of others. How we rank is on the <a href="../about/">About page</a>.</li>
+<li>We do not promise a number of enquiries.</li>
+<li>We never message workshops first, and we remove any listing on request (<a href="../list-your-workshop/#remove">remove my listing</a>).</li>
+</ul></section>
+<section><h2>Questions</h2>
+<details><summary>Is the monthly report really free?</summary><p>Yes. It costs nothing and there is no contract. We check that you run the business before we send it.</p></details>
+<details><summary>Will paying move my workshop up the rankings?</summary><p>No. Featured workshops are shown in their own labelled block. Rankings, where we use them, come from Google rating and number of ratings only.</p></details>
+<details><summary>Where do the numbers come from?</summary><p>Google Search Console for how often Google showed and people clicked your listing, and our own anonymous count of WhatsApp and Call taps on your listing. No personal data about drivers.</p></details>
+</section>
+</div>'''
+    page('for-workshops/', 'For Workshop Owners: Get Found on Google | SG Car Workshop',
+         'Drivers search your workshop name on Google and find it on SG Car Workshop. Get a free monthly report, then grow with Featured or your own website.',
+         body, [dict(crld, **{'@context': 'https://schema.org'})])
+
+
 def about_page():
     depth = 1
     cr, crld = crumbs(depth, [('About', None)])
@@ -2798,6 +2846,7 @@ def build():
     for _sp in SPOKES:
         spoke_page(_sp)
     list_page()
+    for_workshops_page()
     about_page()
     terms_page()
     privacy_page(); contact_page(); agents_page()
@@ -2872,7 +2921,7 @@ def build():
               '3. The reply gives a one-time code and a WhatsApp link to Page One (+65 8997 6612) with the code typed in. The owner must send it from the mobile shown on the listing.',
               '4. Page One checks that the WhatsApp came from the listing mobile and then approves. Until then the claim is pending and the public listing does not change. No code from the listing mobile, no claim.',
               'Limits: 5 claims per hour per connection, 3 per listing per day; codes expire after 7 days.']
-    lines += ['', '## More', '- [For AI agents](%sfor-ai-agents/)' % BASE, '- [List your workshop](%slist-your-workshop/)' % BASE, '- [About](%sabout/)' % BASE, '- [Terms](%sterms/)' % BASE, '- [Privacy](%sprivacy/)' % BASE, '']
+    lines += ['', '## More', '- [For AI agents](%sfor-ai-agents/)' % BASE, '- [List your workshop](%slist-your-workshop/)' % BASE, '- [For workshop owners: free monthly report](%sfor-workshops/)' % BASE, '- [About](%sabout/)' % BASE, '- [Terms](%sterms/)' % BASE, '- [Privacy](%sprivacy/)' % BASE, '']
     # "More pages" section added on live 15 Nov 2026 (kept so a rebuild never drops it); live build only (sgcarworkshop.sg URLs)
     _more = os.path.join(HERE, '..', 'data', 'llms_more.txt')
     _more_txt = ''

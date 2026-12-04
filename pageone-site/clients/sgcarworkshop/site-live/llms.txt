@@ -628,6 +628,7 @@ Limits: 5 claims per hour per connection, 3 per listing per day; codes expire af
 ## More
 - [For AI agents](https://sgcarworkshop.sg/for-ai-agents/)
 - [List your workshop](https://sgcarworkshop.sg/list-your-workshop/)
+- [For workshop owners: free monthly report](https://sgcarworkshop.sg/for-workshops/)
 - [About](https://sgcarworkshop.sg/about/)
 - [Terms](https://sgcarworkshop.sg/terms/)
 - [Privacy](https://sgcarworkshop.sg/privacy/)

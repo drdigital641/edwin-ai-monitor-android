@@ -279,7 +279,7 @@ for dp, _, fs in os.walk(root):
     for fn in fs:
         if not fn.endswith('.html'): continue
         rel = os.path.relpath(os.path.join(dp, fn), root)
-        if rel.startswith(('list-your-workshop', 'about')): continue
+        if rel.startswith(('list-your-workshop', 'about', 'for-workshops')): continue
         if 'wa.me/%s?text=Hi%%20Page%%20One' % PAGE_ONE_WA in open(os.path.join(dp, fn), encoding='utf-8').read():
             print('Page One WhatsApp on a customer page:', rel); bad += 1
 # ---- Area structure (Edwin, 1 Nov 2026): regions -> estates -> service x estate, breadcrumbs on every workshop page, no confirmation claims.
