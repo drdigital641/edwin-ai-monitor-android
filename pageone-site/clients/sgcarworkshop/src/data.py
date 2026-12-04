@@ -150,7 +150,8 @@ def _from_record(r):
         contact_evidence=m.get("evidence") or "Google Business Profile", contact_checked=m["checked_at"],
         website_url=r.get("website_url"), facebook_url=r.get("facebook_url"), instagram_url=r.get("instagram_url"), email=r.get("email"),
         hours=(r.get("hours") or {}).get("text"), hours_source=r.get("hours_source_url"), name_source=r["name_source_url"], address_source=r["address_source_url"],
-        uen=r.get("uen"), last_verified=r["last_verified_at"], regions_note="Region from the planning area (URA).")
+        uen=r.get("uen"), last_verified=r["last_verified_at"], regions_note="Region from the planning area (URA).",
+        hold_code=r.get("hold_code"), hold=r.get("hold"), hide_website=r.get("hide_website"))   # 4 Dec 2026: closed-on-Google hold + unverified-website flag reach build.py
 
 
 BASIC = []

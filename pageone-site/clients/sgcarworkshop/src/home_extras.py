@@ -31,8 +31,7 @@ _PIP_LB = ('<div class="sg-pip-lb" hidden><div class="sg-pip-lb-back"></div><div
            '<source src="./assets/video/sgcw-hero-v1.mp4?v={mv}" type="video/mp4"></video></div>'
            '<p class="sg-pip-lb-cap">AI-generated presenter. Phone screens are real recordings of sgcarworkshop.sg.</p></div></div>')
 _SUGGEST_STYLE = ('<style>:root{--p1s-accent:#8a6414;--p1s-fg:#111a2c;--p1s-muted:#5a6477;--p1s-line:#e3e0d6;--p1s-hover:#f6eedb}'
-                  '@media(max-width:560px){.panel .qrow .q textarea#q{min-height:54px}}'
-                  '[data-hg-more][data-of]::after{content:attr(data-of)}</style>')
+                  '@media(max-width:560px){.panel .qrow .q textarea#q{min-height:54px}}</style>')
 
 
 def _sub1(h, old, new):

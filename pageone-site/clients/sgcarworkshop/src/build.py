@@ -186,6 +186,9 @@ V = _h.hexdigest()[:8]
 # ?v=<first 8 of dir.js sha256>. dir.js gets its own token; every other asset keeps the token live pages already carry while
 # dir.css, livephone.js and ask.js are unchanged, so a rebuild does not touch every page just to change a ?v= string.
 V_DIR = hashlib.sha256(open(os.path.join(HERE, 'dir.js'), 'rb').read()).hexdigest()[:8]
+# Edwin 4 Dec 2026: dir.js changed only for the homepage "Show all N <group>" button. The homepage gets the new token; every other page
+# keeps the token it already carries on live (same file, so it picks up the new copy when its cache expires) and is not republished.
+V_DIR_PAGES = '6e9bcbec'
 _h3 = hashlib.sha1()
 for _f in ('dir.css', 'livephone.js', 'ask.js'):
     _h3.update(open(os.path.join(HERE, _f), 'rb').read())
@@ -414,7 +417,7 @@ def page(path, title, desc, body, schema=None, og=None, bar=None, h1=None, extra
 </main>
 {chrome[1] if chrome else footer(depth)}
 {bar or ''}
-<script src="{p}assets/dir.js?v={V_DIR}" defer></script>
+<script src="{p}assets/dir.js?v={V_DIR if path == '' else V_DIR_PAGES}" defer></script>
 {('<script src="%sassets/ask.js?v=%s" defer></script>' % (p, V)) if path == '' else ''}
 {('<script src="%sassets/livephone.js?v=%s" defer></script>' % (p, V)) if extra_js else ''}
 {tail}</body>
@@ -537,8 +540,8 @@ def home():
             continue
         rest += [hcard(e) for e in es[HOME_N:]]
         # Edwin 4 Dec 2026: "Show all N" counts this group only (Basic 557 of the 572 listed), so the button names its group.
-        # dir.js rewrites the button text with the filtered count; the group name is a CSS ::after from data-of, so it stays.
-        more = ('<p class="hg-more"><button type="button" class="btn sm" data-hg-more data-of=" %s">Show all %d</button></p>' % (E(label), len(es))) if len(es) > HOME_N else ''
+        # The group name is in the button text; dir.js (4 Dec 2026) rewrites it as 'Show all ' + filtered count + data-of, so the name stays.
+        more = ('<p class="hg-more"><button type="button" class="btn sm" data-hg-more data-of=" %s">Show all %d %s</button></p>' % (E(label), len(es), E(label))) if len(es) > HOME_N else ''
         groups.append('<div class="hg" data-hg="%s"><h3 class="hg-h">%s <small>%d</small></h3><p class="fine hg-n">%s</p><div class="grid">%s</div>%s</div>' % (
             g, E(label), len(es), E(note), ''.join(hcard(e) for e in es[:HOME_N]), more))
     # Page size (Edwin 6 Nov 2026): only the cards shown first are in the HTML; the rest load from assets/cards.json.
@@ -2002,7 +2005,7 @@ def b_hours(x):
     park = [n for k, n in (('freeParkingLot', 'free parking lot'), ('paidParkingLot', 'paid parking lot'), ('freeGarageParking', 'free garage parking'), ('paidGarageParking', 'paid garage parking'), ('freeStreetParking', 'free street parking'), ('paidStreetParking', 'paid street parking')) if pk.get(k)]
     if park:
         rows.append('<p><b>Parking:</b> %s.</p>' % E(', '.join(park)))
-    w = g.get('websiteUri')
+    w = None if e.get('hide_website') else g.get('websiteUri')   # hide_website: the Google-listed site is an unverified match (Edwin 4 Dec 2026)
     if w:
         rows.append('<p><a href="%s" rel="nofollow noopener noreferrer" target="_blank" data-cta="site_%s">Workshop website</a></p>' % (E(w.split('?')[0], True), e['slug']))
     return ('<section class="pl-sec pl-google" id="hours"><h2>Hours and practical details</h2>%s<p class="gattr">From <span translate="no">Google Maps</span>, checked %s.</p></section>'
@@ -2126,6 +2129,8 @@ def thin_reason(e, pl):
     """'' when a workshop page has enough of its own content to index; else why it stays out of Google (noindex, follow; off the sitemap and llms.txt).
     Enough = Google hours + a review summary from THIN_MIN_RATINGS+ ratings, or THIN_MIN_WORDS+ workshop-specific words. Thin pages stay live and linked."""
     g = GCACHE.get(e['slug']) or {}
+    if e.get('hold_code') == 'closed':   # Edwin 4 Dec 2026: closed on Google = held (listed and linked, noindex, off the sitemap and llms.txt), never deleted
+        return 'held: %s' % (e.get('hold') or 'closed on Google')
     if pl.get('mentioned_services') and (g.get('userRatingCount') or 0) >= THIN_MIN_RATINGS:   # Edwin 10 Nov 2026 (wave 1): 5+ Google ratings and a Customers mention block
         return ''
     if specific_words(e, pl) >= THIN_MIN_WORDS:

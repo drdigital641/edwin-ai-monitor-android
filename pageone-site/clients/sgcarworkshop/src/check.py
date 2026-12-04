@@ -265,7 +265,7 @@ for dp, _, fs in os.walk(root):
             ent = [x for x in ENTRIES if x['slug'] == s]
             if ent and want_wa(ent[0]) not in inner: print('CARD WhatsApp prefill wrong', rel, s); bad += 1
 sm = open(os.path.join(root, 'sitemap.xml')).read(); lt = open(os.path.join(root, 'llms.txt')).read()
-_thin = {k for k, v in json.load(open(os.path.join(root, '..', 'build-manifest.json')))['noindex'].items() if v.startswith('thin workshop page')}
+_thin = {k for k, v in json.load(open(os.path.join(root, '..', 'build-manifest.json')))['noindex'].items() if v.startswith(('thin workshop page', 'held: '))}   # 4 Dec 2026: closed-on-Google holds too
 for e in ENTRIES:
     _w = 'workshops/%s/' % e['slug']
     if _w in _thin:   # thin-page rule (Edwin, 8 Nov 2026): noindex, follow; kept off the sitemap and llms.txt until it has enough content
@@ -704,10 +704,12 @@ def _count_gate():
     groups = [int(x) for x in re.findall(r'<h3 class="hg-h">[^<]*<small>(\d+)</small>', home_h)]
     # Edwin 4 Dec 2026: each "Show all N" button counts its own group, names it (data-of), and the group totals add up to N.
     for m in re.finditer(r'<div class="hg" data-hg="([a-z]+)"><h3 class="hg-h">([^<]*)<small>(\d+)</small>.*?(?=<div class="hg" data-hg=|</section>)', home_h, re.S):
-        btn = re.search(r'<button[^>]*data-hg-more([^>]*)>Show all (\d+)</button>', m.group(0))
-        if btn and (int(btn.group(2)) != int(m.group(3)) or 'data-of=" %s"' % m.group(2).strip() not in btn.group(1)):
+        btn = re.search(r'<button[^>]*data-hg-more([^>]*)>Show all (\d+) ([^<]+)</button>', m.group(0))
+        if re.search(r'data-hg-more', m.group(0)) and not btn:
+            print('COUNT: homepage %s button does not read "Show all N <group>"' % m.group(1)); bad += 1
+        if btn and (int(btn.group(2)) != int(m.group(3)) or 'data-of=" %s"' % m.group(2).strip() not in btn.group(1) or btn.group(3) != m.group(2).strip()):
             print('COUNT: homepage %s button says Show all %s but the group total is %s, or it does not name the group' % (m.group(1), btn.group(2), m.group(3))); bad += 1
-    shows = {g: int(k) for g, k in re.findall(r'<div class="hg" data-hg="([a-z]+)">.*?(?:data-hg-more>Show all (\d+)</button>|</div></div>)', home_h, re.S) if k}
+    shows = {g: int(k) for g, k in re.findall(r'<div class="hg" data-hg="([a-z]+)">.*?(?:data-hg-more[^>]*>Show all (\d+)[^<]*</button>|</div></div>)', home_h, re.S) if k}
     for label, got in (('unique A to Z slugs', len(az)), ('unique homepage inline + cards*.json slugs', len(set(inline) | set(shard))),
                        ('search-index workshop profiles', len(prof)), ('sum of homepage group totals', sum(groups))):
         if got != n:

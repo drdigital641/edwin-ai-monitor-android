@@ -6,8 +6,8 @@
    "featured": 13,
    "verified": 2
   },
-  "held_noindex": 87,
-  "published": 485
+  "held_noindex": 86,
+  "published": 486
  },
  "free_count": {
   "areas/admiralty-street/": 2,
@@ -256,7 +256,6 @@
   "workshops/automobile-integrated-management/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/automotive-lab-sg/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/autovalue-services/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
-  "workshops/best-auto-service-toh-guan/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/best-solution-autocare/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/buddies-and-cars/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/car-solutions/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
@@ -311,7 +310,7 @@
   "workshops/sonic-auto-garage/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/soon-huat-battery-co/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/speedy-auto-centre/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
-  "workshops/stamford-tyres-auto-rescue/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
+  "workshops/stamford-tyres-auto-rescue/": "held: closed on Google (businessStatus CLOSED_PERMANENTLY, checked 2026-12-03); listed, noindex (Edwin 4 Dec 2026)",
   "workshops/supreme-autocare/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/tai-tiong-auto-mobil-trading/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/tan-min-tie-motors/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
@@ -582,6 +581,7 @@
   "workshops/beast-garage/",
   "workshops/beng-hai-motor-service/",
   "workshops/benz-service-autoserv/",
+  "workshops/best-auto-service-toh-guan/",
   "workshops/bl-garage/",
   "workshops/blacknano-paint-protection-center/",
   "workshops/bluwel-automotive-service/",
