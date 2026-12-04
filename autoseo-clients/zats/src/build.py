@@ -84,7 +84,7 @@ def pic(pid, alt, sizes='(min-width: 900px) 480px, 90vw', eager=False, cls=''):
             f'sizes="{sizes}" width="{w1}" height="{h1}" alt="{E(alt)}" {load}>')
 
 
-LOGO_PATHS = re.sub(r'^.*?<title>ZATS</title>\s*|</svg>\s*$', '', open(os.path.join(HERE, 'img/mono.svg')).read(), flags=re.S)
+LOGO_PATHS = re.sub(r'^.*?<title>ZATS</title>\s*|</svg>\s*$', '', re.sub(r'\s*<metadata>.*?</metadata>', '', open(os.path.join(HERE, 'img/mono.svg')).read(), flags=re.S), flags=re.S)  # drop any embedded metadata block
 LOGO_VB = '20 30 880 440'
 
 SPRITE = '''<svg class="sprite" aria-hidden="true" focusable="false"><defs>
@@ -340,7 +340,7 @@ def page_home(L):
     faq = f'''<section class="band band-sheet" id="faq"><div class="wrap"><div class="sec-head"><h2>{E(ui['faq_title'])}</h2></div>{faq_html(h['faq'])}</div></section>'''
     graph = [business_node(L), {'@type': 'WebSite', '@id': absu('') + '#site', 'name': FACTS['name'], 'url': absu(I18N.page_path(L, '')), 'inLanguage': L['hreflang']},
              {'@type': 'VideoObject', 'name': h['reel_caps']['zenith-station-1'], 'description': h['hero_vid_alt'], 'thumbnailUrl': absu('media/zenith-station-1-poster.webp'),
-              'contentUrl': absu('media/' + MP4['zenith-station-1'] + '.mp4'), 'uploadDate': '2026-11-30', 'duration': 'PT10S'}, faq_node(h['faq'])]
+              'contentUrl': absu('media/' + MP4['zenith-station-1'] + '.mp4'), 'uploadDate': '2026-11-30T09:00:00+08:00', 'duration': 'PT10S'}, faq_node(h['faq'])]
     body = f'''{header(L, '')}
 <main id="main">{hero}{board}{proof}{process}{reel_s}{why_s}{areas}{faq}{cta_band(L, h['wa'])}</main>
 {footer(L)}'''
@@ -449,7 +449,7 @@ def page_case(L, slug):
     if x.get('video'):
         w, hh = VIDEOS[x['video']]
         graph.append({'@type': 'VideoObject', 'name': x['name'], 'description': x['lead'], 'thumbnailUrl': absu(f'media/{x["video"]}-poster.webp'),
-                      'contentUrl': absu('media/' + MP4[x['video']] + '.mp4'), 'uploadDate': '2026-11-30'})
+                      'contentUrl': absu('media/' + MP4[x['video']] + '.mp4'), 'uploadDate': '2026-11-30T09:00:00+08:00'})
     tags = ''.join(f'<span>{E(t)}</span>' for t in x.get('tags', []))
     body = f'''{header(L, path)}
 <main id="main">
@@ -630,6 +630,11 @@ def main():
         src = os.path.join(HERE, d)
         if os.path.isdir(src):
             shutil.copytree(src, os.path.join(DIST, d), ignore=shutil.ignore_patterns('master-*', 'logo-on-*', 'mono.png'))
+    for f in ('mono.svg', 'favicon.svg'):  # keep the served SVGs plain (no embedded metadata block)
+        p = os.path.join(DIST, 'img', f)
+        if os.path.isfile(p):
+            t = re.sub(r'\s*<metadata>.*?</metadata>', '', open(p).read(), flags=re.S)
+            open(p, 'w').write(t)
     shutil.copy(os.path.join(HERE, 'site.css'), DIST)
     shutil.copy(os.path.join(HERE, 'site.js'), DIST)
     cta = open('/mnt/project-files/templates/new-site-starter/p1-cta.js').read().replace("var SITE='SLUG'", "var SITE='zats'")
