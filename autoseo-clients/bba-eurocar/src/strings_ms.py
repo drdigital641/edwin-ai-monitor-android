@@ -71,7 +71,7 @@ HOME = {
         {'q': 'Kereta apa yang BBA EuroCar MotorSport pakar?', 'a': 'Kereta Eropah: BMW, Mercedes-Benz, Audi dan Volkswagen, dan juga kereta hibrid. Jika anda memandu jenama lain, WhatsApp model anda dan kami akan beritahu sama ada kami boleh membantu.'},
         {'q': 'Di mana bengkel ini?', 'a': 'Di No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang. Ketik Buka di Google Maps pada halaman hubungi untuk arah.'},
         {'q': 'Bagaimana saya mendapat harga untuk kereta saya?', 'a': 'WhatsApp 017-961 4400 dengan model kereta, tahun dan masalahnya. Harga bergantung pada kereta dan apa yang ditemui, jadi setujui kerja dan harga sebelum kerja dimulakan.'},
-        {'q': 'Apakah waktu operasi anda?', 'a': 'Sila WhatsApp atau telefon 017-961 4400 untuk menyemak waktu operasi dan tetapkan masa sebelum anda memandu ke sini.'},
+        {'q': 'Apakah waktu operasi anda?', 'a': 'Isnin hingga Jumaat 10 pagi–7 malam, Sabtu 10 pagi–6.30 petang, tutup pada hari Ahad.'},
     ],
     'band_h2': 'Ceritakan tentang kereta anda',
     'band_p': 'Hantar jenama, model, tahun dan apa yang anda perasan. Gambar lampu amaran membantu kami menjawab lebih cepat.',
@@ -467,7 +467,7 @@ CONTACT = {
     'desc': 'Hubungi BBA EuroCar MotorSport: No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang. WhatsApp atau telefon 017-961 4400.',
     'h1': 'Hubungi dan arah', 'lead': 'WhatsApp ialah cara paling pantas untuk menghubungi bengkel.',
     'hours': 'Isnin–Jumaat 10 pagi–7 malam · Sabtu 10 pagi–6.30 petang · Ahad tutup',
-    'hours_card': 'Sila WhatsApp atau telefon untuk menyemak waktu operasi',
+    'hours_card': 'Isnin–Jumaat 10 pagi–7 malam · Sabtu 10 pagi–6.30 petang · Ahad tutup',
     'body': [
         ('h2', 'Sebelum anda datang'),
         ('ol', ['WhatsApp jenama, model, tahun kereta dan masalahnya', 'Hantar gambar mana-mana lampu amaran', 'Tetapkan masa dengan bengkel', 'Memandu ke Jalan Industri 2, Kawasan Perindustrian Bentong']),
@@ -476,7 +476,7 @@ CONTACT = {
     ],
     'faq': [
         {'q': 'Apakah cara terbaik untuk menghubungi anda?', 'a': 'WhatsApp 017-961 4400 dengan butiran kereta dan masalahnya. Anda juga boleh menelefon nombor yang sama.'},
-        {'q': 'Apakah waktu operasi anda?', 'a': 'Sila WhatsApp atau telefon 017-961 4400 untuk menyemak waktu operasi sebelum anda memandu ke sini.'},
+        {'q': 'Apakah waktu operasi anda?', 'a': 'Isnin hingga Jumaat 10 pagi–7 malam, Sabtu 10 pagi–6.30 petang, tutup pada hari Ahad.'},
     ],
 }
 

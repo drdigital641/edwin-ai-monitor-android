@@ -72,7 +72,7 @@ HOME = {
         {'q': 'Which cars does BBA EuroCar MotorSport specialise in?', 'a': 'Continental cars: BMW, Mercedes-Benz, Audi and Volkswagen, and also hybrid cars. If you drive another make, WhatsApp your model and we will tell you if we can help.'},
         {'q': 'Where is the workshop?', 'a': 'At No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang. Tap Open in Google Maps on the contact page for directions.'},
         {'q': 'How do I get a price for my car?', 'a': 'WhatsApp 017-961 4400 with your car model, year and the problem. Prices depend on the car and what is found, so agree the job and the price before work starts.'},
-        {'q': 'What are your opening hours?', 'a': 'Please WhatsApp or call 017-961 4400 to check opening hours and agree a time before you drive over.'},
+        {'q': 'What are your opening hours?', 'a': 'Monday to Friday 10am–7pm, Saturday 10am–6:30pm, closed on Sunday.'},
     ],
     'band_h2': 'Tell us about your car',
     'band_p': 'Send the make, model, year and what you notice. A photo of the warning light helps us answer faster.',
@@ -468,7 +468,7 @@ CONTACT = {
     'desc': 'Contact BBA EuroCar MotorSport: No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang. WhatsApp or call 017-961 4400.',
     'h1': 'Contact and directions', 'lead': 'WhatsApp is the fastest way to reach the workshop.',
     'hours': 'Mon–Fri 10am–7pm · Sat 10am–6:30pm · Sun closed',
-    'hours_card': 'Please WhatsApp or call to check opening hours',
+    'hours_card': 'Mon–Fri 10am–7pm · Sat 10am–6:30pm · Sun closed',
     'body': [
         ('h2', 'Before you come in'),
         ('ol', ['WhatsApp your car make, model, year and the problem', 'Send a photo of any warning light', 'Agree a time with the workshop', 'Drive to Jalan Industri 2, Kawasan Perindustrian Bentong']),
@@ -477,7 +477,7 @@ CONTACT = {
     ],
     'faq': [
         {'q': 'What is the best way to contact you?', 'a': 'WhatsApp 017-961 4400 with your car details and the problem. You can also call the same number.'},
-        {'q': 'What are your opening hours?', 'a': 'Please WhatsApp or call 017-961 4400 to check opening hours before you drive over.'},
+        {'q': 'What are your opening hours?', 'a': 'Monday to Friday 10am–7pm, Saturday 10am–6:30pm, closed on Sunday.'},
     ],
 }
 
