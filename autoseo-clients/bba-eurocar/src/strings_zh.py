@@ -63,7 +63,7 @@ HOME = {
     'faq_h2': '快速解答',
     'faq': [
         {'q': 'BBA EuroCar MotorSport 专修哪些车？', 'a': '欧系车：BMW、Mercedes-Benz、Audi 和 Volkswagen，也包括油电混合车。如果您开的是其他品牌，请 WhatsApp 发送车型，我们会告诉您能否协助。'},
-        {'q': '修车厂在哪里？', 'a': '地址是 85G, Jalan Industri 2, Kawasan Industri Bentong, 28700 Bentong, Pahang。请在联系页面点击“在 Google Maps 打开”查看路线。'},
+        {'q': '修车厂在哪里？', 'a': '地址是 No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang。请在联系页面点击“在 Google Maps 打开”查看路线。'},
         {'q': '怎样查询我的车的价格？', 'a': '请 WhatsApp 017-961 4400，告知车型、年份和问题。价格视车款和检查结果而定，所以请在开工前谈妥维修项目和价格。'},
         {'q': '你们的营业时间是什么时候？', 'a': '开车过来之前，请先 WhatsApp 或致电 017-961 4400 确认营业时间并约好时间。'},
     ],
@@ -373,10 +373,10 @@ AREAS = [
         'h1': '文冬市区欧系车修车厂', 'lead': '从市中心开车很快就到文冬工业区。',
         'intro': '如果您住在或在文冬市区工作，BBA EuroCar MotorSport 就在附近的文冬工业区。您可以把 BMW、Mercedes-Benz、Audi、Volkswagen 或油电混合车开来保养，处理波箱故障或电路问题。',
         'dir_h2': '从文冬市区到这里',
-        'directions': '修车厂位于文冬工业区的 85G, Jalan Industri 2。请从联系页面在 Google Maps 打开地址，无论您在市区哪里，都能获得逐步导航。',
+        'directions': '修车厂位于文冬工业区的 No. 85, Jalan Industri 2。请从联系页面在 Google Maps 打开地址，无论您在市区哪里，都能获得逐步导航。',
         'body': [('h2', '为什么市区车主选择专修店'), ('p', '欧系车有各自的保养周期、波箱和电子系统。文冬有专修店，意味着您不必为了定期保养，或为了初步检查故障而开车到吉隆坡。'),
                  ('h2', '文冬市区的服务'), ('ul', ['BMW 和 MINI', 'Mercedes-Benz', 'Audi', 'Volkswagen', '油电混合车', '保养、波箱和电路维修'])],
-        'faq': [{'q': '修车厂在文冬市区吗？', 'a': '修车厂在文冬工业区，地址是 85G, Jalan Industri 2, 28700 Bentong。'},
+        'faq': [{'q': '修车厂在文冬市区吗？', 'a': '修车厂在文冬工业区，地址是 No. 85, Jalan Industri 2, 28700 Bentong。'},
                 {'q': '我可以把车留下，然后回市区吗？', 'a': '请先在 WhatsApp 谈好时间，这样您就知道车子何时能取。'}],
         'wa': WA + '（车型和年份）。我在文冬市区。我需要协助：', 'band_h2': '在文冬市区？WhatsApp 联系我们',
     },
@@ -449,7 +449,7 @@ ABOUT = {
         ('p', '最近的工作和消息都在 BBA EuroCar MotorSport 的 Facebook 专页上。每个页面的页脚都有链接。'),
     ],
     'facts_h2': '商家资料',
-    'facts': [('商家名称', 'BBA EuroCar MotorSport'), ('SSM 注册', '202303091725 (RA0099248-P)'), ('地址', '85G, Jalan Industri 2, Kawasan Industri Bentong, 28700 Bentong, Pahang'),
+    'facts': [('联系人', 'Kalvin (Ah Wei)'), ('名片上也列出', 'Land Rover 和 Porsche'), ('商家名称', 'BBA EuroCar MotorSport'), ('SSM 注册', '202303091725 (RA0099248-P)'), ('地址', 'No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang'),
               ('电话和 WhatsApp', '017-961 4400'), ('专修', 'BMW、Mercedes-Benz、Audi、Volkswagen、油电混合车')],
     'photos': ['shopfront', 'valve-body', 'ecu-board'],
     'band_h2': '联系修车厂', 'band_p': '请用 WhatsApp 发送您的车型、年份和您发现的状况。',
@@ -457,7 +457,7 @@ ABOUT = {
 
 CONTACT = {
     'title': '联系 BBA EuroCar MotorSport | 文冬修车厂',
-    'desc': '联系 BBA EuroCar MotorSport：85G, Jalan Industri 2, Kawasan Industri Bentong, 28700 Bentong, Pahang。WhatsApp 或致电 017-961 4400。',
+    'desc': '联系 BBA EuroCar MotorSport：No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang。WhatsApp 或致电 017-961 4400。',
     'h1': '联系方式与路线', 'lead': '用 WhatsApp 是联系修车厂最快的方法。',
     'hours': '请 WhatsApp 或致电确认营业时间',
     'body': [
@@ -509,4 +509,4 @@ SCHEMA = {
     'catalog': '欧系车服务', 'footer_line': '彭亨文冬的欧系车保养中心。',
 }
 
-LLMS = {'summary': 'BBA EuroCar MotorSport 是位于马来西亚彭亨文冬工业区的汽车保养中心（85G, Jalan Industri 2, 28700 Bentong）。专修 BMW、Mercedes-Benz、Audi、Volkswagen 和油电混合车：保养、自动波箱和阀体维修，以及 ECU/模块电路维修。电话和 WhatsApp 017-961 4400。SSM 202303091725 (RA0099248-P)。'}
+LLMS = {'summary': 'BBA EuroCar MotorSport 是位于马来西亚彭亨文冬工业区的汽车保养中心（No. 85, Jalan Industri 2, 28700 Bentong）。专修 BMW、Mercedes-Benz、Audi、Volkswagen 和油电混合车：保养、自动波箱和阀体维修，以及 ECU/模块电路维修。电话和 WhatsApp 017-961 4400。SSM 202303091725 (RA0099248-P)。'}

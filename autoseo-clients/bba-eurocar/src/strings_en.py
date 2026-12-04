@@ -19,7 +19,7 @@ UI = {
 }
 
 PHOTOS = {
-    'shopfront': 'The BBA EuroCar MotorSport shop in Kawasan Industri Bentong, with BMW, Toyota, Volkswagen and MINI cars outside.',
+    'shopfront': 'The BBA EuroCar MotorSport shop in Kawasan Perindustrian Bentong, with BMW, Toyota, Volkswagen and MINI cars outside.',
     'ecu-board': 'An electronic control module opened up on the bench, with its circuit board exposed for checking.',
     'mini-dash': 'A MINI with its dashboard opened up for work behind the instrument panel.',
     'valve-body': 'An automatic gearbox valve body out of the car on the workbench.',
@@ -31,7 +31,7 @@ PROCESS = {
     'p': 'Four simple steps, from your first WhatsApp message to driving home.',
     'steps': [
         {'h': 'WhatsApp the details', 'p': 'Send your car make, model and year, what you notice, and a photo of any warning light on the dashboard.'},
-        {'h': 'Bring the car in', 'p': 'Agree a time on WhatsApp, then drive to Jalan Industri 2 in Kawasan Industri Bentong.'},
+        {'h': 'Bring the car in', 'p': 'Agree a time on WhatsApp, then drive to Jalan Industri 2 in Kawasan Perindustrian Bentong.'},
         {'h': 'Agree the job first', 'p': 'Ask what was found and what it will cost, and agree it before any work starts.'},
         {'h': 'Drive home', 'p': 'Collect the car, ask what was done, and keep the details for the next service.'},
     ],
@@ -42,13 +42,13 @@ HOME = {
     'desc': 'Bentong workshop for BMW, Mercedes-Benz, Audi, Volkswagen and hybrid cars: servicing, gearbox and electronic module work. WhatsApp 017-961 4400.',
     'h1': 'Continental car workshop in Bentong',
     'h1_sub': 'BMW, Mercedes-Benz, Audi, VW and hybrid',
-    'lead': 'Servicing, gearbox and electronics work in Kawasan Industri Bentong.',
+    'lead': 'Servicing, gearbox and electronics work in Kawasan Perindustrian Bentong.',
     'wa': WA + '(model and year). I need help with: ',
     'hero_photo': 'shopfront',
     'makes': ['BMW', 'Mercedes-Benz', 'Audi', 'Volkswagen', 'Hybrid'],
     'intro_h2': 'A car service centre for European cars, in Bentong',
     'intro': [
-        'BBA EuroCar MotorSport is a car service centre (pusat servis kereta) in Kawasan Industri Bentong, Pahang. The workshop specialises in continental cars: BMW, Mercedes-Benz, Audi and Volkswagen, plus hybrid cars.',
+        'BBA EuroCar MotorSport is a car service centre (pusat servis kereta) in Kawasan Perindustrian Bentong, Pahang. The workshop specialises in continental cars: BMW, Mercedes-Benz, Audi and Volkswagen, plus hybrid cars.',
         'The name says it: BBA is the short form many owners use for BMW, Benz and Audi. These cars have their own service schedules, their own gearboxes and a lot of electronics, so it helps to take them to a workshop that works on them every week.',
         'Our photos show the kind of work done here: routine servicing, automatic gearbox valve body work, and electronic control modules opened up on the bench. If you are not sure whether your problem is something we handle, send a WhatsApp message with your car and the symptoms.',
     ],
@@ -60,11 +60,11 @@ HOME = {
     'work_h2': 'From the workshop floor',
     'work_p': 'Real photos from the BBA EuroCar MotorSport Facebook page.',
     'area_h2': 'Easy to reach from around Bentong',
-    'area_p': 'The workshop is in Kawasan Industri Bentong. Owners come in from Bentong town, Karak, Lurah Bilut and Genting Highlands.',
+    'area_p': 'The workshop is in Kawasan Perindustrian Bentong. Owners come in from Bentong town, Karak, Lurah Bilut and Genting Highlands.',
     'faq_h2': 'Quick answers',
     'faq': [
         {'q': 'Which cars does BBA EuroCar MotorSport specialise in?', 'a': 'Continental cars: BMW, Mercedes-Benz, Audi and Volkswagen, and also hybrid cars. If you drive another make, WhatsApp your model and we will tell you if we can help.'},
-        {'q': 'Where is the workshop?', 'a': 'At 85G, Jalan Industri 2, Kawasan Industri Bentong, 28700 Bentong, Pahang. Tap Open in Google Maps on the contact page for directions.'},
+        {'q': 'Where is the workshop?', 'a': 'At No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang. Tap Open in Google Maps on the contact page for directions.'},
         {'q': 'How do I get a price for my car?', 'a': 'WhatsApp 017-961 4400 with your car model, year and the problem. Prices depend on the car and what is found, so agree the job and the price before work starts.'},
         {'q': 'What are your opening hours?', 'a': 'Please WhatsApp or call 017-961 4400 to check opening hours and agree a time before you drive over.'},
     ],
@@ -79,7 +79,7 @@ SERVICES = [
         'title': 'BMW Specialist Bentong | BBA EuroCar MotorSport',
         'desc': 'BMW servicing and repair in Bentong, Pahang: service indicator items, oil leaks, cooling system, automatic gearbox and electronics. WhatsApp 017-961 4400.',
         'h1': 'BMW specialist in Bentong', 'lead': 'Servicing and repair for BMW and MINI owners around Bentong.',
-        'answer': 'BBA EuroCar MotorSport in Kawasan Industri Bentong specialises in BMW. Bring your BMW for routine servicing, oil leaks, cooling problems, automatic gearbox faults and electronic faults. WhatsApp 017-961 4400 with your model, year and symptoms to start.',
+        'answer': 'BBA EuroCar MotorSport in Kawasan Perindustrian Bentong specialises in BMW. Bring your BMW for routine servicing, oil leaks, cooling problems, automatic gearbox faults and electronic faults. WhatsApp 017-961 4400 with your model, year and symptoms to start.',
         'body': [
             ('h2', 'What BMW owners usually bring in'),
             ('ul', ['Routine service when the service indicator on the dashboard asks for it', 'Oil leaks from the engine, often seen as drips under the car or a burning smell',
@@ -114,7 +114,7 @@ SERVICES = [
         'title': 'Mercedes-Benz Specialist Bentong | BBA EuroCar',
         'desc': 'Mercedes-Benz servicing and repair in Bentong, Pahang: Service A and B, automatic gearbox faults and electrical problems. WhatsApp 017-961 4400.',
         'h1': 'Mercedes-Benz specialist in Bentong', 'lead': 'Servicing and repair for Mercedes-Benz owners around Bentong.',
-        'answer': 'BBA EuroCar MotorSport in Kawasan Industri Bentong specialises in Mercedes-Benz. Bring your Mercedes for its scheduled service, automatic gearbox problems, warning lights and electrical faults. WhatsApp 017-961 4400 with your model, year and symptoms.',
+        'answer': 'BBA EuroCar MotorSport in Kawasan Perindustrian Bentong specialises in Mercedes-Benz. Bring your Mercedes for its scheduled service, automatic gearbox problems, warning lights and electrical faults. WhatsApp 017-961 4400 with your model, year and symptoms.',
         'body': [
             ('h2', 'What Mercedes-Benz owners usually bring in'),
             ('ul', ['Scheduled service when the car asks for Service A or Service B', 'Automatic gearbox complaints such as jerky shifts, delayed engagement or limp mode',
@@ -146,7 +146,7 @@ SERVICES = [
         'title': 'Audi Specialist Bentong | BBA EuroCar MotorSport',
         'desc': 'Audi servicing and repair in Bentong, Pahang: TFSI engine care, S tronic and automatic gearbox faults, warning lights. WhatsApp 017-961 4400.',
         'h1': 'Audi specialist in Bentong', 'lead': 'Servicing and repair for Audi owners around Bentong.',
-        'answer': 'BBA EuroCar MotorSport in Kawasan Industri Bentong specialises in Audi. Bring your Audi for servicing, engine problems, S tronic or automatic gearbox faults and electronic warnings. WhatsApp 017-961 4400 with your model, year and symptoms.',
+        'answer': 'BBA EuroCar MotorSport in Kawasan Perindustrian Bentong specialises in Audi. Bring your Audi for servicing, engine problems, S tronic or automatic gearbox faults and electronic warnings. WhatsApp 017-961 4400 with your model, year and symptoms.',
         'body': [
             ('h2', 'What Audi owners usually bring in'),
             ('ul', ['Routine servicing when the service reminder comes up', 'TFSI engine concerns such as oil use, rough running or a check engine light',
@@ -178,7 +178,7 @@ SERVICES = [
         'title': 'Volkswagen Specialist Bentong | BBA EuroCar',
         'desc': 'Volkswagen servicing and repair in Bentong, Pahang: DSG gearbox faults, TSI engine care, warning lights and electronics. WhatsApp 017-961 4400.',
         'h1': 'Volkswagen specialist in Bentong', 'lead': 'Servicing and repair for VW owners around Bentong.',
-        'answer': 'BBA EuroCar MotorSport in Kawasan Industri Bentong specialises in Volkswagen. Bring your VW for servicing, DSG gearbox problems, TSI engine concerns and electronic faults. WhatsApp 017-961 4400 with your model, year and symptoms.',
+        'answer': 'BBA EuroCar MotorSport in Kawasan Perindustrian Bentong specialises in Volkswagen. Bring your VW for servicing, DSG gearbox problems, TSI engine concerns and electronic faults. WhatsApp 017-961 4400 with your model, year and symptoms.',
         'body': [
             ('h2', 'What Volkswagen owners usually bring in'),
             ('ul', ['Routine servicing when the service reminder shows', 'DSG gearbox complaints: shudder when pulling away, jerky low-speed shifts, flashing gear display',
@@ -209,7 +209,7 @@ SERVICES = [
         'title': 'Hybrid Car Service Bentong | BBA EuroCar MotorSport',
         'desc': 'Hybrid car servicing and fault checks in Bentong, Pahang: hybrid warning lights, 12V battery, cooling and routine service. WhatsApp 017-961 4400.',
         'h1': 'Hybrid car service in Bentong', 'lead': 'Servicing and fault checks for hybrid cars around Bentong.',
-        'answer': 'BBA EuroCar MotorSport in Kawasan Industri Bentong also works on hybrid cars. Bring your hybrid for routine servicing, hybrid system warnings and electrical checks. WhatsApp 017-961 4400 with your model, year and what the dashboard shows.',
+        'answer': 'BBA EuroCar MotorSport in Kawasan Perindustrian Bentong also works on hybrid cars. Bring your hybrid for routine servicing, hybrid system warnings and electrical checks. WhatsApp 017-961 4400 with your model, year and what the dashboard shows.',
         'body': [
             ('h2', 'Why hybrids need a careful workshop'),
             ('p', 'A hybrid car has a petrol engine plus an electric motor, a high-voltage battery and an inverter that controls the power. These systems run at voltages that are dangerous if handled wrongly, so hybrid work needs the right procedures and tools.'),
@@ -240,7 +240,7 @@ SERVICES = [
         'title': 'Car Service Bentong | Continental Cars | BBA EuroCar',
         'desc': 'Car servicing and engine oil change in Bentong for BMW, Mercedes-Benz, Audi, VW and hybrid cars. Send your service reminder on WhatsApp 017-961 4400.',
         'h1': 'Car service in Bentong', 'lead': 'Routine servicing and oil changes for continental and hybrid cars.',
-        'answer': 'BBA EuroCar MotorSport is a car service centre in Kawasan Industri Bentong for BMW, Mercedes-Benz, Audi, Volkswagen and hybrid cars. Send a photo of your service reminder on WhatsApp 017-961 4400 and agree what the service covers before you come in.',
+        'answer': 'BBA EuroCar MotorSport is a car service centre in Kawasan Perindustrian Bentong for BMW, Mercedes-Benz, Audi, Volkswagen and hybrid cars. Send a photo of your service reminder on WhatsApp 017-961 4400 and agree what the service covers before you come in.',
         'body': [
             ('h2', 'What a routine service usually covers'),
             ('p', 'Every car is different, and your car\'s own service reminder is the best guide. A typical service is built around these items:'),
@@ -273,7 +273,7 @@ SERVICES = [
         'title': 'Gearbox Repair Bentong | Valve Body | BBA EuroCar',
         'desc': 'Automatic gearbox repair in Bentong for continental cars: valve body and mechatronic faults, harsh shifts, slipping, limp mode. WhatsApp 017-961 4400.',
         'h1': 'Gearbox repair in Bentong', 'lead': 'Automatic, DSG and S tronic gearbox faults on continental cars.',
-        'answer': 'BBA EuroCar MotorSport in Kawasan Industri Bentong works on automatic gearbox faults in continental cars, including valve body work, as shown in our workshop photos. WhatsApp 017-961 4400 with your car, gearbox symptoms and a photo of any warning.',
+        'answer': 'BBA EuroCar MotorSport in Kawasan Perindustrian Bentong works on automatic gearbox faults in continental cars, including valve body work, as shown in our workshop photos. WhatsApp 017-961 4400 with your car, gearbox symptoms and a photo of any warning.',
         'body': [
             ('h2', 'What the valve body does'),
             ('p', 'An automatic gearbox uses oil pressure to change gears. The valve body is the hydraulic "brain" of the gearbox: a block of channels, valves and solenoids that send oil to the right clutch at the right moment. On many European cars the valve body and the gearbox computer are joined in one unit, often called a mechatronic.'),
@@ -305,7 +305,7 @@ SERVICES = [
         'title': 'ECU & Car Electrical Repair Bentong | BBA EuroCar',
         'desc': 'Car ECU, BCM and electrical repair in Bentong: warning lights, module faults, no-start and wiring problems on continental cars. WhatsApp 017-961 4400.',
         'h1': 'ECU and car electrical repair in Bentong', 'lead': 'Warning lights, control modules and wiring faults.',
-        'answer': 'BBA EuroCar MotorSport in Kawasan Industri Bentong checks electrical faults and control modules such as the ECU and BCM. Our photos show modules opened up for board-level checks. WhatsApp 017-961 4400 with your car and a photo of the warning.',
+        'answer': 'BBA EuroCar MotorSport in Kawasan Perindustrian Bentong checks electrical faults and control modules such as the ECU and BCM. Our photos show modules opened up for board-level checks. WhatsApp 017-961 4400 with your car and a photo of the warning.',
         'body': [
             ('h2', 'What the modules in your car do'),
             ('p', 'A modern car is run by many small computers called control modules. The ECU (engine control unit) runs the engine. The TCU runs the gearbox. The BCM (body control module) runs things like lights, locks, windows and wipers. They share information over a network inside the car.'),
@@ -351,7 +351,7 @@ SERVICES_HUB = {
 WORK = {
     'title': 'Our Work | BBA EuroCar MotorSport Bentong',
     'desc': 'Photos from BBA EuroCar MotorSport in Bentong: the shop, gearbox valve body work, control module repair and a MINI dashboard job.',
-    'h1': 'Our work', 'lead': 'Real photos from the workshop in Kawasan Industri Bentong.',
+    'h1': 'Our work', 'lead': 'Real photos from the workshop in Kawasan Perindustrian Bentong.',
     'rail': ['valve-body', 'ecu-board', 'mini-dash', 'kia-bcm', 'shopfront'],
     'body': [
         ('p', 'These photos come from the BBA EuroCar MotorSport Facebook page. They show the shop and some of the jobs done here. For more recent jobs, follow the Facebook page.'),
@@ -360,7 +360,7 @@ WORK = {
         {'h2': 'Gearbox work', 'p': 'This is an automatic gearbox valve body, taken out of the car and on the workbench. The valve body sends oil to the clutches inside the gearbox, so when it wears or a solenoid fails the car can shift harshly, slip or go into limp mode. Working on the valve body is often the first step before a full gearbox overhaul.', 'photos': ['valve-body'], 'link': 'gearbox-repair-bentong/', 'link_text': 'Gearbox repair'},
         {'h2': 'Electronic modules', 'p': 'Two control modules opened up with their circuit boards out for checking. One is a body control module (BCM), the unit that runs lights, locks, windows and wipers. Some module faults come down to one component on the board, which is why the board is checked before a module is replaced.', 'photos': ['ecu-board', 'kia-bcm'], 'link': 'ecu-module-repair-bentong/', 'link_text': 'ECU and electrical repair'},
         {'h2': 'Interior and dashboard', 'p': 'A MINI with its dashboard opened up. Some jobs, such as faults behind the instrument panel, need the dash taken apart to reach the parts. MINI belongs to the BMW group and shares many systems with BMW.', 'photos': ['mini-dash'], 'link': 'bmw-specialist-bentong/', 'link_text': 'BMW and MINI'},
-        {'h2': 'The shop', 'p': 'BBA EuroCar MotorSport in Kawasan Industri Bentong, under the yellow Pusat Servis Kereta signboard. The cars outside on the day include a BMW, a Volkswagen, a MINI and Toyotas.', 'photos': ['shopfront'], 'link': 'contact/', 'link_text': 'Directions and contact'},
+        {'h2': 'The shop', 'p': 'BBA EuroCar MotorSport in Kawasan Perindustrian Bentong, under the yellow Pusat Servis Kereta signboard. The cars outside on the day include a BMW, a Volkswagen, a MINI and Toyotas.', 'photos': ['shopfront'], 'link': 'contact/', 'link_text': 'Directions and contact'},
     ],
     'band_h2': 'Have a job like these?', 'band_p': 'Send your car details and a photo of the problem on WhatsApp.',
 }
@@ -370,14 +370,14 @@ AREAS = [
         'slug': 'bentong-town', 'area': 'Bentong town', 'distance_km': 2, 'dist_label': 'About 2 km from Bentong town centre', 'photo': 'shopfront',
         'card': 'For owners in and around Pekan Bentong.',
         'title': 'Continental Car Workshop Bentong Town | BBA EuroCar',
-        'desc': 'BMW, Mercedes-Benz, Audi, VW and hybrid car servicing for drivers in Bentong town, Pahang. Workshop in Kawasan Industri Bentong. WhatsApp 017-961 4400.',
-        'h1': 'Continental car workshop for Bentong town', 'lead': 'A short drive from the town centre to Kawasan Industri Bentong.',
-        'intro': 'If you live or work in Bentong town, BBA EuroCar MotorSport is close by in Kawasan Industri Bentong. Bring your BMW, Mercedes-Benz, Audi, Volkswagen or hybrid for servicing, gearbox faults or electrical problems.',
+        'desc': 'BMW, Mercedes-Benz, Audi, VW and hybrid car servicing for drivers in Bentong town, Pahang. Workshop in Kawasan Perindustrian Bentong. WhatsApp 017-961 4400.',
+        'h1': 'Continental car workshop for Bentong town', 'lead': 'A short drive from the town centre to Kawasan Perindustrian Bentong.',
+        'intro': 'If you live or work in Bentong town, BBA EuroCar MotorSport is close by in Kawasan Perindustrian Bentong. Bring your BMW, Mercedes-Benz, Audi, Volkswagen or hybrid for servicing, gearbox faults or electrical problems.',
         'dir_h2': 'Getting here from Bentong town',
-        'directions': 'The workshop is at 85G, Jalan Industri 2, in Kawasan Industri Bentong. Open the address in Google Maps from the contact page for turn-by-turn directions from wherever you are in town.',
+        'directions': 'The workshop is at No. 85, Jalan Industri 2, in Kawasan Perindustrian Bentong. Open the address in Google Maps from the contact page for turn-by-turn directions from wherever you are in town.',
         'body': [('h2', 'Why owners in town use a specialist'), ('p', 'Continental cars have their own service schedules, gearboxes and electronics. Having a specialist in Bentong means you do not need to drive to Kuala Lumpur for routine work or for a first check on a fault.'),
                  ('h2', 'Services for Bentong town'), ('ul', ['BMW and MINI', 'Mercedes-Benz', 'Audi', 'Volkswagen', 'Hybrid cars', 'Servicing, gearbox and electrical work'])],
-        'faq': [{'q': 'Is the workshop in Bentong town?', 'a': 'It is in Kawasan Industri Bentong, at 85G, Jalan Industri 2, 28700 Bentong.'},
+        'faq': [{'q': 'Is the workshop in Bentong town?', 'a': 'It is in Kawasan Perindustrian Bentong, at No. 85, Jalan Industri 2, 28700 Bentong.'},
                 {'q': 'Can I leave my car and go back to town?', 'a': 'Agree the timing on WhatsApp first so you know when the car will be ready.'}],
         'wa': WA + '(model and year). I am in Bentong town. I need help with: ', 'band_h2': 'In Bentong town? WhatsApp us',
     },
@@ -387,7 +387,7 @@ AREAS = [
         'title': 'Continental Car Workshop near Karak | BBA EuroCar',
         'desc': 'Karak drivers: BMW, Mercedes-Benz, Audi, VW and hybrid servicing, gearbox and electrical repair at BBA EuroCar, Bentong. WhatsApp 017-961 4400.',
         'h1': 'Continental car workshop near Karak', 'lead': 'Servicing and repair for Karak drivers, in Bentong.',
-        'intro': 'Drivers in Karak can bring their BMW, Mercedes-Benz, Audi, Volkswagen or hybrid to BBA EuroCar MotorSport in Kawasan Industri Bentong, about 18 km from Bentong town by straight line, for servicing, gearbox faults and electrical problems.',
+        'intro': 'Drivers in Karak can bring their BMW, Mercedes-Benz, Audi, Volkswagen or hybrid to BBA EuroCar MotorSport in Kawasan Perindustrian Bentong, about 18 km from Bentong town by straight line, for servicing, gearbox faults and electrical problems.',
         'dir_h2': 'Getting here from Karak',
         'directions': 'Karak and Bentong are linked by the old main road (Federal Route 2) and by the Karak Highway. Open our address in Google Maps for the best route at the time you travel.',
         'body': [('h2', 'Before you drive over'), ('p', 'If your car has a gearbox warning or is in limp mode, message us before you set off. Some faults are fine for a gentle drive, and some are not.'),
@@ -402,7 +402,7 @@ AREAS = [
         'title': 'Continental Car Workshop near Genting | BBA EuroCar',
         'desc': 'Genting Highlands drivers: BMW, Mercedes-Benz, Audi, VW and hybrid service and repair at BBA EuroCar in Bentong. WhatsApp 017-961 4400.',
         'h1': 'Continental car workshop near Genting Highlands', 'lead': 'Servicing and repair for drivers on the hill, in Bentong.',
-        'intro': 'Daily driving up and down Genting Highlands is hard on brakes, cooling and gearboxes. Down the hill, BBA EuroCar MotorSport in Kawasan Industri Bentong, roughly 17 km away in a straight line, looks after BMW, Mercedes-Benz, Audi, VW and hybrid owners.',
+        'intro': 'Daily driving up and down Genting Highlands is hard on brakes, cooling and gearboxes. Down the hill, BBA EuroCar MotorSport in Kawasan Perindustrian Bentong, roughly 17 km away in a straight line, looks after BMW, Mercedes-Benz, Audi, VW and hybrid owners.',
         'dir_h2': 'Getting here from Genting Highlands',
         'directions': 'Come down from Genting Highlands to the Karak Highway and follow the signs to Bentong. Open our address in Google Maps for the best route.',
         'body': [('h2', 'Hill driving and your car'), ('p', 'Daily climbs and descents work the brakes, cooling system and gearbox harder than flat driving. If your brakes feel soft, the temperature rises on the climb, or the gearbox hunts between gears, have it checked.'),
@@ -417,9 +417,9 @@ AREAS = [
         'title': 'Continental Car Workshop near Lurah Bilut | BBA EuroCar',
         'desc': 'Lurah Bilut drivers: BMW, Mercedes-Benz, Audi, VW and hybrid servicing and repair at BBA EuroCar, Bentong. WhatsApp 017-961 4400.',
         'h1': 'Continental car workshop near Lurah Bilut', 'lead': 'Servicing and repair for Lurah Bilut drivers, in Bentong.',
-        'intro': 'Drivers in Lurah Bilut, north of Bentong town, can bring their BMW, Mercedes-Benz, Audi, Volkswagen or hybrid to BBA EuroCar MotorSport in Kawasan Industri Bentong, about 12 km away by straight line.',
+        'intro': 'Drivers in Lurah Bilut, north of Bentong town, can bring their BMW, Mercedes-Benz, Audi, Volkswagen or hybrid to BBA EuroCar MotorSport in Kawasan Perindustrian Bentong, about 12 km away by straight line.',
         'dir_h2': 'Getting here from Lurah Bilut',
-        'directions': 'Head south into Bentong town, then on to Kawasan Industri Bentong. Open our address in Google Maps for turn-by-turn directions.',
+        'directions': 'Head south into Bentong town, then on to Kawasan Perindustrian Bentong. Open our address in Google Maps for turn-by-turn directions.',
         'body': [('h2', 'Plan your visit'), ('p', 'Message us first with your car and the problem, and agree a time. That way the workshop is ready when you arrive and you do not make the trip twice.'),
                  ('h2', 'Services for Lurah Bilut drivers'), ('ul', ['Continental car servicing', 'Gearbox faults', 'Electrical and module faults', 'Hybrid car checks'])],
         'faq': [{'q': 'How far is the workshop from Lurah Bilut?', 'a': 'About 12 km by straight line from Bentong town. Use Google Maps for the drive time.'},
@@ -431,18 +431,18 @@ AREAS = [
 AREAS_HUB = {
     'title': 'Areas Served | BBA EuroCar MotorSport Bentong',
     'desc': 'BBA EuroCar MotorSport serves continental and hybrid car owners in Bentong town, Karak, Genting Highlands and Lurah Bilut, Pahang.',
-    'h1': 'Areas we serve', 'lead': 'Owners come to Kawasan Industri Bentong from across the district.',
-    'body': [('h2', 'All work is done at the workshop'), ('p', 'Every job is done at our workshop in Kawasan Industri Bentong. Distances shown are approximate straight-line distances from Bentong town; use Google Maps for your real drive time.')],
+    'h1': 'Areas we serve', 'lead': 'Owners come to Kawasan Perindustrian Bentong from across the district.',
+    'body': [('h2', 'All work is done at the workshop'), ('p', 'Every job is done at our workshop in Kawasan Perindustrian Bentong. Distances shown are approximate straight-line distances from Bentong town; use Google Maps for your real drive time.')],
     'band_h2': 'Wherever you are, message first', 'band_p': 'Send your car and the problem, and agree a time before you drive over.',
 }
 
 ABOUT = {
     'title': 'About BBA EuroCar MotorSport | Bentong, Pahang',
-    'desc': 'About BBA EuroCar MotorSport: a continental car service centre in Kawasan Industri Bentong for BMW, Mercedes-Benz, Audi, VW and hybrid cars.',
+    'desc': 'About BBA EuroCar MotorSport: a continental car service centre in Kawasan Perindustrian Bentong for BMW, Mercedes-Benz, Audi, VW and hybrid cars.',
     'h1': 'About BBA EuroCar MotorSport', 'lead': 'A continental car service centre in Bentong, Pahang.',
     'body': [
         ('h2', 'Who we are'),
-        ('p', 'BBA EuroCar MotorSport is a car service centre (pusat servis kereta) in Kawasan Industri Bentong. The workshop specialises in continental cars: BMW, Mercedes-Benz, Audi and Volkswagen, plus hybrid cars.'),
+        ('p', 'BBA EuroCar MotorSport is a car service centre (pusat servis kereta) in Kawasan Perindustrian Bentong. The workshop specialises in continental cars: BMW, Mercedes-Benz, Audi and Volkswagen, plus hybrid cars.'),
         ('p', 'BBA stands for the names many owners use for German cars: BMW, Benz and Audi. The logo carries the black, red and gold of the German flag.'),
         ('h2', 'What we work on'),
         ('ul', ['Routine servicing and engine oil changes', 'Automatic gearbox and valve body faults', 'ECU, body control module and electrical faults', 'Hybrid car servicing and checks']),
@@ -450,7 +450,7 @@ ABOUT = {
         ('p', 'Recent jobs and updates are on the BBA EuroCar MotorSport Facebook page. The link is in the footer of every page.'),
     ],
     'facts_h2': 'Business details',
-    'facts': [('Business name', 'BBA EuroCar MotorSport'), ('SSM registration', '202303091725 (RA0099248-P)'), ('Address', '85G, Jalan Industri 2, Kawasan Industri Bentong, 28700 Bentong, Pahang'),
+    'facts': [('Contact person', 'Kalvin (Ah Wei)'), ('Also on the business card', 'Land Rover and Porsche'), ('Business name', 'BBA EuroCar MotorSport'), ('SSM registration', '202303091725 (RA0099248-P)'), ('Address', 'No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang'),
               ('Phone and WhatsApp', '017-961 4400'), ('Specialises in', 'BMW, Mercedes-Benz, Audi, Volkswagen, hybrid cars')],
     'photos': ['shopfront', 'valve-body', 'ecu-board'],
     'band_h2': 'Talk to the workshop', 'band_p': 'Send your car model, year and what you notice on WhatsApp.',
@@ -458,14 +458,14 @@ ABOUT = {
 
 CONTACT = {
     'title': 'Contact BBA EuroCar MotorSport | Bentong Workshop',
-    'desc': 'Contact BBA EuroCar MotorSport: 85G, Jalan Industri 2, Kawasan Industri Bentong, 28700 Bentong, Pahang. WhatsApp or call 017-961 4400.',
+    'desc': 'Contact BBA EuroCar MotorSport: No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang. WhatsApp or call 017-961 4400.',
     'h1': 'Contact and directions', 'lead': 'WhatsApp is the fastest way to reach the workshop.',
     'hours': 'Please WhatsApp or call to check opening hours',
     'body': [
         ('h2', 'Before you come in'),
-        ('ol', ['WhatsApp your car make, model, year and the problem', 'Send a photo of any warning light', 'Agree a time with the workshop', 'Drive to Jalan Industri 2, Kawasan Industri Bentong']),
+        ('ol', ['WhatsApp your car make, model, year and the problem', 'Send a photo of any warning light', 'Agree a time with the workshop', 'Drive to Jalan Industri 2, Kawasan Perindustrian Bentong']),
         ('h2', 'Finding the shop'),
-        ('p', 'Look for the yellow "Pusat Servis Kereta BBA EuroCar MotorSport" signboard on the shophouse row in Kawasan Industri Bentong.'),
+        ('p', 'Look for the yellow "Pusat Servis Kereta BBA EuroCar MotorSport" signboard on the shophouse row in Kawasan Perindustrian Bentong.'),
     ],
     'faq': [
         {'q': 'What is the best way to contact you?', 'a': 'WhatsApp 017-961 4400 with your car details and the problem. You can also call the same number.'},
@@ -506,8 +506,8 @@ PRIVACY = {'title': 'Privacy Policy | BBA EuroCar MotorSport', 'desc': 'How BBA 
 NOT_FOUND = {'title': 'Page not found | BBA EuroCar MotorSport', 'h1': 'Page not found', 'p': 'This page does not exist. Pick your car below, or WhatsApp the workshop.'}
 
 SCHEMA = {
-    'desc': 'Continental car service centre in Kawasan Industri Bentong, Pahang, specialising in BMW, Mercedes-Benz, Audi, Volkswagen and hybrid cars: servicing, gearbox and electrical repair.',
+    'desc': 'Continental car service centre in Kawasan Perindustrian Bentong, Pahang, specialising in BMW, Mercedes-Benz, Audi, Volkswagen and hybrid cars: servicing, gearbox and electrical repair.',
     'catalog': 'Continental car services', 'footer_line': 'Continental car service centre in Bentong, Pahang.',
 }
 
-LLMS = {'summary': 'BBA EuroCar MotorSport is a car service centre in Kawasan Industri Bentong, Pahang, Malaysia (85G, Jalan Industri 2, 28700 Bentong). It specialises in BMW, Mercedes-Benz, Audi, Volkswagen and hybrid cars: servicing, automatic gearbox and valve body work, and ECU/module electrical repair. Phone and WhatsApp 017-961 4400. SSM 202303091725 (RA0099248-P).'}
+LLMS = {'summary': 'BBA EuroCar MotorSport is a car service centre in Kawasan Perindustrian Bentong, Pahang, Malaysia (No. 85, Jalan Industri 2, 28700 Bentong). It specialises in BMW, Mercedes-Benz, Audi, Volkswagen and hybrid cars: servicing, automatic gearbox and valve body work, and ECU/module electrical repair. Phone and WhatsApp 017-961 4400. SSM 202303091725 (RA0099248-P).'}
