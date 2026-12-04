@@ -1,0 +1,26 @@
+name: Thin page check 5 Dec (GET-only)
+on:
+  push:
+    branches: [claude/project-thread-6k3dgw]
+    paths: ['thin-check-1205/urls.txt', 'thin-check-1205/check.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests==2.32.3
+      - run: python thin-check-1205/check.py
+      - run: |
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git add thin-check-1205/out.json thin-check-1205/summary.txt
+          git commit -m 'Thin page check: results [skip ci]' || echo nothing
+          git pull --rebase -q origin claude/project-thread-6k3dgw || true
+          git push origin HEAD:claude/project-thread-6k3dgw
