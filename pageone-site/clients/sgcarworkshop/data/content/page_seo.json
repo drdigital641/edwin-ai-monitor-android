@@ -1,0 +1,131 @@
+{
+  "_note": "Search titles and descriptions per page (Website Manager live edits 22-29 Nov 2026, brought into the build 4 Dec 2026). {n} is filled at build time with the page's own listing count (the number in its 'In short' line, or the workshops listed on a job page). Never type a number here.",
+  "areas/central/": {
+    "title": "Central Singapore Car Workshops: {n} Listed, WhatsApp",
+    "desc": "{n} car workshops in Central Singapore: Sin Ming, Ubi, MacPherson, Toa Payoh and more, by estate with Google ratings. WhatsApp direct.",
+    "og_alt": "Central Singapore Car Workshops: {n} Listed, WhatsApp"
+  },
+  "areas/east/": {
+    "title": "East Singapore Car Workshops: {n} Listed, WhatsApp Direct",
+    "desc": "{n} car workshops in East Singapore: Kaki Bukit, Bedok, Tampines and Loyang, by estate with Google ratings. WhatsApp or Call direct.",
+    "og_alt": "East Singapore Car Workshops: {n} Listed, WhatsApp Direct"
+  },
+  "areas/north/": {
+    "title": "North Singapore Car Workshops: {n} Listed, WhatsApp Direct",
+    "desc": "{n} car workshops in North Singapore: Woodlands, Yishun, Admiralty and Mandai, by estate with Google ratings. WhatsApp or Call direct.",
+    "og_alt": "North Singapore Car Workshops: {n} Listed, WhatsApp Direct"
+  },
+  "areas/north-east/": {
+    "title": "North-East Singapore Car Workshops: {n} Listed, WhatsApp",
+    "desc": "{n} car workshops in North-East Singapore: Ang Mo Kio, Defu Lane and Serangoon, by estate with Google ratings. WhatsApp direct.",
+    "og_alt": "North-East Singapore Car Workshops: {n} Listed, WhatsApp"
+  },
+  "areas/west/": {
+    "title": "West Singapore Car Workshops: {n} Listed, WhatsApp Direct",
+    "desc": "{n} car workshops in West Singapore: Jurong, Toh Guan, Bukit Batok, Tuas and more, by estate with Google ratings. WhatsApp direct.",
+    "og_alt": "West Singapore Car Workshops: {n} Listed, WhatsApp Direct"
+  },
+  "areas/mobile/": {
+    "title": "Mobile Car Services Singapore: {n} Come to You, WhatsApp",
+    "desc": "{n} mobile car services in Singapore that come to where your car is parked, island-wide. Tap WhatsApp or Call the service direct.",
+    "og_alt": "Mobile Car Services Singapore: {n} Come to You, WhatsApp"
+  },
+  "areas/woodlands/": {
+    "title": "Woodlands Car Workshops & Car Servicing | SG Car Workshop",
+    "desc": "Woodlands car workshops in the North region: Industrial Park E9, Jalan Lam Huat and Carros Centre. Compare car repair and servicing, then WhatsApp or call."
+  },
+  "areas/yishun/": {
+    "title": "Yishun Car Workshops & Car Repair | SG Car Workshop",
+    "desc": "Yishun car workshops in the North region: Industrial Park A, Industrial Street 1 and Ring Road. Compare car repair and servicing, then WhatsApp or call."
+  },
+  "services/abs-ecu-module-repair/": {
+    "title": "ABS and ECU Repair Singapore: {n} Workshops, WhatsApp",
+    "desc": "{n} workshops in Singapore listed for ABS pump, ECU and module repair, by area, with Google ratings. Tap WhatsApp or Call to ask direct.",
+    "og_alt": "ABS and ECU Repair Singapore: {n} Workshops, WhatsApp"
+  },
+  "services/car-aircon-flushing/": {
+    "title": "Car Aircon Flushing Singapore: {n} Workshops, WhatsApp",
+    "desc": "{n} Singapore workshops that do car aircon flushing, found from Google reviews and their own websites. Tap WhatsApp or Call direct.",
+    "og_alt": "Car Aircon Flushing Singapore: {n} Workshops, WhatsApp"
+  },
+  "services/car-aircon-repair/": {
+    "title": "Car Aircon Repair Singapore: {n} Workshops, WhatsApp Direct",
+    "desc": "{n} car aircon repair workshops in Singapore, by area: gas top-up, leak checks, compressor and cooling coil work. Tap WhatsApp or Call direct.",
+    "og_alt": "Car Aircon Repair Singapore: {n} Workshops, WhatsApp Direct"
+  },
+  "services/car-battery/": {
+    "title": "Car Battery Replacement Singapore: {n} Shops, WhatsApp",
+    "desc": "{n} car battery shops and workshops in Singapore, by area, including services that come to your car. Tap WhatsApp or Call direct.",
+    "og_alt": "Car Battery Replacement Singapore: {n} Shops, WhatsApp"
+  },
+  "services/car-detailing-coating/": {
+    "title": "Car Detailing Singapore: {n} Detailers, WhatsApp Direct",
+    "desc": "{n} car detailing and coating shops in Singapore, by area: grooming, polishing, ceramic coating and interior cleaning. WhatsApp direct.",
+    "og_alt": "Car Detailing Singapore: {n} Detailers, WhatsApp Direct"
+  },
+  "services/car-parts/": {
+    "title": "Car Parts Singapore: Parts Shops by Car Make, WhatsApp",
+    "desc": "Car parts shops in Singapore for specific makes, with the models and part types they carry. Tap WhatsApp or Call the shop direct.",
+    "og_alt": "Car Parts Singapore: Parts Shops by Car Make, WhatsApp"
+  },
+  "services/car-tyres/": {
+    "title": "Tyre Shops Singapore: {n} Listed, WhatsApp Direct",
+    "desc": "{n} tyre shops in Singapore, by area: new tyres, tyre changes, puncture repair and wheel balancing. Tap WhatsApp or Call the shop direct.",
+    "og_alt": "Tyre Shops Singapore: {n} Listed, WhatsApp Direct"
+  },
+  "services/car-wrap-ppf/": {
+    "title": "Car Wrap and PPF Singapore: {n} Shops, WhatsApp Direct",
+    "desc": "{n} car wrap, PPF and tint shops in Singapore, by area, with Google ratings. Tap WhatsApp or Call the shop direct.",
+    "og_alt": "Car Wrap and PPF Singapore: {n} Shops, WhatsApp Direct"
+  },
+  "services/ecu-tuning/": {
+    "title": "ECU Remap and Tuning Singapore: {n} Workshops, WhatsApp",
+    "desc": "{n} Singapore workshops that do ECU remapping and tuning, found from Google reviews and their own websites. WhatsApp or Call direct.",
+    "og_alt": "ECU Remap and Tuning Singapore: {n} Workshops, WhatsApp"
+  },
+  "services/engine-carbon-cleaning/": {
+    "title": "Walnut Blasting Singapore: {n} Workshops, WhatsApp Direct",
+    "desc": "{n} Singapore workshops for walnut blasting and engine carbon cleaning, found from Google reviews and their own sites. WhatsApp direct.",
+    "og_alt": "Walnut Blasting Singapore: {n} Workshops, WhatsApp Direct"
+  },
+  "services/engine-overhaul/": {
+    "title": "Engine Overhaul Singapore: {n} Workshops, WhatsApp Direct",
+    "desc": "{n} Singapore workshops that do engine overhauls, found from Google reviews and their own websites. Tap WhatsApp or Call direct.",
+    "og_alt": "Engine Overhaul Singapore: {n} Workshops, WhatsApp Direct"
+  },
+  "services/gearbox-repair/": {
+    "title": "Gearbox Repair Singapore: {n} Workshops, WhatsApp Direct",
+    "desc": "{n} gearbox repair workshops in Singapore, by area: automatic, CVT and DSG diagnosis, servicing and overhaul. Tap WhatsApp or Call direct.",
+    "og_alt": "Gearbox Repair Singapore: {n} Workshops, WhatsApp Direct"
+  },
+  "services/general-servicing-repair/": {
+    "title": "Car Servicing Singapore: {n} Workshops, WhatsApp Direct",
+    "desc": "{n} car servicing and repair workshops in Singapore, by area, with Google ratings and hours. Tap WhatsApp or Call the workshop direct.",
+    "og_alt": "Car Servicing Singapore: {n} Workshops, WhatsApp Direct"
+  },
+  "services/hybrid-ev-servicing/": {
+    "title": "Hybrid Car Servicing Singapore: {n} Workshops, WhatsApp",
+    "desc": "{n} Singapore workshops for hybrid and EV servicing, found from Google reviews and their own websites. Tap WhatsApp or Call direct.",
+    "og_alt": "Hybrid Car Servicing Singapore: {n} Workshops, WhatsApp"
+  },
+  "services/obu-installation/": {
+    "title": "OBU Installation Workshop List Singapore: {n} Workshops",
+    "desc": "List of {n} Singapore workshops that have done OBU installation, found from Google reviews and their own websites. Tap WhatsApp or Call direct.",
+    "og_alt": "OBU Installation Singapore: {n} Workshops, WhatsApp Direct"
+  },
+  "services/pre-purchase-inspection/": {
+    "title": "Used Car Inspection Singapore: {n} Workshops, WhatsApp",
+    "desc": "{n} Singapore workshops that do pre-purchase used car inspections, found from Google reviews and their own sites. WhatsApp direct.",
+    "og_alt": "Used Car Inspection Singapore: {n} Workshops, WhatsApp"
+  },
+  "services/spray-painting-bodywork/": {
+    "title": "Car Spray Painting Singapore: {n} Workshops, WhatsApp",
+    "desc": "{n} spray painting and bodywork workshops in Singapore, by area: scratches, dents, resprays and accident repair. WhatsApp direct.",
+    "og_alt": "Car Spray Painting Singapore: {n} Workshops, WhatsApp"
+  },
+  "services/wheel-alignment/": {
+    "title": "Wheel Alignment Singapore: {n} Workshops, WhatsApp Direct",
+    "desc": "{n} Singapore workshops for wheel alignment (also called tyre or car alignment), found from Google reviews and their own websites. WhatsApp or call direct.",
+    "og_alt": "Wheel Alignment Singapore: {n} Workshops, WhatsApp Direct"
+  }
+}

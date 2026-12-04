@@ -8,6 +8,7 @@ Pages never carry a noindex tag: hiding the preview is done by a server header o
 """
 import hw_site
 import qw
+import home_extras
 import datetime
 import hashlib
 import html
@@ -210,8 +211,10 @@ def cards_parts():
         cur.append(c); size += n
     if cur: parts.append(cur)
     return parts
+HOME_ALL = []   # card HTML of every workshop listed on the homepage (inline + cards*.json), in order
 PAGES = {}   # path ('' = home, 'a/b/' ...) -> html
 META = {}    # path -> title (for llms/sitemap)
+DESC = {}    # path -> meta description (llms "More pages" lines are rebuilt from it)
 FREECOUNT = {}   # path -> free workshops behind a thresholded page (check.py re-applies MIN_FREE)
 HUBCARDS = {}   # town hub path -> number of workshop cards shown (a hub is indexable only if it shows every workshop in its estates)
 NOINDEX = {}   # path -> reason (thin pages, Edwin 3 Nov 2026); never in sitemap.xml
@@ -337,7 +340,25 @@ def claim_form(e, depth):
             '</form></section>') % (E(e['name']), pre(depth), CLAIM_ENDPOINT, sid, opts)
 
 
-def page(path, title, desc, body, schema=None, og=None, bar=None, h1=None, extra_js='', index=True, why='', head_extra='', tail='', chrome=None):
+PAGE_SEO = {k: v for k, v in json.load(open(os.path.join(HERE, '..', 'data', 'content', 'page_seo.json'))).items() if not k.startswith('_')}
+COUNT_USED = {}   # path -> the listing count its search title/description carry (check.py compares it with the page body)
+
+
+def _seo_fill(path, s, n):
+    if '{n}' in s:
+        assert n is not None, ('page_seo.json uses {n} but the page passed no count', path)
+        COUNT_USED[path] = n
+        return s.replace('{n}', str(n))
+    return s
+
+
+def page(path, title, desc, body, schema=None, og=None, bar=None, h1=None, extra_js='', index=True, why='', head_extra='', tail='', chrome=None, n=None):
+    og_alt = None
+    if path in PAGE_SEO:   # data/content/page_seo.json: search title/description per page; {n} = this page's own listing count, filled here
+        o = PAGE_SEO[path]
+        title = _seo_fill(path, o.get('title', title), n)
+        desc = _seo_fill(path, o.get('desc', desc), n)
+        og_alt = _seo_fill(path, o['og_alt'], n) if o.get('og_alt') else None
     assert len(title) <= 60, (path, len(title), title)
     assert len(desc) <= 160, (path, len(desc))
     depth = path.count('/')
@@ -368,7 +389,7 @@ def page(path, title, desc, body, schema=None, og=None, bar=None, h1=None, extra
 <meta property="og:url" content="{E(url)}">
 <meta property="og:image" content="{E(og_url)}">
 {('<meta property="og:image:width" content="%d">' + chr(10) + '<meta property="og:image:height" content="%d">') % (ow, oh) if ow else ''}
-<meta property="og:image:alt" content="{E(h1 or title, True)}">
+<meta property="og:image:alt" content="{E(og_alt or h1 or title, True)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{E(og_url)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -394,6 +415,7 @@ def page(path, title, desc, body, schema=None, og=None, bar=None, h1=None, extra
     out = out.replace('</body>', sprite(out) + '\n</body>', 1)
     PAGES[path] = out
     META[path] = title
+    DESC[path] = desc
     if not index:
         NOINDEX[path] = why
 
@@ -474,6 +496,19 @@ def approx_ll(e):
     return None
 
 
+def directory_count():
+    """THE public directory count (Edwin 4 Dec 2026): every workshop listed on the site = data/workshops records that are live
+    (indexable cards) or held as thin/noindex cards, plus paid/founder listings in data/listings. The homepage "See all N",
+    the A to Z page, the /areas/ lede and llms.txt all use this one number; check.py fails the build if any page disagrees."""
+    return len(ENTRIES)
+
+
+def directory_counts():
+    g = {k: sum(1 for e in ENTRIES if home_group(e) == k) for k, _l, _n in HOME_GROUPS}
+    cards = [p for p in PAGES if re.match(r'^workshops/[^/]+/$', p) and p.split('/')[1] in BY_SLUG]
+    return dict(directory=directory_count(), groups=g, published=sum(1 for p in cards if p not in NOINDEX), held_noindex=sum(1 for p in cards if p in NOINDEX))
+
+
 def home():
     depth = 0
     feats = [e for e in ENTRIES if is_paid(e)]
@@ -499,12 +534,14 @@ def home():
     # Page size (Edwin 6 Nov 2026): only the cards shown first are in the HTML; the rest load from assets/cards.json.
     # Every card is still a link on its service, area and A to Z pages, so Google finds them all.
     HOME_MORE[:] = rest
+    HOME_ALL[:] = [hcard(e) for e in ordered]   # every listed workshop, homepage order (search-index.json is built from these)
     cards = ''.join(groups)
     sortbar = ('<div class="hsort" role="group" aria-label="Sort workshops"><span>Sort</span>'
                '<button type="button" data-sort="mix" aria-pressed="true">Mixed</button><button type="button" data-sort="rating" aria-pressed="false">Top rated</button>'
                '<button type="button" data-sort="near" aria-pressed="false">Nearest to me</button></div><p class="fine hsort-n" id="hsort-n" hidden></p>')
     more_btn = ('<p class="hg-all"><a class="btn" href="workshops/">See all %d workshops A to Z</a></p>'
-                '<p class="fine hg-by">See all workshops by <a href="#services">service</a> or by <a href="#regions">area</a>.</p>') % len(ordered)
+                '<p class="fine hg-by">See all workshops by <a href="#services">service</a> or by <a href="#regions">area</a>.</p>') % directory_count()
+    assert len(ordered) == directory_count()
     faqs = [
         ('What is %s?' % SITE_NAME, 'A directory of car workshops and car services in Singapore. Each entry shows what the business does, where it is and how to contact it, using details from the business or its public listing.'),
         ('How do I contact a workshop?', 'Tap WhatsApp or Call on a card. The WhatsApp message is prefilled with the workshop name and says you found them on %s, so you only need to add your car and what you need.' % SITE_NAME),
@@ -617,7 +654,7 @@ def category(c):
                 'mainEntity': {k: v for k, v in itemlist.items() if k != '@context'}}
     FREECOUNT['services/%s/' % c['slug']] = free_n(es)
     page('services/%s/' % c['slug'], '%s in Singapore | %s' % (c['name'], SITE_NAME), c['blurb'] + ' Browse Singapore listings by area.',
-         body, [itemlist, dict(crld, **{'@context': 'https://schema.org'})] + ([faq_ld(sfaqs)] if sfaqs else []), h1=c['name'], index=free_n(es) >= MIN_FREE or ('services/%s/' % c['slug']) in INDEX_EXCEPTIONS, why='fewer than %d free workshops' % MIN_FREE)
+         body, [itemlist, dict(crld, **{'@context': 'https://schema.org'})] + ([faq_ld(sfaqs)] if sfaqs else []), h1=c['name'], n=len([e for e in es if not is_paid(e)]), index=free_n(es) >= MIN_FREE or ('services/%s/' % c['slug']) in INDEX_EXCEPTIONS, why='fewer than %d free workshops' % MIN_FREE)
 
 
 def cap(t, n):
@@ -754,7 +791,7 @@ def region(slug):
     desc = ('Mobile car services that come to your car anywhere in Singapore, such as onsite batteries and mobile detailing. Message them directly.' if mobile else
             'Car workshops and car services in the %s region of Singapore, with estate pages and direct WhatsApp or call contact.' % name)
     FREECOUNT['areas/%s/' % slug] = free_n(es)
-    page('areas/%s/' % slug, title, cap(desc, 160), body, [itemlist_ld(h1, _rsl), dict(crld, **{'@context': 'https://schema.org'}), faq_ld(rfaqs)], h1=h1, index=free_n(es) >= MIN_FREE or ('areas/%s/' % slug) in INDEX_EXCEPTIONS, why='fewer than %d free workshops' % MIN_FREE)
+    page('areas/%s/' % slug, title, cap(desc, 160), body, [itemlist_ld(h1, _rsl), dict(crld, **{'@context': 'https://schema.org'}), faq_ld(rfaqs)], h1=h1, n=len(es) if mobile else len([e for e in es if not is_paid(e)]), index=free_n(es) >= MIN_FREE or ('areas/%s/' % slug) in INDEX_EXCEPTIONS, why='fewer than %d free workshops' % MIN_FREE)
 
 
 def faq_ld(faqs):
@@ -2529,7 +2566,7 @@ def spoke_page(sp):
 </div>'''
     il = itemlist_ld(sp['h1'], [BY_SLUG[s] for s in allv])   # paid listings are never in an ItemList
     FREECOUNT[path] = nfree
-    page(path, sp['title'], sp['desc'], body, [dict(crld, **{'@context': 'https://schema.org'}), il, faq_ld(sp['faqs'])], h1=sp['h1'],
+    page(path, sp['title'], sp['desc'], body, [dict(crld, **{'@context': 'https://schema.org'}), il, faq_ld(sp['faqs'])], h1=sp['h1'], n=len(allv),
          index=nfree >= MIN_FREE, why='fewer than %d free workshops' % MIN_FREE)
 
 
@@ -2752,10 +2789,17 @@ def build():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT + '/assets/img')
+    _six, _six_v = home_extras.search_index(HOME_ALL, [k.split('/')[1] for k in PAGES if re.match(r'^services/[^/]+/$', k)],
+                                             [k.split('/')[1] for k in PAGES if re.match(r'^areas/[^/]+/$', k)],
+                                             {c['slug']: c['short'] for c in CAT_LIST}, dict([(t[0], t[1]) for t in areas._E] + [(k, v['name']) for k, v in ESTATES.items()]))
     for path, h in PAGES.items():
         d = os.path.join(OUT, path)
         os.makedirs(d, exist_ok=True)
-        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(qw.qw_intro(qw.qwify(h)))   # WM live header + listing intro move (22 Nov 2026), kept on rebuilds
+        h = qw.qw_intro(qw.qwify(h))   # WM live header + listing intro move (22 Nov 2026), kept on rebuilds
+        if path == '':
+            h = home_extras.apply(h, _six_v)   # intro video, search suggestions, one-line search box (live 25-27 Nov 2026)
+        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(h)
+    open(OUT + '/assets/search-index.json', 'w', encoding='utf-8').write(_six)
     open(OUT + '/404.html', 'w', encoding='utf-8').write(not_found())
     write_redirects()
     for f in ('dir.css', 'dir.js', 'livephone.js', 'ask.js', 'qw.css', 'qw.js'):
@@ -2784,7 +2828,7 @@ def build():
     open(OUT + '/robots.txt', 'w').write(robots)
     open(OUT + '/%s.txt' % INDEXNOW_KEY, 'w').write(INDEXNOW_KEY)
     json.dump(LM_NEW, open(LM_FILE, 'w'), indent=0, sort_keys=True)
-    json.dump(dict(min_free=MIN_FREE, index_exceptions=sorted(INDEX_EXCEPTIONS), hub_cards=HUBCARDS, noindex=NOINDEX, free_count=FREECOUNT, redirects=REDIRECTS, sitemap=[p for p in urls if p not in NOINDEX]),
+    json.dump(dict(counts=directory_counts(), seo_counts=COUNT_USED, min_free=MIN_FREE, index_exceptions=sorted(INDEX_EXCEPTIONS), hub_cards=HUBCARDS, noindex=NOINDEX, free_count=FREECOUNT, redirects=REDIRECTS, sitemap=[p for p in urls if p not in NOINDEX]),
               open(os.path.join(HERE, '..', 'build-manifest.json'), 'w'), indent=1, sort_keys=True)
     # robots-live.txt always carries the crawlable live-domain rules; htaccess/.htaccess serves it as /robots.txt on sgcarworkshop.sg only
     live_robots = ''.join('User-agent: %s\nAllow: /\n\n' % b for b in LIVE_BOTS) + 'User-agent: *\nAllow: /\n\nSitemap: https://%s/sitemap.xml\n' % DOMAIN
@@ -2815,7 +2859,17 @@ def build():
     lines += ['', '## More', '- [For AI agents](%sfor-ai-agents/)' % BASE, '- [List your workshop](%slist-your-workshop/)' % BASE, '- [About](%sabout/)' % BASE, '- [Terms](%sterms/)' % BASE, '- [Privacy](%sprivacy/)' % BASE, '']
     # "More pages" section added on live 15 Nov 2026 (kept so a rebuild never drops it); live build only (sgcarworkshop.sg URLs)
     _more = os.path.join(HERE, '..', 'data', 'llms_more.txt')
-    open(OUT + '/llms.txt', 'w').write('\n'.join(lines) + (open(_more).read() if LIVE and os.path.exists(_more) else ''))
+    _more_txt = ''
+    if LIVE and os.path.exists(_more):   # 4 Dec 2026: lines for pages this build makes are rewritten from the page's own title and description
+        for _l in open(_more).read().split('\n'):
+            _m = re.match(r'- \[[^\]]*\]\(%s([^)]*)\):' % re.escape(BASE), _l)
+            if _m and _m.group(1) in PAGES:
+                if _m.group(1) in NOINDEX:
+                    continue
+                _l = '- [%s](%s%s): %s' % (META[_m.group(1)], BASE, _m.group(1), DESC[_m.group(1)])
+            _more_txt += _l + '\n'
+        _more_txt = _more_txt[:-1]
+    open(OUT + '/llms.txt', 'w').write('\n'.join(lines) + _more_txt)
     print('built %d pages + 404 into %s (LIVE=%s, v=%s)' % (len(PAGES), OUT, LIVE, V))
 
 
@@ -2895,13 +2949,12 @@ def hub_indexes():
                 continue
             lis += '<li><a href="../areas/%s/">%s</a><ul>%s</ul></li>' % (t, E(TOWNS[t]['name']), ''.join('<li><a href="../areas/%s/">%s</a></li>' % (k, E(ESTATES[k]['name'])) for k in ests))
         secs += '<h2><a href="../areas/%s/">%s</a></h2>%s' % (r, E(RN[r]), ('<ul class="tick">%s</ul>' % lis) if lis else '')
-    _nf = len([e for e in ENTRIES if not is_paid(e)])
-    shell('areas/', 'Car workshop areas in Singapore', '%d car workshops are listed on %s, grouped by region, town and industrial estate. Pick the area closest to you.' % (_nf, SITE_NAME), secs, 'Areas', index=True)
+    shell('areas/', 'Car workshop areas in Singapore', '%d car workshops are listed on %s, grouped by region, town and industrial estate. Pick the area closest to you.' % (directory_count(), SITE_NAME), secs, 'Areas', index=True)
     shell('services/', 'Car services in Singapore', 'The kinds of car work listed on %s.' % SITE_NAME,
           '<ul class="tick">%s</ul><h2>Specific jobs</h2><ul class="tick">%s</ul>' % (''.join('<li><a href="../services/%s/">%s</a></li>' % (c['slug'], E(c['name'])) for c in CAT_LIST), ''.join('<li><a href="../services/%s/">%s</a></li>' % (sp['slug'], E(sp['name'])) for sp in SPOKES)), 'Services')
     shell('brands/', 'Car brand guides', 'Plain-word guides for owners of common car brands.',
           '<ul class="tick">%s</ul>' % ''.join('<li><a href="../%s">%s</a></li>' % (_guides.gpath(g), E(g['h1'])) for g in _guides.GUIDES if g.get('kind') == 'brand'), 'Brands')
-    shell('workshops/', 'All workshops A to Z', 'Every workshop listed on %s, in alphabetical order.' % SITE_NAME,
+    shell('workshops/', 'All workshops A to Z', 'All %d workshops listed on %s, in alphabetical order.' % (directory_count(), SITE_NAME),
           '<ul class="tick">%s</ul>' % ''.join('<li><a href="../workshops/%s/">%s</a> <small>%s</small></li>' % (e['slug'], E(e['name']), E(e['area_label'])) for e in sorted(ENTRIES, key=lambda e: e['name'].lower())), 'Workshops')
 
 

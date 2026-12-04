@@ -3,6 +3,8 @@
 import glob, json, os, re, sys
 from html.parser import HTMLParser
 from urllib.parse import urlparse, urljoin, unquote
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from home_extras import LIVE_OWNED as _LIVE_OWNED
 root = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), '..', 'site'))
 BAN = re.compile(r"\b(" + '|'.join(__import__('json').load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'settings.json')))['wording']['ban']) + r")\b", re.I)
 bad = 0
@@ -68,6 +70,7 @@ for f in sorted(files):
         t = unquote(urljoin(base, u.path))
         fp = os.path.join(root, t.lstrip('/'))
         if os.path.isdir(fp): fp = os.path.join(fp, 'index.html')
+        if t.lstrip('/') in _LIVE_OWNED: continue   # files that exist only on live and are never built (home_extras.LIVE_OWNED)
         if not os.path.isfile(fp): print('BROKEN', rel, '->', l); bad += 1
     if rel == 'index.html': print('home visible words:', len(re.findall(r"\w+", txt)))
     if rel.startswith('workshops/wei'): print('wei visible words:', len(re.findall(r"\w+", txt)))
@@ -676,5 +679,62 @@ for _sp in _js.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__))
         for _m in re.finditer(r'\]\(([a-z0-9/-]+)\)', _t):
             if not os.path.exists(os.path.join(root, _m.group(1), 'index.html')):
                 print('related link target missing', _sp['slug'], _m.group(1)); bad += 1
+# COUNTS (Edwin 4 Dec 2026): every public count comes from one source (build.directory_count()) and must agree, so it can never drift.
+def _count_gate():
+    global bad
+    def rd(rel):
+        f = os.path.join(root, rel)
+        return open(f, encoding='utf-8').read() if os.path.exists(f) else ''
+    home_h = rd('index.html')
+    m = re.search(r'See all (\d+) workshops A to Z', home_h)
+    if not m:
+        print('COUNT: homepage has no "See all N workshops A to Z"'); bad += 1; return
+    n = int(m.group(1))
+    az = set(re.findall(r'href="\.\./workshops/([a-z0-9-]+)/"', re.sub(r'^.*?<main id="main">|</main>.*$', '', rd('workshops/index.html'), flags=re.S)))
+    inline = re.findall(r'<article [^>]*data-g="[a-z]+"[^>]*>.*?<h3><a href="\./workshops/([a-z0-9-]+)/"', home_h, re.S)
+    parts = re.search(r'data-more="([^"]*)"', home_h)
+    shard = []
+    for u in (parts.group(1).split() if parts else []):
+        for c in json.loads(rd(u.split('?')[0]) or '{"cards": []}')['cards']:
+            shard += re.findall(r'<h3><a href="\./workshops/([a-z0-9-]+)/"', c)[:1]
+    six = json.loads(rd('assets/search-index.json') or '{"items": []}')['items']
+    prof = {i['u'].split('/')[2] for i in six if i.get('t') == 'page' and i['u'].startswith('/workshops/')}
+    groups = [int(x) for x in re.findall(r'<h3 class="hg-h">[^<]*<small>(\d+)</small>', home_h)]
+    shows = {g: int(k) for g, k in re.findall(r'<div class="hg" data-hg="([a-z]+)">.*?(?:data-hg-more>Show all (\d+)</button>|</div></div>)', home_h, re.S) if k}
+    for label, got in (('unique A to Z slugs', len(az)), ('unique homepage inline + cards*.json slugs', len(set(inline) | set(shard))),
+                       ('search-index workshop profiles', len(prof)), ('sum of homepage group totals', sum(groups))):
+        if got != n:
+            print('COUNT: homepage says See all %d, but %s = %d' % (n, label, got)); bad += 1
+    if len(inline) + len(shard) != len(set(inline) | set(shard)):
+        print('COUNT: a workshop card appears twice across the homepage and cards*.json'); bad += 1
+    if az != set(inline) | set(shard) or az != prof:
+        print('COUNT: A to Z, homepage cards and search index list different workshops', sorted((az ^ (set(inline) | set(shard))) | (az ^ prof))[:8]); bad += 1
+    _al = re.search(r'(\d+) car workshops are listed on', rd('areas/index.html'))
+    if not _al or int(_al.group(1)) != n:
+        print('COUNT: /areas/ lede does not say %d car workshops' % n); bad += 1
+    _azl = re.search(r'All (\d+) workshops listed on', rd('workshops/index.html'))
+    if not _azl or int(_azl.group(1)) != n:
+        print('COUNT: A to Z lead does not say %d workshops' % n); bad += 1
+    # published (indexable) workshop pages = /workshops/<slug>/ URLs in the sitemap
+    pub = [d for d in az if os.path.exists(os.path.join(root, 'workshops', d, 'index.html')) and 'noindex' not in (re.search(r'<meta name="robots" content="([^"]*)"', rd('workshops/%s/index.html' % d)) or [None, 'noindex'])[1]]
+    sm = set(re.findall(r'/workshops/([a-z0-9-]+)/</loc>', rd('sitemap.xml')))
+    if sm and sm != set(pub):
+        print('COUNT: sitemap has %d /workshops/ pages, published = %d' % (len(sm), len(pub)), sorted(sm ^ set(pub))[:8]); bad += 1
+    # pages whose search title/description carry a count: that count must be the one in the page body
+    _man = os.path.join(root, '..', 'build-manifest.json')
+    for path, k in (json.load(open(_man)).get('seo_counts', {}).items() if os.path.exists(_man) else []):
+        h = rd(path + 'index.html')
+        t = re.search(r'<title>([^<]*)</title>', h)
+        body_ns = re.findall(r'(\d+) (?:workshops on this site list|workshops are listed in the|listings offer mobile)', h)
+        d = (re.search(r'name="description" content="([^"]*)"', h) or [None, ''])[1]
+        for what, txt in (('title', t.group(1) if t else ''), ('description', d)):
+            nums = [int(x) for x in re.findall(r'\b\d+\b', txt.replace('2.0', ''))]
+            if nums and k not in nums or any(x != k for x in nums):
+                print('COUNT: %s search %s carries %s, page count is %d' % (path, what, nums, k)); bad += 1
+        if body_ns and int(body_ns[0]) != k:
+            print('COUNT: %s says %s in the page but %d in its title' % (path, body_ns[0], k)); bad += 1
+    print('counts: directory %d, published %d, held (noindex) %d' % (n, len(pub), n - len(pub)))
+_count_gate()
+
 print('pages checked:', len(files), 'problems:', bad)
 sys.exit(1 if bad else 0)

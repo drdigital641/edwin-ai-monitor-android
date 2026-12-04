@@ -1,4 +1,14 @@
 {
+ "counts": {
+  "directory": 572,
+  "groups": {
+   "basic": 557,
+   "featured": 13,
+   "verified": 2
+  },
+  "held_noindex": 87,
+  "published": 485
+ },
  "free_count": {
   "areas/admiralty-street/": 2,
   "areas/amk-industrial-park-2/": 39,
@@ -369,6 +379,31 @@
   "workshops/sg-zoom-garage-pte-ltd/": "workshops/sg-zoom-garage/",
   "workshops/tts-performance-auto-pte-ltd/": "workshops/tts-performance-auto/",
   "workshops/zenetics-auto-pte-ltd/": "workshops/zenetics-auto/"
+ },
+ "seo_counts": {
+  "areas/central/": 109,
+  "areas/east/": 185,
+  "areas/mobile/": 4,
+  "areas/north-east/": 48,
+  "areas/north/": 94,
+  "areas/west/": 123,
+  "services/abs-ecu-module-repair/": 12,
+  "services/car-aircon-flushing/": 9,
+  "services/car-aircon-repair/": 56,
+  "services/car-battery/": 34,
+  "services/car-detailing-coating/": 31,
+  "services/car-tyres/": 29,
+  "services/car-wrap-ppf/": 8,
+  "services/ecu-tuning/": 10,
+  "services/engine-carbon-cleaning/": 10,
+  "services/engine-overhaul/": 14,
+  "services/gearbox-repair/": 46,
+  "services/general-servicing-repair/": 557,
+  "services/hybrid-ev-servicing/": 16,
+  "services/obu-installation/": 10,
+  "services/pre-purchase-inspection/": 25,
+  "services/spray-painting-bodywork/": 116,
+  "services/wheel-alignment/": 26
  },
  "sitemap": [
   "",
