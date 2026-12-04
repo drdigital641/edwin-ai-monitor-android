@@ -1,0 +1,29 @@
+{
+ "lede": "Motoserv Car Service Centre @Havelock Road is a car repair workshop at 548 Havelock Rd. Its Google Maps listing shows opening hours and customer ratings.",
+ "chips": [
+  "Car repair"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "themes": "Customers mention quick help with flat and punctured tyres, including finding the right tyre size for an EV and arranging a tow, plus clear explanations and friendly staff.",
+ "faqs": [
+  [
+   "What does Motoserv Car Service Centre @Havelock Road do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Tyres"
+ ],
+ "card_rules": "2026-11-05",
+ "makes": [],
+ "makes_note": "Not listed on Google Maps. Ask the workshop about your car.",
+ "services_note": "From its Google Maps listing. Ask the workshop for its full list."
+}

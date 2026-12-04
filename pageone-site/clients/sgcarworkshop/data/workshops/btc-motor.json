@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "slug": "btc-motor-pte-ltd",
+ "slug": "btc-motor",
  "place_id": "ChIJo4v4DtMX2jER6ahj2sWwRRA",
  "place_id_checked_at": "2026-11-13",
- "name": "Btc Motor Pte. Ltd.",
+ "name": "Btc Motor",
  "name_source_url": "google_profile",
  "name_checked_at": "2026-11-13",
  "address": {
@@ -36,7 +36,7 @@
   "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
   "checked_at": "2026-11-13"
  },
- "status": "pending",
+ "status": "active",
  "tier": "basic",
  "first_seen_at": "2026-11-13",
  "last_verified_at": "2026-11-13",
@@ -44,6 +44,31 @@
  "estate": "kaki-bukit-industrial-estate",
  "planning_area": "Bedok",
  "region": "east",
- "hold": "hold: only 4 ratings, one says it is a company lorry servicing centre; recheck it is a car workshop",
- "hold_code": "not_car_workshop"
+ "lat": 1.3412073,
+ "lng": 103.9126578,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-04",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 5,
+  "count": 4,
+  "checked": "2026-12-04",
+  "source": "Google Places",
+  "source_date": "2026-12-04"
+ }
 }

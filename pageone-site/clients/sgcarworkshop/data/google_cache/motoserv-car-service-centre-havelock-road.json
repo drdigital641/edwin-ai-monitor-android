@@ -5,13 +5,13 @@
   "tire_shop",
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 45,
+ "userRatingCount": 47,
  "websiteUri": "https://motoserv.sg/car-servicing-havelock-road/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -34,8 +34,8 @@
   "Sunday: Closed"
  ],
  "review_count_seen": 5,
- "review_themes": null,
- "fetched_at": "2026-11-25",
+ "review_themes": "Customers mention quick help with flat and punctured tyres, including finding the right tyre size for an EV and arranging a tow, plus clear explanations and friendly staff.",
+ "fetched_at": "2026-12-04",
  "place_id": "ChIJPczgSWcZ2jERfM8PJy17HG8",
  "source": "google_places"
 }

@@ -9,7 +9,7 @@ RedirectMatch 301 ^/areas/jurong\-west/general\-servicing\-repair/?$ /areas/juro
 RedirectMatch 301 ^/areas/kaki\-bukit/general\-servicing\-repair/?$ /areas/kaki-bukit-industrial-estate/
 RedirectMatch 301 ^/areas/kranji/?$ /areas/carros-centre-jalan-lam-huat/
 RedirectMatch 301 ^/areas/macpherson/general\-servicing\-repair/?$ /areas/macpherson/
-RedirectMatch 301 ^/areas/newton\-novena/general\-servicing\-repair/?$ /areas/bukit-timah-road-newton/
+RedirectMatch 301 ^/areas/newton\-novena/general\-servicing\-repair/?$ /areas/newton-novena/
 RedirectMatch 301 ^/areas/pandan\-loop/general\-servicing\-repair/?$ /areas/pandan-light-industries-park/
 RedirectMatch 301 ^/areas/serangoon\-north/general\-servicing\-repair/?$ /areas/serangoon-garden-way/
 RedirectMatch 301 ^/areas/sin\-ming\-bishan/general\-servicing\-repair/?$ /areas/sin-ming-bishan/

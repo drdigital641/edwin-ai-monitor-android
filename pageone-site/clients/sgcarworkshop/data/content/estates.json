@@ -425,5 +425,25 @@
    "upper bukit timah"
   ],
   "intro": "Upper Bukit Timah Road runs north-west from Bukit Timah towards Bukit Panjang, with petrol stations and shophouses along the way."
+ },
+ {
+  "slug": "havelock-road",
+  "name": "Havelock Road",
+  "town": "alexandra-bukit-merah",
+  "keywords": [
+   "havelock rd",
+   "havelock road"
+  ],
+  "intro": "Havelock Road runs west from the Singapore River past Kim Seng and Tiong Bahru towards Bukit Merah, in the central region."
+ },
+ {
+  "slug": "whitley-road",
+  "name": "Whitley Road",
+  "town": "newton-novena",
+  "keywords": [
+   "whitley rd",
+   "whitley road"
+  ],
+  "intro": "Whitley Road links Thomson Road and Dunearn Road near Novena, in the central region."
  }
 ]

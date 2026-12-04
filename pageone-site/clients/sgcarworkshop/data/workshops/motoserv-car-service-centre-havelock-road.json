@@ -36,15 +36,39 @@
   "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
   "checked_at": "2026-11-25"
  },
- "status": "pending",
+ "status": "active",
  "tier": "basic",
  "first_seen_at": "2026-11-25",
  "last_verified_at": "2026-11-25",
  "collector_version": "agent-v5",
- "hold": "hold: Havelock Road is outside every listed estate",
- "hold_code": "no_estate",
- "held_on": "2026-11-26",
- "estate": "bukit-merah-lane-3",
+ "estate": "havelock-road",
  "region": "central",
- "planning_area": "Bukit Merah"
+ "planning_area": "Alexandra and Bukit Merah",
+ "lat": 1.2899571,
+ "lng": 103.8324041,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-04",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 5,
+  "count": 47,
+  "checked": "2026-12-04",
+  "source": "Google Places",
+  "source_date": "2026-12-04"
+ }
 }

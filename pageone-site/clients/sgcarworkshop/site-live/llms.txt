@@ -36,7 +36,7 @@ Last updated: 2026-12-04
 
 ## Estates and industrial areas
 - [Ang Mo Kio Industrial Park 2](https://sgcarworkshop.sg/areas/amk-industrial-park-2/): Ang Mo Kio Industrial Park 2 is an industrial estate in Ang Mo Kio, including the AMK AutoPoint motor building, with workshops serving the north-east. 40 listings.
-- [Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/): Kaki Bukit is an industrial estate in the East region, around Kaki Bukit Avenue 4 and 6 and Kaki Bukit Road 2 and 4, with many workshops, trade units and parts suppliers. 165 listings.
+- [Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/): Kaki Bukit is an industrial estate in the East region, around Kaki Bukit Avenue 4 and 6 and Kaki Bukit Road 2 and 4, with many workshops, trade units and parts suppliers. 166 listings.
 - [Sin Ming Industrial Estate](https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/): Sin Ming Industrial Estate, including Sin Ming Drive and the Sin Ming AutoCity and Autocare buildings, is in the middle of Singapore near Bishan. 44 listings.
 - [Upper Thomson Road](https://sgcarworkshop.sg/areas/upper-thomson-road/): Upper Thomson Road runs north through Thomson past Sin Ming towards Lower Peirce, with car service centres at its petrol stations. 2 listings.
 - [Toh Guan Road East and Enterprise Hub](https://sgcarworkshop.sg/areas/toh-guan-enterprise-hub/): Toh Guan Road East and the Enterprise Hub industrial building are in the West region, near Jurong East. 40 listings.
@@ -77,6 +77,8 @@ Last updated: 2026-12-04
 - [Choa Chu Kang](https://sgcarworkshop.sg/areas/choa-chu-kang/): Choa Chu Kang is a residential town in the west of Singapore, around Choa Chu Kang Avenue and Loop. 2 listings.
 - [Bukit Batok West](https://sgcarworkshop.sg/areas/bukit-batok-west/): Bukit Batok West covers the housing estates around Bukit Batok West Avenue and Bukit Batok Street 31 to 34, in the west of Singapore. 1 listing.
 - [Upper Bukit Timah Road](https://sgcarworkshop.sg/areas/upper-bukit-timah-road/): Upper Bukit Timah Road runs north-west from Bukit Timah towards Bukit Panjang, with petrol stations and shophouses along the way. 2 listings.
+- [Havelock Road](https://sgcarworkshop.sg/areas/havelock-road/): Havelock Road runs west from the Singapore River past Kim Seng and Tiong Bahru towards Bukit Merah, in the central region. 1 listing.
+- [Whitley Road](https://sgcarworkshop.sg/areas/whitley-road/): Whitley Road links Thomson Road and Dunearn Road near Novena, in the central region. 1 listing.
 
 ## Car problem and brand guides
 - [All guides](https://sgcarworkshop.sg/guides/)
@@ -411,6 +413,7 @@ Last updated: 2026-12-04
 - [Monster Tune](https://sgcarworkshop.sg/workshops/monster-tune/): General servicing and repair, Basic listing, Kaki Bukit
 - [MOTORICARZ GARAGE](https://sgcarworkshop.sg/workshops/motoricarz-garage/): General servicing and repair, Basic listing, Ubi
 - [Motoserv Car Service Centre @Bukit Batok](https://sgcarworkshop.sg/workshops/motoserv-car-service-centre-bukit-batok/): General servicing and repair, Basic listing, Bukit Batok
+- [Motoserv Car Service Centre @Havelock Road](https://sgcarworkshop.sg/workshops/motoserv-car-service-centre-havelock-road/): General servicing and repair, Basic listing, Alexandra and Bukit Merah
 - [Motoserv Car Service Centre @Sembawang](https://sgcarworkshop.sg/workshops/motoserv-car-service-centre-sembawang/): General servicing and repair, Basic listing, Yishun
 - [Motoserv Car Service Centre @Serangoon Garden](https://sgcarworkshop.sg/workshops/motoserv-car-service-centre-serangoon-garden/): General servicing and repair, Basic listing, Serangoon North
 - [Motoserv Car Service Centre @Upper Bukit Timah](https://sgcarworkshop.sg/workshops/motoserv-car-service-centre-upper-bukit-timah/): General servicing and repair, Basic listing, Bukit Batok
@@ -630,7 +633,7 @@ Limits: 5 claims per hour per connection, 3 per listing per day; codes expire af
 - [Privacy](https://sgcarworkshop.sg/privacy/)
 
 ## More pages
-- [Car workshop areas in Singapore | SG Car Workshop](https://sgcarworkshop.sg/areas/): 576 car workshops are listed on SG Car Workshop, grouped by region, town and industrial estate. Pick the area closest to you.
+- [Car workshop areas in Singapore | SG Car Workshop](https://sgcarworkshop.sg/areas/): 579 car workshops are listed on SG Car Workshop, grouped by region, town and industrial estate. Pick the area closest to you.
 - [Tyre shops in Bukit Batok Crescent (WCEGA Plaza)](https://sgcarworkshop.sg/areas/bukit-batok-crescent/car-tyres/): Tyre shops in Bukit Batok Crescent (WCEGA Plaza), West region: GT Auto Garage, Li Hong Auto Services, Majesty Autoworks, Motoserv Car Service Centre @Bukit.
 - [Car aircon repair in Jalan Lam Huat and Carros Centre](https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/car-aircon-repair/): Car aircon repair in Jalan Lam Huat and Carros Centre, North region: Ah Song Motor, LX Motors, Major Autolution, Maximus Auto Services, MR GEARBOX By.
 - [Car Workshops in Jurong West | SG Car Workshop](https://sgcarworkshop.sg/areas/jurong-west/): Car workshop areas in Jurong West, West region: Soon Lee Street (Pioneer Point) and Jurong West Avenue 5. Pick an industrial estate to compare workshops and.

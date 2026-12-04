@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "slug": "prestige-motor-pte-ltd",
+ "slug": "prestige-motor",
  "place_id": "ChIJXcuTcP4Z2jERSHULYhOjaac",
  "place_id_checked_at": "2026-11-26",
- "name": "Prestige Motor Pte Ltd",
+ "name": "Prestige Motor",
  "name_source_url": "google_profile",
  "name_checked_at": "2026-11-26",
  "address": {
@@ -36,15 +36,39 @@
   "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
   "checked_at": "2026-11-26"
  },
- "status": "pending",
+ "status": "active",
  "tier": "basic",
  "first_seen_at": "2026-11-26",
  "last_verified_at": "2026-11-26",
  "collector_version": "agent-v5",
- "hold": "hold: no estate page covers this address yet",
- "hold_code": "no_estate",
- "held_on": "2026-11-27",
- "estate": "bukit-timah-road-newton",
+ "estate": "whitley-road",
  "region": "central",
- "planning_area": "Newton and Novena"
+ "planning_area": "Newton and Novena",
+ "lat": 1.3250713,
+ "lng": 103.8269399,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-04",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 5,
+  "count": 2,
+  "checked": "2026-12-04",
+  "source": "Google Places",
+  "source_date": "2026-12-04"
+ }
 }
