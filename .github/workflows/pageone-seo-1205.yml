@@ -2,7 +2,7 @@ name: Page One SEO crawl 5 Dec (GET-only)
 on:
   push:
     branches: [claude/project-thread-h92etw]
-    paths: ['pageone-seo-1205/crawl.py', '.github/workflows/pageone-seo-1205.yml']
+    paths: ['pageone-seo-1205/extra.py', 'pageone-seo-1205/crawl.py', '.github/workflows/pageone-seo-1205.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,11 +15,11 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install requests==2.32.3
-      - run: python pageone-seo-1205/crawl.py
+      - run: python pageone-seo-1205/extra.py
       - run: |
           git config user.name 'github-actions'
           git config user.email 'github-actions@users.noreply.github.com'
-          git add pageone-seo-1205/out.json
+          git add pageone-seo-1205/*.json
           git commit -m 'Page One crawl results [skip ci]' || echo nothing
           git pull --rebase -q origin claude/project-thread-h92etw || true
           git push origin HEAD:claude/project-thread-h92etw
