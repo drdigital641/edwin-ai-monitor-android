@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "breezecool-solution-pte-ltd",
+ "place_id": "ChIJWwoG4qAX2jERwHeFde-6m5g",
+ "place_id_checked_at": "2026-12-04",
+ "name": "Breezecool Solution Pte Ltd",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-04",
+ "address": {
+  "block": "",
+  "street": "Eunos Rainbow, Bedok Reservoir Rd, #10-706",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "470608",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-04",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6590077275",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-04"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-04",
+ "last_verified_at": "2026-12-04",
+ "collector_version": "agent-v5",
+ "hold": "hold: not a car workshop (details in the private hold notes)",
+ "hold_code": "not_car_workshop",
+ "held_on": "2026-12-05",
+ "estate": "kaki-bukit-industrial-estate",
+ "region": "east",
+ "planning_area": "Bedok"
+}

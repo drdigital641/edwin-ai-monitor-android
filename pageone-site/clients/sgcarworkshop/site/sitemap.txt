@@ -174,6 +174,7 @@ https://sgcarworkshop.sg/workshops/bavworks/
 https://sgcarworkshop.sg/workshops/beast-garage/
 https://sgcarworkshop.sg/workshops/beng-hai-motor-service/
 https://sgcarworkshop.sg/workshops/benz-service-autoserv/
+https://sgcarworkshop.sg/workshops/best-auto-service-toh-guan/
 https://sgcarworkshop.sg/workshops/bl-garage/
 https://sgcarworkshop.sg/workshops/blacknano-paint-protection-center/
 https://sgcarworkshop.sg/workshops/bluwel-automotive-service/
@@ -337,6 +338,7 @@ https://sgcarworkshop.sg/workshops/ignite-motorsports/
 https://sgcarworkshop.sg/workshops/imperial-auto-style/
 https://sgcarworkshop.sg/workshops/indeco-engineers/
 https://sgcarworkshop.sg/workshops/infinity-auto-services/
+https://sgcarworkshop.sg/workshops/infratint-automotive-film/
 https://sgcarworkshop.sg/workshops/initial-garage-performance/
 https://sgcarworkshop.sg/workshops/inspire-21/
 https://sgcarworkshop.sg/workshops/irent-garage/
@@ -434,6 +436,7 @@ https://sgcarworkshop.sg/workshops/motoserv-car-service-centre-serangoon-garden/
 https://sgcarworkshop.sg/workshops/motoserv-car-service-centre-upper-bukit-timah/
 https://sgcarworkshop.sg/workshops/motoserv-car-service-centre-upper-thomson-mobil-1-carcare/
 https://sgcarworkshop.sg/workshops/mr-gearbox-by-motoserv/
+https://sgcarworkshop.sg/workshops/mr-kool-car-aircon-specialist-carros-centre/
 https://sgcarworkshop.sg/workshops/mt-autoservice/
 https://sgcarworkshop.sg/workshops/mta-auto-solutions/
 https://sgcarworkshop.sg/workshops/mtm-group-toh-guan/
@@ -565,7 +568,6 @@ https://sgcarworkshop.sg/workshops/tt-motorsport-jurong/
 https://sgcarworkshop.sg/workshops/tt-motorsport-ubi-car-service/
 https://sgcarworkshop.sg/workshops/ttag-motor/
 https://sgcarworkshop.sg/workshops/ttk-automotive/
-https://sgcarworkshop.sg/workshops/tts-eurocars-service-centre/
 https://sgcarworkshop.sg/workshops/tts-performance-auto/
 https://sgcarworkshop.sg/workshops/tyreplus-toh-guan/
 https://sgcarworkshop.sg/workshops/u-auto-care/

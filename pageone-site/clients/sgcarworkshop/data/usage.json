@@ -181,6 +181,8 @@
  },
  "2026-12-04": {
   "text_search": 0,
-  "details": 15
+  "details": 23,
+  "sweep_calls": 20,
+  "free_id_calls": 45
  }
 }

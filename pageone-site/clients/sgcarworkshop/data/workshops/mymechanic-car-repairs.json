@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "mymechanic-car-repairs",
+ "place_id": "ChIJA7OmcKwZ2jERzhmZ5fWgvr4",
+ "place_id_checked_at": "2026-12-04",
+ "name": "MyMechanic Car Repairs",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-04",
+ "address": {
+  "block": "",
+  "street": "Lengkong Tiga, Block 106",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "416878",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-04",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6589673917",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-04"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-04",
+ "last_verified_at": "2026-12-04",
+ "collector_version": "agent-v5",
+ "hold": "hold: duplicate (details in the private hold notes)",
+ "hold_code": "duplicate",
+ "held_on": "2026-12-05",
+ "estate": "kaki-bukit-industrial-estate",
+ "region": "east",
+ "planning_area": "Bedok"
+}
