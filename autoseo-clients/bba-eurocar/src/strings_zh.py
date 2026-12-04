@@ -466,7 +466,8 @@ CONTACT = {
     'title': '联系 BBA EuroCar MotorSport | 文冬修车厂',
     'desc': '联系 BBA EuroCar MotorSport：No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang。WhatsApp 或致电 017-961 4400。',
     'h1': '联系方式与路线', 'lead': '用 WhatsApp 是联系修车厂最快的方法。',
-    'hours': '请 WhatsApp 或致电确认营业时间',
+    'hours': '周一至周五 上午10点至晚上7点 · 周六 上午10点至傍晚6点30分 · 周日休息',
+    'hours_card': '请 WhatsApp 或致电确认营业时间',
     'body': [
         ('h2', '来之前'),
         ('ol', ['用 WhatsApp 发送您的车款品牌、车型、年份和问题', '发送任何警告灯的照片', '与修车厂约好时间', '开车到文冬工业区的 Jalan Industri 2']),

@@ -15,7 +15,11 @@
  "maps_query": "BBA EuroCar MotorSport, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang",
  "facebook": "https://www.facebook.com/BBAEuroCarMotorSport",
  "email": "",
- "hours": "",
+ "hours": "Mon-Fri 10:00-19:00, Sat 10:00-18:30, Sun closed (Google Business Profile, read 4 Dec 2026; Edwin approved 5 Dec 12:05am SGT)",
  "future_live_domain": "",
- "contact_person": "Kalvin (Ah Wei)"
+ "contact_person": "Kalvin (Ah Wei)",
+ "opening_hours_schema": [
+  "Mo-Fr 10:00-19:00",
+  "Sa 10:00-18:30"
+ ]
 }

@@ -466,7 +466,8 @@ CONTACT = {
     'title': 'Hubungi BBA EuroCar MotorSport | Bengkel Bentong',
     'desc': 'Hubungi BBA EuroCar MotorSport: No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang. WhatsApp atau telefon 017-961 4400.',
     'h1': 'Hubungi dan arah', 'lead': 'WhatsApp ialah cara paling pantas untuk menghubungi bengkel.',
-    'hours': 'Sila WhatsApp atau telefon untuk menyemak waktu operasi',
+    'hours': 'Isnin–Jumaat 10 pagi–7 malam · Sabtu 10 pagi–6.30 petang · Ahad tutup',
+    'hours_card': 'Sila WhatsApp atau telefon untuk menyemak waktu operasi',
     'body': [
         ('h2', 'Sebelum anda datang'),
         ('ol', ['WhatsApp jenama, model, tahun kereta dan masalahnya', 'Hantar gambar mana-mana lampu amaran', 'Tetapkan masa dengan bengkel', 'Memandu ke Jalan Industri 2, Kawasan Perindustrian Bentong']),

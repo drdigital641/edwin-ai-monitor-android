@@ -377,7 +377,7 @@ def page_home(L):
 <div><div class="sec-head"><h2>{E(h['area_h2'])}</h2><p>{E(h['area_p'])}</p></div>
 <div class="tiles">{''.join(f'<a class="tile" href="{lp(L, "areas/" + a + "/")}"><b>{E(AREA[c][a]["area"])}</b><span>{E(AREA[c][a]["card"])}</span></a>' for a in AREAS[:6])}</div>
 <p class="mt"><a class="textlink" href="{lp(L, 'areas/')}">{E(ui['all_areas'])}{ico('chev')}</a></p></div>
-<div class="card"><dl><dt>{E(ui['address_label'])}</dt><dd>{E(FACTS['address_line'])}</dd><dt>{E(ui['phone_label'])}</dt><dd><a href="tel:{FACTS['phone_e164']}" data-cta="call" data-ref="home-card-call">{E(FACTS['phone_display'])}</a></dd><dt>{E(ui['hours_label'])}</dt><dd>{E(m.CONTACT['hours'])}</dd></dl>
+<div class="card"><dl><dt>{E(ui['address_label'])}</dt><dd>{E(FACTS['address_line'])}</dd><dt>{E(ui['phone_label'])}</dt><dd><a href="tel:{FACTS['phone_e164']}" data-cta="call" data-ref="home-card-call">{E(FACTS['phone_display'])}</a></dd><dt>{E(ui['hours_label'])}</dt><dd>{E(m.CONTACT['hours_card'])}</dd></dl>
 <p class="mt"><a class="textlink" href="{lp(L, 'contact/')}">{E(ui['directions'])}{ico('chev')}</a></p></div>
 </div></section>
 
