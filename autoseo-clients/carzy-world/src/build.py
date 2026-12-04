@@ -252,10 +252,15 @@ def video_click(L, path, key, label, caption):
     return fill("video_click", poster=media(L, path, v["poster"]), label=E(label), src=media(L, path, v["file"]), caption=E(caption)).strip()
 
 
+
+def iso_dt(d):
+    """schema.org uploadDate: full ISO 8601 datetime with MY offset (GSC rejects a bare date). Standing rule 4 Dec 2026."""
+    return d if "T" in d else d + "T09:00:00+08:00"
+
 def video_node(L, key):
     v, t = SELF[key], L.s["videos"][key]
     return {"@type": "VideoObject", "name": t["title"], "description": t["caption"], "thumbnailUrl": abs_url("", "media/" + v["poster"]),
-            "contentUrl": abs_url("", "media/" + v["file"]), "uploadDate": v["upload_date"], "duration": v["duration"],
+            "contentUrl": abs_url("", "media/" + v["file"]), "uploadDate": iso_dt(v["upload_date"]), "duration": v["duration"],
             "inLanguage": L.s["meta"]["schema_lang"], "publisher": {"@id": BIZ["site_url"] + "#business"}}
 
 
