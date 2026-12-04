@@ -197,8 +197,16 @@ HOME_MORE = []   # homepage cards past the first HOME_N per group: written to as
 CARDS_PART_BYTES = 600000   # each assets/cards*.json stays well under the Bridge's ~1 MB verified-write limit
 
 
+_PARTS_TAG = []
+
+
 def part_name(i):
-    return 'cards.json' if i == 0 else 'cards-%d.json' % (i + 1)
+    """Card files are named by a hash of their content (4 Dec 2026): a regenerate writes NEW files, which the Bridge
+    fresh-read guard lets through as creates (the 600 KB files cannot be fresh-read), and the homepage switches to them
+    in the same publish. Unchanged cards keep the same names, so nothing is uploaded twice."""
+    if not _PARTS_TAG:
+        _PARTS_TAG.append(hashlib.sha256(json.dumps(cards_parts(), ensure_ascii=False).encode('utf-8')).hexdigest()[:8])
+    return 'cards-%s-%d.json' % (_PARTS_TAG[0], i + 1)
 
 
 def cards_parts():

@@ -613,11 +613,13 @@ _hraw = open(os.path.join(root, 'index.html'), encoding='utf-8').read()
 _hs = re.search(r'<section id="workshops".*?</section>', _hraw, re.S).group(0)
 _vis = _hs
 _cj = os.path.join(root, 'assets', 'cards.json')
-_tpl = ''.join(''.join(json.load(open(f, encoding='utf-8'))['cards']) for f in sorted(glob.glob(os.path.join(root, 'assets', 'cards*.json')), key=lambda f: (len(f), f)))
-for _f in glob.glob(os.path.join(root, 'assets', 'cards*.json')):
+_dm = re.search(r'data-more="([^"]*)"', _hs)
+_cfiles = [os.path.join(root, u.split('?')[0]) for u in (_dm.group(1).split() if _dm else [])]
+_tpl = ''.join(''.join(json.load(open(f, encoding='utf-8'))['cards']) for f in _cfiles)
+for _f in _cfiles:
     if os.path.getsize(_f) > 900000: print('card file over 900 KB (Bridge write limit ~1 MB):', os.path.basename(_f)); bad += 1
 if '<template id="more-cards">' in _hs: print('homepage still holds the hidden card template (cards past the first per group belong in assets/cards.json)'); bad += 1
-if _tpl and 'data-more="assets/cards.json' not in _hs: print('homepage does not point to assets/cards.json'); bad += 1
+if _tpl and not re.search(r'data-more="assets/cards-[0-9a-f]{8}-1\.json', _hs): print('homepage does not point to assets/cards-<hash>-1.json'); bad += 1
 # Page size (Edwin 6 Nov 2026): the Controller health check passes under 250 KB of raw homepage HTML
 _hb = len(_hraw.encode('utf-8'))
 if _hb > 250000: print('homepage HTML is %d bytes, over the 250 KB target' % _hb); bad += 1
