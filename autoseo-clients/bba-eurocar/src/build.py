@@ -341,7 +341,7 @@ def page_home(L):
 <main id="main">
 <section class="hero">
 <div class="hero-photo">{pic(L, hero_pid, sizes="(min-width: 900px) 58vw, 100vw", eager=True)}</div>
-{RACELINE}
+
 <div class="wrap"><div class="hero-body on-blue">
 <h1>{E(h['h1'])}<span>{E(h['h1_sub'])}</span></h1>
 <p class="lead">{E(h['lead'])}</p>
