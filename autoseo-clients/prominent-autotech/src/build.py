@@ -393,11 +393,11 @@ def page_home(L):
 <section class="hero hero-x"><div class="wrap">
 <div class="hx-copy"><p class="kick"><span class="dot"></span>{E(ui['since'])} · {E(ui['where'])}</p><h1>{hl(h['h1'])}</h1><p class="lede">{E(h['lede'])}</p>{ctas(L, h['wa'], 'hero')}
 <div class="meta"><span>{ico('clock')}{E(ui['open_days'])}</span></div></div>
-<figure class="floor">{floor_svg(ui['floor_label'])}<figcaption>{E(ui['floor_caption'])}</figcaption></figure>
+{photo(L, 'floor', 'ph hero-ph', lazy=False, sizes='(min-width:900px) 52vw, 100vw').replace('<img ', '<img fetchpriority="high" ', 1)}
 <ul class="stats"><li><b>{E(ui['proof_big'])}</b><span>{E(ui['proof_big_label'])}</span></li><li><b>{E(ui['stat_sqft_n'])}</b><span>{E(ui['stat_sqft'])}</span></li><li><b>{E(ui['stat_park_n'])}</b><span>{E(ui['stat_park'])}</span></li><li><b>{E(ui['stat_since_n'])}</b><span>{E(ui['stat_since'])}</span></li></ul>
 </div></section>
 <section class="sec white shots"><div class="wrap"><div class="sec-head"><h2>{E(ui['photos_h2'])}</h2><p>{E(ui['photos_p'])}</p></div>
-<div class="mosaic">{photo(L, 'floor', 'ph big', sizes='(min-width:900px) 66vw, 100vw')}{photo(L, 'engine')}{photo(L, 'gearbox')}{photo(L, 'brake', 'ph tall')}</div></div></section>
+<div class="mosaic three">{photo(L, 'engine', sizes='(min-width:900px) 33vw, 100vw')}{photo(L, 'gearbox', sizes='(min-width:900px) 33vw, 100vw')}{photo(L, 'brake', sizes='(min-width:900px) 33vw, 100vw')}</div></div></section>
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>{E(ui['brands_h2'])}</h2><p>{E(h['intro'])}</p></div><div class="duo">{marques}</div><p style="margin-top:16px;color:var(--ink-2)">{E(ui['brands_p'])}</p></div></section>
 <section class="sec white"><div class="wrap"><div class="sec-head"><h2>{E(ui['services_h2'])}</h2><p>{E(ui['services_p'])}</p></div>{board(L, SVCS)}</div></section>
 <section class="band on-navy"><div class="wrap grid">
