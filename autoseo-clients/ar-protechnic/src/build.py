@@ -71,7 +71,7 @@ def pic(name, alt, sizes='(min-width: 960px) 560px, 100vw', eager=False, cls='')
 
 def art_img(slug, alt, eager=False, sizes='(min-width: 960px) 560px, 100vw'):
     load = 'fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"'
-    return f'<img src="{u(f"images/articles/{slug}.jpg")}?v={V["art_" + slug]}" sizes="{sizes}" width="1200" height="630" alt="{E(alt)}" {load}>'
+    return f'<img src="{u(f"images/articles/{slug}.jpg")}?v={V["art_" + slug]}" sizes="{sizes}" width="1024" height="1024" alt="{E(alt)}" {load}>'
 
 
 def figure(c, name, alt, eager=False, cls='shot'):
@@ -178,6 +178,7 @@ def head(L, path, title, desc, graph, preload=None, art=None):
     if art:  # article pages share their own image (Bridge image gate)
         aimg = absu(f'images/articles/{art}.jpg') + f'?v={V["art_" + art]}'
         tags = re.sub(r'((?:og:image|og:image:secure_url|twitter:image)" content=")[^"]+', lambda m: m.group(1) + aimg, tags)
+        tags = tags.replace('og:image:width" content="1200"', 'og:image:width" content="1024"').replace('og:image:height" content="630"', 'og:image:height" content="1024"')
         preload = None
     pre = f'<link rel="preload" as="image" href="{u(f"images/p/{preload}-960.webp")}" imagesrcset="{u(f"images/p/{preload}-480.webp")} 480w, {u(f"images/p/{preload}-960.webp")} 960w" imagesizes="(min-width: 960px) 560px, 100vw" fetchpriority="high">\n' if preload else ''
     art_pre = f'<link rel="preload" as="image" href="{u(f"images/articles/{art}.jpg")}?v={V["art_" + art]}" fetchpriority="high">\n' if art else ''
@@ -583,12 +584,10 @@ def make_images():
         crop = im.crop((0, top, w, top + ch))
         for tw in (480, 960):
             crop.resize((tw, int(tw * 2 / 3)), Image.LANCZOS).save(os.path.join(out, f'{n}-{tw}.webp'), 'WEBP', quality=74, method=6)
-    # article images: own file per slug (Bridge image gate), 1200x630 JPG cropped from the Bridge hero_image output
+    # article images: own file per slug (Bridge image gate), 1024x1024 JPG exactly as Bridge hero_image made it (page CSS crops to 3:2)
     ao = os.path.join(DIST, 'images', 'articles'); os.makedirs(ao, exist_ok=True)
-    for sl in ART_SLUGS:
-        im = Image.open(os.path.join(src, 'articles', sl + '.jpg')).convert('RGB')
-        w, h = im.size; ch = int(w * 630 / 1200); top = (h - ch) // 2
-        im.crop((0, top, w, top + ch)).resize((1200, 630), Image.LANCZOS).save(os.path.join(ao, sl + '.jpg'), 'JPEG', quality=80, optimize=True, progressive=True)
+    for sl in ART_SLUGS:  # copied byte for byte: the Bridge already holds these exact files
+        shutil.copy(os.path.join(src, 'articles', sl + '.jpg'), os.path.join(ao, sl + '.jpg'))
     # share image: JPG 1200x630, photo right, petrol panel left with the name (rule: JPG resolving on the preview host)
     og = Image.new('RGB', (1200, 630), (15, 76, 92))
     ph = Image.open(os.path.join(src, 'diagnostic-laptop-scan.jpg')).convert('RGB')
