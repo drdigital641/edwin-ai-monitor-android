@@ -2,7 +2,7 @@ name: Site audit 4 Dec (GET-only)
 on:
   push:
     branches: [claude/project-thread-eukpi5]
-    paths: ['audit-2026-12-04/*.py', 'audit-2026-12-04/sites.json', '.github/workflows/site-audit-1204.yml']
+    paths: ['audit-2026-12-04/thin.py', 'audit-2026-12-04/mobile.py', 'audit-2026-12-04/sites.json', '.github/workflows/site-audit-1204.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests==2.32.3 playwright==1.48.0 && python -m playwright install --with-deps chromium
-      - run: python audit-2026-12-04/audit.py
+      - run: python audit-2026-12-04/thin.py
       - run: python audit-2026-12-04/mobile.py
         continue-on-error: true
       - name: Commit results
