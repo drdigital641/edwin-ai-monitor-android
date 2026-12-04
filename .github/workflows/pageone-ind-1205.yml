@@ -1,0 +1,25 @@
+name: Page One industry clusters fetch (GET-only)
+on:
+  push:
+    branches: [claude/project-thread-o09mao]
+    paths: ['pageone-ind-1205/*.py', '.github/workflows/pageone-ind-1205.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests==2.32.3
+      - run: python pageone-ind-1205/fetch.py
+      - run: |
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git add pageone-ind-1205
+          git commit -m 'Page One industry fetch [skip ci]' || echo nothing
+          git pull --rebase -q origin claude/project-thread-o09mao || true
+          git push origin HEAD:claude/project-thread-o09mao
