@@ -765,6 +765,11 @@ def build_projects():
                      schema, og_img=img_url('real-sink-counter')) + header(path) + body + footer(path))
 
 
+def iso_dt(d):
+    """schema.org uploadDate: full ISO 8601 datetime with SG offset (GSC rejects a bare date). Standing rule 4 Dec 2026."""
+    return d if 'T' in d else d + 'T09:00:00+08:00'
+
+
 def daily_path(x):
     return '/design-concepts/concept-of-the-day/%s/' % x['date']
 
@@ -776,7 +781,7 @@ def build_daily():
     schema = [org_schema(), crumbs_schema(crumbs),
               {'@type': 'ImageGallery', 'name': 'AI concept of the day', 'url': abs_url(path),
                'associatedMedia': [{'@type': 'ImageObject', 'contentUrl': daily_url(x), 'url': abs_url(daily_path(x)), 'name': x['title'],
-                                    'uploadDate': x['date'], 'description': x['summary']} for x in DAILY]}]
+                                    'uploadDate': iso_dt(x['date']), 'description': x['summary']} for x in DAILY]}]
     body = ('%s<section class="al-head"><div class="wrap"><span class="eyebrow">Daily &middot; %d concepts</span>'
             '<h1>AI concept of the day</h1><p>First in Singapore: a new design concept every day. Free to browse. AI ideas, not completed projects.</p>%s</div></section>'
             '<section class="album"><div class="wrap al-wrap"><div class="al-grid">%s</div><p class="al-foot"><a href="%s">See every design in the gallery &rarr;</a></p></div></section>%s') % (
@@ -794,7 +799,7 @@ def build_daily_one(x, newer, older):
     crumbs = [('/design-concepts/', 'Gallery'), (gp, 'AI concept of the day'), (path, nice_date(x['date']))]
     schema = [org_schema(), crumbs_schema(crumbs),
               {'@type': 'ImageObject', 'contentUrl': daily_url(x), 'url': abs_url(path), 'name': x['title'], 'caption': x['alt'],
-               'description': x['summary'], 'uploadDate': x['date'], 'creditText': 'AI design concept by SG Commercial Fitout',
+               'description': x['summary'], 'uploadDate': iso_dt(x['date']), 'creditText': 'AI design concept by SG Commercial Fitout',
                'copyrightNotice': 'SG Commercial Fitout', 'creator': {'@type': 'Organization', 'name': BRAND}}]
     def nav(o, cls, label):
         if not o:
