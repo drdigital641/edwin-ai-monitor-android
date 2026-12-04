@@ -27,7 +27,7 @@ SHAS = os.path.join(ROOT, 'data', 'published_shas.json')
 TOP = ('index.html', 'workshops/index.html', 'about/index.html', 'contact/index.html', 'for-ai-agents/index.html',
        'assets/claim-listings.json', 'assets/search-index.json')
 DIRS = ('areas', 'services', 'regions', 'brands')
-PART = 140
+PART = 35   # the guard checks each replaced file against read receipts; ~35 per sync stays under the Bridge rate limit (210 calls/min)
 
 
 def scope():
