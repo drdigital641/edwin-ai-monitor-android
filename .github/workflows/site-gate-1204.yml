@@ -1,0 +1,27 @@
+name: Site audit 4 Dec article gate (GET-only)
+on:
+  push:
+    branches: [claude/project-thread-eukpi5]
+    paths: ['audit-2026-12-04/gate_run.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests==2.32.3
+      - run: python audit-2026-12-04/gate_run.py
+      - name: Commit results
+        run: |
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git add audit-2026-12-04/out
+          git commit -m 'Site audit 4 Dec: results [skip ci]' || echo nothing
+          git pull --rebase -q origin claude/project-thread-eukpi5 || true
+          git push origin HEAD:claude/project-thread-eukpi5
