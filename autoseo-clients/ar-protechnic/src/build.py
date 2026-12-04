@@ -69,6 +69,11 @@ def pic(name, alt, sizes='(min-width: 960px) 560px, 100vw', eager=False, cls='')
             f'sizes="{sizes}" width="960" height="640" alt="{E(alt)}" {load}>')
 
 
+def art_img(slug, alt, eager=False, sizes='(min-width: 960px) 560px, 100vw'):
+    load = 'fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"'
+    return f'<img src="{u(f"images/articles/{slug}.jpg")}?v={V["art_" + slug]}" sizes="{sizes}" width="1200" height="630" alt="{E(alt)}" {load}>'
+
+
 def figure(c, name, alt, eager=False, cls='shot'):
     return f'<figure class="{cls}">{pic(name, alt, eager=eager)}<figcaption>{E(C[c].UI["illustrative"])}</figcaption></figure>'
 
@@ -168,9 +173,14 @@ def ld(graph):
 
 
 # ---------------------------------------------------------------- shell
-def head(L, path, title, desc, graph, preload=None):
+def head(L, path, title, desc, graph, preload=None, art=None):
     tags = golive.head_tags(CFG, path, L['code'])
+    if art:  # article pages share their own image (Bridge image gate)
+        aimg = absu(f'images/articles/{art}.jpg') + f'?v={V["art_" + art]}'
+        tags = re.sub(r'((?:og:image|og:image:secure_url|twitter:image)" content=")[^"]+', lambda m: m.group(1) + aimg, tags)
+        preload = None
     pre = f'<link rel="preload" as="image" href="{u(f"images/p/{preload}-960.webp")}" imagesrcset="{u(f"images/p/{preload}-480.webp")} 480w, {u(f"images/p/{preload}-960.webp")} 960w" imagesizes="(min-width: 960px) 560px, 100vw" fetchpriority="high">\n' if preload else ''
+    art_pre = f'<link rel="preload" as="image" href="{u(f"images/articles/{art}.jpg")}?v={V["art_" + art]}" fetchpriority="high">\n' if art else ''
     return f'''<!doctype html>
 <html lang="{L['hreflang']}">
 <head>
@@ -192,7 +202,7 @@ def head(L, path, title, desc, graph, preload=None):
 <link rel="icon" href="{u('img/favicon.svg')}?v={V['fav']}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{u('img/apple-touch-icon.png')}?v={V['touch']}">
 <link rel="preload" href="{u('fonts/saira-700.woff2')}" as="font" type="font/woff2" crossorigin>
-{pre}<link rel="stylesheet" href="{u('site.css')}?v={V['css']}">
+{pre}{art_pre}<link rel="stylesheet" href="{u('site.css')}?v={V['css']}">
 {ld(graph)}
 </head>
 <body class="lang-{L['code']}">
@@ -260,9 +270,13 @@ def faq_html(items):
     return '<div class="faq">' + ''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in items) + '</div>'
 
 
-def phero(L, trail, h1, lead, img=None, alt=''):
+def phero(L, trail, h1, lead, img=None, alt='', art=None):
     c = L['code']
-    fig = figure(c, img, alt, eager=True, cls='shot phero-shot') if img else ''
+    if art:
+        img = art
+        fig = f'<figure class="shot phero-shot">{art_img(art, alt, eager=True)}<figcaption>{E(C[c].UI["illustrative"])}</figcaption></figure>'
+    else:
+        fig = figure(c, img, alt, eager=True, cls='shot phero-shot') if img else ''
     return f'''<section class="phero{' has-img' if img else ''}"><div class="wrap phero-in"><div class="phero-t">{crumbs(L, trail)}
 <h1>{E(h1)}</h1><p class="lead">{E(lead)}</p>{cta_row(L, 'hero', hero=True)}</div>{fig}</div></section>'''
 
@@ -297,7 +311,7 @@ TRACE = '''<svg class="trace" viewBox="0 0 600 160" preserveAspectRatio="none" a
 def page_home(L):
     c = L['code']; m = C[c]; h = m.HOME; ui = m.UI
     process = ''.join(f'<li><span class="pn">{i + 1}</span><h3>{E(t)}</h3><p>{E(d)}</p></li>' for i, (t, d) in enumerate(h['process']))
-    guides = ''.join(f'''<li><a class="g-card" href="{lp(L, 'articles/' + a['slug'] + '/')}">{pic(a['img'], '', sizes='(min-width: 960px) 360px, 90vw')}
+    guides = ''.join(f'''<li><a class="g-card" href="{lp(L, 'articles/' + a['slug'] + '/')}">{art_img(a['slug'], '', sizes='(min-width: 960px) 360px, 90vw')}
 <span class="g-t">{E(a['h1'])}</span><span class="g-l">{E(ui['read'])}</span></a></li>''' for a in m.ARTICLES)
     graph = [business_node(L), {'@type': 'WebSite', 'name': FACTS['short'], 'url': absu(I18N.page_path(L, '')), 'inLanguage': L['hreflang']}, faq_node(h['faq'])]
     body = f'''{header(L, '')}
@@ -501,7 +515,7 @@ def page_area(L, slug):
 def page_articles(L):
     c = L['code']; m = C[c]; ui = m.UI; h = m.ARTICLES_HUB
     trail = [('', ui['home']), ('articles/', ui['articles'])]
-    cards = ''.join(f'''<li><a class="g-card" href="{lp(L, 'articles/' + a['slug'] + '/')}">{pic(a['img'], '', sizes='(min-width: 960px) 360px, 90vw')}
+    cards = ''.join(f'''<li><a class="g-card" href="{lp(L, 'articles/' + a['slug'] + '/')}">{art_img(a['slug'], '', sizes='(min-width: 960px) 360px, 90vw')}
 <span class="g-t">{E(a['h1'])}</span><span class="g-p">{E(a['lead'])}</span><span class="g-l">{E(ui['read'])}</span></a></li>''' for a in m.ARTICLES)
     graph = [business_node(L), crumbs_node(L, trail), {'@type': 'CollectionPage', 'name': h['h1'], 'url': absu(I18N.page_path(L, 'articles/'))}]
     body = f'''{header(L, 'articles/')}
@@ -521,10 +535,10 @@ def page_article(L, slug):
     secs = ''.join(f'<h2>{E(t)}</h2>' + ''.join(f'<p>{E(p)}</p>' for p in ps) for t, ps in a['sections'])
     graph = [business_node(L), crumbs_node(L, trail), faq_node(a['faqs']),
              {'@type': 'Article', 'headline': a['h1'], 'description': a['desc'], 'datePublished': a['date'], 'dateModified': a['date'],
-              'image': absu(f'images/p/{a["img"]}-960.webp'), 'inLanguage': L['hreflang'], 'mainEntityOfPage': absu(I18N.page_path(L, path)),
+              'image': absu(f'images/articles/{slug}.jpg'), 'inLanguage': L['hreflang'], 'mainEntityOfPage': absu(I18N.page_path(L, path)),
               'author': {'@id': golive.jsonld_id(CFG)}, 'publisher': {'@id': golive.jsonld_id(CFG)}}]
     body = f'''{header(L, path)}
-<main id="main">{phero(L, trail, a['h1'], a['lead'], a['img'], s['img_alt'])}
+<main id="main">{phero(L, trail, a['h1'], a['lead'], alt=a['img_alt'] if a.get('img_alt') else s['img_alt'], art=slug)}
 <section class="band band-light"><div class="wrap doc"><article class="prose"><p class="upd">{E(ui['updated'])}: <time datetime="{a['date']}">{E(UPDATED[c])}</time></p>{secs}
 <h2>{E(ui['faq_h'])}</h2>{faq_html(a['faqs'])}</article>
 <aside class="side"><div class="side-box"><h2>{E(s['name'])}</h2><p>{E(s['short'])}</p><p><a class="tlink" href="{lp(L, 'services/' + s['slug'] + '/')}">{E(ui['more'])}</a></p>{cta_row(L, 'side')}</div>
@@ -533,7 +547,7 @@ def page_article(L, slug):
 {cta_band(L, 'cta-band')}
 </main>
 {footer(L)}'''
-    return head(L, path, a['title'], a['desc'], graph, preload=a['img']) + body
+    return head(L, path, a['title'], a['desc'], graph, art=slug) + body
 
 
 def page_privacy(L):
@@ -569,6 +583,12 @@ def make_images():
         crop = im.crop((0, top, w, top + ch))
         for tw in (480, 960):
             crop.resize((tw, int(tw * 2 / 3)), Image.LANCZOS).save(os.path.join(out, f'{n}-{tw}.webp'), 'WEBP', quality=74, method=6)
+    # article images: own file per slug (Bridge image gate), 1200x630 JPG cropped from the Bridge hero_image output
+    ao = os.path.join(DIST, 'images', 'articles'); os.makedirs(ao, exist_ok=True)
+    for sl in ART_SLUGS:
+        im = Image.open(os.path.join(src, 'articles', sl + '.jpg')).convert('RGB')
+        w, h = im.size; ch = int(w * 630 / 1200); top = (h - ch) // 2
+        im.crop((0, top, w, top + ch)).resize((1200, 630), Image.LANCZOS).save(os.path.join(ao, sl + '.jpg'), 'JPEG', quality=80, optimize=True, progressive=True)
     # share image: JPG 1200x630, photo right, petrol panel left with the name (rule: JPG resolving on the preview host)
     og = Image.new('RGB', (1200, 630), (15, 76, 92))
     ph = Image.open(os.path.join(src, 'diagnostic-laptop-scan.jpg')).convert('RGB')
@@ -636,6 +656,7 @@ def main():
     open(os.path.join(DIST, 'p1-cta.js'), 'w').write(cta)
     V.update(css=vhash(os.path.join(DIST, 'site.css')), js=vhash(os.path.join(DIST, 'site.js')), cta=vhash(os.path.join(DIST, 'p1-cta.js')),
              fav=vhash(os.path.join(DIST, 'img/favicon.svg')), touch=vhash(os.path.join(DIST, 'img/apple-touch-icon.png')))
+    V.update({'art_' + sl: vhash(os.path.join(DIST, 'images', 'articles', sl + '.jpg')) for sl in ART_SLUGS})
     built = {}
     for L in LANGS:
         for p in PAGES:
