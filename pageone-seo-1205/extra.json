@@ -1,0 +1,92 @@
+{
+ "report.html": {
+  "s": 200,
+  "xrt": null,
+  "robots": [
+   "<meta name=\"robots\" content=\"noindex, follow\">"
+  ],
+  "title": [
+   "Sample SEO Boost Report | Page One Singapore"
+  ],
+  "canon": [
+   "<link rel=\"canonical\" href=\"https://pageonesingapore.com/report.html\">"
+  ],
+  "len": 14202
+ },
+ "review.html": {
+  "s": 200,
+  "xrt": null,
+  "robots": [
+   "<meta name=\"robots\" content=\"noindex, nofollow, noarchive, nosnippet\">"
+  ],
+  "title": [
+   "Leave a Google Review"
+  ],
+  "canon": [],
+  "len": 10737
+ },
+ "landing-page/": {
+  "s": 200,
+  "xrt": null,
+  "robots": [
+   "<meta name=\"robots\" content=\"noindex, follow\">"
+  ],
+  "title": [
+   "Moved to Get Found | Page One Singapore"
+  ],
+  "canon": [
+   "<link rel=\"canonical\" href=\"https://pageonesingapore.com/get-found/\">"
+  ],
+  "len": 405
+ },
+ "new-website/": {
+  "s": 200,
+  "xrt": null,
+  "robots": [
+   "<meta name=\"robots\" content=\"noindex, follow\">"
+  ],
+  "title": [
+   "Moved to Get Found | Page One Singapore"
+  ],
+  "canon": [
+   "<link rel=\"canonical\" href=\"https://pageonesingapore.com/website/\">"
+  ],
+  "len": 399
+ },
+ "dmts/": {
+  "s": 200,
+  "xrt": null,
+  "robots": [
+   "<meta name=\"robots\" content=\"noindex\">"
+  ],
+  "title": [
+   "Dynamic Motoring"
+  ],
+  "canon": [
+   "<link rel=\"canonical\" href=\"https://dmts.com.sg/\">"
+  ],
+  "len": 336
+ },
+ "404.html": {
+  "s": 200,
+  "xrt": null,
+  "robots": [
+   "<meta name=\"robots\" content=\"noindex, follow\">"
+  ],
+  "title": [
+   "Page Not Found | Page One Singapore"
+  ],
+  "canon": [
+   "<link rel=\"canonical\" href=\"https://pageonesingapore.com/404.html\">"
+  ],
+  "len": 9669
+ },
+ "llms.txt": {
+  "s": 200,
+  "xrt": null,
+  "robots": [],
+  "title": [],
+  "canon": [],
+  "len": 33069
+ }
+}
