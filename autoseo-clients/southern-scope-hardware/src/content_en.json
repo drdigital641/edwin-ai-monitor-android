@@ -51,7 +51,15 @@
   "search_label": "Search this site",
   "search_ph": "Try: drill, ladder, spanner, hours",
   "search_none": "Nothing found. Call us and ask instead.",
-  "updated": "Facts checked"
+  "updated": "Facts checked",
+  "cap_front": "The shopfront at 40, Jalan Bakawali 37, Taman Johor Jaya. Photo: Google Maps.",
+  "cap_house": "The two-storey shophouse with the green Southern Scope Hardware signboard. Photo: Google Maps.",
+  "alt_front": "Southern Scope Hardware shopfront with green signboard and TOPTUL logo, Taman Johor Jaya",
+  "alt_house": "Southern Scope Hardware two-storey shophouse at dusk, Jalan Bakawali 37",
+  "toptul_h": "The brand on the signboard",
+  "toptul_p": "The shop signboard carries the TOPTUL logo and the line \"The mark of professional tools\". Call to ask which TOPTUL tools are on the shelf today.",
+  "find_h": "Look for the green signboard",
+  "reg": "Company no. (on signboard)"
  },
  "home": {
   "title": "Hardware & Tools Shop in Taman Johor Jaya, JB | Southern Scope",
@@ -319,6 +327,10 @@
    [
     "Phone",
     "07-353 1658"
+   ],
+   [
+    "Company no. (on signboard)",
+    "629373-T"
    ]
   ]
  },

@@ -51,7 +51,15 @@
   "search_label": "搜索本网站",
   "search_ph": "例如：钻头、梯子、扳手、营业时间",
   "search_none": "找不到结果。请致电我们直接询问。",
-  "updated": "资料已核实"
+  "updated": "资料已核实",
+  "cap_front": "位于 40, Jalan Bakawali 37, Taman Johor Jaya 的店面。照片：Google Maps。",
+  "cap_house": "挂着绿色 Southern Scope Hardware 招牌的两层店屋。照片：Google Maps。",
+  "alt_front": "Southern Scope Hardware 店面，绿色招牌与 TOPTUL 标志，Taman Johor Jaya",
+  "alt_house": "傍晚时分的 Southern Scope Hardware 两层店屋，Jalan Bakawali 37",
+  "toptul_h": "招牌上的品牌",
+  "toptul_p": "店铺招牌上印有 TOPTUL 标志和 \"The mark of professional tools\" 字样。欢迎来电询问今天店里有哪些 TOPTUL 工具。",
+  "find_h": "认准绿色招牌",
+  "reg": "公司编号（招牌所示）"
  },
  "home": {
   "title": "Taman Johor Jaya 五金工具店，JB | Southern Scope",
@@ -319,6 +327,10 @@
    [
     "电话",
     "07-353 1658"
+   ],
+   [
+    "公司编号（招牌所示）",
+    "629373-T"
    ]
   ]
  },

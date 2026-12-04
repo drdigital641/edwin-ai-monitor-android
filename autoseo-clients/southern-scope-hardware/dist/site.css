@@ -89,7 +89,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .hero .ctas .btn{flex:1 1 100%}
 .addr{display:flex;gap:8px;align-items:flex-start;font-size:.92rem;color:var(--soft);margin:10px 0 0}
 .addr .ic{margin-top:2px}
-.hero-art{max-width:330px;width:100%;justify-self:center}
+.hero-art{max-width:none;width:100%;justify-self:center}
 .cab{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 24px rgba(28,42,49,.28))}
 .cab .body{fill:var(--steel)}
 .cab .face{fill:#D9CBAE;stroke:rgba(28,42,49,.25)}
@@ -226,3 +226,12 @@ p{margin:0 0 1em;text-wrap:pretty}
 .dock .dock-map{flex:0 0 56px;color:#F2EADB;border-color:#F2EADB;padding:0}
 @media(min-width:900px){.dock{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* real photos (Google Maps), framed like a pinned tag */
+.photo{margin:0 0 22px;background:var(--manila-2);border:1px solid var(--line);border-radius:var(--r1);padding:8px;box-shadow:0 14px 28px -20px rgba(28,42,49,.5)}
+.photo img{display:block;width:100%;height:auto;border-radius:var(--r2)}
+.photo figcaption{font-size:.82rem;color:var(--soft);padding:8px 4px 2px}
+.hero-art .photo{margin:0;transform:rotate(-1deg)}
+.hero-art{max-width:none}
+@media(min-width:900px){.hero-art{max-width:560px}}
+@media(prefers-reduced-motion:no-preference){.hero-art .photo{animation:hang .9s cubic-bezier(.2,.8,.2,1) both .2s}@keyframes hang{from{transform:rotate(-4deg) translateY(-8px);opacity:0}to{transform:rotate(-1deg);opacity:1}}}

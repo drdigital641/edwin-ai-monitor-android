@@ -117,7 +117,7 @@ def biz(L):
     return {
         '@type': 'HardwareStore', '@id': golive.jsonld_id(CFG), 'name': FACTS['name'], 'alternateName': FACTS['short'],
         'description': C[c]['home']['desc'], 'url': absu(I18N.page_path(L, '')), 'telephone': FACTS['phone_e164'],
-        'image': CFG.og_image(),
+        'image': [CFG.og_image(), absu('photos/shopfront-1024.webp'), absu('photos/shophouse-1200.webp')],
         'address': {'@type': 'PostalAddress', 'streetAddress': FACTS['street'], 'postalCode': FACTS['postcode'],
                     'addressLocality': FACTS['city'], 'addressRegion': FACTS['state'], 'addressCountry': FACTS['country']},
         'openingHoursSpecification': spec, 'hasMap': maps_url(),
@@ -277,6 +277,21 @@ def cabinet(L):
             + ''.join(cells) + '</svg>')
 
 
+PHOTOS = {'shopfront': ((480, 234), (800, 391), (1024, 500)), 'shophouse': ((480, 240), (800, 400), (1200, 600))}
+
+
+def pic(L, name, eager=False, cls='photo'):
+    ui = C[L['code']]['ui']
+    sz = PHOTOS[name]
+    srcset = ', '.join(f"{u('photos/' + name + '-' + str(w) + '.webp')} {w}w" for w, h in sz)
+    w, h = sz[-1]
+    alt = ui['alt_front'] if name == 'shopfront' else ui['alt_house']
+    cap = ui['cap_front'] if name == 'shopfront' else ui['cap_house']
+    load = 'fetchpriority="high" loading="eager"' if eager else 'loading="lazy"'
+    return (f'<figure class="{cls}"><img src="{u("photos/" + name + "-" + str(sz[1][0]) + ".webp")}" srcset="{srcset}" sizes="(min-width: 900px) 520px, 100vw" '
+            f'width="{w}" height="{h}" alt="{E(alt)}" {load} decoding="async"><figcaption>{E(cap)}</figcaption></figure>')
+
+
 # ---------------------------------------------------------------- pages
 def page_home(L):
     c = L['code']; m = C[c]['home']; ui = C[c]['ui']
@@ -296,7 +311,7 @@ def page_home(L):
 <div class="ctas" data-hero-cta>{call(L, 'hero')}{wa(L, 'hero-wa', m['h1'])}<a class="btn btn-line" href="{maps_url()}" target="_blank" rel="noopener" data-cta="map" data-ref="hero-map">{ico('pin')}<span>{E(ui['map'])}</span></a></div>
 <p class="addr">{ico('pin')}<span>{E(FACTS['address_line'])}</span></p>
 </div>
-<div class="hero-art">{cabinet(L)}</div>
+<div class="hero-art">{pic(L, "shopfront", eager=True)}</div>
 </div></section>
 <section class="sec drawers-sec"><div class="wrap">
 <h2>{E(m['drawers_h2'])}</h2><p class="lede">{E(m['drawers_p'])}</p>
@@ -308,7 +323,7 @@ def page_home(L):
 </div></section>
 <section class="sec why-sec"><div class="wrap narrow"><h2>{E(m['why_h2'])}</h2>{''.join(f'<p>{E(p)}</p>' for p in m['why_paras'])}</div></section>
 <section class="sec visit-sec"><div class="wrap split">
-<div><h2>{E(m['visit_h2'])}</h2><p class="big-addr">{E(m['visit_p'])}</p>{dir_btns(L, 'home-visit')}</div>
+<div><h2>{E(m['visit_h2'])}</h2>{pic(L, 'shophouse')}<p class="big-addr">{E(m['visit_p'])}</p>{dir_btns(L, 'home-visit')}</div>
 <div><h2>{E(m['areas_h2'])}</h2><p>{E(m['areas_p'])}</p><div class="chips">{areas}</div></div>
 </div></section>
 <section class="sec"><div class="wrap narrow"><h2>{E(ui['faq_h'])}</h2>{faq_html(m['faq'])}</div></section>
@@ -326,6 +341,8 @@ def page_service(L, slug):
         secs += f'<section class="txt-block"><h2>{E(sec["h2"])}</h2>' + ''.join(f'<p>{E(p)}</p>' for p in sec['paras']) + (ticks(sec['list']) if sec.get('list') else '') + '</section>'
         if i == 0:
             secs += f'<div class="inline-call"><p>{E(ui["cta_p"])}</p>{call(L, slug + "-inline")}</div>'
+    if slug == 'tools':
+        secs = f'<section class="txt-block"><h2>{E(ui["toptul_h"])}</h2>{pic(L, "shopfront")}<p>{E(ui["toptul_p"])}</p></section>' + secs
     others = ''.join(f'<li><a href="{lp(L, o["slug"] + "/")}">{glyph(o["slug"], 28)}<span>{E(o["name"])}</span>{ico("chev")}</a></li>' for o in C[c]['services'] if o['slug'] != slug)
     body = f'''
 <section class="phead"><div class="wrap">{crumbs(L, trail)}
@@ -366,7 +383,7 @@ def page_area(L, slug):
 <div class="ctas">{call(L, 'area-' + slug)}{wa(L, 'area-' + slug + '-wa', a['h1'])}</div></div></section>
 <div class="wrap cols"><article class="main-col">
 <section class="txt-block"><h2>{E(ui['area_services_h'])}</h2><ul class="links svc-links">{svcs}</ul></section>
-<section class="txt-block"><h2>{E(ui['area_route_h'])}</h2><p>{E(a['route'])}</p><p class="big-addr">{E(FACTS['address_line'])}</p>{dir_btns(L, 'area-' + slug)}</section>
+<section class="txt-block"><h2>{E(ui['area_route_h'])}</h2>{pic(L, 'shopfront')}<p>{E(a['route'])}</p><p class="big-addr">{E(FACTS['address_line'])}</p>{dir_btns(L, 'area-' + slug)}</section>
 <section class="txt-block"><h2>{E(ui['area_tips_h'])}</h2><p>{E(a['tip'])}</p></section>
 </article><aside class="side"><div class="hours-card"><h2>{E(ui['hours_h'])}</h2>{hours_rows(L)}<p class="small">{E(ui['hours_note'])}</p></div>
 <div class="side-box"><h2>{E(ui['nav_areas'])}</h2><div class="chips">{near}</div></div></aside></div>{cta_band(L, 'area-' + slug + '-band')}'''
@@ -379,7 +396,7 @@ def page_about(L):
     facts = ''.join(f'<tr><th scope="row">{E(k)}</th><td>{E(v)}</td></tr>' for k, v in m['facts'])
     graph = [biz(L), {**webpage(L, 'about/', m['title']), '@type': 'AboutPage'}, crumbs_node(L, trail)]
     body = f'''<section class="phead"><div class="wrap">{crumbs(L, trail)}<h1>{E(m['h1'])}</h1></div></section>
-<div class="wrap cols"><article class="main-col"><section class="txt-block">{''.join(f'<p>{E(p)}</p>' for p in m['paras'])}</section></article>
+<div class="wrap cols"><article class="main-col">{pic(L, 'shopfront')}<section class="txt-block">{''.join(f'<p>{E(p)}</p>' for p in m['paras'])}</section>{pic(L, 'shophouse')}</article>
 <aside class="side"><div class="tag-card"><h2>{E(m['facts_h2'])}</h2><table class="facts">{facts}</table><p class="small">{E(ui['updated'])}: {TODAY}</p></div></aside></div>{cta_band(L, 'about-band')}'''
     return head(L, 'about/', m['title'], m['desc'], graph) + header(L, 'about/') + body + footer(L)
 
@@ -391,7 +408,7 @@ def page_contact(L):
     body = f'''<section class="phead"><div class="wrap">{crumbs(L, trail)}<h1>{E(m['h1'])}</h1><p class="lede">{E(m['lead'])}</p></div></section>
 <section class="sec"><div class="wrap split">
 <div class="hours-card"><h2>{E(ui['hours_h'])}</h2>{status_tag(L)}{hours_rows(L)}<p class="small">{E(ui['hours_note'])}</p></div>
-<div><h2>{E(ui['address_label'])}</h2><p class="big-addr">{E(FACTS['address_line'])}</p>{dir_btns(L, 'contact')}
+<div><h2>{E(ui['find_h'])}</h2>{pic(L, 'shopfront')}<h2>{E(ui['address_label'])}</h2><p class="big-addr">{E(FACTS['address_line'])}</p>{dir_btns(L, 'contact')}
 <h2>{E(ui['phone_label'])}</h2><p class="big-tel"><a href="tel:{FACTS['phone_e164']}" data-cta="call" data-ref="contact-number" class="tnum">{E(FACTS['phone_display'])}</a></p>
 <h2>{E(m['tips_h2'])}</h2>{ticks(m['tips'])}</div>
 </div></section>'''
@@ -472,7 +489,7 @@ def make_images():
                 tw = d.textlength(labels[k], font=lf); d.text((bx + 83 - tw / 2, by + 24), labels[k], font=lf, fill='#1C2A31')
             d.rounded_rectangle((bx + 53, by + 88, bx + 113, by + 102), 7, fill='#1C2A31')
             k += 1
-    o.save(os.path.join(DIST, 'images', 'og.jpg'), 'JPEG', quality=86, optimize=True, progressive=True)
+    shutil.copy(os.path.join(HERE, 'photos', 'og-photo.jpg'), os.path.join(DIST, 'images', 'og.jpg'))  # real shopfront (Google Maps), 1200x630
 
 
 def build():
@@ -484,6 +501,7 @@ def build():
     cta = open('/mnt/project-files/templates/new-site-starter/p1-cta.js').read().replace("var SITE='SLUG'", f"var SITE='{FACTS['slug']}'")
     assert f"var SITE='{FACTS['slug']}'" in cta
     open(os.path.join(DIST, 'p1-cta.js'), 'w').write(cta)
+    shutil.copytree(os.path.join(HERE, 'photos'), os.path.join(DIST, 'photos'), ignore=shutil.ignore_patterns('og-photo.jpg'))
     make_images()
     V.update(css=vhash(os.path.join(DIST, 'site.css')), js=vhash(os.path.join(DIST, 'site.js')), cta=vhash(os.path.join(DIST, 'p1-cta.js')),
              fav=vhash(os.path.join(DIST, 'img/favicon.svg')), touch=vhash(os.path.join(DIST, 'img/apple-touch-icon.png')))

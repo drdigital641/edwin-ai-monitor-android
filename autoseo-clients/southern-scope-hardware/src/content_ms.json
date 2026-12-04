@@ -51,7 +51,15 @@
   "search_label": "Cari dalam laman ini",
   "search_ph": "Cuba: gerudi, tangga, spanar, waktu",
   "search_none": "Tiada hasil. Sila telefon kami dan tanya terus.",
-  "updated": "Fakta telah disemak"
+  "updated": "Fakta telah disemak",
+  "cap_front": "Hadapan kedai di 40, Jalan Bakawali 37, Taman Johor Jaya. Foto: Google Maps.",
+  "cap_house": "Rumah kedai dua tingkat dengan papan tanda hijau Southern Scope Hardware. Foto: Google Maps.",
+  "alt_front": "Hadapan kedai Southern Scope Hardware dengan papan tanda hijau dan logo TOPTUL, Taman Johor Jaya",
+  "alt_house": "Rumah kedai dua tingkat Southern Scope Hardware waktu senja, Jalan Bakawali 37",
+  "toptul_h": "Jenama pada papan tanda",
+  "toptul_p": "Papan tanda kedai memaparkan logo TOPTUL dan ayat \"The mark of professional tools\". Hubungi kami untuk bertanya alat TOPTUL yang ada di rak hari ini.",
+  "find_h": "Cari papan tanda hijau",
+  "reg": "No. syarikat (pada papan tanda)"
  },
  "home": {
   "title": "Kedai Perkakasan & Peralatan di Taman Johor Jaya, JB | Southern Scope",
@@ -319,6 +327,10 @@
    [
     "Telefon",
     "07-353 1658"
+   ],
+   [
+    "No. syarikat (pada papan tanda)",
+    "629373-T"
    ]
   ]
  },
