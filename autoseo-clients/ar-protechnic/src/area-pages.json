@@ -1,0 +1,267 @@
+{
+ "client_id": "ar-protechnic",
+ "country": "MY",
+ "domain": "",
+ "translations_required": true,
+ "business": {
+  "name": "AR Protechnic Sdn Bhd",
+  "address": "16, Jalan 6/118c, Desa Tun Razak",
+  "town": "Kuala Lumpur",
+  "state": "Wilayah Persekutuan Kuala Lumpur",
+  "schema_type": "AutoRepair"
+ },
+ "pages": [
+  {
+   "slug": "cheras",
+   "url_path": "areas/cheras/",
+   "service": "Car repair",
+   "area": "Cheras",
+   "distance_km": 1.2,
+   "title": "Car Repair & Diagnostics near Cheras, KL | AR Protechnic",
+   "meta_description": "Car repair, laptop diagnostics and servicing for Cheras drivers, minutes away in Desa Tun Razak. Call AR Protechnic on 03-9174 3700.",
+   "h1": "Car repair near Cheras",
+   "intro": "Cheras is right next door to our workshop in Desa Tun Razak. Cheras drivers come to us when a warning light, a rough engine or an electrical fault needs a proper diagnosis rather than another guess.",
+   "directions": "From Cheras, head for Desa Tun Razak and Jalan 6/118c. The quickest route depends on where in Cheras you start and on traffic, so tap Waze or Google Maps on this page for live directions.",
+   "services_offered": [
+    "Car diagnostics",
+    "Hard-to-fix car problems",
+    "Car servicing and maintenance",
+    "Mercedes and BMW repair",
+    "Older cars and 4x4s"
+   ],
+   "whatsapp_text": "Tell us the car, the year and what it is doing. We will tell you if we can help.",
+   "translations": {
+    "ms": {
+     "h1": "Baiki kereta dekat Cheras"
+    },
+    "zh": {
+     "h1": "蕉赖附近的汽车维修"
+    }
+   }
+  },
+  {
+   "slug": "bandar-tun-razak",
+   "url_path": "areas/bandar-tun-razak/",
+   "service": "Car repair",
+   "area": "Bandar Tun Razak",
+   "distance_km": 1.5,
+   "title": "Car Workshop near Bandar Tun Razak, KL | AR Protechnic",
+   "meta_description": "A car workshop for Bandar Tun Razak drivers: diagnostics, hard-to-fix faults and servicing in neighbouring Desa Tun Razak. Call 03-9174 3700.",
+   "h1": "Car workshop near Bandar Tun Razak",
+   "intro": "Bandar Tun Razak is our neighbour. Drivers from its housing areas and flats bring their cars to us in Desa Tun Razak for diagnostics, repairs and regular servicing.",
+   "directions": "Our workshop is in Desa Tun Razak, just beside Bandar Tun Razak. Use the Waze or Google Maps button for a route from your street at the time you leave.",
+   "services_offered": [
+    "Car diagnostics",
+    "Hard-to-fix car problems",
+    "Car servicing and maintenance",
+    "Mercedes and BMW repair",
+    "Older cars and 4x4s"
+   ],
+   "whatsapp_text": "Tell us the car, the year and what it is doing. We will tell you if we can help.",
+   "translations": {
+    "ms": {
+     "h1": "Bengkel kereta dekat Bandar Tun Razak"
+    },
+    "zh": {
+     "h1": "Bandar Tun Razak 附近的修车厂"
+    }
+   }
+  },
+  {
+   "slug": "bandar-sri-permaisuri",
+   "url_path": "areas/bandar-sri-permaisuri/",
+   "service": "Car repair",
+   "area": "Bandar Sri Permaisuri",
+   "distance_km": 2.7,
+   "title": "Car Repair near Bandar Sri Permaisuri | AR Protechnic",
+   "meta_description": "Diagnostics, repairs and servicing for Bandar Sri Permaisuri drivers at our Desa Tun Razak workshop, a short drive away. Call 03-9174 3700.",
+   "h1": "Car repair near Bandar Sri Permaisuri",
+   "intro": "From Bandar Sri Permaisuri it is a short drive to our Desa Tun Razak workshop. Bring the car when a fault needs finding, or when it is simply time for a service.",
+   "directions": "Drive towards Desa Tun Razak and Jalan 6/118c. Tap Waze or Google Maps on this page for turn-by-turn directions from your starting point.",
+   "services_offered": [
+    "Car diagnostics",
+    "Hard-to-fix car problems",
+    "Car servicing and maintenance",
+    "Mercedes and BMW repair",
+    "Older cars and 4x4s"
+   ],
+   "whatsapp_text": "Tell us the car, the year and what it is doing. We will tell you if we can help.",
+   "translations": {
+    "ms": {
+     "h1": "Baiki kereta dekat Bandar Sri Permaisuri"
+    },
+    "zh": {
+     "h1": "Bandar Sri Permaisuri 附近的汽车维修"
+    }
+   }
+  },
+  {
+   "slug": "salak-selatan",
+   "url_path": "areas/salak-selatan/",
+   "service": "Car repair",
+   "area": "Salak Selatan",
+   "distance_km": 3.6,
+   "title": "Car Workshop near Salak Selatan, KL | AR Protechnic",
+   "meta_description": "Car diagnostics and repair for Salak Selatan drivers at AR Protechnic, Desa Tun Razak. Root cause first, then the fix. Call 03-9174 3700.",
+   "h1": "Car workshop near Salak Selatan",
+   "intro": "Salak Selatan drivers come to our workshop in Desa Tun Razak for diagnosis of faults that keep coming back, and for repairs done once, properly.",
+   "directions": "From Salak Selatan, head east towards Bandar Tun Razak and Desa Tun Razak. Use the Waze or Google Maps button here for live directions.",
+   "services_offered": [
+    "Car diagnostics",
+    "Hard-to-fix car problems",
+    "Car servicing and maintenance",
+    "Mercedes and BMW repair",
+    "Older cars and 4x4s"
+   ],
+   "whatsapp_text": "Tell us the car, the year and what it is doing. We will tell you if we can help.",
+   "translations": {
+    "ms": {
+     "h1": "Bengkel kereta dekat Salak Selatan"
+    },
+    "zh": {
+     "h1": "沙叻南附近的修车厂"
+    }
+   }
+  },
+  {
+   "slug": "sri-petaling",
+   "url_path": "areas/sri-petaling/",
+   "service": "Car repair",
+   "area": "Sri Petaling",
+   "distance_km": 4.8,
+   "title": "Car Repair & Servicing near Sri Petaling | AR Protechnic",
+   "meta_description": "Sri Petaling drivers: car diagnostics, repairs and servicing at AR Protechnic in nearby Desa Tun Razak, KL. Call 03-9174 3700.",
+   "h1": "Car repair and servicing near Sri Petaling",
+   "intro": "Sri Petaling is a short drive from our Desa Tun Razak workshop. Drivers from the area bring us their cars for servicing, diagnostics and stubborn faults.",
+   "directions": "From Sri Petaling, drive east towards Desa Tun Razak. The quickest way changes with traffic, so tap Waze or Google Maps here for live directions.",
+   "services_offered": [
+    "Car diagnostics",
+    "Hard-to-fix car problems",
+    "Car servicing and maintenance",
+    "Mercedes and BMW repair",
+    "Older cars and 4x4s"
+   ],
+   "whatsapp_text": "Tell us the car, the year and what it is doing. We will tell you if we can help.",
+   "translations": {
+    "ms": {
+     "h1": "Baiki dan servis kereta dekat Sri Petaling"
+    },
+    "zh": {
+     "h1": "大城堡附近的汽车维修与保养"
+    }
+   }
+  },
+  {
+   "slug": "bukit-jalil",
+   "url_path": "areas/bukit-jalil/",
+   "service": "Car repair",
+   "area": "Bukit Jalil",
+   "distance_km": 4.8,
+   "title": "Car Workshop near Bukit Jalil, KL | AR Protechnic",
+   "meta_description": "Mercedes, BMW and everyday car repair for Bukit Jalil drivers at AR Protechnic, Desa Tun Razak. Laptop diagnostics. Call 03-9174 3700.",
+   "h1": "Car workshop near Bukit Jalil",
+   "intro": "Bukit Jalil drivers, including owners of Mercedes and BMW models, come to our Desa Tun Razak workshop for laptop diagnostics and repairs with clear advice on parts.",
+   "directions": "From Bukit Jalil, head north-east towards Sri Petaling and on to Desa Tun Razak. Tap Waze or Google Maps on this page for directions that follow live traffic.",
+   "services_offered": [
+    "Car diagnostics",
+    "Hard-to-fix car problems",
+    "Car servicing and maintenance",
+    "Mercedes and BMW repair",
+    "Older cars and 4x4s"
+   ],
+   "whatsapp_text": "Tell us the car, the year and what it is doing. We will tell you if we can help.",
+   "translations": {
+    "ms": {
+     "h1": "Bengkel kereta dekat Bukit Jalil"
+    },
+    "zh": {
+     "h1": "武吉加里尔附近的修车厂"
+    }
+   }
+  },
+  {
+   "slug": "balakong",
+   "url_path": "areas/balakong/",
+   "service": "Car repair",
+   "area": "Balakong",
+   "distance_km": 5.7,
+   "title": "Car Repair near Balakong | AR Protechnic, Desa Tun Razak",
+   "meta_description": "Car diagnostics, repairs and servicing for Balakong drivers at AR Protechnic, Desa Tun Razak, Kuala Lumpur. Call 03-9174 3700.",
+   "h1": "Car repair near Balakong",
+   "intro": "Balakong is a short drive south of our Desa Tun Razak workshop. Drivers from the area come to us for servicing and for faults that need careful diagnosis.",
+   "directions": "From Balakong, head north towards Cheras and Desa Tun Razak. Tap Waze or Google Maps here for the current fastest route.",
+   "services_offered": [
+    "Car diagnostics",
+    "Hard-to-fix car problems",
+    "Car servicing and maintenance",
+    "Mercedes and BMW repair",
+    "Older cars and 4x4s"
+   ],
+   "whatsapp_text": "Tell us the car, the year and what it is doing. We will tell you if we can help.",
+   "translations": {
+    "ms": {
+     "h1": "Baiki kereta dekat Balakong"
+    },
+    "zh": {
+     "h1": "Balakong 附近的汽车维修"
+    }
+   }
+  },
+  {
+   "slug": "ampang",
+   "url_path": "areas/ampang/",
+   "service": "Car repair",
+   "area": "Ampang",
+   "distance_km": 8.6,
+   "title": "Car Diagnostics for Ampang Drivers | AR Protechnic, KL",
+   "meta_description": "Ampang drivers: laptop car diagnostics and repairs for hard-to-fix faults at AR Protechnic, Desa Tun Razak, KL. Call 03-9174 3700.",
+   "h1": "Car diagnostics for Ampang drivers",
+   "intro": "Ampang drivers make the trip to Desa Tun Razak when a fault has resisted other repairs. We read the car with a laptop and test until we find the cause.",
+   "directions": "From Ampang, head south towards Cheras and Desa Tun Razak. Use the Waze or Google Maps button here for live directions at the time you leave.",
+   "services_offered": [
+    "Car diagnostics",
+    "Hard-to-fix car problems",
+    "Car servicing and maintenance",
+    "Mercedes and BMW repair",
+    "Older cars and 4x4s"
+   ],
+   "whatsapp_text": "Tell us the car, the year and what it is doing. We will tell you if we can help.",
+   "translations": {
+    "ms": {
+     "h1": "Diagnostik kereta untuk pemandu Ampang"
+    },
+    "zh": {
+     "h1": "安邦车主的汽车诊断"
+    }
+   }
+  },
+  {
+   "slug": "kajang",
+   "url_path": "areas/kajang/",
+   "service": "Car repair",
+   "area": "Kajang",
+   "distance_km": 11.6,
+   "title": "Car Repair for Kajang Drivers | AR Protechnic",
+   "meta_description": "Kajang drivers: diagnostics and repair for stubborn car faults and older cars at AR Protechnic, Desa Tun Razak, KL. Call 03-9174 3700.",
+   "h1": "Car repair for Kajang drivers",
+   "intro": "From Kajang, drivers bring their older cars and stubborn faults to our Desa Tun Razak workshop, where the diagnosis comes before any parts are ordered.",
+   "directions": "From Kajang, head north-west towards Cheras and Desa Tun Razak. Tap Waze or Google Maps on this page for the current route.",
+   "services_offered": [
+    "Car diagnostics",
+    "Hard-to-fix car problems",
+    "Car servicing and maintenance",
+    "Mercedes and BMW repair",
+    "Older cars and 4x4s"
+   ],
+   "whatsapp_text": "Tell us the car, the year and what it is doing. We will tell you if we can help.",
+   "translations": {
+    "ms": {
+     "h1": "Baiki kereta untuk pemandu Kajang"
+    },
+    "zh": {
+     "h1": "加影车主的汽车维修"
+    }
+   }
+  }
+ ]
+}
