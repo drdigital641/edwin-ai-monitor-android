@@ -15,12 +15,7 @@
   "acceptsCashOnly": false,
   "acceptsNfc": true
  },
- "parkingOptions": {
-  "freeParkingLot": true,
-  "paidParkingLot": true,
-  "freeStreetParking": true,
-  "paidStreetParking": true
- },
+ "parkingOptions": null,
  "editorialSummary": null,
  "weekdayDescriptions": [
   "Monday: 9:00 AM – 7:00 PM",
@@ -33,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention OBU installation, including on a Volkswagen Beetle, WhatsApp bookings, help on where to place the display and a window switch fix.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-04",
  "place_id": "ChIJHbVp2m0X2jERlK_LsynvcPQ",
  "source": "google_places"
 }

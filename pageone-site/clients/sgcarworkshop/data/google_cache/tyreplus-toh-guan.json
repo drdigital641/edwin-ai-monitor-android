@@ -11,7 +11,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 1012,
+ "userRatingCount": 1021,
  "websiteUri": "https://citytyre.com.sg/tyre-shop-toh-guan/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -39,7 +39,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention fast tyre changes, help choosing tyres, tyre rotation and balancing, puncture checks at no charge when no repair was needed, and servicing without hard selling.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-04",
  "place_id": "ChIJD_wOam0Q2jER7y3mdgDACzQ",
  "source": "google_places"
 }

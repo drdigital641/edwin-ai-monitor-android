@@ -4,13 +4,13 @@
  "types": [
   "car_repair",
   "auto_parts_store",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 798,
+ "userRatingCount": 808,
  "websiteUri": "http://www.ttmotorsport.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention wheel bearing and shock absorber replacement, accurate diagnosis of overheating and coolant leaks, major engine work such as camshaft and valves, and help arranging a tow truck.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-04",
  "place_id": "ChIJ-doX7aAR2jER9p7xbECMjhk",
  "source": "google_places"
 }

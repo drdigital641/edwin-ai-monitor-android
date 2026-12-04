@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 33,
+ "userRatingCount": 34,
  "websiteUri": "https://www.facebook.com/Teutonicautohaus/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention quick, accurate fault finding, a clean workshop and servicing for an older Porsche Boxster.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-04",
  "place_id": "ChIJMdDVNSgX2jERC3BsC8lP_Vk",
  "source": "google_places"
 }

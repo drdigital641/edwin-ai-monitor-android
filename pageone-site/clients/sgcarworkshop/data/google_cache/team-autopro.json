@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 111,
+ "userRatingCount": 117,
  "websiteUri": "http://teamauto.sg/",
  "paymentOptions": {
   "acceptsDebitCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention honest servicing advice with no pressure to spend, patient explanations, and help with towing and insurance claims after accidents.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-04",
  "place_id": "ChIJd7BpB7cX2jERMmhRbyUQ8vo",
  "source": "google_places"
 }

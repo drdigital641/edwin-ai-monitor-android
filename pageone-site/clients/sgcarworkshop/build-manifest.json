@@ -6,8 +6,8 @@
    "featured": 13,
    "verified": 2
   },
-  "held_noindex": 86,
-  "published": 486
+  "held_noindex": 87,
+  "published": 485
  },
  "free_count": {
   "areas/admiralty-street/": 2,
@@ -319,6 +319,7 @@
   "workshops/teo-lee-automotive-service/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/thumbs-motor-trade/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/trident-auto-service-centre/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
+  "workshops/tts-eurocars-service-centre/": "held: closed on Google (businessStatus CLOSED_PERMANENTLY, checked 2026-12-04); listed, noindex (closed-on-Google rule, Edwin 4 Dec 2026)",
   "workshops/unimotor-company/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/v3-automotives/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/vantage-automotive-bukit-timah/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
@@ -973,7 +974,6 @@
   "workshops/tt-motorsport-ubi-car-service/",
   "workshops/ttag-motor/",
   "workshops/ttk-automotive/",
-  "workshops/tts-eurocars-service-centre/",
   "workshops/tts-performance-auto/",
   "workshops/tyreplus-toh-guan/",
   "workshops/u-auto-care/",

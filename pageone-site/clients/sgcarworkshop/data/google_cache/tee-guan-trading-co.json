@@ -5,9 +5,9 @@
   "car_repair",
   "tire_shop",
   "auto_parts_store",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.4,
@@ -31,7 +31,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention tyre changes, rotation and puncture repair at competitive rates, help with dead batteries, and car servicing.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-04",
  "place_id": "ChIJzYJrWugR2jERkKjxLAj0L2k",
  "source": "google_places"
 }

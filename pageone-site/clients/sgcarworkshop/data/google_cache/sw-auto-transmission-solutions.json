@@ -3,9 +3,9 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.9,
@@ -25,7 +25,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention gearbox overhauls, including on older cars, honest advice without upselling, and a clean, tidy workshop.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-04",
  "place_id": "ChIJbVUuGSQX2jERyYUHyz7tcZM",
  "source": "google_places"
 }
