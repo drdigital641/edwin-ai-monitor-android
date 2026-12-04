@@ -5,13 +5,13 @@
   "tire_shop",
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 509,
+ "userRatingCount": 531,
  "websiteUri": "https://www.facebook.com/profile.php?id=61551096598963",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -39,7 +39,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention tyre replacement with detailed advice on tyre models, brake caliper swaps, servicing, and a comfortable waiting lounge with drinks.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJB4OucAAT2jER1scLxha_TQg",
  "source": "google_places"
 }

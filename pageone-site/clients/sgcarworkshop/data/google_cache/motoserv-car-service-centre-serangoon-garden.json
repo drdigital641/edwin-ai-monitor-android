@@ -2,19 +2,20 @@
  "businessStatus": "OPERATIONAL",
  "primaryType": "car_repair",
  "types": [
-  "car_repair",
   "tire_shop",
   "auto_parts_store",
-  "store",
+  "car_repair",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
- "rating": 4.5,
- "userRatingCount": 37,
- "websiteUri": "https://motoserv.sg/products/car-servicing-in-singapore/",
+ "rating": 4.6,
+ "userRatingCount": 38,
+ "websiteUri": "https://motoserv.sg/car-servicing-serangoon-garden/",
  "paymentOptions": {
   "acceptsDebitCards": true,
+  "acceptsCashOnly": false,
   "acceptsNfc": true
  },
  "parkingOptions": null,
@@ -30,7 +31,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a small workshop in a petrol station, servicing where you can bring your own oil, tyre changes and an aircon fix cheaper than first quoted. One customer felt repair and parts prices were high.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJq6rqNRc92jER0LvOX3nkkWg",
  "source": "google_places"
 }

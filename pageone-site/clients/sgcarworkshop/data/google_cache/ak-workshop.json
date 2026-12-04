@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 46,
+ "userRatingCount": 47,
  "websiteUri": "https://akworkshop.com/",
  "paymentOptions": {
   "acceptsNfc": true
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention long-time servicing since 2012, suspension noise fixed for less than another quote, magic collar installs, BMW work and repairs on an older Porsche Boxster.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJfTttsFgW2jERa2wbnC9ozXI",
  "source": "google_places"
 }

@@ -15,10 +15,7 @@
   "acceptsDebitCards": true,
   "acceptsNfc": true
  },
- "parkingOptions": {
-  "freeParkingLot": true,
-  "freeStreetParking": true
- },
+ "parkingOptions": null,
  "editorialSummary": null,
  "weekdayDescriptions": [
   "Monday: 10:00 AM – 7:00 PM",
@@ -31,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention friendly, honest service with no pushy upselling, fair prices, aircon work and BMW and Mercedes-Benz know-how.",
- "fetched_at": "2026-11-02",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJQQbLL0wV2jER934RM34L1mA",
  "source": "google_places"
 }

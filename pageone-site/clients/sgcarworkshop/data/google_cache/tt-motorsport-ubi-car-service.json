@@ -4,23 +4,20 @@
  "types": [
   "car_repair",
   "auto_parts_store",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 451,
+ "userRatingCount": 456,
  "websiteUri": "https://www.ttmotorsport.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
   "acceptsDebitCards": true,
   "acceptsNfc": true
  },
- "parkingOptions": {
-  "paidParkingLot": true,
-  "paidStreetParking": true
- },
+ "parkingOptions": null,
  "editorialSummary": null,
  "weekdayDescriptions": [
   "Monday: 9:00 AM – 7:00 PM",
@@ -33,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention brake pad, transmission fluid and stabiliser link work, updates during the job and fast turnaround.",
- "fetched_at": "2026-11-02",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJ5b6ViVIZ2jERzLHs7_RsyQ0",
  "source": "google_places"
 }

@@ -536,7 +536,9 @@ def home():
         if not es:
             continue
         rest += [hcard(e) for e in es[HOME_N:]]
-        more = ('<p class="hg-more"><button type="button" class="btn sm" data-hg-more>Show all %d</button></p>' % len(es)) if len(es) > HOME_N else ''
+        # Edwin 4 Dec 2026: "Show all N" counts this group only (Basic 557 of the 572 listed), so the button names its group.
+        # dir.js rewrites the button text with the filtered count; the group name is a CSS ::after from data-of, so it stays.
+        more = ('<p class="hg-more"><button type="button" class="btn sm" data-hg-more data-of=" %s">Show all %d</button></p>' % (E(label), len(es))) if len(es) > HOME_N else ''
         groups.append('<div class="hg" data-hg="%s"><h3 class="hg-h">%s <small>%d</small></h3><p class="fine hg-n">%s</p><div class="grid">%s</div>%s</div>' % (
             g, E(label), len(es), E(note), ''.join(hcard(e) for e in es[:HOME_N]), more))
     # Page size (Edwin 6 Nov 2026): only the cards shown first are in the HTML; the rest load from assets/cards.json.

@@ -48,7 +48,9 @@ def bad_sources(log, g):
     for u in urls:
         if not u.startswith('http') or 'google.com/maps' in u: continue
         h = up.urlparse(u).netloc.lower().removeprefix('www.')
-        if SOCIAL.search(u) or not host or h != host: out.append(u)
+        old = (g or {}).get('websiteUri_card_source') or ''   # 4 Dec 2026: site Google listed when the card was written (cache refresh keeps it)
+        oh = up.urlparse(old).netloc.lower().removeprefix('www.') if old and not SOCIAL.search(old) else None
+        if SOCIAL.search(u) or not (host or oh) or h not in (host, oh): out.append(u)
     return out
 
 

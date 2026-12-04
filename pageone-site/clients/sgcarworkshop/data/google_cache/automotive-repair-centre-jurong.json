@@ -4,13 +4,13 @@
  "types": [
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 382,
+ "userRatingCount": 396,
  "websiteUri": "https://automotiverepaircentre.com.sg/",
  "paymentOptions": {
   "acceptsCreditCards": false
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention accident repair handled through the other party’s insurance, help with accident reports, clear and timely updates, and cars returned within the promised time.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJ3XHeh1IR2jER5sUoA10jTCQ",
  "source": "google_places"
 }

@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.6,
- "userRatingCount": 101,
+ "userRatingCount": 102,
  "websiteUri": "http://www.merlinmotorworks.com/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention long-running servicing and maintenance, on-time delivery and a free car wash after repairs.",
- "fetched_at": "2026-11-02",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJ_cbOsFgW2jER9GL91QCOAcc",
  "source": "google_places"
 }

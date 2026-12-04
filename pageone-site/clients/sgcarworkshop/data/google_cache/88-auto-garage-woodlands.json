@@ -8,8 +8,8 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 312,
- "websiteUri": "http://88auto.sg/",
+ "userRatingCount": 317,
+ "websiteUri": "https://bgcarworkshop.com/",
  "paymentOptions": {
   "acceptsCreditCards": true,
   "acceptsDebitCards": true,
@@ -28,7 +28,8 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a test drive before repairs, battery replacement on a continental car at the quoted WhatsApp price, sourcing a used aircon compressor, and fixing noisy aircon.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJNWvL0YYT2jERyf5Gg3OX8kQ",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri_card_source": "http://88auto.sg/"
 }

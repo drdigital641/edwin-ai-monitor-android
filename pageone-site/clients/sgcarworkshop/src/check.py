@@ -702,6 +702,11 @@ def _count_gate():
     six = json.loads(rd('assets/search-index.json') or '{"items": []}')['items']
     prof = {i['u'].split('/')[2] for i in six if i.get('t') == 'page' and i['u'].startswith('/workshops/')}
     groups = [int(x) for x in re.findall(r'<h3 class="hg-h">[^<]*<small>(\d+)</small>', home_h)]
+    # Edwin 4 Dec 2026: each "Show all N" button counts its own group, names it (data-of), and the group totals add up to N.
+    for m in re.finditer(r'<div class="hg" data-hg="([a-z]+)"><h3 class="hg-h">([^<]*)<small>(\d+)</small>.*?(?=<div class="hg" data-hg=|</section>)', home_h, re.S):
+        btn = re.search(r'<button[^>]*data-hg-more([^>]*)>Show all (\d+)</button>', m.group(0))
+        if btn and (int(btn.group(2)) != int(m.group(3)) or 'data-of=" %s"' % m.group(2).strip() not in btn.group(1)):
+            print('COUNT: homepage %s button says Show all %s but the group total is %s, or it does not name the group' % (m.group(1), btn.group(2), m.group(3))); bad += 1
     shows = {g: int(k) for g, k in re.findall(r'<div class="hg" data-hg="([a-z]+)">.*?(?:data-hg-more>Show all (\d+)</button>|</div></div>)', home_h, re.S) if k}
     for label, got in (('unique A to Z slugs', len(az)), ('unique homepage inline + cards*.json slugs', len(set(inline) | set(shard))),
                        ('search-index workshop profiles', len(prof)), ('sum of homepage group totals', sum(groups))):

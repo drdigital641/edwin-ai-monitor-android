@@ -3,9 +3,9 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.9,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention an honest owner, cost-saving fixes, engine oil service packages and checks that only flag worn parts.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJS3wAxgUT2jERCjQTdwaqPhU",
  "source": "google_places"
 }

@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 391,
+ "userRatingCount": 401,
  "websiteUri": "https://www.sinhenglong.com/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention body repair and spray painting, accident resprays, wrap removal with a full respray, and clear explanations of the work and downtime.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJ4WDTjfkW2jER2zGcJTlAdGY",
  "source": "google_places"
 }

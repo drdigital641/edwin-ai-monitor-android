@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 249,
+ "userRatingCount": 251,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention aircon repair, oil leak and driveshaft joint work, transmission fluid change and walk-in repairs.",
- "fetched_at": "2026-11-02",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJzSNHYtkF2jERYh-da8Pom34",
  "source": "google_places"
 }

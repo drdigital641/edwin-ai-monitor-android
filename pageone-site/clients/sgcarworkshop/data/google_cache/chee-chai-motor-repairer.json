@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 3.8,
- "userRatingCount": 38,
+ "userRatingCount": 37,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention photos of old parts after removal, calls to explain before work goes ahead, and open pricing. Some customers felt pushed on extra brake work or follow-up visits.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJedZ_eosR2jERD0YpUilf6No",
  "source": "google_places"
 }

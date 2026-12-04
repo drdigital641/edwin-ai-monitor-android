@@ -5,9 +5,9 @@
   "car_repair",
   "tire_shop",
   "auto_parts_store",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.3,
@@ -31,7 +31,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention patient fault finding, photos and videos during the work, a reconditioned gearbox swap for a lurching car and air mass sensor faults.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJ9Z4cQ2AU2jER7fjTojfcUBA",
  "source": "google_places"
 }

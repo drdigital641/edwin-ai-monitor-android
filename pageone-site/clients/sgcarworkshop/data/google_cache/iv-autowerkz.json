@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 38,
+ "userRatingCount": 44,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention clear explanations of what needs attention, a turbo problem fixed, and help with Vicom inspection, minor repairs and touch-ups.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJ1y4Mjt8V2jERDRlVHyuJQ8k",
  "source": "google_places"
 }

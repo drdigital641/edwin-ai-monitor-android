@@ -5,10 +5,10 @@
   "car_repair",
   "chauffeur_service",
   "auto_parts_store",
-  "store",
   "transportation_service",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.7,
@@ -32,7 +32,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention detailed routine servicing without hard selling, clear explanations of what the car needs, and checks on vans as well as cars. One customer had to return several times after a wheel alignment and suspension job.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJTyADmMIX2jERHfnASWGhRaM",
  "source": "google_places"
 }

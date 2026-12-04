@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 523,
+ "userRatingCount": 543,
  "websiteUri": "http://sgcarservices.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a Mercedes-Benz focus, servicing with no hidden costs and personal updates from the owner, and fixing an ABS problem on a Honda.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJUVoH1_ET2jERXNVSzxx-J-I",
  "source": "google_places"
 }

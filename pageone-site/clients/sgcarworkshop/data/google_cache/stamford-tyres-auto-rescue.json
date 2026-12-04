@@ -1,5 +1,5 @@
 {
- "businessStatus": "OPERATIONAL",
+ "businessStatus": "CLOSED_PERMANENTLY",
  "primaryType": "car_repair",
  "types": [
   "car_repair",
@@ -13,18 +13,10 @@
  "paymentOptions": null,
  "parkingOptions": null,
  "editorialSummary": null,
- "weekdayDescriptions": [
-  "Monday: Open 24 hours",
-  "Tuesday: Open 24 hours",
-  "Wednesday: Open 24 hours",
-  "Thursday: Open 24 hours",
-  "Friday: Open 24 hours",
-  "Saturday: Open 24 hours",
-  "Sunday: Open 24 hours"
- ],
+ "weekdayDescriptions": null,
  "review_count_seen": 4,
  "review_themes": "Customers on Google Maps mention a recovery van fixing a puncture on site within 30 minutes.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJCfZI6NoX2jERRGUvhb7Sc44",
  "source": "google_places"
 }

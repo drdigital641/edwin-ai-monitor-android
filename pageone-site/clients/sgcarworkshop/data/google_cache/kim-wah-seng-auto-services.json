@@ -7,8 +7,8 @@
   "service",
   "establishment"
  ],
- "rating": 4.5,
- "userRatingCount": 38,
+ "rating": 4.4,
+ "userRatingCount": 39,
  "websiteUri": "http://www.kws.sg/",
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention problems other shops could not find, engine noise fixed, a quick battery call-out, WhatsApp bookings and drinks in the waiting area.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJN8B1VMgX2jERdSuZJFYw3Yc",
  "source": "google_places"
 }

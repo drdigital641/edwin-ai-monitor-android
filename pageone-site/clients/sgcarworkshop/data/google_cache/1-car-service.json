@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 1857,
+ "userRatingCount": 1896,
  "websiteUri": "https://1car.sg/visit/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -16,12 +16,7 @@
   "acceptsCashOnly": false,
   "acceptsNfc": true
  },
- "parkingOptions": {
-  "freeParkingLot": true,
-  "paidParkingLot": true,
-  "freeStreetParking": true,
-  "paidStreetParking": true
- },
+ "parkingOptions": null,
  "editorialSummary": null,
  "weekdayDescriptions": [
   "Monday: 9:00 AM – 6:00 PM",
@@ -34,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention careful diagnosis, clear updates and photos of worn parts before any work starts. Several mention Audi and Volvo cars, with jobs such as servicing, oil leaks, brakes, radiator fans and walnut blasting.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJXVIocowT2jERwhjNXdeHQn4",
  "source": "google_places"
 }

@@ -7,8 +7,8 @@
   "service",
   "establishment"
  ],
- "rating": 5,
- "userRatingCount": 4,
+ "rating": 4.2,
+ "userRatingCount": 5,
  "websiteUri": "https://www.bestautosg.com/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 4,
  "review_themes": "Customers on Google Maps mention car aircon repair and trustworthy, value-for-money advice.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJEQMT538R2jERrTz9nSfuPXA",
  "source": "google_places"
 }

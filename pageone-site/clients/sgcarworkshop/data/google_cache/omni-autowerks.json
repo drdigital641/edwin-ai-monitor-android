@@ -5,9 +5,9 @@
   "electronics_store",
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 3.9,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention mechanics who explain what is urgent and what can wait, and fair prices. Only 7 people have rated it so far.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJNRqki3gX2jER-R5bhkCjS3c",
  "source": "google_places"
 }

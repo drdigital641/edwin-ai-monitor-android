@@ -385,6 +385,53 @@ def enrich(a, key):
     jsave('usage.json', u); print(json.dumps({'results': out, 'details_calls_today': ut['details']}))
 
 
+def sync_rating(r, c):
+    """The card's hero rating comes from the record's google_rating (Google Places numbers + checked date); keep it equal to the
+    refreshed cache. Founder/owner listings with their own count_text are left alone."""
+    gr = r.get('google_rating')
+    if gr and not gr.get('count_text') and c.get('rating') and c.get('userRatingCount'):
+        gr.update(rating=c['rating'], count=c['userRatingCount'], checked=c['fetched_at'], source_date=c['fetched_at'])
+        jsave('workshops/%s.json' % r['slug'], r)
+
+
+REFRESH_MASK = ('businessStatus,primaryType,types,rating,userRatingCount,regularOpeningHours,websiteUri,editorialSummary,'
+                'paymentOptions,parkingOptions,internationalPhoneNumber')
+
+
+def refresh_cache(a, key):
+    """Cache refresh (Edwin 4 Dec 2026): ONE Place Details call per slug (no reviews), oldest google_cache first. Updates only the cached
+    Google fields + fetched_at; review_count_seen / review_themes, the record, status, mobile and pin are never touched, and no listing
+    is dropped or hidden. A closed or changed-mobile result is only reported. Stops at the daily HARD_CAP and (in gcall) the monthly soft cap."""
+    u, ut = usage_today(); cd = os.path.join(DATA, 'google_cache'); out = []
+    slugs = [x for x in a.slugs.split(',') if x][:a.limit]
+    for slug in slugs:
+        c = json.load(open(os.path.join(cd, slug + '.json')))
+        if ut['details'] >= HARD_CAP: out.append((slug, 'daily cap reached')); continue
+        ut['details'] += 1
+        try:
+            g = gcall(API + 'places/' + c['place_id'], key, REFRESH_MASK)
+        except urllib.error.HTTPError as e:
+            ut['details'] -= 1
+            out.append((slug, 'HTTP %d, stopped' % e.code)); break
+        if c.get('websiteUri') and g.get('websiteUri') != c.get('websiteUri') and not c.get('websiteUri_card_source'):
+            c['websiteUri_card_source'] = c['websiteUri']   # the site Google listed when the card was written (its source log points there)
+        for k in ('businessStatus', 'primaryType', 'types', 'rating', 'userRatingCount', 'websiteUri', 'paymentOptions', 'parkingOptions'):
+            c[k] = g.get(k)
+        c['editorialSummary'] = (g.get('editorialSummary') or {}).get('text')
+        c['weekdayDescriptions'] = (g.get('regularOpeningHours') or {}).get('weekdayDescriptions')
+        c['fetched_at'] = TODAY; c['source'] = 'google_places'
+        jsave('google_cache/%s.json' % slug, c)
+        r = json.load(open(os.path.join(DATA, 'workshops', slug + '.json')))
+        sync_rating(r, c)
+        gm = re.sub(r'\D', '', g.get('internationalPhoneNumber', '')); gm = '+' + gm if gm else ''
+        note = []
+        if g.get('businessStatus') != 'OPERATIONAL': note.append('Google status %s (listing kept, report only)' % g.get('businessStatus'))
+        if gm and r.get('phone') and gm != r.get('phone'): note.append('Google phone differs from card mobile (card unchanged)')
+        out.append((slug, 'ok' + ('; ' + '; '.join(note) if note else '')))
+    jsave('usage.json', u)
+    print(json.dumps({'results': out, 'details_calls_today': ut['details'], 'details_mtd': month_totals()['details']}, indent=0))
+
+
 def queue_add(a, key):
     """Add pre-screened candidates to data/candidate_queue.json. Each is checked against the registry first (place_id, mobile, name+postal); the place_id comes from a FREE ID-only Text Search."""
     import registry as R
@@ -502,6 +549,7 @@ def main():
     qa = sub.add_parser('queue-add'); qa.add_argument('--json', required=True, help='JSON list of {name,address,postal,mobile}')
     sw = sub.add_parser('sweep'); sw.add_argument('--towns', required=True); sw.add_argument('--pages', type=int, default=3); sw.add_argument('--max-calls', type=int, default=6); sw.add_argument('--radius', type=int, default=2500)
     sub.add_parser('usage');
+    rc = sub.add_parser('refresh-cache'); rc.add_argument('--slugs', required=True); rc.add_argument('--limit', type=int, default=20)
     eq = sub.add_parser('enrich-queue'); eq.add_argument('--limit', type=int, default=10); eq.add_argument('--raw-dir', required=True)
     en = sub.add_parser('enrich'); en.add_argument('--slugs', required=True); en.add_argument('--raw-dir', required=True)
     a = ap.parse_args()
@@ -509,8 +557,8 @@ def main():
     if a.cmd == 'usage': t = month_totals(); print(json.dumps({'month': TODAY[:7], 'text_search_enterprise': t['text'], 'place_details_enterprise_atmosphere': t['details'], 'ids_only_free': t['free_ids'], 'soft_cap_per_sku': MONTHLY_SOFT_CAP, 'night_card_limit': night_card_limit()}, indent=1)); return
     if a.cmd in ('discover', 'stage', 'screen', 'resume', 'daily'): sys.exit('Retired 3 Nov 2026 (rigid database rules): the workshop data holds only confirmed-mobile records. Candidates go in data/candidate_queue.json (queue-add) and are confirmed by enrich-queue at build time.')
     key = os.environ.get('PLACES_SERVER_KEY')
-    if a.cmd in ('discover', 'screen', 'resume', 'closed', 'daily', 'enrich', 'queue-add', 'enrich-queue', 'sweep') and not key: sys.exit('Set PLACES_SERVER_KEY in the environment (server key, Places API New only).')
-    {'discover': lambda: discover(a, key), 'stage': lambda: stage(a), 'screen': lambda: screen(a, key), 'resume': lambda: screen(a, key), 'closed': lambda: refresh_closed(a, key), 'daily': lambda: daily(a, key), 'enrich': lambda: enrich(a, key), 'queue-add': lambda: queue_add(a, key), 'enrich-queue': lambda: enrich_queue(a, key), 'sweep': lambda: sweep(a, key)}[a.cmd]()
+    if a.cmd in ('discover', 'screen', 'resume', 'closed', 'daily', 'enrich', 'queue-add', 'enrich-queue', 'sweep', 'refresh-cache') and not key: sys.exit('Set PLACES_SERVER_KEY in the environment (server key, Places API New only).')
+    {'discover': lambda: discover(a, key), 'stage': lambda: stage(a), 'screen': lambda: screen(a, key), 'resume': lambda: screen(a, key), 'closed': lambda: refresh_closed(a, key), 'daily': lambda: daily(a, key), 'enrich': lambda: enrich(a, key), 'queue-add': lambda: queue_add(a, key), 'enrich-queue': lambda: enrich_queue(a, key), 'sweep': lambda: sweep(a, key), 'refresh-cache': lambda: refresh_cache(a, key)}[a.cmd]()
 
 
 if __name__ == '__main__':

@@ -46,11 +46,11 @@
  "lng": 103.8383118409847,
  "geo_source": "onemap",
  "google_rating": {
-  "rating": 5.0,
+  "rating": 5,
   "count": 58,
-  "checked": "2026-11-03",
+  "checked": "2026-12-03",
   "source": "Google Places",
-  "source_date": "2026-11-03"
+  "source_date": "2026-12-03"
  },
  "blocks": [
   "hero",

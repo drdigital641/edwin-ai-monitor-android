@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 35,
+ "userRatingCount": 41,
  "websiteUri": "https://indeco.cwtlimited.com/",
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention OBU installation, walk-ins without an appointment, rewiring of an ERP 2.0 unit within an hour and help choosing where to mount the display.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJdScZ8BMX2jERa85jSBf-Yog",
  "source": "google_places"
 }

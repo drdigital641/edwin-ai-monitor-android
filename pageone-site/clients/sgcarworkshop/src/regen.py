@@ -39,10 +39,18 @@ def scope():
     return out
 
 
-def stage(job):
+def changed_cards():
+    """Card pages whose build differs from the last commit (e.g. after a Google cache refresh). Live must still equal the committed
+    build before they are replaced (compare the dry-run live sha with `git show HEAD:<path> | sha256sum`)."""
+    import subprocess
+    out = subprocess.run(['git', 'diff', '--name-only', 'HEAD', '--', LIVE + '/workshops/'], capture_output=True, text=True, cwd=ROOT).stdout.split()
+    return [p.split('site-live/', 1)[1] for p in out if p.count('/') and p.endswith('/index.html') and p.split('site-live/', 1)[1].count('/') == 2]
+
+
+def stage(job, cards=False):
     base = os.path.join(ROOT, '_sync', job)
     shutil.rmtree(base, ignore_errors=True)
-    files = scope()
+    files = scope() + (changed_cards() if cards else [])
     for i, p in enumerate(files):
         dst = os.path.join(base, 'part-%d' % (i // PART + 1), p)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -88,4 +96,4 @@ def record(path):
 
 
 if __name__ == '__main__':
-    {'stage': lambda: stage(sys.argv[2]), 'check': lambda: check(sys.argv[2]), 'record': lambda: record(sys.argv[2])}[sys.argv[1]]()
+    {'stage': lambda: stage(sys.argv[2], '--with-changed-cards' in sys.argv), 'check': lambda: check(sys.argv[2]), 'record': lambda: record(sys.argv[2])}[sys.argv[1]]()

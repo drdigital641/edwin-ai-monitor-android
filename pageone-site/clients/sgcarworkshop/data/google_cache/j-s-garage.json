@@ -19,17 +19,17 @@
  },
  "editorialSummary": null,
  "weekdayDescriptions": [
-  "Monday: 11:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
-  "Tuesday: 11:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
-  "Wednesday: 11:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
-  "Thursday: 11:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
-  "Friday: 11:00\u202fAM\u2009\u2013\u20098:00\u202fPM",
-  "Saturday: 10:00\u202fAM\u2009\u2013\u20094:00\u202fPM",
+  "Monday: 11:00 AM – 8:00 PM",
+  "Tuesday: 11:00 AM – 8:00 PM",
+  "Wednesday: 11:00 AM – 8:00 PM",
+  "Thursday: 11:00 AM – 8:00 PM",
+  "Friday: 11:00 AM – 8:00 PM",
+  "Saturday: 10:00 AM – 4:00 PM",
   "Sunday: Closed"
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention Honda and other Japanese and continental cars, long-term repeat visits, fair prices and mechanics who take time to explain problems.",
- "fetched_at": "2026-11-02",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJZUJqC20Q2jERW3Z9Ro0P1cY",
  "source": "google_places"
 }

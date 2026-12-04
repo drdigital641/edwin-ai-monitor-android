@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.5,
- "userRatingCount": 28,
+ "userRatingCount": 29,
  "websiteUri": "https://revu.website/173627",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention battery help after a breakdown, quick fault finding such as a blown fuse, and a mechanic sent out in an emergency.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJe5Yl89UV2jERcSG44guH8KI",
  "source": "google_places"
 }

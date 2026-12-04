@@ -5,9 +5,9 @@
   "car_repair",
   "home_goods_store",
   "building_materials_store",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.7,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention dent and scratch repairs, respraying, servicing and fixing odd noises, at reasonable prices. Some bring in performance and continental cars.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJoVPd6sAX2jER1CZzV07ZQQ8",
  "source": "google_places"
 }

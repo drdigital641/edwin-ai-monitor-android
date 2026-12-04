@@ -2,10 +2,10 @@
  "businessStatus": "OPERATIONAL",
  "primaryType": "car_repair",
  "types": [
-  "supplier",
   "car_repair",
-  "service",
+  "supplier",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 5,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention repairs on a cracked fuel tank and a starter motor, restoring a second-hand car, patient answers and a comfortable waiting lounge.",
- "fetched_at": "2026-11-02",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJp75cmYQX2jERbEXjQaSB-cM",
  "source": "google_places"
 }

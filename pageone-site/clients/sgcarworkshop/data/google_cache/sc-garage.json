@@ -5,14 +5,14 @@
   "car_repair",
   "chauffeur_service",
   "auto_parts_store",
-  "store",
   "transportation_service",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.7,
- "userRatingCount": 52,
+ "userRatingCount": 53,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -32,7 +32,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention work done to the owner’s budget with no hard selling, clear pros and cons on parts, thorough wear-and-tear checks and a servicing package.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJpWODsGET2jER3hq9gY_e_Sg",
  "source": "google_places"
 }

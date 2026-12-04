@@ -49,10 +49,10 @@
  "geo_source": "onemap",
  "google_rating": {
   "rating": 4.9,
-  "count": 13,
-  "checked": "2026-11-04",
+  "count": 16,
+  "checked": "2026-12-03",
   "source": "Google Places",
-  "source_date": "2026-11-04"
+  "source_date": "2026-12-03"
  },
  "blocks": [
   "hero",

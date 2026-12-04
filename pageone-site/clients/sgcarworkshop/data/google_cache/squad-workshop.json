@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 183,
+ "userRatingCount": 184,
  "websiteUri": "https://squadworkshop.com/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention Volkswagen, Audi and Skoda work, a pre-purchase inspection with DQ200 gearbox checks, fixing problems a dealer could not diagnose, MMI upgrades and aircon compressor replacement.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJS1xLZUZ2uokRk7odmw3u6KQ",
  "source": "google_places"
 }

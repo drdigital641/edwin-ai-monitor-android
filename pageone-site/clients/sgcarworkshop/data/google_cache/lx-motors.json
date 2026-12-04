@@ -5,13 +5,13 @@
   "tire_shop",
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 69,
+ "userRatingCount": 70,
  "websiteUri": "https://linktr.ee/lxmotors.sg",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -31,7 +31,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention OBU installation, low-priced servicing deals, aircon servicing with a component check and no pushy selling. One customer did not like that customers cannot watch the work.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJE3x4vtAT2jERovITiT-PviI",
  "source": "google_places"
 }

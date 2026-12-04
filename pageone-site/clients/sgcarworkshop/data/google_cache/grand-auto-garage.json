@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.6,
- "userRatingCount": 76,
+ "userRatingCount": 77,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention undercarriage wear-and-tear parts, noise diagnosis, fender repair and decarbonisation work.",
- "fetched_at": "2026-11-02",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJB8chC-EX2jERpntqNQdW-rw",
  "source": "google_places"
 }

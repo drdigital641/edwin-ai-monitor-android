@@ -10,17 +10,14 @@
   "establishment"
  ],
  "rating": 4.3,
- "userRatingCount": 151,
+ "userRatingCount": 153,
  "websiteUri": "https://acmautomotive.com.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
   "acceptsDebitCards": true,
   "acceptsNfc": true
  },
- "parkingOptions": {
-  "freeParkingLot": true,
-  "paidParkingLot": true
- },
+ "parkingOptions": null,
  "editorialSummary": null,
  "weekdayDescriptions": [
   "Monday: 9:00 AM – 7:00 PM",
@@ -33,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention years of regular servicing, on-time delivery, a quick boot latch repair and oil change packages bought online.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJSVNYpFgW2jER0YePQUt4c5Q",
  "source": "google_places"
 }

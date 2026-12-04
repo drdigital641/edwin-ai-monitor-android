@@ -5,9 +5,9 @@
   "tire_shop",
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 5,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention drive shaft, absorber, alignment and tyre work, aircon repair and quick parts sourcing.",
- "fetched_at": "2026-11-02",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJCbVfkUkT2jERP-HbSzi7kXY",
  "source": "google_places"
 }

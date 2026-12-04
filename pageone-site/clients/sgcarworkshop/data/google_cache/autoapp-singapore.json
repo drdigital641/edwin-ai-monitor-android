@@ -6,10 +6,10 @@
   "car_wash",
   "chauffeur_service",
   "market",
-  "store",
   "transportation_service",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.8,
@@ -33,7 +33,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention car pick-up so owners need not take leave, one contact person giving updates by WhatsApp, polishing and repainting.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJp4g_y0A92jER4xQBsYjztrY",
  "source": "google_places"
 }

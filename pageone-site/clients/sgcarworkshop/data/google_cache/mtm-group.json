@@ -7,8 +7,8 @@
   "service",
   "establishment"
  ],
- "rating": 3,
- "userRatingCount": 2,
+ "rating": 2.3,
+ "userRatingCount": 3,
  "websiteUri": "https://mtm.sg/",
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 2,
  "review_themes": "Customers on Google Maps mention efficient servicing and a clean, comfortable place to wait. Only 2 people have rated it so far.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-03",
  "place_id": "ChIJrTNrdgAZ2jERRHKZN1qZYS4",
  "source": "google_places"
 }
