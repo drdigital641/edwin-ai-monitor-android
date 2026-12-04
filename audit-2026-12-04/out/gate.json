@@ -6,19 +6,34 @@
    "fails": [
     "FAQ looks off-topic for this article: ['Do I need all three?', 'Does Page One guarantee rankings?']"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://pageonesingapore.com/images/automotive/og-automotive-seo-singapore.jpg",
+   "prev_og": "https://pageonesingapore.com/images/articles/seo-landing-page-next-to-existing-website-singapore.webp",
+   "ld_img": [
+    "https://pageonesingapore.com/images/automotive/og-automotive-seo-singapore.jpg"
+   ]
   },
   {
    "u": "https://pageonesingapore.com/articles/seo-landing-page-next-to-existing-website-singapore/",
    "lastmod": "2026-12-01",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://pageonesingapore.com/images/articles/seo-landing-page-next-to-existing-website-singapore.webp",
+   "prev_og": "https://pageonesingapore.com/images/automotive/og-automotive-seo-singapore.jpg",
+   "ld_img": [
+    "https://pageonesingapore.com/images/og-100.png"
+   ]
   },
   {
    "u": "https://pageonesingapore.com/articles/cleaning-company-website-singapore-what-to-include/",
    "lastmod": "2026-11-27",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://pageonesingapore.com/images/automotive/og-automotive-seo-singapore.jpg",
+   "prev_og": "https://pageonesingapore.com/images/articles/aircon-servicing-get-customers-from-google-singapore.jpg",
+   "ld_img": [
+    "https://pageonesingapore.com/images/automotive/og-automotive-seo-singapore.jpg"
+   ]
   }
  ],
  "www.sggarage.com": [
@@ -28,7 +43,10 @@
    "fails": [
     "FAQPage questions not visible on the page: ['Do repair photos prove that a part needs replacement?', 'Should every car fault be visible in a photograph?']"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://i.ibb.co/hJbkzTpQ/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74303.jpg",
+   "prev_og": "https://sggarage.com/share/og-default.jpg",
+   "ld_img": []
   },
   {
    "u": "https://www.sggarage.com/articles/car-maintenance-checklist.html",
@@ -36,13 +54,22 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://sggarage.com/share/og-default.jpg",
+   "prev_og": "https://sggarage.com/share/og-default.jpg",
+   "ld_img": [
+    "https://sggarage.com/share/og-default.jpg",
+    "https://sggarage.com/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://www.sggarage.com/articles/car-battery-replacement-cost-singapore-factors.html",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://sggarage.com/share/og-default.jpg",
+   "prev_og": "https://www.sggarage.com/uploads/xado/xado-1-stage-motor-oil-over-engine-bay.jpg",
+   "ld_img": []
   }
  ],
  "aliciaongproperty.com": [
@@ -52,7 +79,12 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://aliciaongproperty.com/assets/interior.webp",
+   "prev_og": "https://aliciaongproperty.com/assets/interior.webp",
+   "ld_img": [
+    "https://aliciaongproperty.com/assets/interior.webp"
+   ]
   },
   {
    "u": "https://aliciaongproperty.com/articles/what-is-a-vvip-preview-for-a-new-launch-condo/",
@@ -61,7 +93,13 @@
     "JSON-LD image is the previous article's hero",
     "FAQ looks off-topic for this article: [\"Is this the developer's official website?\", 'Are the figures on the project pages final?']"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://aliciaongproperty.com/assets/interior.webp",
+   "prev_og": "https://aliciaongproperty.com/assets/interior.webp",
+   "ld_img": [
+    "https://aliciaongproperty.com/assets/interior.webp",
+    "https://aliciaongproperty.com/assets/interior.webp"
+   ]
   },
   {
    "u": "https://aliciaongproperty.com/articles/sell-or-rent-out-my-condo-singapore/",
@@ -69,7 +107,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://aliciaongproperty.com/assets/interior.webp",
+   "prev_og": "https://aliciaongproperty.com/assets/interior.webp",
+   "ld_img": [
+    "https://aliciaongproperty.com/assets/interior.webp",
+    "https://aliciaongproperty.com/assets/interior.webp"
+   ]
   }
  ],
  "dannychuafinancial.com": [
@@ -81,7 +125,12 @@
     "WebPage name not this article: 'MAS Financial Institution Representatives Register'",
     "23 long sentences copied from the previous article (body clone?)"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://dannychuafinancial.com/media/32a222a196879d544c31a45e.jpg",
+   "prev_og": "https://dannychuafinancial.com/media/32a222a196879d544c31a45e.jpg",
+   "ld_img": [
+    "https://dannychuafinancial.com/media/32a222a196879d544c31a45e.jpg"
+   ]
   },
   {
    "u": "https://dannychuafinancial.com/insights/why-does-liquidity-matter-before-choosing-a-long-term-investment",
@@ -92,7 +141,12 @@
     "WebPage name not this article: 'MAS Financial Institution Representatives Register'",
     "19 long sentences copied from the previous article (body clone?)"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://dannychuafinancial.com/media/32a222a196879d544c31a45e.jpg",
+   "prev_og": "https://dannychuafinancial.com/media/32a222a196879d544c31a45e.jpg",
+   "ld_img": [
+    "https://dannychuafinancial.com/media/32a222a196879d544c31a45e.jpg"
+   ]
   },
   {
    "u": "https://dannychuafinancial.com/insights/why-a-homemakers-contribution-needs-family-protection-insurance-too",
@@ -102,7 +156,12 @@
     "WebPage name not this article: 'MAS Financial Institution Representatives Register'",
     "20 long sentences copied from the previous article (body clone?)"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://dannychuafinancial.com/media/32a222a196879d544c31a45e.jpg",
+   "prev_og": "https://dannychuafinancial.com/media/32a222a196879d544c31a45e.jpg",
+   "ld_img": [
+    "https://dannychuafinancial.com/media/32a222a196879d544c31a45e.jpg"
+   ]
   }
  ],
  "superrichauto.my": [],
@@ -113,7 +172,13 @@
    "fails": [
     "WebPage name not this article: 'Car Care Articles \u00e2\\x80\\x93 ZX Auto Care Skudai'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://zxauto.my/og.jpg",
+   "prev_og": null,
+   "ld_img": [
+    "https://zxauto.my/og.jpg",
+    "https://zxauto.my/og.jpg"
+   ]
   }
  ],
  "tnnauto.my": [
@@ -123,7 +188,14 @@
    "fails": [
     "WebPage name not this article: 'Gearbox Guides & Articles \u00e2\\x80\\x93 T&N JB'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://tnnauto.my/og.jpg",
+   "prev_og": null,
+   "ld_img": [
+    "https://tnnauto.my/og.jpg",
+    "https://tnnauto.my/og.jpg",
+    "https://tnnauto.my/og.jpg"
+   ]
   }
  ],
  "ieg-interior.com.sg": [
@@ -134,7 +206,13 @@
     "JSON-LD image is the previous article's hero",
     "breadcrumb last item not this article: 'Process'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://ieg-interior.com.sg/assets/og-share.jpg",
+   "prev_og": "https://ieg-interior.com.sg/assets/og-share.jpg",
+   "ld_img": [
+    "https://ieg-interior.com.sg/assets/og-share.jpg",
+    "https://ieg-interior.com.sg/assets/og-share.jpg"
+   ]
   },
   {
    "u": "https://ieg-interior.com.sg/articles/plan-4-room-bto-renovation-before-key-collection/",
@@ -143,7 +221,14 @@
     "WebPage name not this article: 'Articles | Interior Empire Group'",
     "hub has no card linking this article"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://ieg-interior.com.sg/assets/og-share.jpg",
+   "prev_og": null,
+   "ld_img": [
+    "https://ieg-interior.com.sg/assets/og-share.jpg",
+    "https://ieg-interior.com.sg/assets/og-share.jpg",
+    "https://ieg-interior.com.sg/assets/og-share.jpg"
+   ]
   }
  ],
  "zats.my": [
@@ -155,7 +240,13 @@
     "hub has no card linking this article",
     "hub still shows a 'coming soon' placeholder"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://zats.my/images/articles/board-level-ecu-repair-in-kuching.jpg",
+   "prev_og": null,
+   "ld_img": [
+    "https://zats.my/images/og.jpg?v=1",
+    "https://zats.my/images/articles/board-level-ecu-repair-in-kuching.jpg"
+   ]
   }
  ],
  "gphfood.my": [
@@ -163,13 +254,19 @@
    "u": "https://gphfood.my/articles/how-to-order-lnp-pontian-flavor-on-whatsapp/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://gphfood.my/img/articles/how-to-order-lnp-pontian-flavor-on-whatsapp.jpg",
+   "prev_og": "https://gphfood.my/img/articles/weekday-lunch-sets-at-lnp-pontian-flavor.jpg",
+   "ld_img": []
   },
   {
    "u": "https://gphfood.my/articles/weekday-lunch-sets-at-lnp-pontian-flavor/",
    "lastmod": "2026-12-02",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://gphfood.my/img/articles/weekday-lunch-sets-at-lnp-pontian-flavor.jpg",
+   "prev_og": "https://gphfood.my/img/articles/we-are-back-pulai-mutiara.jpg",
+   "ld_img": []
   },
   {
    "u": "https://gphfood.my/articles/we-are-back-pulai-mutiara/",
@@ -177,7 +274,10 @@
    "fails": [
     "fewer than 3 internal links (service pages + hub)"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://gphfood.my/img/articles/we-are-back-pulai-mutiara.jpg",
+   "prev_og": "https://gphfood.my/img/articles/pontian-take-home-dishes.jpg",
+   "ld_img": []
   }
  ],
  "christinaprudential.my": [
@@ -185,7 +285,14 @@
    "u": "https://christinaprudential.my/articles/questions-to-ask-before-choosing-life-insurance/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://christinaprudential.my/images/og.jpg",
+   "prev_og": null,
+   "ld_img": [
+    "https://christinaprudential.my/images/og.jpg",
+    "https://christinaprudential.my/images/og.jpg",
+    "https://christinaprudential.my/images/og.jpg"
+   ]
   }
  ],
  "donutgrandhome.com": [
@@ -195,7 +302,10 @@
    "fails": [
     "no Article/BlogPosting JSON-LD"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://donutgrandhome.com/assets/og.jpg",
+   "prev_og": "https://donutgrandhome.com/assets/og.jpg",
+   "ld_img": []
   },
   {
    "u": "https://donutgrandhome.com/articles/jomtien-pratumnak-wong-amat-compared/",
@@ -203,7 +313,10 @@
    "fails": [
     "no Article/BlogPosting JSON-LD"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://donutgrandhome.com/assets/og.jpg",
+   "prev_og": null,
+   "ld_img": []
   }
  ],
  "newlaunches.ls2.com.sg": [
@@ -213,7 +326,14 @@
    "fails": [
     "WebPage name not this article: 'Condo, EC & Landed Renovation Articles | LS2'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://newlaunches.ls2.com.sg/images/og/home.jpg",
+   "prev_og": null,
+   "ld_img": [
+    "https://newlaunches.ls2.com.sg/images/brand/ls2-logo.png",
+    "https://newlaunches.ls2.com.sg/images/og/home.jpg",
+    "https://newlaunches.ls2.com.sg/images/og/home.jpg"
+   ]
   }
  ],
  "rockyfitnessgym.com": [
@@ -226,7 +346,14 @@
     "WebPage name not this article: 'Fitness and Gym Planning Articles | ROCKY FITNESS'",
     "fewer than 3 internal links (service pages + hub)"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://rockyfitnessgym.com/assets/img/og.jpg",
+   "prev_og": "https://rockyfitnessgym.com/assets/img/og.jpg",
+   "ld_img": [
+    "https://rockyfitnessgym.com/assets/img/og.jpg",
+    "https://rockyfitnessgym.com/assets/img/og.jpg",
+    "https://rockyfitnessgym.com/assets/img/og.jpg"
+   ]
   },
   {
    "u": "https://rockyfitnessgym.com/articles/home-gym-planner-singapore/",
@@ -236,7 +363,13 @@
     "JSON-LD image is the previous article's hero",
     "WebPage name not this article: 'Fitness and Gym Planning Articles | ROCKY FITNESS'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://rockyfitnessgym.com/assets/img/og.jpg",
+   "prev_og": "https://rockyfitnessgym.com/assets/img/og.jpg",
+   "ld_img": [
+    "https://rockyfitnessgym.com/assets/img/og.jpg",
+    "https://rockyfitnessgym.com/assets/img/og.jpg"
+   ]
   },
   {
    "u": "https://rockyfitnessgym.com/articles/contest-prep-coach-singapore/",
@@ -245,7 +378,14 @@
     "article page carries a CollectionPage (hub) JSON-LD",
     "WebPage name not this article: 'Fitness and Gym Planning Articles | ROCKY FITNESS'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://rockyfitnessgym.com/assets/img/og.jpg",
+   "prev_og": "https://rockyfitnessgym.com/images/articles/personal-trainer-at-home-singapore.jpg",
+   "ld_img": [
+    "https://rockyfitnessgym.com/assets/img/og.jpg",
+    "https://rockyfitnessgym.com/assets/img/og.jpg",
+    "https://rockyfitnessgym.com/assets/img/og.jpg"
+   ]
   }
  ],
  "www.biyhomestore.com": [
@@ -253,13 +393,23 @@
    "u": "https://www.biyhomestore.com/articles/safety-gear-for-diy-work-in-johor/",
    "lastmod": "2026-12-01",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://www.biyhomestore.com/images/articles/safety-gear-for-diy-work-in-johor.jpg",
+   "prev_og": "https://www.biyhomestore.com/images/articles/waterproofing-paint-for-a-terrace-house-johor.jpg",
+   "ld_img": [
+    "https://www.biyhomestore.com/images/articles/safety-gear-for-diy-work-in-johor.jpg"
+   ]
   },
   {
    "u": "https://www.biyhomestore.com/articles/waterproofing-paint-for-a-terrace-house-johor/",
    "lastmod": "2026-11-29",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://www.biyhomestore.com/images/articles/waterproofing-paint-for-a-terrace-house-johor.jpg",
+   "prev_og": null,
+   "ld_img": [
+    "https://www.biyhomestore.com/images/articles/waterproofing-paint-for-a-terrace-house-johor.jpg"
+   ]
   }
  ],
  "shenghengauto.my": [
@@ -269,7 +419,10 @@
    "fails": [
     "no Article/BlogPosting JSON-LD"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://shenghengauto.my/images/og/og-sheng-heng-auto-1200x630.jpg",
+   "prev_og": "https://shenghengauto.my/images/og/og-sheng-heng-auto-1200x630.jpg",
+   "ld_img": []
   },
   {
    "u": "https://shenghengauto.my/articles/pre-collision-warning-adas-calibration-skudai/",
@@ -277,7 +430,12 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://shenghengauto.my/images/og/og-sheng-heng-auto-1200x630.jpg",
+   "prev_og": "https://shenghengauto.my/images/og/og-sheng-heng-auto-1200x630.jpg",
+   "ld_img": [
+    "https://shenghengauto.my/images/og/og-sheng-heng-auto-1200x630.jpg"
+   ]
   },
   {
    "u": "https://shenghengauto.my/articles/porsche-cayenne-panamera-adas-calibration/",
@@ -285,7 +443,10 @@
    "fails": [
     "no Article/BlogPosting JSON-LD"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://shenghengauto.my/images/og/og-sheng-heng-auto-1200x630.jpg",
+   "prev_og": "https://shenghengauto.my/images/og/og-sheng-heng-auto-1200x630.jpg",
+   "ld_img": []
   }
  ],
  "tkparts.my": [
@@ -293,7 +454,13 @@
    "u": "https://tkparts.my/articles/xtool-scanner-updates-registration-support/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://tkparts.my/images/articles/xtool-scanner-updates-registration-support.jpg",
+   "prev_og": "https://tkparts.my/img/tk-parts-og.jpg",
+   "ld_img": [
+    "https://tkparts.my/img/tk-parts-og.jpg",
+    "https://tkparts.my/images/articles/xtool-scanner-updates-registration-support.jpg"
+   ]
   },
   {
    "u": "https://tkparts.my/articles/choosing-xtool-scanner-johor-bahru-workshops/",
@@ -301,13 +468,24 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://tkparts.my/img/tk-parts-og.jpg",
+   "prev_og": "https://tkparts.my/img/tk-parts-og.jpg",
+   "ld_img": [
+    "https://tkparts.my/img/tk-parts-og.jpg"
+   ]
   },
   {
    "u": "https://tkparts.my/articles/bmw-oil-service-reset-after-oil-change/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://tkparts.my/img/tk-parts-og.jpg",
+   "prev_og": "https://tkparts.my/images/articles/adas-warning-after-repair-what-to-send-workshop.jpg",
+   "ld_img": [
+    "https://tkparts.my/img/tk-parts-og.jpg",
+    "https://tkparts.my/img/tk-parts-og.jpg"
+   ]
   }
  ],
  "khdieselfuelpump.my": [
@@ -317,6 +495,11 @@
    "fails": [],
    "warns": [
     "image without alt: ../../images/wow/wow06-workshop-exterior-dusk-800.webp"
+   ],
+   "og": "https://khdieselfuelpump.my/images/og/og-kh-diesel-1200x630.jpg",
+   "prev_og": "https://khdieselfuelpump.my/images/articles/diesel-injector-knocking-kidurong-light-industrial.jpg",
+   "ld_img": [
+    "https://khdieselfuelpump.my/images/og/og-kh-diesel-1200x630.jpg"
    ]
   },
   {
@@ -327,6 +510,13 @@
    ],
    "warns": [
     "image without alt: ../../images/wow/wow06-workshop-exterior-dusk-800.webp"
+   ],
+   "og": "https://khdieselfuelpump.my/images/articles/diesel-injector-knocking-kidurong-light-industrial.jpg",
+   "prev_og": "https://khdieselfuelpump.my/images/articles/turbo-smoke-power-loss-prime-movers-bintulu-port.jpg",
+   "ld_img": [
+    "https://khdieselfuelpump.my/images/og/og-kh-diesel-1200x630.jpg",
+    "https://khdieselfuelpump.my/images/articles/diesel-injector-knocking-kidurong-light-industrial.jpg",
+    "https://khdieselfuelpump.my/images/articles/diesel-injector-knocking-kidurong-light-industrial.jpg"
    ]
   },
   {
@@ -337,6 +527,13 @@
    ],
    "warns": [
     "image without alt: ../../images/wow/wow06-workshop-exterior-dusk-800.webp"
+   ],
+   "og": "https://khdieselfuelpump.my/images/articles/turbo-smoke-power-loss-prime-movers-bintulu-port.jpg",
+   "prev_og": "https://khdieselfuelpump.my/images/articles/inline-rotary-injection-pump-older-lorries-nyabau.jpg",
+   "ld_img": [
+    "https://khdieselfuelpump.my/images/og/og-kh-diesel-1200x630.jpg",
+    "https://khdieselfuelpump.my/images/articles/turbo-smoke-power-loss-prime-movers-bintulu-port.jpg",
+    "https://khdieselfuelpump.my/images/articles/turbo-smoke-power-loss-prime-movers-bintulu-port.jpg"
    ]
   }
  ],
@@ -349,6 +546,12 @@
    ],
    "warns": [
     "image without alt: /images/brand/logo-sgautobots-503.jpg"
+   ],
+   "og": "https://sgautobots.com/images/og/og-sg-autobots-1200x630.jpg",
+   "prev_og": "https://sgautobots.com/images/og/og-sg-autobots-1200x630.jpg",
+   "ld_img": [
+    "https://sgautobots.com/images/og/og-sg-autobots-1200x630.jpg",
+    "https://sgautobots.com/images/og/og-sg-autobots-1200x630.jpg"
    ]
   },
   {
@@ -357,6 +560,12 @@
    "fails": [],
    "warns": [
     "image without alt: /images/brand/logo-sgautobots-503.jpg"
+   ],
+   "og": "https://sgautobots.com/images/og/og-sg-autobots-1200x630.jpg",
+   "prev_og": "https://sgautobots.com/images/articles/ceramic-coating-in-a-condo-basement-farrer-road.jpg",
+   "ld_img": [
+    "https://sgautobots.com/images/og/og-sg-autobots-1200x630.jpg",
+    "https://sgautobots.com/images/og/og-sg-autobots-1200x630.jpg"
    ]
   },
   {
@@ -365,6 +574,12 @@
    "fails": [],
    "warns": [
     "image without alt: /images/brand/logo-sgautobots-503.jpg"
+   ],
+   "og": "https://sgautobots.com/images/articles/ceramic-coating-in-a-condo-basement-farrer-road.jpg",
+   "prev_og": "https://sgautobots.com/images/articles/paint-correction-before-coating-sixth-avenue.jpg",
+   "ld_img": [
+    "https://sgautobots.com/images/gallery/g04-porsche-cayenne.jpg",
+    "https://sgautobots.com/images/articles/ceramic-coating-in-a-condo-basement-farrer-road.jpg"
    ]
   }
  ],
@@ -374,7 +589,12 @@
    "u": "https://autoseo.sg/articles/what-is-included-in-the-autoseo-sg-standard-plan/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://autoseo.sg/og.jpg",
+   "prev_og": "https://pageonesingapore.com/preview/autoseo-sg/images/articles/website-revamp-vs-new-website-singapore.jpg",
+   "ld_img": [
+    "https://autoseo.sg/og.jpg"
+   ]
   },
   {
    "u": "https://autoseo.sg/articles/website-revamp-vs-new-website-singapore/",
@@ -382,6 +602,11 @@
    "fails": [],
    "warns": [
     "previous article title appears in this body (check: related link is fine, pasted section is not)"
+   ],
+   "og": "https://pageonesingapore.com/preview/autoseo-sg/images/articles/website-revamp-vs-new-website-singapore.jpg",
+   "prev_og": "https://autoseo.sg/og.jpg",
+   "ld_img": [
+    "https://pageonesingapore.com/preview/autoseo-sg/images/articles/website-revamp-vs-new-website-singapore.jpg"
    ]
   },
   {
@@ -390,7 +615,12 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://autoseo.sg/og.jpg",
+   "prev_og": "https://autoseo.sg/og.jpg",
+   "ld_img": [
+    "https://autoseo.sg/og.jpg"
+   ]
   }
  ],
  "spprecisionparts.my": [
@@ -398,7 +628,13 @@
    "u": "https://spprecisionparts.my/articles/when-to-change-brake-pads-malaysia/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://spprecisionparts.my/media/articles/when-to-change-brake-pads-malaysia.jpg",
+   "prev_og": "https://spprecisionparts.my/media/og.jpg",
+   "ld_img": [
+    "https://spprecisionparts.my/media/og.jpg?v=2",
+    "https://spprecisionparts.my/media/articles/when-to-change-brake-pads-malaysia.jpg"
+   ]
   },
   {
    "u": "https://spprecisionparts.my/articles/what-is-in-a-monaer-brake-pad-box/",
@@ -406,13 +642,25 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://spprecisionparts.my/media/og.jpg",
+   "prev_og": "https://spprecisionparts.my/media/og.jpg",
+   "ld_img": [
+    "https://spprecisionparts.my/media/og.jpg",
+    "https://spprecisionparts.my/media/og.jpg"
+   ]
   },
   {
    "u": "https://spprecisionparts.my/articles/monaer-brake-parts-supply-johor-workshops/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://spprecisionparts.my/media/og.jpg",
+   "prev_og": "https://spprecisionparts.my/media/articles/brake-pads-or-discs-what-workshops-order.jpg",
+   "ld_img": [
+    "https://spprecisionparts.my/media/og.jpg",
+    "https://spprecisionparts.my/media/og.jpg"
+   ]
   }
  ],
  "sgcarworkshop.sg": [
@@ -423,19 +671,34 @@
     "JSON-LD image is the previous article's hero",
     "fewer than 3 internal links (service pages + hub)"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://sgcarworkshop.sg/assets/img/og-default.jpg",
+   "prev_og": "https://sgcarworkshop.sg/assets/img/og-default.jpg",
+   "ld_img": [
+    "https://sgcarworkshop.sg/assets/img/og-default.jpg"
+   ]
   },
   {
    "u": "https://sgcarworkshop.sg/guides/ecu-tuning-what-to-ask-before-you-tune/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://sgcarworkshop.sg/assets/img/og-default.jpg",
+   "prev_og": "https://sgcarworkshop.sg/images/articles/car-aircon-flushing-when-is-it-needed.jpg",
+   "ld_img": [
+    "https://sgcarworkshop.sg/assets/img/og-default.jpg"
+   ]
   },
   {
    "u": "https://sgcarworkshop.sg/guides/car-aircon-flushing-when-is-it-needed/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://sgcarworkshop.sg/images/articles/car-aircon-flushing-when-is-it-needed.jpg",
+   "prev_og": "https://sgcarworkshop.sg/images/articles/obu-installation-singapore-what-to-ask-workshop.jpg",
+   "ld_img": [
+    "https://sgcarworkshop.sg/images/articles/car-aircon-flushing-when-is-it-needed.jpg"
+   ]
   }
  ],
  "ltautomart.my": [
@@ -443,13 +706,25 @@
    "u": "https://ltautomart.my/articles/alphard-vellfire-interior-upgrade-ideas-johor-bahru/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://ltautomart.my/images/articles/alphard-vellfire-interior-upgrade-ideas-johor-bahru.jpg",
+   "prev_og": "https://ltautomart.my/media/og.jpg",
+   "ld_img": [
+    "https://ltautomart.my/media/og.jpg",
+    "https://ltautomart.my/images/articles/alphard-vellfire-interior-upgrade-ideas-johor-bahru.jpg"
+   ]
   },
   {
    "u": "https://ltautomart.my/articles/360-camera-installation-johor-bahru-what-to-know/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://ltautomart.my/media/og.jpg",
+   "prev_og": null,
+   "ld_img": [
+    "https://ltautomart.my/media/og.jpg",
+    "https://ltautomart.my/media/og.jpg"
+   ]
   }
  ],
  "studio87.com.my": [
@@ -460,7 +735,12 @@
     "no Article/BlogPosting JSON-LD",
     "hub still shows a 'coming soon' placeholder"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://studio87.com.my/media/og.jpg",
+   "prev_og": "https://studio87.com.my/media/og.jpg",
+   "ld_img": [
+    "https://studio87.com.my/media/og.jpg"
+   ]
   },
   {
    "u": "https://studio87.com.my/articles/grey-hair-colour-options-kuantan/",
@@ -469,7 +749,12 @@
     "no Article/BlogPosting JSON-LD",
     "hub still shows a 'coming soon' placeholder"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://studio87.com.my/media/og.jpg",
+   "prev_og": "https://studio87.com.my/images/articles/hair-salon-bukit-sekilau-what-to-expect-first-visit.jpg",
+   "ld_img": [
+    "https://studio87.com.my/media/og.jpg"
+   ]
   },
   {
    "u": "https://studio87.com.my/articles/hair-salon-bukit-sekilau-what-to-expect-first-visit/",
@@ -478,7 +763,12 @@
     "no Article/BlogPosting JSON-LD",
     "hub still shows a 'coming soon' placeholder"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://studio87.com.my/images/articles/hair-salon-bukit-sekilau-what-to-expect-first-visit.jpg",
+   "prev_og": "https://studio87.com.my/images/articles/hair-smoothing-treatment-kuantan-what-to-expect.jpg",
+   "ld_img": [
+    "https://studio87.com.my/media/og.jpg"
+   ]
   }
  ],
  "mcsautospray.com.my": [
@@ -489,6 +779,11 @@
    "warns": [
     "previous article title appears in this body (check: related link is fine, pasted section is not)",
     "image without alt: /media/logo-220.webp"
+   ],
+   "og": "https://mcsautospray.com.my/images/articles/candy-pearl-colour-flip-paint-johor-bahru.jpg",
+   "prev_og": "https://mcsautospray.com.my/media/hq-og-rim-caliper.jpg",
+   "ld_img": [
+    "https://mcsautospray.com.my/media/og.jpg"
    ]
   },
   {
@@ -498,6 +793,11 @@
    "warns": [
     "previous article title appears in this body (check: related link is fine, pasted section is not)",
     "image without alt: /media/logo-220.webp"
+   ],
+   "og": "https://mcsautospray.com.my/media/hq-og-rim-caliper.jpg",
+   "prev_og": "https://mcsautospray.com.my/media/hq-og-nippon-ai-pps.jpg",
+   "ld_img": [
+    "https://mcsautospray.com.my/media/hq-og.jpg"
    ]
   },
   {
@@ -507,6 +807,11 @@
    "warns": [
     "previous article title appears in this body (check: related link is fine, pasted section is not)",
     "image without alt: /media/logo-220.webp"
+   ],
+   "og": "https://mcsautospray.com.my/media/hq-og-nippon-ai-pps.jpg",
+   "prev_og": "https://mcsautospray.com.my/media/hq-og-full-respray.jpg",
+   "ld_img": [
+    "https://mcsautospray.com.my/media/hq-og.jpg"
    ]
   }
  ],
@@ -515,19 +820,37 @@
    "u": "https://overseastyre.my/articles/michelin-tyre-fitting-bukit-indah/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://overseastyre.my/images/og.jpg",
+   "prev_og": "https://overseastyre.my/images/articles/car-servicing-skudai-near-bukit-indah.jpg",
+   "ld_img": [
+    "https://overseastyre.my/images/og.jpg",
+    "https://overseastyre.my/images/og.jpg"
+   ]
   },
   {
    "u": "https://overseastyre.my/articles/car-servicing-skudai-near-bukit-indah/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://overseastyre.my/images/articles/car-servicing-skudai-near-bukit-indah.jpg",
+   "prev_og": "https://overseastyre.my/images/articles/car-battery-replacement-horizon-hills.jpg",
+   "ld_img": [
+    "https://overseastyre.my/images/og.jpg",
+    "https://overseastyre.my/images/articles/car-servicing-skudai-near-bukit-indah.jpg"
+   ]
   },
   {
    "u": "https://overseastyre.my/articles/car-battery-replacement-horizon-hills/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://overseastyre.my/images/articles/car-battery-replacement-horizon-hills.jpg",
+   "prev_og": "https://overseastyre.my/images/og.jpg",
+   "ld_img": [
+    "https://overseastyre.my/images/og.jpg",
+    "https://overseastyre.my/images/articles/car-battery-replacement-horizon-hills.jpg"
+   ]
   }
  ],
  "jktransmissionspecialist.com": [
@@ -539,6 +862,11 @@
    ],
    "warns": [
     "image without alt: ../../images/logo-mark.webp"
+   ],
+   "og": "https://jktransmissionspecialist.com/images/og.jpg",
+   "prev_og": "https://jktransmissionspecialist.com/images/og.jpg",
+   "ld_img": [
+    "https://jktransmissionspecialist.com/images/og.jpg"
    ]
   },
   {
@@ -550,7 +878,10 @@
    ],
    "warns": [
     "image without alt: ../../images/logo-mark.webp"
-   ]
+   ],
+   "og": "https://jktransmissionspecialist.com/images/og.jpg",
+   "prev_og": "https://jktransmissionspecialist.com/images/og.jpg",
+   "ld_img": []
   },
   {
    "u": "https://jktransmissionspecialist.com/articles/tcu-tcm-repair-and-programming-singapore/",
@@ -561,7 +892,10 @@
    ],
    "warns": [
     "image without alt: ../../images/logo-mark.webp"
-   ]
+   ],
+   "og": "https://jktransmissionspecialist.com/images/og.jpg",
+   "prev_og": "https://jktransmissionspecialist.com/images/articles/mechatronics-and-solenoid-replacement.jpg",
+   "ld_img": []
   }
  ],
  "sgcaraccident.sg": [
@@ -571,7 +905,12 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://sgcaraccident.sg/assets/og.jpg",
+   "prev_og": "https://sgcaraccident.sg/assets/og.jpg",
+   "ld_img": [
+    "https://sgcaraccident.sg/assets/og.jpg"
+   ]
   },
   {
    "u": "https://sgcaraccident.sg/guides/rear-ended-in-singapore-what-happens/",
@@ -580,7 +919,12 @@
     "JSON-LD image is the previous article's hero",
     "FAQ looks off-topic for this article: ['Do I need to report if the damage looks small?', 'Should I accept money from the other driver at the scene?']"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://sgcaraccident.sg/assets/og.jpg",
+   "prev_og": "https://sgcaraccident.sg/assets/og.jpg",
+   "ld_img": [
+    "https://sgcaraccident.sg/assets/og.jpg"
+   ]
   },
   {
    "u": "https://sgcaraccident.sg/guides/car-park-accident-singapore-what-to-do/",
@@ -588,7 +932,12 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://sgcaraccident.sg/assets/og.jpg",
+   "prev_og": "https://sgcaraccident.sg/assets/og.jpg",
+   "ld_img": [
+    "https://sgcaraccident.sg/assets/og.jpg"
+   ]
   }
  ],
  "hxautoservice.com.my": [
@@ -598,19 +947,32 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://hxautoservice.com.my/images/og.jpg",
+   "prev_og": "https://hxautoservice.com.my/images/og.jpg",
+   "ld_img": [
+    "https://hxautoservice.com.my/images/og.jpg"
+   ]
   },
   {
    "u": "https://hxautoservice.com.my/articles/car-coding-after-parts-replacement-bukit-indah/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://hxautoservice.com.my/images/og.jpg",
+   "prev_og": "https://hxautoservice.com.my/images/articles/engine-misfire-rough-idle-iskandar-puteri.jpg",
+   "ld_img": []
   },
   {
    "u": "https://hxautoservice.com.my/articles/engine-misfire-rough-idle-iskandar-puteri/",
    "lastmod": "2026-12-01",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://hxautoservice.com.my/images/articles/engine-misfire-rough-idle-iskandar-puteri.jpg",
+   "prev_og": "https://hxautoservice.com.my/images/articles/undercarriage-check-why-and-when-bukit-indah.jpg",
+   "ld_img": [
+    "https://hxautoservice.com.my/images/articles/engine-misfire-rough-idle-iskandar-puteri.jpg"
+   ]
   }
  ],
  "rasasayangautomotive.com": [
@@ -620,7 +982,10 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://rasasayangautomotive.com/images/og-v2.jpg",
+   "prev_og": "https://rasasayangautomotive.com/images/og-v2.jpg",
+   "ld_img": []
   },
   {
    "u": "https://rasasayangautomotive.com/articles/hybrid-car-repair-shah-alam-what-we-check/",
@@ -628,13 +993,21 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://rasasayangautomotive.com/images/og-v2.jpg",
+   "prev_og": "https://rasasayangautomotive.com/images/og-v2.jpg",
+   "ld_img": []
   },
   {
    "u": "https://rasasayangautomotive.com/articles/european-supercar-servicing-klang-valley/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://rasasayangautomotive.com/images/og-v2.jpg",
+   "prev_og": "https://rasasayangautomotive.com/images/articles/new-energy-vehicle-workshop-shah-alam.jpg",
+   "ld_img": [
+    "https://rasasayangautomotive.com/images/og-v2.jpg"
+   ]
   }
  ],
  "cchautomotive.my": [
@@ -644,7 +1017,12 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://cchautomotive.my/images/og.jpg",
+   "prev_og": "https://cchautomotive.my/images/og.jpg",
+   "ld_img": [
+    "https://cchautomotive.my/images/og.jpg"
+   ]
   },
   {
    "u": "https://cchautomotive.my/articles/mercedes-servicing-kota-kinabalu-what-to-expect/",
@@ -652,13 +1030,21 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://cchautomotive.my/images/og.jpg",
+   "prev_og": "https://cchautomotive.my/images/og.jpg",
+   "ld_img": []
   },
   {
    "u": "https://cchautomotive.my/articles/bmw-warning-light-diagnosis-kota-kinabalu/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://cchautomotive.my/images/og.jpg",
+   "prev_og": null,
+   "ld_img": [
+    "https://cchautomotive.my/images/og.jpg"
+   ]
   }
  ],
  "benzworld.my": [
@@ -666,13 +1052,23 @@
    "u": "https://benzworld.my/articles/wheel-alignment-vs-balancing-when-you-need-each/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://benzworld.my/assets/og.jpg",
+   "prev_og": "https://benzworld.my/images/articles/lane-keeping-assist-warning-on-mercedes-what-to-do.jpg",
+   "ld_img": [
+    "https://benzworld.my/assets/og.jpg"
+   ]
   },
   {
    "u": "https://benzworld.my/articles/lane-keeping-assist-warning-on-mercedes-what-to-do/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://benzworld.my/images/articles/lane-keeping-assist-warning-on-mercedes-what-to-do.jpg",
+   "prev_og": "https://benzworld.my/assets/og.jpg",
+   "ld_img": [
+    "https://benzworld.my/images/articles/lane-keeping-assist-warning-on-mercedes-what-to-do.jpg"
+   ]
   },
   {
    "u": "https://benzworld.my/articles/how-often-to-service-mercedes-benz-malaysia/",
@@ -680,7 +1076,12 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://benzworld.my/assets/og.jpg",
+   "prev_og": "https://benzworld.my/assets/og.jpg",
+   "ld_img": [
+    "https://benzworld.my/assets/og.jpg"
+   ]
   }
  ],
  "lilianproperties.com": [
@@ -688,13 +1089,25 @@
    "u": "https://lilianproperties.com/articles/straight-line-vs-walking-distance-to-mrt-condo/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://lilianproperties.com/assets/img/og.jpg",
+   "prev_og": "https://lilianproperties.com/images/articles/selling-a-landed-home-in-bedok-upper-east-coast-prepare.jpg",
+   "ld_img": [
+    "https://lilianproperties.com/assets/img/og.jpg",
+    "https://lilianproperties.com/assets/img/og.jpg"
+   ]
   },
   {
    "u": "https://lilianproperties.com/articles/selling-a-landed-home-in-bedok-upper-east-coast-prepare/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://lilianproperties.com/images/articles/selling-a-landed-home-in-bedok-upper-east-coast-prepare.jpg",
+   "prev_og": "https://lilianproperties.com/assets/img/og.jpg",
+   "ld_img": [
+    "https://lilianproperties.com/assets/img/lilian-portrait.jpg",
+    "https://lilianproperties.com/images/articles/selling-a-landed-home-in-bedok-upper-east-coast-prepare.jpg"
+   ]
   },
   {
    "u": "https://lilianproperties.com/articles/new-launch-price-not-released-what-to-do/",
@@ -702,7 +1115,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://lilianproperties.com/assets/img/og.jpg",
+   "prev_og": "https://lilianproperties.com/assets/img/og.jpg",
+   "ld_img": [
+    "https://lilianproperties.com/assets/img/og.jpg",
+    "https://lilianproperties.com/assets/img/og.jpg"
+   ]
   }
  ],
  "autoseo.my": [
@@ -715,7 +1134,10 @@
     "twitter:title not about this article",
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://autoseo.my/og-image.jpg",
+   "prev_og": "https://autoseo.my/og-image.jpg",
+   "ld_img": []
   },
   {
    "u": "https://autoseo.my/articles/google-maps-local-seo-car-workshop/",
@@ -723,7 +1145,12 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://autoseo.my/og-image.jpg",
+   "prev_og": "https://autoseo.my/og-image.jpg",
+   "ld_img": [
+    "https://autoseo.my/og-image.jpg"
+   ]
   },
   {
    "u": "https://autoseo.my/articles/geo-generative-engine-optimisation-automotive/",
@@ -731,7 +1158,12 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://autoseo.my/og-image.jpg",
+   "prev_og": "https://autoseo.my/og-image.jpg",
+   "ld_img": [
+    "https://autoseo.my/og-image.jpg"
+   ]
   }
  ],
  "ktech.my": [
@@ -741,7 +1173,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://ktech.my/assets/og.jpg",
+   "prev_og": "https://ktech.my/assets/og.jpg",
+   "ld_img": [
+    "https://ktech.my/assets/og.jpg",
+    "https://ktech.my/assets/og.jpg"
+   ]
   },
   {
    "u": "https://ktech.my/articles/ecu-repair-for-workshops-what-to-send-and-tell-us/",
@@ -750,7 +1188,13 @@
     "keywords not about this article: 'full system scan'",
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://ktech.my/assets/og.jpg",
+   "prev_og": "https://ktech.my/assets/og.jpg",
+   "ld_img": [
+    "https://ktech.my/assets/og.jpg",
+    "https://ktech.my/assets/og.jpg"
+   ]
   },
   {
    "u": "https://ktech.my/articles/choose-autel-scan-tool-for-your-workshop/",
@@ -758,7 +1202,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://ktech.my/assets/og.jpg",
+   "prev_og": "https://ktech.my/assets/og.jpg",
+   "ld_img": [
+    "https://ktech.my/assets/og.jpg",
+    "https://ktech.my/assets/og.jpg"
+   ]
   }
  ],
  "apcar.com.my": [
@@ -768,19 +1218,38 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://apcar.com.my/og-image.jpg",
+   "prev_og": "https://apcar.com.my/og-image.jpg",
+   "ld_img": [
+    "https://apcar.com.my/og-image.jpg",
+    "https://apcar.com.my/og-image.jpg"
+   ]
   },
   {
    "u": "https://apcar.com.my/articles/ev-warning-message-on-dash-what-to-do/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://apcar.com.my/og-image.jpg",
+   "prev_og": "https://apcar.com.my/assets/img/cabin-filter-960.webp",
+   "ld_img": [
+    "https://apcar.com.my/og-image.jpg",
+    "https://apcar.com.my/og-image.jpg",
+    "https://apcar.com.my/og-image.jpg"
+   ]
   },
   {
    "u": "https://apcar.com.my/articles/car-aircond-musty-smell-causes-fixes/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://apcar.com.my/assets/img/cabin-filter-960.webp",
+   "prev_og": "https://apcar.com.my/og-image.jpg",
+   "ld_img": [
+    "https://apcar.com.my/assets/img/cabin-filter-960.webp",
+    "https://apcar.com.my/assets/img/cabin-filter-960.webp"
+   ]
   }
  ],
  "urbanecosolutions.com": [
@@ -791,6 +1260,12 @@
    "warns": [
     "image without alt: ../../assets/img/logo-mark-96.png",
     "image without alt: ../../assets/img/logo-mark-96.png"
+   ],
+   "og": "https://urbanecosolutions.com/images/articles/hydroponics-vs-soil-gardening-indoors-singapore.jpg",
+   "prev_og": "https://urbanecosolutions.com/assets/img/og.jpg",
+   "ld_img": [
+    "https://urbanecosolutions.com/assets/img/grow-system-880.jpg",
+    "https://urbanecosolutions.com/images/articles/hydroponics-vs-soil-gardening-indoors-singapore.jpg"
    ]
   },
   {
@@ -802,6 +1277,12 @@
    "warns": [
     "image without alt: ../../assets/img/logo-mark-96.png",
     "image without alt: ../../assets/img/logo-mark-96.png"
+   ],
+   "og": "https://urbanecosolutions.com/assets/img/og.jpg",
+   "prev_og": "https://urbanecosolutions.com/images/articles/whats-included-hydroponic-grow-system-package-singapore.jpg",
+   "ld_img": [
+    "https://urbanecosolutions.com/assets/img/grow-system-880.jpg",
+    "https://urbanecosolutions.com/assets/img/og.jpg"
    ]
   },
   {
@@ -811,6 +1292,12 @@
    "warns": [
     "image without alt: ../../assets/img/logo-mark-96.png",
     "image without alt: ../../assets/img/logo-mark-96.png"
+   ],
+   "og": "https://urbanecosolutions.com/images/articles/whats-included-hydroponic-grow-system-package-singapore.jpg",
+   "prev_og": "https://urbanecosolutions.com/assets/img/vertical-farming-for-schools-singapore.jpg",
+   "ld_img": [
+    "https://urbanecosolutions.com/assets/img/grow-system-880.jpg",
+    "https://urbanecosolutions.com/images/articles/whats-included-hydroponic-grow-system-package-singapore.jpg"
    ]
   }
  ],
@@ -822,7 +1309,13 @@
     "JSON-LD image is the previous article's hero",
     "FAQPage questions not visible on the page: ['Which Yishun and Sembawang new launches are compared here?', 'When are the target previews?']"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://jayvenang.sg/assets/img/og-jayven.jpg",
+   "prev_og": "https://jayvenang.sg/assets/img/og-jayven.jpg",
+   "ld_img": [
+    "https://jayvenang.sg/assets/img/og-jayven.jpg",
+    "https://jayvenang.sg/assets/img/og-jayven.jpg"
+   ]
   },
   {
    "u": "https://jayvenang.sg/articles/upcoming-woodlands-ec-launches-guide/",
@@ -830,7 +1323,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://jayvenang.sg/assets/img/og-jayven.jpg",
+   "prev_og": "https://jayvenang.sg/assets/img/og-jayven.jpg",
+   "ld_img": [
+    "https://jayvenang.sg/assets/img/og-jayven.jpg",
+    "https://jayvenang.sg/assets/img/og-jayven.jpg"
+   ]
   },
   {
    "u": "https://jayvenang.sg/articles/how-to-read-a-new-launch-list/",
@@ -839,7 +1338,13 @@
     "JSON-LD image is the previous article's hero",
     "FAQPage questions not visible on the page: ['What does \"(est.)\" mean next to the units?', 'Do the project pages show prices?']"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://jayvenang.sg/assets/img/og-jayven.jpg",
+   "prev_og": "https://jayvenang.sg/assets/img/og-jayven.jpg",
+   "ld_img": [
+    "https://jayvenang.sg/assets/img/og-jayven.jpg",
+    "https://jayvenang.sg/assets/img/og-jayven.jpg"
+   ]
   }
  ],
  "hybridworld.com.my": [
@@ -852,6 +1357,11 @@
    "warns": [
     "image without alt: /img/logo-96.webp",
     "image without alt: /img/logo-96.webp"
+   ],
+   "og": "https://hybridworld.com.my/img/og-1200x630.jpg",
+   "prev_og": "https://hybridworld.com.my/img/og-1200x630.jpg",
+   "ld_img": [
+    "https://hybridworld.com.my/img/og-1200x630.jpg"
    ]
   },
   {
@@ -866,6 +1376,12 @@
    "warns": [
     "image without alt: /img/logo-96.webp",
     "image without alt: /img/logo-96.webp"
+   ],
+   "og": "https://hybridworld.com.my/img/og-1200x630.jpg",
+   "prev_og": "https://hybridworld.com.my/img/og-1200x630.jpg",
+   "ld_img": [
+    "https://hybridworld.com.my/img/og-1200x630.jpg",
+    "https://hybridworld.com.my/img/og-1200x630.jpg"
    ]
   },
   {
@@ -881,6 +1397,12 @@
    "warns": [
     "image without alt: /img/logo-96.webp",
     "image without alt: /img/logo-96.webp"
+   ],
+   "og": "https://hybridworld.com.my/img/og-1200x630.jpg",
+   "prev_og": "https://hybridworld.com.my/img/og-1200x630.jpg",
+   "ld_img": [
+    "https://hybridworld.com.my/img/og-1200x630.jpg",
+    "https://hybridworld.com.my/img/og-1200x630.jpg"
    ]
   }
  ],
@@ -892,7 +1414,14 @@
     "JSON-LD image is the previous article's hero",
     "WebPage name not this article: 'Water-Damaged ECU: Can It Be Repaired? | EMATS'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://ecumats.my/og-image.jpg",
+   "prev_og": "https://ecumats.my/og-image.jpg",
+   "ld_img": [
+    "https://ecumats.my/og-image.jpg",
+    "https://ecumats.my/og-image.jpg",
+    "https://ecumats.my/og-image.jpg"
+   ]
   },
   {
    "u": "https://ecumats.my/articles/faulty-instrument-cluster-repair-guide/",
@@ -900,13 +1429,25 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://ecumats.my/og-image.jpg",
+   "prev_og": "https://ecumats.my/og-image.jpg",
+   "ld_img": [
+    "https://ecumats.my/og-image.jpg",
+    "https://ecumats.my/og-image.jpg"
+   ]
   },
   {
    "u": "https://ecumats.my/articles/abs-module-repair-or-replace/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://ecumats.my/og-image.jpg",
+   "prev_og": "https://ecumats.my/images/articles/cracked-solder-joints-car-module-faults.jpg",
+   "ld_img": [
+    "https://ecumats.my/og-image.jpg",
+    "https://ecumats.my/og-image.jpg"
+   ]
   }
  ],
  "carzyworld.com.my": [
@@ -916,7 +1457,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://carzyworld.com.my/og-image.jpg",
+   "prev_og": "https://carzyworld.com.my/og-image.jpg",
+   "ld_img": [
+    "https://carzyworld.com.my/og-image.jpg",
+    "https://carzyworld.com.my/og-image.jpg"
+   ]
   },
   {
    "u": "https://carzyworld.com.my/articles/proton-x70-18-tgdi-timing-chain-high-mileage/",
@@ -924,7 +1471,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://carzyworld.com.my/og-image.jpg",
+   "prev_og": "https://carzyworld.com.my/og-image.jpg",
+   "ld_img": [
+    "https://carzyworld.com.my/og-image.jpg",
+    "https://carzyworld.com.my/og-image.jpg"
+   ]
   },
   {
    "u": "https://carzyworld.com.my/articles/how-to-avoid-being-overcharged-at-a-car-workshop/",
@@ -932,7 +1485,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://carzyworld.com.my/og-image.jpg",
+   "prev_og": "https://carzyworld.com.my/og-image.jpg",
+   "ld_img": [
+    "https://carzyworld.com.my/og-image.jpg",
+    "https://carzyworld.com.my/og-image.jpg"
+   ]
   }
  ],
  "jbstaycations.com": [
@@ -946,6 +1505,11 @@
    ],
    "warns": [
     "image without alt: ../../google-g.svg"
+   ],
+   "og": "https://jbstaycations.com/share/share-home-1200x630.jpg",
+   "prev_og": "https://jbstaycations.com/share/share-home-1200x630.jpg",
+   "ld_img": [
+    "https://jbstaycations.com/share/share-home-1200x630.jpg"
    ]
   },
   {
@@ -958,6 +1522,11 @@
    ],
    "warns": [
     "image without alt: ../../google-g.svg"
+   ],
+   "og": "https://jbstaycations.com/share/share-home-1200x630.jpg",
+   "prev_og": "https://jbstaycations.com/share/share-home-1200x630.jpg",
+   "ld_img": [
+    "https://jbstaycations.com/share/share-home-1200x630.jpg"
    ]
   },
   {
@@ -970,6 +1539,11 @@
    ],
    "warns": [
     "image without alt: ../../google-g.svg"
+   ],
+   "og": "https://jbstaycations.com/share/share-home-1200x630.jpg",
+   "prev_og": "https://jbstaycations.com/share/share-home-1200x630.jpg",
+   "ld_img": [
+    "https://jbstaycations.com/share/share-home-1200x630.jpg"
    ]
   }
  ],
@@ -984,28 +1558,48 @@
    "warns": [
     "JSON-LD url slash style differs from canonical",
     "image without alt: /images/google-g.svg"
+   ],
+   "og": "https://sofacaresg.com/media/7ad35953bb33790968c8a494.webp",
+   "prev_og": "https://sofacaresg.com/media/7ad35953bb33790968c8a494.webp",
+   "ld_img": [
+    "https://sofacaresg.com/media/7ad35953bb33790968c8a494.webp",
+    "https://sofacaresg.com/media/7ad35953bb33790968c8a494.webp"
    ]
   },
   {
    "u": "https://sofacaresg.com/articles/rental-room-mattress-stain-cleaning-singapore.html",
    "lastmod": "2026-12-04",
    "fails": [
+    "JSON-LD image is the previous article's hero",
     "JSON-LD url != canonical"
    ],
    "warns": [
     "JSON-LD url slash style differs from canonical",
     "image without alt: /images/google-g.svg"
+   ],
+   "og": "https://sofacaresg.com/media/7ad35953bb33790968c8a494.webp",
+   "prev_og": "https://sofacaresg.com/media/7ad35953bb33790968c8a494.webp",
+   "ld_img": [
+    "https://sofacaresg.com/media/7ad35953bb33790968c8a494.webp",
+    "https://sofacaresg.com/media/7ad35953bb33790968c8a494.webp"
    ]
   },
   {
-   "u": "https://sofacaresg.com/articles/remove-urine-stains-smell-mattress-singapore.html",
+   "u": "https://sofacaresg.com/articles/recliner-sofa-cleaning-singapore.html",
    "lastmod": "2026-12-04",
    "fails": [
+    "JSON-LD image is the previous article's hero",
     "JSON-LD url != canonical"
    ],
    "warns": [
     "JSON-LD url slash style differs from canonical",
     "image without alt: /images/google-g.svg"
+   ],
+   "og": "https://sofacaresg.com/media/7ad35953bb33790968c8a494.webp",
+   "prev_og": "https://sofacaresg.com/media/7ad35953bb33790968c8a494.webp",
+   "ld_img": [
+    "https://sofacaresg.com/media/7ad35953bb33790968c8a494.webp",
+    "https://sofacaresg.com/media/7ad35953bb33790968c8a494.webp"
    ]
   }
  ],
@@ -1016,6 +1610,11 @@
    "fails": [],
    "warns": [
     "image without alt: ../assets/img/sg-traffic.jpg"
+   ],
+   "og": "https://xado-shop.sg/images/articles/what-is-ceramic-metal-cermet-layer-in-engine.jpg",
+   "prev_og": "https://xado-shop.sg/images/articles/xado-maximum-vs-twin-turbo-which-to-choose.jpg",
+   "ld_img": [
+    "https://xado-shop.sg/images/articles/what-is-ceramic-metal-cermet-layer-in-engine.jpg"
    ]
   },
   {
@@ -1024,6 +1623,11 @@
    "fails": [],
    "warns": [
     "image without alt: ../assets/img/sg-traffic.jpg"
+   ],
+   "og": "https://xado-shop.sg/images/articles/xado-maximum-vs-twin-turbo-which-to-choose.jpg",
+   "prev_og": "https://xado-shop.sg/images/articles/where-to-buy-xado-singapore-official-store.jpg",
+   "ld_img": [
+    "https://xado-shop.sg/images/articles/xado-maximum-vs-twin-turbo-which-to-choose.jpg"
    ]
   },
   {
@@ -1032,6 +1636,11 @@
    "fails": [],
    "warns": [
     "image without alt: ../assets/img/sg-traffic.jpg"
+   ],
+   "og": "https://xado-shop.sg/images/articles/where-to-buy-xado-singapore-official-store.jpg",
+   "prev_og": "https://xado-shop.sg/images/articles/what-is-xado-brand-meaning-origin-xado-og.jpg?v=20261128",
+   "ld_img": [
+    "https://xado-shop.sg/images/articles/where-to-buy-xado-singapore-official-store.jpg"
    ]
   }
  ],
@@ -1043,7 +1652,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg",
+   "prev_og": "https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg",
+   "ld_img": [
+    "https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg",
+    "https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg"
+   ]
   },
   {
    "u": "https://maisoninteriordesign.sg/articles/new-condo-defects-inspection-checklist/",
@@ -1052,7 +1667,13 @@
     "keywords not about this article: 'interior design consultation'",
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg",
+   "prev_og": "https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg",
+   "ld_img": [
+    "https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg",
+    "https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg"
+   ]
   },
   {
    "u": "https://maisoninteriordesign.sg/articles/landed-house-renovation-or-rebuild-guide/",
@@ -1060,7 +1681,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg",
+   "prev_og": "https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg",
+   "ld_img": [
+    "https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg",
+    "https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg"
+   ]
   }
  ],
  "klardetails.com.sg": [
@@ -1072,6 +1699,12 @@
    ],
    "warns": [
     "image without alt: ../../assets/icon-96.png"
+   ],
+   "og": "https://klardetails.com.sg/images/articles/premium-hand-wash-what-is-included-how-often.jpg",
+   "prev_og": "https://klardetails.com.sg/assets/og-studio.jpg",
+   "ld_img": [
+    "https://klardetails.com.sg/images/articles/premium-hand-wash-what-is-included-how-often.jpg",
+    "https://klardetails.com.sg/images/articles/premium-hand-wash-what-is-included-how-often.jpg"
    ]
   },
   {
@@ -1083,6 +1716,11 @@
    "warns": [
     "image without alt: ../../assets/icon-96.png",
     "image without alt: ../../assets/icon-96.png"
+   ],
+   "og": "https://klardetails.com.sg/assets/og-studio.jpg",
+   "prev_og": "https://klardetails.com.sg/assets/og-studio.jpg",
+   "ld_img": [
+    "https://klardetails.com.sg/assets/og-studio.jpg"
    ]
   },
   {
@@ -1096,6 +1734,12 @@
    "warns": [
     "image without alt: ../../assets/icon-96.png",
     "image without alt: ../../assets/icon-96.png"
+   ],
+   "og": "https://klardetails.com.sg/assets/og-studio.jpg",
+   "prev_og": "https://klardetails.com.sg/assets/og-studio.jpg",
+   "ld_img": [
+    "https://klardetails.com.sg/assets/og-studio.jpg",
+    "https://klardetails.com.sg/assets/og-studio.jpg"
    ]
   }
  ],
@@ -1109,6 +1753,12 @@
    "warns": [
     "image without alt: ../../logo-96.png",
     "image without alt: ../../logo-96.png"
+   ],
+   "og": "https://evbodyparts.sg/og.jpg",
+   "prev_og": "https://evbodyparts.sg/og.jpg",
+   "ld_img": [
+    "https://evbodyparts.sg/og.jpg",
+    "https://evbodyparts.sg/og.jpg"
    ]
   },
   {
@@ -1124,6 +1774,12 @@
    "warns": [
     "image without alt: ../../logo-96.png",
     "image without alt: ../../logo-96.png"
+   ],
+   "og": "https://evbodyparts.sg/og.jpg",
+   "prev_og": "https://evbodyparts.sg/og.jpg",
+   "ld_img": [
+    "https://evbodyparts.sg/og.jpg",
+    "https://evbodyparts.sg/og.jpg"
    ]
   },
   {
@@ -1135,6 +1791,12 @@
    "warns": [
     "image without alt: ../../logo-96.png",
     "image without alt: ../../logo-96.png"
+   ],
+   "og": "https://evbodyparts.sg/og.jpg",
+   "prev_og": "https://evbodyparts.sg/images/articles/omoda-and-jaecoo-body-parts-how-to-order.jpg",
+   "ld_img": [
+    "https://evbodyparts.sg/og.jpg",
+    "https://evbodyparts.sg/og.jpg"
    ]
   }
  ],
@@ -1145,7 +1807,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://batteryrescue.sg/og.jpg",
+   "prev_og": "https://batteryrescue.sg/og.jpg",
+   "ld_img": [
+    "https://batteryrescue.sg/og.jpg",
+    "https://batteryrescue.sg/og.jpg"
+   ]
   },
   {
    "u": "https://batteryrescue.sg/articles/how-to-check-used-car-mileage-singapore/",
@@ -1154,7 +1822,13 @@
     "JSON-LD image is the previous article's hero",
     "fewer than 3 internal links (service pages + hub)"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://batteryrescue.sg/og.jpg",
+   "prev_og": "https://batteryrescue.sg/og.jpg",
+   "ld_img": [
+    "https://batteryrescue.sg/og.jpg",
+    "https://batteryrescue.sg/og.jpg"
+   ]
   },
   {
    "u": "https://batteryrescue.sg/articles/delkor-car-battery-price-singapore-what-affects-cost/",
@@ -1162,7 +1836,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://batteryrescue.sg/og.jpg",
+   "prev_og": "https://batteryrescue.sg/og.jpg",
+   "ld_img": [
+    "https://batteryrescue.sg/og.jpg",
+    "https://batteryrescue.sg/og.jpg"
+   ]
   }
  ],
  "commercialfitout.sg": [
@@ -1175,6 +1855,12 @@
    ],
    "warns": [
     "previous article title appears in this body (check: related link is fine, pasted section is not)"
+   ],
+   "og": "https://commercialfitout.sg/share/og-rc.jpg",
+   "prev_og": "https://commercialfitout.sg/share/og-rc.jpg",
+   "ld_img": [
+    "https://commercialfitout.sg/share/og-rc.jpg",
+    "https://commercialfitout.sg/share/og-rc.jpg"
    ]
   },
   {
@@ -1184,7 +1870,13 @@
     "JSON-LD image is the previous article's hero",
     "fewer than 3 internal links (service pages + hub)"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://commercialfitout.sg/share/og-rc.jpg",
+   "prev_og": "https://commercialfitout.sg/share/og-rc.jpg",
+   "ld_img": [
+    "https://commercialfitout.sg/share/og-rc.jpg",
+    "https://commercialfitout.sg/share/og-rc.jpg"
+   ]
   },
   {
    "u": "https://commercialfitout.sg/guides/shopfront-signage-and-lighting/",
@@ -1193,7 +1885,13 @@
     "JSON-LD image is the previous article's hero",
     "fewer than 3 internal links (service pages + hub)"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://commercialfitout.sg/share/og-rc.jpg",
+   "prev_og": "https://commercialfitout.sg/share/og-rc.jpg",
+   "ld_img": [
+    "https://commercialfitout.sg/share/og-rc.jpg",
+    "https://commercialfitout.sg/share/og-rc.jpg"
+   ]
   }
  ],
  "cleanicdetailing.com": [],
@@ -1206,7 +1904,14 @@
     "WebPage name not this article: 'What to Do When Someone Dies in Singapore | Benjamin Poon'",
     "FAQPage questions not visible on the page: ['Is Benjamin Poon a lawyer?', 'What can a will planner help with?']"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://planwithben.sg/share/og-default.jpg",
+   "prev_og": "https://planwithben.sg/share/og-default.jpg",
+   "ld_img": [
+    "https://planwithben.sg/share/og-default.jpg",
+    "https://planwithben.sg/share/og-default.jpg",
+    "https://planwithben.sg/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://planwithben.sg/guides/where-to-keep-your-will-and-who-should-know/",
@@ -1216,7 +1921,14 @@
     "WebPage name not this article: 'What to Do When Someone Dies in Singapore | Benjamin Poon'",
     "FAQPage questions not visible on the page: ['Is this article legal advice?', 'Who should know where my will is?']"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://planwithben.sg/share/og-default.jpg",
+   "prev_og": "https://planwithben.sg/share/og-default.jpg",
+   "ld_img": [
+    "https://planwithben.sg/share/og-default.jpg",
+    "https://planwithben.sg/share/og-default.jpg",
+    "https://planwithben.sg/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://planwithben.sg/guides/what-to-prepare-before-writing-a-will-singapore/",
@@ -1226,7 +1938,14 @@
     "WebPage name not this article: 'What to Do When Someone Dies in Singapore | Benjamin Poon'",
     "FAQPage questions not visible on the page: ['Do I need to know everything before I start?', 'Who can make a will in Singapore?']"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://planwithben.sg/share/og-default.jpg",
+   "prev_og": "https://planwithben.sg/share/og-default.jpg",
+   "ld_img": [
+    "https://planwithben.sg/share/og-default.jpg",
+    "https://planwithben.sg/share/og-default.jpg",
+    "https://planwithben.sg/share/og-default.jpg"
+   ]
   }
  ],
  "cskatrading.com": [
@@ -1236,7 +1955,12 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://cskatrading.com/share/og-default.jpg",
+   "prev_og": "https://cskatrading.com/share/og-default.jpg",
+   "ld_img": [
+    "https://cskatrading.com/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://cskatrading.com/articles/sp-zone-aircon-flushing-machine-workshops/",
@@ -1245,7 +1969,12 @@
     "JSON-LD image is the previous article's hero",
     "WebPage name not this article: 'ATF Oil Extractor or Transmission Oil Kit for a Workshop?'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://cskatrading.com/share/og-default.jpg",
+   "prev_og": "https://cskatrading.com/share/og-default.jpg",
+   "ld_img": [
+    "https://cskatrading.com/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://cskatrading.com/articles/atf-oil-extractor-or-transmission-oil-kit-for-a-workshop/",
@@ -1253,7 +1982,12 @@
    "fails": [
     "fewer than 3 internal links (service pages + hub)"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://cskatrading.com/share/og-default.jpg",
+   "prev_og": "https://cskatrading.com/images/articles/automotive-tool-suppliers.jpg",
+   "ld_img": [
+    "https://cskatrading.com/share/og-default.jpg"
+   ]
   }
  ],
  "mykar.my": [
@@ -1264,7 +1998,13 @@
     "JSON-LD image is the previous article's hero",
     "WebPage name not this article: 'EV Tyre Care in Malaysia: What to Check and When'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://mykar.my/share/og-default.jpg",
+   "prev_og": "https://mykar.my/share/og-default.jpg",
+   "ld_img": [
+    "https://mykar.my/share/og-default.jpg",
+    "https://mykar.my/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://mykar.my/articles/sleeping-in-dongfeng-vigo-rear-seat-bed/",
@@ -1273,7 +2013,13 @@
     "JSON-LD image is the previous article's hero",
     "WebPage name not this article: 'EV Tyre Care in Malaysia: What to Check and When'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://mykar.my/share/og-default.jpg",
+   "prev_og": "https://mykar.my/share/og-default.jpg",
+   "ld_img": [
+    "https://mykar.my/share/og-default.jpg",
+    "https://mykar.my/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://mykar.my/articles/questions-to-ask-before-buying-new-ev-malaysia/",
@@ -1281,7 +2027,12 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://mykar.my/share/og-default.jpg",
+   "prev_og": "https://mykar.my/share/og-default.jpg",
+   "ld_img": [
+    "https://mykar.my/share/og-default.jpg"
+   ]
   }
  ],
  "wrapstarautostyle.com": [
@@ -1291,7 +2042,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://wrapstarautostyle.com/share/og-default.jpg",
+   "prev_og": "https://wrapstarautostyle.com/share/og-default.jpg",
+   "ld_img": [
+    "https://wrapstarautostyle.com/share/og-default.jpg",
+    "https://wrapstarautostyle.com/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://wrapstarautostyle.com/articles/gloss-black-or-satin-black-dechrome/",
@@ -1300,13 +2057,26 @@
     "JSON-LD image is the previous article's hero",
     "WebPage name not this article: 'How to Wash a Ceramic Coated Car in Singapore'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://wrapstarautostyle.com/share/og-default.jpg",
+   "prev_og": "https://wrapstarautostyle.com/share/og-default.jpg",
+   "ld_img": [
+    "https://wrapstarautostyle.com/share/og-default.jpg",
+    "https://wrapstarautostyle.com/share/og-default.jpg",
+    "https://wrapstarautostyle.com/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://wrapstarautostyle.com/articles/clear-ppf-vs-colour-ppf-which-to-choose/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://wrapstarautostyle.com/share/og-default.jpg",
+   "prev_og": "https://wrapstarautostyle.com/images/articles/vinyl-wrap-vs-clear-ppf-which-protects-paint.jpg",
+   "ld_img": [
+    "https://wrapstarautostyle.com/share/og-default.jpg",
+    "https://wrapstarautostyle.com/share/og-default.jpg"
+   ]
   }
  ],
  "aivs.sg": [
@@ -1314,7 +2084,12 @@
    "u": "https://aivs.sg/articles/what-makes-a-vending-machine-smart/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://aivs.sg/share/og-default.jpg",
+   "prev_og": "https://aivs.sg/images/articles/what-is-aivs-ai-vending-solution-singapore.jpg",
+   "ld_img": [
+    "https://aivs.sg/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://aivs.sg/articles/what-is-aivs-ai-vending-solution-singapore/",
@@ -1322,7 +2097,13 @@
    "fails": [
     "WebPage name not this article: 'Helmet Sanitizer Machine Near Me in Singapore: 6 Spots'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://aivs.sg/images/articles/what-is-aivs-ai-vending-solution-singapore.jpg",
+   "prev_og": "https://aivs.sg/share/og-default.jpg",
+   "ld_img": [
+    "https://aivs.sg/images/articles/what-is-aivs-ai-vending-solution-singapore.jpg",
+    "https://aivs.sg/images/articles/what-is-aivs-ai-vending-solution-singapore.jpg"
+   ]
   },
   {
    "u": "https://aivs.sg/articles/what-is-ai-printbox-custom-phone-case-machine/",
@@ -1331,7 +2112,12 @@
     "JSON-LD image is the previous article's hero",
     "WebPage name not this article: 'Helmet Sanitizer Machine Near Me in Singapore: 6 Spots'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://aivs.sg/share/og-default.jpg",
+   "prev_og": "https://aivs.sg/share/og-default.jpg",
+   "ld_img": [
+    "https://aivs.sg/share/og-default.jpg"
+   ]
   }
  ],
  "starperformancemotor.com": [
@@ -1345,6 +2131,12 @@
    "warns": [
     "image without alt: https://cdn.jsdelivr.net/gh/drdigital641/edwin-ai-monitor-android@1bbc69e/site-assets/star-performance/logo-200.webp",
     "image without alt: https://cdn.jsdelivr.net/gh/drdigital641/edwin-ai-monitor-android@1bbc69e/site-assets/star-performance/logo-200.webp"
+   ],
+   "og": "https://starperformancemotor.com/share/og-default.jpg",
+   "prev_og": "https://starperformancemotor.com/share/og-default.jpg",
+   "ld_img": [
+    "https://starperformancemotor.com/share/og-default.jpg",
+    "https://starperformancemotor.com/share/og-default.jpg"
    ]
   },
   {
@@ -1357,6 +2149,11 @@
    "warns": [
     "image without alt: https://cdn.jsdelivr.net/gh/drdigital641/edwin-ai-monitor-android@1bbc69e/site-assets/star-performance/logo-200.webp",
     "image without alt: https://cdn.jsdelivr.net/gh/drdigital641/edwin-ai-monitor-android@1bbc69e/site-assets/star-performance/logo-200.webp"
+   ],
+   "og": "https://starperformancemotor.com/share/og-default.jpg",
+   "prev_og": "https://starperformancemotor.com/share/og-default.jpg",
+   "ld_img": [
+    "https://starperformancemotor.com/share/og-default.jpg"
    ]
   },
   {
@@ -1368,6 +2165,11 @@
    "warns": [
     "image without alt: https://cdn.jsdelivr.net/gh/drdigital641/edwin-ai-monitor-android@1bbc69e/site-assets/star-performance/logo-200.webp",
     "image without alt: https://cdn.jsdelivr.net/gh/drdigital641/edwin-ai-monitor-android@1bbc69e/site-assets/star-performance/logo-200.webp"
+   ],
+   "og": "https://starperformancemotor.com/share/og-default.jpg",
+   "prev_og": "https://starperformancemotor.com/share/og-default.jpg",
+   "ld_img": [
+    "https://starperformancemotor.com/share/og-default.jpg"
    ]
   }
  ],
@@ -1378,7 +2180,13 @@
    "fails": [
     "WebPage name not this article: 'Exhaust Smoke: White, Blue or Black Meaning | New Zen Werkz'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://newzenwerkz.com.sg/images/articles/what-does-a-routine-car-service-include.jpg",
+   "prev_og": "https://newzenwerkz.com.sg/share/og-default.jpg",
+   "ld_img": [
+    "https://newzenwerkz.com.sg/images/articles/what-does-a-routine-car-service-include.jpg",
+    "https://newzenwerkz.com.sg/images/articles/what-does-a-routine-car-service-include.jpg"
+   ]
   },
   {
    "u": "https://newzenwerkz.com.sg/articles/how-to-choose-the-right-engine-oil-for-your-car/",
@@ -1387,7 +2195,13 @@
     "JSON-LD image is the previous article's hero",
     "WebPage name not this article: 'Exhaust Smoke: White, Blue or Black Meaning | New Zen Werkz'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://newzenwerkz.com.sg/share/og-default.jpg",
+   "prev_og": "https://newzenwerkz.com.sg/share/og-default.jpg",
+   "ld_img": [
+    "https://newzenwerkz.com.sg/share/og-default.jpg",
+    "https://newzenwerkz.com.sg/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://newzenwerkz.com.sg/articles/how-long-does-a-car-battery-last-singapore/",
@@ -1395,7 +2209,12 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://newzenwerkz.com.sg/share/og-default.jpg",
+   "prev_og": "https://newzenwerkz.com.sg/share/og-default.jpg",
+   "ld_img": [
+    "https://newzenwerkz.com.sg/share/og-default.jpg"
+   ]
   }
  ],
  "theecuclinicsg.com": [
@@ -1406,7 +2225,13 @@
     "JSON-LD image is the previous article's hero",
     "fewer than 3 internal links (service pages + hub)"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://theecuclinicsg.com/share/og-default.jpg",
+   "prev_og": "https://theecuclinicsg.com/share/og-default.jpg",
+   "ld_img": [
+    "https://theecuclinicsg.com/share/og-default.jpg",
+    "https://theecuclinicsg.com/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://theecuclinicsg.com/articles/honda-81-20-acceleration-sensor-modulator-fault/",
@@ -1415,7 +2240,13 @@
     "JSON-LD image is the previous article's hero",
     "FAQ looks off-topic for this article: ['Is 81-20 the same as 81-19?', 'Will clearing the code make the lights stay off?']"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://theecuclinicsg.com/share/og-default.jpg",
+   "prev_og": "https://theecuclinicsg.com/share/og-default.jpg",
+   "ld_img": [
+    "https://theecuclinicsg.com/share/og-default.jpg",
+    "https://theecuclinicsg.com/share/og-default.jpg"
+   ]
   },
   {
    "u": "https://theecuclinicsg.com/articles/engine-ecu-repair-singapore-repair-or-replace/",
@@ -1423,7 +2254,13 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://theecuclinicsg.com/share/og-default.jpg",
+   "prev_og": "https://theecuclinicsg.com/share/og-default.jpg",
+   "ld_img": [
+    "https://theecuclinicsg.com/share/og-default.jpg",
+    "https://theecuclinicsg.com/share/og-default.jpg"
+   ]
   }
  ],
  "jackygearbox.com": [
@@ -1433,13 +2270,25 @@
    "fails": [
     "JSON-LD image is the previous article's hero"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://jackygearbox.com/img/share/home.jpg",
+   "prev_og": "https://jackygearbox.com/img/share/home.jpg",
+   "ld_img": [
+    "https://jackygearbox.com/img/share/home.jpg",
+    "https://jackygearbox.com/img/share/home.jpg"
+   ]
   },
   {
    "u": "https://jackygearbox.com/articles/burning-smell-from-gearbox-what-it-means/",
    "lastmod": "2026-12-04",
    "fails": [],
-   "warns": []
+   "warns": [],
+   "og": "https://jackygearbox.com/img/share/home.jpg",
+   "prev_og": "https://jackygearbox.com/images/articles/gear-lever-stuck-in-park-causes-and-fixes.jpg",
+   "ld_img": [
+    "https://jackygearbox.com/img/share/home.jpg",
+    "https://jackygearbox.com/img/share/home.jpg"
+   ]
   },
   {
    "u": "https://jackygearbox.com/articles/gear-lever-stuck-in-park-causes-and-fixes/",
@@ -1447,7 +2296,14 @@
    "fails": [
     "WebPage name not this article: 'How to Choose a Gearbox Specialist in Singapore | Jacky Gearbox'"
    ],
-   "warns": []
+   "warns": [],
+   "og": "https://jackygearbox.com/images/articles/gear-lever-stuck-in-park-causes-and-fixes.jpg",
+   "prev_og": "https://jackygearbox.com/images/articles/automatic-car-wont-move-in-drive-what-to-do.jpg",
+   "ld_img": [
+    "https://jackygearbox.com/img/share/home.jpg",
+    "https://jackygearbox.com/images/articles/gear-lever-stuck-in-park-causes-and-fixes.jpg",
+    "https://jackygearbox.com/images/articles/gear-lever-stuck-in-park-causes-and-fixes.jpg"
+   ]
   }
  ]
 }
