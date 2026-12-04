@@ -565,6 +565,7 @@ def home():
     svc_opts = '<label class="opt"><input type="radio" name="svc" value="" checked><span>All</span></label>' + ''.join(
         '<label class="opt"><input type="radio" name="svc" value="%s"><span>%s</span></label>' % (c['slug'], E(c['short'])) for c in CAT_LIST)
     reg_opts = ''.join('<label class="opt"><input type="checkbox" name="reg" value="%s"><span>%s</span></label>' % (k, E('Mobile' if k == 'mobile' else RN[k])) for k in PUB_REGIONS)
+    job_chips = ''.join('<li><a href="services/%s/">%s</a></li>' % (sp['slug'], E(sp['name'])) for sp in SPOKES)   # 5 Dec 2026: homepage links the job pages GSC shows demand for
     svc_tiles = ''.join('<li><a href="services/%s/"><span class="ti">%s</span><span><b>%s</b><small>%d listing%s</small></span></a></li>' % (
         c['slug'], ic(c['icon']), E(c['short']), n, '' if n == 1 else 's') for c in CAT_LIST for n in [sum(1 for e in ENTRIES if c['slug'] in e.get('categories', [e['category']]))])
     reg_tiles = ''.join('<li><a href="areas/%s/"><span class="ti">%s</span><span><b>%s</b><small>%d listing%s</small></span></a></li>' % (
@@ -587,7 +588,7 @@ def home():
 <div class="marq" id="marq"><ul class="track" id="track" aria-label="Featured workshops">{slides}</ul></div></div></section>
 <section id="workshops" class="lst"><div class="w"><div class="sec-h"><h2>Workshops</h2><a class="sec-link" href="#services">Browse by service</a></div>{sortbar}<div id="results" class="hgroups" data-n="{HOME_N}"{(' data-more="%s"' % ' '.join('assets/%s?v=%s' % (part_name(i), V) for i in range(len(cards_parts())))) if rest else ''}>{cards}</div>
 <div class="empty" id="empty"><b>No workshops match.</b> Try fewer filters, or <a href="list-your-workshop/">list your workshop</a>.</div>{more_btn}<p class="fine adnote">Up to {HOME_N} workshops per group, mixed in a new random order on every visit. Top rated uses Google rating and number of ratings together (see <a href="about/">How we rank</a>); Nearest uses straight-line distance from your phone's location, which is not stored. Basic listings are built from the workshop's public Google Business Profile and, where available, what its customers mention in Google reviews, and link to its Google Maps listing. They are not endorsed by or arranged with the business.</p></div></section>
-<section class="alt" id="services"><div class="w"><h2>Browse by service</h2><ul class="tiles">{svc_tiles}</ul></div></section>
+<section class="alt" id="services"><div class="w"><h2>Browse by service</h2><ul class="tiles">{svc_tiles}</ul><h3 class="sub-h">Popular jobs</h3><ul class="chips" aria-label="Popular jobs">{job_chips}</ul></div></section>
 <section id="regions"><div class="w"><h2>Browse by area</h2><ul class="tiles rg">{reg_tiles}</ul><h3 class="sub-h">Estates and industrial areas</h3><ul class="tiles est">{est_tiles}</ul></div></section>
 <section class="alt"><div class="w"><h2>How the listings work</h2>{tiers}</div></section>
 <section><div class="w nar"><h2>Questions</h2>{faq_html}</div></section>
@@ -598,8 +599,8 @@ def home():
               'logo': {'@type': 'ImageObject', 'url': BASE + 'assets/icon-512.png', 'width': 512, 'height': 512}, 'parentOrganization': {'@type': 'Organization', 'name': 'Page One Singapore', 'url': 'https://pageonesingapore.com/'}}, **({'sameAs': ORG_SAMEAS} if ORG_SAMEAS else {})),
         {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faqs]},
     ]
-    page('', 'Car Workshops in Singapore | SG Car Workshop',
-         'Find car workshops in Singapore by service and region: repair, gearbox, ABS and ECU, spray painting, batteries, detailing, wraps and parts.', body, ld)
+    page('', 'Car Workshops in Singapore: %d Listed | SG Car Workshop' % directory_count(),   # 5 Dec 2026 GSC: count in title, "near you" in description
+         'Find a car workshop near you in Singapore: %d listed by service and area, with Google ratings, hours and WhatsApp direct.' % directory_count(), body, ld)
 
 
 def site_cat_matches(cat, skip=()):
@@ -2573,7 +2574,7 @@ def spoke_page(sp):
 <p class="lede" style="font-size:1rem">{E(sp['intro'])}</p>
 <p class="fine howfound">{E(HOW_FOUND)}</p>
 {blocks}
-<h2>What {E(sp['name'][0].lower() + sp['name'][1:])} involves</h2><p>{E(sp['involves'])}</p>
+<h2>What {E(sp['name'] if sp['name'][1:2].isupper() else sp['name'][0].lower() + sp['name'][1:])} involves</h2><p>{E(sp['involves'])}</p>
 <h2>Signs you may need it</h2><ul class="tick svc-plain">{''.join('<li>%s</li>' % E(x) for x in sp['signs'])}</ul>
 <h2>What to ask the workshop</h2><ul class="tick svc-plain">{''.join('<li>%s</li>' % E(x) for x in sp['ask'])}</ul>
 {related_links(sp, depth)}{('<p>More: <a href="../%s/">%s</a></p>' % (par['slug'], E(par['name']))) if par else ''}
