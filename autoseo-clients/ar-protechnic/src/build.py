@@ -312,7 +312,7 @@ TRACE = '''<svg class="trace" viewBox="0 0 600 160" preserveAspectRatio="none" a
 def page_home(L):
     c = L['code']; m = C[c]; h = m.HOME; ui = m.UI
     process = ''.join(f'<li><span class="pn">{i + 1}</span><h3>{E(t)}</h3><p>{E(d)}</p></li>' for i, (t, d) in enumerate(h['process']))
-    guides = ''.join(f'''<li><a class="g-card" href="{lp(L, 'articles/' + a['slug'] + '/')}">{art_img(a['slug'], '', sizes='(min-width: 960px) 360px, 90vw')}
+    guides = ''.join(f'''<li><a class="g-card" href="{lp(L, 'articles/' + a['slug'] + '/')}">{pic(a['img'], '', sizes='(min-width: 960px) 360px, 90vw')}
 <span class="g-t">{E(a['h1'])}</span><span class="g-l">{E(ui['read'])}</span></a></li>''' for a in m.ARTICLES)
     graph = [business_node(L), {'@type': 'WebSite', 'name': FACTS['short'], 'url': absu(I18N.page_path(L, '')), 'inLanguage': L['hreflang']}, faq_node(h['faq'])]
     body = f'''{header(L, '')}
