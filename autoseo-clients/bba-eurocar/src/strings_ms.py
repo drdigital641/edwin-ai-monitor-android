@@ -23,6 +23,12 @@ PHOTOS = {
     'mini-dash': 'Sebuah MINI dengan papan pemuka dibuka untuk kerja di belakang panel instrumen.',
     'valve-body': 'Badan injap gearbox automatik yang dikeluarkan dari kereta, di atas meja kerja.',
     'kia-bcm': 'Modul kawalan badan (BCM) yang dikeluarkan dari kereta, dengan papan litarnya di sebelah.',
+    'signboard': 'Bahagian depan bengkel BBA EuroCar MotorSport di Kawasan Perindustrian Bentong, di bawah papan tanda Pusat Servis Kereta.',
+    'electronics-bench': 'Meja elektronik di dalam bengkel, tempat modul kawalan dan papan litar diperiksa.',
+    'injectors': 'Injektor bahan api yang dikeluarkan dari enjin, dengan alat ganti yang masih dalam bungkusan.',
+    'oil-shelf': 'Minyak enjin dan cecair kotak gear di rak bengkel.',
+    'oil-rack': 'Stok minyak enjin dan pelincir di rak dalam bengkel.',
+    'honda-jazz': 'Sebuah Honda Jazz RS di bengkel dengan bonet terbuka dan penggalak bateri disambungkan.',
 }
 
 PROCESS = {
@@ -43,7 +49,7 @@ HOME = {
     'h1_sub': 'BMW, Mercedes-Benz, Audi, VW dan hibrid',
     'lead': 'Kerja servis, gearbox dan elektronik di Kawasan Perindustrian Bentong.',
     'wa': WA + '(model dan tahun). Saya perlukan bantuan untuk: ',
-    'hero_photo': 'shopfront',
+    'hero_photo': 'signboard',
     'makes': ['BMW', 'Mercedes-Benz', 'Audi', 'Volkswagen', 'Hibrid'],
     'intro_h2': 'Pusat servis kereta untuk kereta Eropah, di Bentong',
     'intro': [
@@ -51,13 +57,13 @@ HOME = {
         'Namanya sudah menerangkan: BBA ialah singkatan yang digunakan ramai pemilik untuk BMW, Benz dan Audi. Kereta ini mempunyai jadual servis tersendiri, gearbox tersendiri dan banyak elektronik, jadi lebih baik dibawa ke bengkel yang mengendalikannya setiap minggu.',
         'Gambar kami menunjukkan jenis kerja yang dilakukan di sini: servis rutin, kerja badan injap gearbox automatik, dan modul kawalan elektronik yang dibuka di atas meja kerja. Jika anda tidak pasti sama ada masalah anda sesuatu yang kami kendalikan, hantar mesej WhatsApp dengan kereta dan gejala anda.',
     ],
-    'intro_photos': ['shopfront', 'valve-body', 'ecu-board'],
+    'intro_photos': ['signboard', 'valve-body', 'electronics-bench'],
     'makes_h2': 'Kereta yang kami pakar',
     'makes_p': 'Setiap jenama ada halaman sendiri dengan kerja biasa, perkara yang perlu diberi perhatian dan apa yang perlu dihantar kepada kami.',
     'jobs_h2': 'Kerja yang kami buat',
     'jobs_p': 'Servis rutin, masalah gearbox dan kerosakan elektronik, untuk kereta Eropah dan hibrid.',
     'work_h2': 'Dari lantai bengkel',
-    'work_p': 'Gambar sebenar dari laman Facebook BBA EuroCar MotorSport.',
+    'work_p': 'Gambar sebenar dari laman Facebook dan senarai Google BBA EuroCar MotorSport.',
     'area_h2': 'Mudah dihubungi dari sekitar Bentong',
     'area_p': 'Bengkel terletak di Kawasan Perindustrian Bentong. Pemilik datang dari Pekan Bentong, Karak, Lurah Bilut dan Genting Highlands.',
     'faq_h2': 'Jawapan pantas',
@@ -73,7 +79,7 @@ HOME = {
 
 SERVICES = [
     {
-        'slug': 'bmw-specialist-bentong', 'group': 'make', 'name': 'Pakar BMW di Bentong', 'short_name': 'BMW', 'photos': ['shopfront', 'mini-dash', 'valve-body'],
+        'slug': 'bmw-specialist-bentong', 'group': 'make', 'name': 'Pakar BMW di Bentong', 'short_name': 'BMW', 'photos': ['mini-dash', 'valve-body', 'signboard'],
         'card': 'Servis, kebocoran minyak, penyejukan, gearbox dan elektronik untuk BMW dan MINI.',
         'title': 'Pakar BMW Bentong | BBA EuroCar MotorSport',
         'desc': 'Servis dan baik pulih BMW di Bentong, Pahang: penunjuk servis, kebocoran minyak, sistem penyejukan, gearbox automatik dan elektronik. WhatsApp 017-961 4400.',
@@ -108,7 +114,7 @@ SERVICES = [
         'wa': WA + 'BMW (model dan tahun). Saya perlukan bantuan untuk: ', 'band_h2': 'Tempah slot untuk BMW anda',
     },
     {
-        'slug': 'mercedes-benz-specialist-bentong', 'group': 'make', 'name': 'Pakar Mercedes-Benz di Bentong', 'short_name': 'Mercedes-Benz', 'photos': ['shopfront', 'valve-body', 'ecu-board'],
+        'slug': 'mercedes-benz-specialist-bentong', 'group': 'make', 'name': 'Pakar Mercedes-Benz di Bentong', 'short_name': 'Mercedes-Benz', 'photos': ['valve-body', 'ecu-board', 'signboard'],
         'card': 'Service A dan B, kerosakan gearbox 7G dan 9G, serta masalah elektrik.',
         'title': 'Pakar Mercedes-Benz Bentong | BBA EuroCar',
         'desc': 'Servis dan baik pulih Mercedes-Benz di Bentong, Pahang: Service A dan B, kerosakan gearbox automatik dan masalah elektrik. WhatsApp 017-961 4400.',
@@ -140,7 +146,7 @@ SERVICES = [
         'wa': WA + 'Mercedes-Benz (model dan tahun). Saya perlukan bantuan untuk: ', 'band_h2': 'Tempah slot untuk Mercedes anda',
     },
     {
-        'slug': 'audi-specialist-bentong', 'group': 'make', 'name': 'Pakar Audi di Bentong', 'short_name': 'Audi', 'photos': ['shopfront', 'ecu-board', 'valve-body'],
+        'slug': 'audi-specialist-bentong', 'group': 'make', 'name': 'Pakar Audi di Bentong', 'short_name': 'Audi', 'photos': ['injectors', 'ecu-board', 'signboard'],
         'card': 'Enjin TFSI, S tronic dan gearbox automatik, serta elektronik Audi.',
         'title': 'Pakar Audi Bentong | BBA EuroCar MotorSport',
         'desc': 'Servis dan baik pulih Audi di Bentong, Pahang: penjagaan enjin TFSI, kerosakan gearbox S tronic dan automatik, lampu amaran. WhatsApp 017-961 4400.',
@@ -172,7 +178,7 @@ SERVICES = [
         'wa': WA + 'Audi (model dan tahun). Saya perlukan bantuan untuk: ', 'band_h2': 'Tempah slot untuk Audi anda',
     },
     {
-        'slug': 'volkswagen-specialist-bentong', 'group': 'make', 'name': 'Pakar Volkswagen di Bentong', 'short_name': 'Volkswagen', 'photos': ['shopfront', 'valve-body', 'kia-bcm'],
+        'slug': 'volkswagen-specialist-bentong', 'group': 'make', 'name': 'Pakar Volkswagen di Bentong', 'short_name': 'Volkswagen', 'photos': ['kia-bcm', 'injectors', 'valve-body'],
         'card': 'Kerosakan gearbox DSG, penjagaan enjin TSI dan elektronik untuk VW.',
         'title': 'Pakar Volkswagen Bentong | BBA EuroCar',
         'desc': 'Servis dan baik pulih Volkswagen di Bentong, Pahang: kerosakan gearbox DSG, penjagaan enjin TSI, lampu amaran dan elektronik. WhatsApp 017-961 4400.',
@@ -203,7 +209,7 @@ SERVICES = [
         'wa': WA + 'Volkswagen (model dan tahun). Saya perlukan bantuan untuk: ', 'band_h2': 'Tempah slot untuk VW anda',
     },
     {
-        'slug': 'hybrid-car-service-bentong', 'group': 'make', 'name': 'Servis kereta hibrid di Bentong', 'short_name': 'Kereta hibrid', 'photos': ['shopfront', 'ecu-board', 'kia-bcm'],
+        'slug': 'hybrid-car-service-bentong', 'group': 'make', 'name': 'Servis kereta hibrid di Bentong', 'short_name': 'Kereta hibrid', 'photos': ['electronics-bench', 'ecu-board', 'signboard'],
         'card': 'Servis dan pemeriksaan kerosakan untuk kereta hibrid, dengan penjagaan yang betul untuk voltan tinggi.',
         'title': 'Servis Kereta Hibrid Bentong | BBA EuroCar',
         'desc': 'Servis dan pemeriksaan kerosakan kereta hibrid di Bentong, Pahang: lampu amaran hibrid, bateri 12V, penyejukan dan servis rutin. WhatsApp 017-961 4400.',
@@ -234,7 +240,7 @@ SERVICES = [
         'wa': WA + 'hibrid (jenama, model dan tahun). Saya perlukan bantuan untuk: ', 'band_h2': 'Tempah slot untuk kereta hibrid anda',
     },
     {
-        'slug': 'car-service-bentong', 'group': 'job', 'name': 'Servis kereta dan tukar minyak enjin', 'short_name': 'Servis kereta', 'photos': ['shopfront', 'mini-dash'],
+        'slug': 'car-service-bentong', 'group': 'job', 'name': 'Servis kereta dan tukar minyak enjin', 'short_name': 'Servis kereta', 'photos': ['oil-shelf', 'oil-rack', 'honda-jazz', 'signboard'],
         'card': 'Servis rutin dan tukar minyak enjin untuk kereta Eropah dan hibrid.',
         'title': 'Servis Kereta Bentong | Kereta Eropah | BBA EuroCar',
         'desc': 'Servis kereta dan tukar minyak enjin di Bentong untuk BMW, Mercedes-Benz, Audi, VW dan kereta hibrid. Hantar peringatan servis di WhatsApp 017-961 4400.',
@@ -267,7 +273,7 @@ SERVICES = [
         'wa': WA + '(model dan tahun). Saya ingin menempah servis. Jarak perjalanan: ', 'band_h2': 'Tempah servis seterusnya',
     },
     {
-        'slug': 'gearbox-repair-bentong', 'group': 'job', 'name': 'Baik pulih gearbox dan badan injap', 'short_name': 'Baik pulih gearbox', 'photos': ['valve-body', 'shopfront'],
+        'slug': 'gearbox-repair-bentong', 'group': 'job', 'name': 'Baik pulih gearbox dan badan injap', 'short_name': 'Baik pulih gearbox', 'photos': ['valve-body', 'signboard'],
         'card': 'Kerosakan automatik, DSG dan S tronic: pertukaran gear kasar, tergelincir, mod limp.',
         'title': 'Baiki Gearbox Bentong | Badan Injap | BBA EuroCar',
         'desc': 'Baik pulih gearbox automatik di Bentong untuk kereta Eropah: kerosakan badan injap dan mekatronik, gear kasar, tergelincir, mod limp. WhatsApp 017-961 4400.',
@@ -299,7 +305,7 @@ SERVICES = [
         'wa': WA + '(model dan tahun). Masalah gearbox saya ialah: ', 'band_h2': 'Gearbox bermasalah? Hantar butirannya kepada kami',
     },
     {
-        'slug': 'ecu-module-repair-bentong', 'group': 'job', 'name': 'Baik pulih ECU, modul dan elektrik', 'short_name': 'ECU dan elektrik', 'photos': ['ecu-board', 'kia-bcm', 'mini-dash'],
+        'slug': 'ecu-module-repair-bentong', 'group': 'job', 'name': 'Baik pulih ECU, modul dan elektrik', 'short_name': 'ECU dan elektrik', 'photos': ['electronics-bench', 'ecu-board', 'kia-bcm', 'mini-dash'],
         'card': 'Lampu amaran, modul kawalan (ECU, BCM) dan kerosakan pendawaian.',
         'title': 'Baiki ECU & Elektrik Kereta Bentong | BBA EuroCar',
         'desc': 'Baik pulih ECU, BCM dan elektrik kereta di Bentong: lampu amaran, kerosakan modul, tidak mahu hidup dan masalah pendawaian kereta Eropah. WhatsApp 017-961 4400.',
@@ -351,22 +357,23 @@ WORK = {
     'title': 'Hasil Kerja Kami | BBA EuroCar MotorSport Bentong',
     'desc': 'Gambar dari BBA EuroCar MotorSport di Bentong: kedai, kerja badan injap gearbox, baik pulih modul kawalan dan kerja papan pemuka MINI.',
     'h1': 'Hasil kerja kami', 'lead': 'Gambar sebenar dari bengkel di Kawasan Perindustrian Bentong.',
-    'rail': ['valve-body', 'ecu-board', 'mini-dash', 'kia-bcm', 'shopfront'],
+    'rail': ['signboard', 'electronics-bench', 'valve-body', 'injectors', 'ecu-board', 'honda-jazz', 'mini-dash', 'kia-bcm', 'oil-shelf', 'shopfront'],
     'body': [
         ('p', 'Gambar ini datang dari laman Facebook BBA EuroCar MotorSport. Ia menunjukkan kedai dan sebahagian kerja yang dilakukan di sini. Untuk kerja yang lebih terkini, ikuti laman Facebook.'),
     ],
     'groups': [
         {'h2': 'Kerja gearbox', 'p': 'Ini ialah badan injap gearbox automatik, dikeluarkan dari kereta dan berada di atas meja kerja. Badan injap menghantar minyak ke klac di dalam gearbox, jadi apabila ia haus atau solenoid rosak, kereta boleh bertukar gear dengan kasar, tergelincir atau masuk ke mod limp. Kerja pada badan injap sering menjadi langkah pertama sebelum baik pulih penuh gearbox.', 'photos': ['valve-body'], 'link': 'gearbox-repair-bentong/', 'link_text': 'Baik pulih gearbox'},
-        {'h2': 'Modul elektronik', 'p': 'Dua modul kawalan dibuka dengan papan litar dikeluarkan untuk diperiksa. Satu ialah modul kawalan badan (BCM), unit yang mengendalikan lampu, kunci, tingkap dan pengelap. Sesetengah kerosakan modul berpunca daripada satu komponen pada papan, itulah sebabnya papan diperiksa sebelum modul diganti.', 'photos': ['ecu-board', 'kia-bcm'], 'link': 'ecu-module-repair-bentong/', 'link_text': 'Baik pulih ECU dan elektrik'},
+        {'h2': 'Modul elektronik', 'p': 'Dua modul kawalan dibuka dengan papan litar dikeluarkan untuk diperiksa. Satu ialah modul kawalan badan (BCM), unit yang mengendalikan lampu, kunci, tingkap dan pengelap. Sesetengah kerosakan modul berpunca daripada satu komponen pada papan, itulah sebabnya papan diperiksa sebelum modul diganti.', 'photos': ['electronics-bench', 'ecu-board', 'kia-bcm'], 'link': 'ecu-module-repair-bentong/', 'link_text': 'Baik pulih ECU dan elektrik'},
         {'h2': 'Dalaman dan papan pemuka', 'p': 'Sebuah MINI dengan papan pemuka dibuka. Sesetengah kerja, seperti kerosakan di belakang panel instrumen, memerlukan papan pemuka dibuka untuk sampai ke bahagiannya. MINI tergolong dalam kumpulan BMW dan berkongsi banyak sistem dengan BMW.', 'photos': ['mini-dash'], 'link': 'bmw-specialist-bentong/', 'link_text': 'BMW dan MINI'},
-        {'h2': 'Kedai', 'p': 'BBA EuroCar MotorSport di Kawasan Perindustrian Bentong, di bawah papan tanda kuning Pusat Servis Kereta. Kereta di luar pada hari itu termasuk sebuah BMW, sebuah Volkswagen, sebuah MINI dan beberapa Toyota.', 'photos': ['shopfront'], 'link': 'contact/', 'link_text': 'Arah dan hubungan'},
+        {'h2': 'Kerja enjin dan servis', 'p': 'Injektor bahan api yang dikeluarkan dari enjin, dengan alat ganti yang masih dalam bungkusan, dan sebuah Honda Jazz RS di bengkel dengan bonet terbuka dan penggalak bateri disambungkan. Gambar ini dari senarai Google BBA EuroCar MotorSport.', 'photos': ['injectors', 'honda-jazz'], 'link': 'car-service-bentong/', 'link_text': 'Servis kereta'},
+        {'h2': 'Kedai', 'p': 'BBA EuroCar MotorSport di Kawasan Perindustrian Bentong, di bawah papan tanda kuning Pusat Servis Kereta. Kereta di luar pada hari itu termasuk sebuah BMW, sebuah Volkswagen, sebuah MINI dan beberapa Toyota.', 'photos': ['signboard', 'shopfront', 'oil-shelf', 'oil-rack'], 'link': 'contact/', 'link_text': 'Arah dan hubungan'},
     ],
     'band_h2': 'Ada kerja seperti ini?', 'band_p': 'Hantar butiran kereta anda dan gambar masalahnya melalui WhatsApp.',
 }
 
 AREAS = [
     {
-        'slug': 'bentong-town', 'area': 'Pekan Bentong', 'distance_km': 2, 'dist_label': 'Kira-kira 2 km dari pusat Pekan Bentong', 'photo': 'shopfront',
+        'slug': 'bentong-town', 'area': 'Pekan Bentong', 'distance_km': 2, 'dist_label': 'Kira-kira 2 km dari pusat Pekan Bentong', 'photo': 'signboard',
         'card': 'Untuk pemilik di dalam dan sekitar Pekan Bentong.',
         'title': 'Bengkel Kereta Eropah Pekan Bentong | BBA EuroCar',
         'desc': 'Servis BMW, Mercedes-Benz, Audi, VW dan kereta hibrid untuk pemandu di Pekan Bentong, Pahang. Bengkel di Kawasan Perindustrian Bentong. WhatsApp 017-961 4400.',
@@ -451,7 +458,7 @@ ABOUT = {
     'facts_h2': 'Butiran perniagaan',
     'facts': [('Orang untuk dihubungi', 'Kalvin (Ah Wei)'), ('Juga pada kad perniagaan', 'Land Rover dan Porsche'), ('Nama perniagaan', 'BBA EuroCar MotorSport'), ('Pendaftaran SSM', '202303091725 (RA0099248-P)'), ('Alamat', 'No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang'),
               ('Telefon dan WhatsApp', '017-961 4400'), ('Pakar dalam', 'BMW, Mercedes-Benz, Audi, Volkswagen, kereta hibrid')],
-    'photos': ['shopfront', 'valve-body', 'ecu-board'],
+    'photos': ['signboard', 'electronics-bench', 'oil-rack'],
     'band_h2': 'Bercakap dengan bengkel', 'band_p': 'Hantar model kereta, tahun dan apa yang anda perasan melalui WhatsApp.',
 }
 

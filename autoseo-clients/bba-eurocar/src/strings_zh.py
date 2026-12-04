@@ -23,6 +23,12 @@ PHOTOS = {
     'mini-dash': '一辆 MINI 的仪表板被拆开，以便处理仪表盘后方的部件。',
     'valve-body': '从车上取下、放在工作台上的自动波箱阀体。',
     'kia-bcm': '从车上取出的车身控制模块（BCM），旁边是它的电路板。',
+    'signboard': 'BBA EuroCar MotorSport 位于文冬工业区的店面，挂着 Pusat Servis Kereta 招牌。',
+    'electronics-bench': '车间内的电子工作台，用来检查控制模块和电路板。',
+    'injectors': '从引擎拆下的喷油嘴，旁边是仍在包装里的新件。',
+    'oil-shelf': '车间货架上的机油和变速箱油。',
+    'oil-rack': '车间内货架上的机油和润滑油库存。',
+    'honda-jazz': '车间里一辆打开引擎盖、接上电瓶助推器的 Honda Jazz RS。',
 }
 
 PROCESS = {
@@ -43,7 +49,7 @@ HOME = {
     'h1_sub': 'BMW、Mercedes-Benz、Audi、VW 和油电混合车',
     'lead': '在文冬工业区提供保养、波箱和电子系统维修。',
     'wa': WA + '（车型和年份）。我需要协助：',
-    'hero_photo': 'shopfront',
+    'hero_photo': 'signboard',
     'makes': ['BMW', 'Mercedes-Benz', 'Audi', 'Volkswagen', '油电混合车'],
     'intro_h2': '位于文冬的欧系车保养中心',
     'intro': [
@@ -51,13 +57,13 @@ HOME = {
         '店名已说明一切：BBA 是许多车主对 BMW、奔驰和奥迪的简称。这些车有各自的保养周期、各自的波箱，还有大量电子系统，所以交给每星期都在处理这类车的修车厂会更放心。',
         '我们的照片展示了这里做的工作：定期保养、自动波箱阀体维修，以及在工作台上拆开的电子控制模块。如果您不确定自己的问题我们能否处理，请用 WhatsApp 发送您的车款和症状。',
     ],
-    'intro_photos': ['shopfront', 'valve-body', 'ecu-board'],
+    'intro_photos': ['signboard', 'valve-body', 'electronics-bench'],
     'makes_h2': '我们专修的车款',
     'makes_p': '每个品牌都有专属页面，列出常见的维修项目、需要留意的地方，以及需要发给我们的资料。',
     'jobs_h2': '我们的服务项目',
     'jobs_p': '为欧系车和油电混合车提供定期保养、波箱问题和电子故障维修。',
     'work_h2': '修车厂实况',
-    'work_p': '来自 BBA EuroCar MotorSport Facebook 专页的真实照片。',
+    'work_p': '来自 BBA EuroCar MotorSport Facebook 专页和 Google 商家资料的真实照片。',
     'area_h2': '文冬周边都很方便到达',
     'area_p': '修车厂位于文冬工业区。车主从文冬市区、加叻、鲁拉比律和云顶高原前来。',
     'faq_h2': '快速解答',
@@ -73,7 +79,7 @@ HOME = {
 
 SERVICES = [
     {
-        'slug': 'bmw-specialist-bentong', 'group': 'make', 'name': '文冬 BMW 专修', 'short_name': 'BMW', 'photos': ['shopfront', 'mini-dash', 'valve-body'],
+        'slug': 'bmw-specialist-bentong', 'group': 'make', 'name': '文冬 BMW 专修', 'short_name': 'BMW', 'photos': ['mini-dash', 'valve-body', 'signboard'],
         'card': '为 BMW 和 MINI 提供保养、漏油、冷却系统、波箱和电子系统维修。',
         'title': '文冬 BMW 专修 | BBA EuroCar MotorSport',
         'desc': '彭亨文冬 BMW 保养与维修：保养提示项目、漏油、冷却系统、自动波箱和电子系统。WhatsApp 017-961 4400。',
@@ -108,7 +114,7 @@ SERVICES = [
         'wa': WA + 'BMW（车型和年份）。我需要协助：', 'band_h2': '预约您的 BMW',
     },
     {
-        'slug': 'mercedes-benz-specialist-bentong', 'group': 'make', 'name': '文冬 Mercedes-Benz 专修', 'short_name': 'Mercedes-Benz', 'photos': ['shopfront', 'valve-body', 'ecu-board'],
+        'slug': 'mercedes-benz-specialist-bentong', 'group': 'make', 'name': '文冬 Mercedes-Benz 专修', 'short_name': 'Mercedes-Benz', 'photos': ['valve-body', 'ecu-board', 'signboard'],
         'card': 'Service A 和 Service B、7G 和 9G 波箱故障，以及电路问题。',
         'title': '文冬 Mercedes-Benz 专修 | BBA EuroCar',
         'desc': '彭亨文冬 Mercedes-Benz 保养与维修：Service A 和 Service B、自动波箱故障及电路问题。WhatsApp 017-961 4400。',
@@ -140,7 +146,7 @@ SERVICES = [
         'wa': WA + 'Mercedes-Benz（车型和年份）。我需要协助：', 'band_h2': '预约您的奔驰',
     },
     {
-        'slug': 'audi-specialist-bentong', 'group': 'make', 'name': '文冬 Audi 专修', 'short_name': 'Audi', 'photos': ['shopfront', 'ecu-board', 'valve-body'],
+        'slug': 'audi-specialist-bentong', 'group': 'make', 'name': '文冬 Audi 专修', 'short_name': 'Audi', 'photos': ['injectors', 'ecu-board', 'signboard'],
         'card': 'TFSI 引擎、S tronic 和自动波箱，以及 Audi 电子系统。',
         'title': '文冬 Audi 专修 | BBA EuroCar MotorSport',
         'desc': '彭亨文冬 Audi（奥迪）保养与维修：TFSI 引擎保养、S tronic 和自动波箱故障、警告灯。WhatsApp 017-961 4400。',
@@ -172,7 +178,7 @@ SERVICES = [
         'wa': WA + 'Audi（车型和年份）。我需要协助：', 'band_h2': '预约您的 Audi',
     },
     {
-        'slug': 'volkswagen-specialist-bentong', 'group': 'make', 'name': '文冬 Volkswagen 专修', 'short_name': 'Volkswagen', 'photos': ['shopfront', 'valve-body', 'kia-bcm'],
+        'slug': 'volkswagen-specialist-bentong', 'group': 'make', 'name': '文冬 Volkswagen 专修', 'short_name': 'Volkswagen', 'photos': ['kia-bcm', 'injectors', 'valve-body'],
         'card': 'VW 的 DSG 波箱故障、TSI 引擎保养和电子系统。',
         'title': '文冬 Volkswagen 专修 | BBA EuroCar',
         'desc': '彭亨文冬 Volkswagen（大众）保养与维修：DSG 波箱故障、TSI 引擎保养、警告灯和电子系统。WhatsApp 017-961 4400。',
@@ -203,7 +209,7 @@ SERVICES = [
         'wa': WA + 'Volkswagen（车型和年份）。我需要协助：', 'band_h2': '预约您的 VW',
     },
     {
-        'slug': 'hybrid-car-service-bentong', 'group': 'make', 'name': '文冬油电混合车保养', 'short_name': '油电混合车', 'photos': ['shopfront', 'ecu-board', 'kia-bcm'],
+        'slug': 'hybrid-car-service-bentong', 'group': 'make', 'name': '文冬油电混合车保养', 'short_name': '油电混合车', 'photos': ['electronics-bench', 'ecu-board', 'signboard'],
         'card': '为油电混合车提供保养和故障检查，并以正确方式处理高压系统。',
         'title': '文冬油电混合车保养 | BBA EuroCar MotorSport',
         'desc': '彭亨文冬油电混合车保养与故障检查：混合动力警告灯、12V 电池、冷却系统和定期保养。WhatsApp 017-961 4400。',
@@ -234,7 +240,7 @@ SERVICES = [
         'wa': WA + '油电混合车（品牌、车型和年份）。我需要协助：', 'band_h2': '预约您的混合动力车',
     },
     {
-        'slug': 'car-service-bentong', 'group': 'job', 'name': '汽车保养与更换机油', 'short_name': '汽车保养', 'photos': ['shopfront', 'mini-dash'],
+        'slug': 'car-service-bentong', 'group': 'job', 'name': '汽车保养与更换机油', 'short_name': '汽车保养', 'photos': ['oil-shelf', 'oil-rack', 'honda-jazz', 'signboard'],
         'card': '为欧系车和油电混合车提供定期保养和更换机油。',
         'title': '文冬汽车保养 | 欧系车 | BBA EuroCar',
         'desc': '文冬 BMW、Mercedes-Benz、Audi、VW 和油电混合车的保养与换机油。请用 WhatsApp 017-961 4400 发送您的保养提醒。',
@@ -267,7 +273,7 @@ SERVICES = [
         'wa': WA + '（车型和年份）。我想预约保养。里程：', 'band_h2': '预约您的下次保养',
     },
     {
-        'slug': 'gearbox-repair-bentong', 'group': 'job', 'name': '波箱与阀体维修', 'short_name': '波箱维修', 'photos': ['valve-body', 'shopfront'],
+        'slug': 'gearbox-repair-bentong', 'group': 'job', 'name': '波箱与阀体维修', 'short_name': '波箱维修', 'photos': ['valve-body', 'signboard'],
         'card': '自动波箱、DSG 和 S tronic 故障：换挡粗暴、打滑、跛行模式。',
         'title': '文冬波箱维修 | 阀体 | BBA EuroCar',
         'desc': '文冬欧系车自动波箱维修：阀体和机电单元故障、换挡粗暴、打滑、跛行模式。WhatsApp 017-961 4400。',
@@ -299,7 +305,7 @@ SERVICES = [
         'wa': WA + '（车型和年份）。我的波箱问题是：', 'band_h2': '波箱有问题？把详情发给我们',
     },
     {
-        'slug': 'ecu-module-repair-bentong', 'group': 'job', 'name': 'ECU、模块和电路维修', 'short_name': 'ECU 和电路', 'photos': ['ecu-board', 'kia-bcm', 'mini-dash'],
+        'slug': 'ecu-module-repair-bentong', 'group': 'job', 'name': 'ECU、模块和电路维修', 'short_name': 'ECU 和电路', 'photos': ['electronics-bench', 'ecu-board', 'kia-bcm', 'mini-dash'],
         'card': '警告灯、控制模块（ECU、BCM）和线路故障。',
         'title': '文冬 ECU 与汽车电路维修 | BBA EuroCar',
         'desc': '文冬汽车 ECU、BCM 和电路维修：欧系车的警告灯、模块故障、无法启动和线路问题。WhatsApp 017-961 4400。',
@@ -351,22 +357,23 @@ WORK = {
     'title': '我们的作品 | 文冬 BBA EuroCar MotorSport',
     'desc': '文冬 BBA EuroCar MotorSport 的照片：店面、波箱阀体维修、控制模块维修和 MINI 仪表板工作。',
     'h1': '我们的作品', 'lead': '来自文冬工业区修车厂的真实照片。',
-    'rail': ['valve-body', 'ecu-board', 'mini-dash', 'kia-bcm', 'shopfront'],
+    'rail': ['signboard', 'electronics-bench', 'valve-body', 'injectors', 'ecu-board', 'honda-jazz', 'mini-dash', 'kia-bcm', 'oil-shelf', 'shopfront'],
     'body': [
         ('p', '这些照片来自 BBA EuroCar MotorSport 的 Facebook 专页，展示了店面和这里做过的一些工作。想看更近期的工作，请关注 Facebook 专页。'),
     ],
     'groups': [
         {'h2': '波箱维修', 'p': '这是一个自动波箱阀体，从车上取下后放在工作台上。阀体把油送到波箱内的离合器，所以当它磨损或电磁阀失灵时，车子可能换挡粗暴、打滑或进入跛行模式。在整个波箱大修之前，阀体维修往往是第一步。', 'photos': ['valve-body'], 'link': 'gearbox-repair-bentong/', 'link_text': '波箱维修'},
-        {'h2': '电子模块', 'p': '两个被拆开的控制模块，电路板取出以便检查。其中一个是车身控制模块（BCM），负责控制灯、门锁、车窗和雨刮。有些模块故障只是电路板上的一个元件出问题，所以在更换模块之前要先检查电路板。', 'photos': ['ecu-board', 'kia-bcm'], 'link': 'ecu-module-repair-bentong/', 'link_text': 'ECU 和电路维修'},
+        {'h2': '电子模块', 'p': '两个被拆开的控制模块，电路板取出以便检查。其中一个是车身控制模块（BCM），负责控制灯、门锁、车窗和雨刮。有些模块故障只是电路板上的一个元件出问题，所以在更换模块之前要先检查电路板。', 'photos': ['electronics-bench', 'ecu-board', 'kia-bcm'], 'link': 'ecu-module-repair-bentong/', 'link_text': 'ECU 和电路维修'},
         {'h2': '内装与仪表板', 'p': '一辆仪表板被拆开的 MINI。有些工作，例如仪表盘后面的故障，需要拆开仪表板才能接触到零件。MINI 属于 BMW 集团，与 BMW 共用许多系统。', 'photos': ['mini-dash'], 'link': 'bmw-specialist-bentong/', 'link_text': 'BMW 和 MINI'},
-        {'h2': '店面', 'p': '位于文冬工业区的 BBA EuroCar MotorSport，黄色的 Pusat Servis Kereta 招牌下。当天门外的车辆包括一辆 BMW、一辆 Volkswagen、一辆 MINI 和几辆 Toyota。', 'photos': ['shopfront'], 'link': 'contact/', 'link_text': '路线与联系方式'},
+        {'h2': '引擎与保养工作', 'p': '从引擎拆下的喷油嘴，旁边是仍在包装里的新件；还有一辆在车间里打开引擎盖、接上电瓶助推器的 Honda Jazz RS。这些照片来自 BBA EuroCar MotorSport 的 Google 商家资料。', 'photos': ['injectors', 'honda-jazz'], 'link': 'car-service-bentong/', 'link_text': '汽车保养'},
+        {'h2': '店面', 'p': '位于文冬工业区的 BBA EuroCar MotorSport，黄色的 Pusat Servis Kereta 招牌下。当天门外的车辆包括一辆 BMW、一辆 Volkswagen、一辆 MINI 和几辆 Toyota。', 'photos': ['signboard', 'shopfront', 'oil-shelf', 'oil-rack'], 'link': 'contact/', 'link_text': '路线与联系方式'},
     ],
     'band_h2': '您也有类似的问题吗？', 'band_p': '请用 WhatsApp 发送您的车辆资料和问题的照片。',
 }
 
 AREAS = [
     {
-        'slug': 'bentong-town', 'area': '文冬市区', 'distance_km': 2, 'dist_label': '距离文冬市中心约 2 公里', 'photo': 'shopfront',
+        'slug': 'bentong-town', 'area': '文冬市区', 'distance_km': 2, 'dist_label': '距离文冬市中心约 2 公里', 'photo': 'signboard',
         'card': '服务文冬镇及周边的车主。',
         'title': '文冬市区欧系车修车厂 | BBA EuroCar',
         'desc': '为彭亨文冬市区车主提供 BMW、Mercedes-Benz、Audi、VW 和油电混合车保养。修车厂位于文冬工业区。WhatsApp 017-961 4400。',
@@ -451,7 +458,7 @@ ABOUT = {
     'facts_h2': '商家资料',
     'facts': [('联系人', 'Kalvin (Ah Wei)'), ('名片上也列出', 'Land Rover 和 Porsche'), ('商家名称', 'BBA EuroCar MotorSport'), ('SSM 注册', '202303091725 (RA0099248-P)'), ('地址', 'No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang'),
               ('电话和 WhatsApp', '017-961 4400'), ('专修', 'BMW、Mercedes-Benz、Audi、Volkswagen、油电混合车')],
-    'photos': ['shopfront', 'valve-body', 'ecu-board'],
+    'photos': ['signboard', 'electronics-bench', 'oil-rack'],
     'band_h2': '联系修车厂', 'band_p': '请用 WhatsApp 发送您的车型、年份和您发现的状况。',
 }
 

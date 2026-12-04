@@ -274,8 +274,6 @@ ABBR = {'bmw-specialist-bentong': 'BMW', 'mercedes-benz-specialist-bentong': 'MB
 def sheet(L, slugs, cls='sheet'):
     c = L['code']
     def thumb(s):
-        if s in ABBR:
-            return f'<span class="badge" aria-hidden="true">{ABBR[s]}</span>'
         return pic(L, SVC["en"][s]["photos"][0], sizes="150px", alt="")
     rows = ''.join(f'<li><a href="{lp(L, s + "/")}">{thumb(s)}<div><b>{E(SVC[c][s]["name"])}</b><span>{E(SVC[c][s]["card"])}</span></div>{ico("chev")}</a></li>' for s in slugs)
     return f'<ul class="{cls}">{rows}</ul>'

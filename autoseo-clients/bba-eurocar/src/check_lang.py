@@ -11,7 +11,7 @@ def walk(a, b, path):
         for k in a:
             if k not in b: bad.append(f'{path}.{k}: missing'); continue
             if k in KEEP and a[k] != b[k]: bad.append(f'{path}.{k}: must stay {a[k]!r}')
-            walk(a[k], b[k], f'{path}.{k}')
+            if k not in KEEP: walk(a[k], b[k], f'{path}.{k}')
     elif isinstance(a, (list, tuple)):
         if len(a) != len(b): bad.append(f'{path}: length {len(a)} vs {len(b)}'); return
         for i, (x, y) in enumerate(zip(a, b)): walk(x, y, f'{path}[{i}]')

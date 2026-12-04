@@ -24,6 +24,12 @@ PHOTOS = {
     'mini-dash': 'A MINI with its dashboard opened up for work behind the instrument panel.',
     'valve-body': 'An automatic gearbox valve body out of the car on the workbench.',
     'kia-bcm': 'A body control module (BCM) taken out of a car, with its circuit board beside it.',
+    'signboard': 'The BBA EuroCar MotorSport workshop front in Kawasan Perindustrian Bentong, under the Pusat Servis Kereta signboard.',
+    'electronics-bench': 'The electronics bench inside the workshop, where control modules and circuit boards are checked.',
+    'injectors': 'Fuel injectors out of an engine, with replacements still in their packaging.',
+    'oil-shelf': 'Engine oils and gearbox fluid on the shelf at the workshop.',
+    'oil-rack': 'Engine oil and lubricant stock on the racks inside the workshop.',
+    'honda-jazz': 'A Honda Jazz RS in the workshop with its bonnet open and a battery booster connected.',
 }
 
 PROCESS = {
@@ -44,7 +50,7 @@ HOME = {
     'h1_sub': 'BMW, Mercedes-Benz, Audi, VW and hybrid',
     'lead': 'Servicing, gearbox and electronics work in Kawasan Perindustrian Bentong.',
     'wa': WA + '(model and year). I need help with: ',
-    'hero_photo': 'shopfront',
+    'hero_photo': 'signboard',
     'makes': ['BMW', 'Mercedes-Benz', 'Audi', 'Volkswagen', 'Hybrid'],
     'intro_h2': 'A car service centre for European cars, in Bentong',
     'intro': [
@@ -52,13 +58,13 @@ HOME = {
         'The name says it: BBA is the short form many owners use for BMW, Benz and Audi. These cars have their own service schedules, their own gearboxes and a lot of electronics, so it helps to take them to a workshop that works on them every week.',
         'Our photos show the kind of work done here: routine servicing, automatic gearbox valve body work, and electronic control modules opened up on the bench. If you are not sure whether your problem is something we handle, send a WhatsApp message with your car and the symptoms.',
     ],
-    'intro_photos': ['shopfront', 'valve-body', 'ecu-board'],
+    'intro_photos': ['signboard', 'valve-body', 'electronics-bench'],
     'makes_h2': 'The cars we specialise in',
     'makes_p': 'Each make has its own page with the common jobs, what to look out for and what to send us.',
     'jobs_h2': 'The work we do',
     'jobs_p': 'Routine servicing, gearbox problems and electronic faults, for continental and hybrid cars.',
     'work_h2': 'From the workshop floor',
-    'work_p': 'Real photos from the BBA EuroCar MotorSport Facebook page.',
+    'work_p': 'Real photos from the BBA EuroCar MotorSport Facebook page and Google listing.',
     'area_h2': 'Easy to reach from around Bentong',
     'area_p': 'The workshop is in Kawasan Perindustrian Bentong. Owners come in from Bentong town, Karak, Lurah Bilut and Genting Highlands.',
     'faq_h2': 'Quick answers',
@@ -74,7 +80,7 @@ HOME = {
 
 SERVICES = [
     {
-        'slug': 'bmw-specialist-bentong', 'group': 'make', 'name': 'BMW specialist in Bentong', 'short_name': 'BMW', 'photos': ['shopfront', 'mini-dash', 'valve-body'],
+        'slug': 'bmw-specialist-bentong', 'group': 'make', 'name': 'BMW specialist in Bentong', 'short_name': 'BMW', 'photos': ['mini-dash', 'valve-body', 'signboard'],
         'card': 'Servicing, oil leaks, cooling, gearbox and electronics for BMW and MINI.',
         'title': 'BMW Specialist Bentong | BBA EuroCar MotorSport',
         'desc': 'BMW servicing and repair in Bentong, Pahang: service indicator items, oil leaks, cooling system, automatic gearbox and electronics. WhatsApp 017-961 4400.',
@@ -109,7 +115,7 @@ SERVICES = [
         'wa': WA + 'BMW (model and year). I need help with: ', 'band_h2': 'Book your BMW in',
     },
     {
-        'slug': 'mercedes-benz-specialist-bentong', 'group': 'make', 'name': 'Mercedes-Benz specialist in Bentong', 'short_name': 'Mercedes-Benz', 'photos': ['shopfront', 'valve-body', 'ecu-board'],
+        'slug': 'mercedes-benz-specialist-bentong', 'group': 'make', 'name': 'Mercedes-Benz specialist in Bentong', 'short_name': 'Mercedes-Benz', 'photos': ['valve-body', 'ecu-board', 'signboard'],
         'card': 'Service A and B, 7G and 9G gearbox faults, and electrical problems.',
         'title': 'Mercedes-Benz Specialist Bentong | BBA EuroCar',
         'desc': 'Mercedes-Benz servicing and repair in Bentong, Pahang: Service A and B, automatic gearbox faults and electrical problems. WhatsApp 017-961 4400.',
@@ -141,7 +147,7 @@ SERVICES = [
         'wa': WA + 'Mercedes-Benz (model and year). I need help with: ', 'band_h2': 'Book your Mercedes in',
     },
     {
-        'slug': 'audi-specialist-bentong', 'group': 'make', 'name': 'Audi specialist in Bentong', 'short_name': 'Audi', 'photos': ['shopfront', 'ecu-board', 'valve-body'],
+        'slug': 'audi-specialist-bentong', 'group': 'make', 'name': 'Audi specialist in Bentong', 'short_name': 'Audi', 'photos': ['injectors', 'ecu-board', 'signboard'],
         'card': 'TFSI engines, S tronic and automatic gearboxes, and Audi electronics.',
         'title': 'Audi Specialist Bentong | BBA EuroCar MotorSport',
         'desc': 'Audi servicing and repair in Bentong, Pahang: TFSI engine care, S tronic and automatic gearbox faults, warning lights. WhatsApp 017-961 4400.',
@@ -173,7 +179,7 @@ SERVICES = [
         'wa': WA + 'Audi (model and year). I need help with: ', 'band_h2': 'Book your Audi in',
     },
     {
-        'slug': 'volkswagen-specialist-bentong', 'group': 'make', 'name': 'Volkswagen specialist in Bentong', 'short_name': 'Volkswagen', 'photos': ['shopfront', 'valve-body', 'kia-bcm'],
+        'slug': 'volkswagen-specialist-bentong', 'group': 'make', 'name': 'Volkswagen specialist in Bentong', 'short_name': 'Volkswagen', 'photos': ['kia-bcm', 'injectors', 'valve-body'],
         'card': 'DSG gearbox faults, TSI engine care and electronics for VW.',
         'title': 'Volkswagen Specialist Bentong | BBA EuroCar',
         'desc': 'Volkswagen servicing and repair in Bentong, Pahang: DSG gearbox faults, TSI engine care, warning lights and electronics. WhatsApp 017-961 4400.',
@@ -204,7 +210,7 @@ SERVICES = [
         'wa': WA + 'Volkswagen (model and year). I need help with: ', 'band_h2': 'Book your VW in',
     },
     {
-        'slug': 'hybrid-car-service-bentong', 'group': 'make', 'name': 'Hybrid car service in Bentong', 'short_name': 'Hybrid cars', 'photos': ['shopfront', 'ecu-board', 'kia-bcm'],
+        'slug': 'hybrid-car-service-bentong', 'group': 'make', 'name': 'Hybrid car service in Bentong', 'short_name': 'Hybrid cars', 'photos': ['electronics-bench', 'ecu-board', 'signboard'],
         'card': 'Servicing and fault checks for hybrid cars, with the right care for high voltage.',
         'title': 'Hybrid Car Service Bentong | BBA EuroCar MotorSport',
         'desc': 'Hybrid car servicing and fault checks in Bentong, Pahang: hybrid warning lights, 12V battery, cooling and routine service. WhatsApp 017-961 4400.',
@@ -235,7 +241,7 @@ SERVICES = [
         'wa': WA + 'hybrid (make, model and year). I need help with: ', 'band_h2': 'Book your hybrid in',
     },
     {
-        'slug': 'car-service-bentong', 'group': 'job', 'name': 'Car service and engine oil change', 'short_name': 'Car service', 'photos': ['shopfront', 'mini-dash'],
+        'slug': 'car-service-bentong', 'group': 'job', 'name': 'Car service and engine oil change', 'short_name': 'Car service', 'photos': ['oil-shelf', 'oil-rack', 'honda-jazz', 'signboard'],
         'card': 'Routine servicing and engine oil changes for continental and hybrid cars.',
         'title': 'Car Service Bentong | Continental Cars | BBA EuroCar',
         'desc': 'Car servicing and engine oil change in Bentong for BMW, Mercedes-Benz, Audi, VW and hybrid cars. Send your service reminder on WhatsApp 017-961 4400.',
@@ -268,7 +274,7 @@ SERVICES = [
         'wa': WA + '(model and year). I would like to book a service. Mileage: ', 'band_h2': 'Book your next service',
     },
     {
-        'slug': 'gearbox-repair-bentong', 'group': 'job', 'name': 'Gearbox and valve body repair', 'short_name': 'Gearbox repair', 'photos': ['valve-body', 'shopfront'],
+        'slug': 'gearbox-repair-bentong', 'group': 'job', 'name': 'Gearbox and valve body repair', 'short_name': 'Gearbox repair', 'photos': ['valve-body', 'signboard'],
         'card': 'Automatic, DSG and S tronic faults: harsh shifts, slipping, limp mode.',
         'title': 'Gearbox Repair Bentong | Valve Body | BBA EuroCar',
         'desc': 'Automatic gearbox repair in Bentong for continental cars: valve body and mechatronic faults, harsh shifts, slipping, limp mode. WhatsApp 017-961 4400.',
@@ -300,7 +306,7 @@ SERVICES = [
         'wa': WA + '(model and year). My gearbox problem is: ', 'band_h2': 'Gearbox acting up? Send us the details',
     },
     {
-        'slug': 'ecu-module-repair-bentong', 'group': 'job', 'name': 'ECU, module and electrical repair', 'short_name': 'ECU and electrical', 'photos': ['ecu-board', 'kia-bcm', 'mini-dash'],
+        'slug': 'ecu-module-repair-bentong', 'group': 'job', 'name': 'ECU, module and electrical repair', 'short_name': 'ECU and electrical', 'photos': ['electronics-bench', 'ecu-board', 'kia-bcm', 'mini-dash'],
         'card': 'Warning lights, control modules (ECU, BCM) and wiring faults.',
         'title': 'ECU & Car Electrical Repair Bentong | BBA EuroCar',
         'desc': 'Car ECU, BCM and electrical repair in Bentong: warning lights, module faults, no-start and wiring problems on continental cars. WhatsApp 017-961 4400.',
@@ -352,22 +358,23 @@ WORK = {
     'title': 'Our Work | BBA EuroCar MotorSport Bentong',
     'desc': 'Photos from BBA EuroCar MotorSport in Bentong: the shop, gearbox valve body work, control module repair and a MINI dashboard job.',
     'h1': 'Our work', 'lead': 'Real photos from the workshop in Kawasan Perindustrian Bentong.',
-    'rail': ['valve-body', 'ecu-board', 'mini-dash', 'kia-bcm', 'shopfront'],
+    'rail': ['signboard', 'electronics-bench', 'valve-body', 'injectors', 'ecu-board', 'honda-jazz', 'mini-dash', 'kia-bcm', 'oil-shelf', 'shopfront'],
     'body': [
         ('p', 'These photos come from the BBA EuroCar MotorSport Facebook page. They show the shop and some of the jobs done here. For more recent jobs, follow the Facebook page.'),
     ],
     'groups': [
         {'h2': 'Gearbox work', 'p': 'This is an automatic gearbox valve body, taken out of the car and on the workbench. The valve body sends oil to the clutches inside the gearbox, so when it wears or a solenoid fails the car can shift harshly, slip or go into limp mode. Working on the valve body is often the first step before a full gearbox overhaul.', 'photos': ['valve-body'], 'link': 'gearbox-repair-bentong/', 'link_text': 'Gearbox repair'},
-        {'h2': 'Electronic modules', 'p': 'Two control modules opened up with their circuit boards out for checking. One is a body control module (BCM), the unit that runs lights, locks, windows and wipers. Some module faults come down to one component on the board, which is why the board is checked before a module is replaced.', 'photos': ['ecu-board', 'kia-bcm'], 'link': 'ecu-module-repair-bentong/', 'link_text': 'ECU and electrical repair'},
+        {'h2': 'Electronic modules', 'p': 'Two control modules opened up with their circuit boards out for checking. One is a body control module (BCM), the unit that runs lights, locks, windows and wipers. Some module faults come down to one component on the board, which is why the board is checked before a module is replaced.', 'photos': ['electronics-bench', 'ecu-board', 'kia-bcm'], 'link': 'ecu-module-repair-bentong/', 'link_text': 'ECU and electrical repair'},
         {'h2': 'Interior and dashboard', 'p': 'A MINI with its dashboard opened up. Some jobs, such as faults behind the instrument panel, need the dash taken apart to reach the parts. MINI belongs to the BMW group and shares many systems with BMW.', 'photos': ['mini-dash'], 'link': 'bmw-specialist-bentong/', 'link_text': 'BMW and MINI'},
-        {'h2': 'The shop', 'p': 'BBA EuroCar MotorSport in Kawasan Perindustrian Bentong, under the yellow Pusat Servis Kereta signboard. The cars outside on the day include a BMW, a Volkswagen, a MINI and Toyotas.', 'photos': ['shopfront'], 'link': 'contact/', 'link_text': 'Directions and contact'},
+        {'h2': 'Engine and servicing jobs', 'p': 'Fuel injectors taken out of an engine, with replacements still in their packaging, and a Honda Jazz RS in the workshop with the bonnet open and a battery booster connected. These photos are from the BBA EuroCar MotorSport Google listing.', 'photos': ['injectors', 'honda-jazz'], 'link': 'car-service-bentong/', 'link_text': 'Car service'},
+        {'h2': 'The shop', 'p': 'BBA EuroCar MotorSport in Kawasan Perindustrian Bentong, under the yellow Pusat Servis Kereta signboard. The cars outside on the day include a BMW, a Volkswagen, a MINI and Toyotas.', 'photos': ['signboard', 'shopfront', 'oil-shelf', 'oil-rack'], 'link': 'contact/', 'link_text': 'Directions and contact'},
     ],
     'band_h2': 'Have a job like these?', 'band_p': 'Send your car details and a photo of the problem on WhatsApp.',
 }
 
 AREAS = [
     {
-        'slug': 'bentong-town', 'area': 'Bentong town', 'distance_km': 2, 'dist_label': 'About 2 km from Bentong town centre', 'photo': 'shopfront',
+        'slug': 'bentong-town', 'area': 'Bentong town', 'distance_km': 2, 'dist_label': 'About 2 km from Bentong town centre', 'photo': 'signboard',
         'card': 'For owners in and around Pekan Bentong.',
         'title': 'Continental Car Workshop Bentong Town | BBA EuroCar',
         'desc': 'BMW, Mercedes-Benz, Audi, VW and hybrid car servicing for drivers in Bentong town, Pahang. Workshop in Kawasan Perindustrian Bentong. WhatsApp 017-961 4400.',
@@ -452,7 +459,7 @@ ABOUT = {
     'facts_h2': 'Business details',
     'facts': [('Contact person', 'Kalvin (Ah Wei)'), ('Also on the business card', 'Land Rover and Porsche'), ('Business name', 'BBA EuroCar MotorSport'), ('SSM registration', '202303091725 (RA0099248-P)'), ('Address', 'No. 85, Jalan Industri 2, Kawasan Perindustrian Bentong, 28700 Bentong, Pahang'),
               ('Phone and WhatsApp', '017-961 4400'), ('Specialises in', 'BMW, Mercedes-Benz, Audi, Volkswagen, hybrid cars')],
-    'photos': ['shopfront', 'valve-body', 'ecu-board'],
+    'photos': ['signboard', 'electronics-bench', 'oil-rack'],
     'band_h2': 'Talk to the workshop', 'band_p': 'Send your car model, year and what you notice on WhatsApp.',
 }
 
