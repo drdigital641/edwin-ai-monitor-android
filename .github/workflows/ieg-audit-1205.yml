@@ -2,7 +2,7 @@ name: IEG audit 5 Dec (GET-only)
 on:
   push:
     branches: [claude/project-thread-z6zqkc]
-    paths: ['ieg-audit-1205/*.py', 'ieg-audit-1205/run.txt', '.github/workflows/ieg-audit-1205.yml']
+    paths: ['ieg-audit-1205/*.py', 'ieg-audit-1205/indexnow-urls.txt', '.github/workflows/ieg-audit-1205.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,7 +17,7 @@ jobs:
           python-version: '3.12'
       - run: pip install requests==2.32.3
       - run: python ieg-audit-1205/crawl.py
-      - run: python ieg-audit-1205/psi.py || true
+      - run: python ieg-audit-1205/indexnow.py || true
       - run: |
           git config user.name 'github-actions'
           git config user.email 'github-actions@users.noreply.github.com'
