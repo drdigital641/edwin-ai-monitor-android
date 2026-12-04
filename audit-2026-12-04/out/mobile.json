@@ -1,0 +1,514 @@
+{
+ "aivs-sg-home": {
+  "url": "https://aivs.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "aivs-sg-art": {
+  "url": "https://aivs.sg/articles/what-makes-a-vending-machine-smart/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "aliciaongproperty-com-home": {
+  "url": "https://aliciaongproperty.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "aliciaongproperty-com-art": {
+  "url": "https://aliciaongproperty.com/articles/what-is-checked-in-property-condition-inspection-singapore/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "apcar-com-my-home": {
+  "url": "https://apcar.com.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "apcar-com-my-art": {
+  "url": "https://apcar.com.my/articles/hybrid-car-aircond-electric-compressor-problems/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "autoseo-my-home": {
+  "url": "https://autoseo.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "autoseo-my-art": {
+  "url": "https://autoseo.my/articles/old-website-mature-domain-seo-malaysia/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "autoseo-sg-home": {
+  "url": "https://autoseo.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "autoseo-sg-art": {
+  "url": "https://autoseo.sg/articles/what-is-included-in-the-autoseo-sg-standard-plan/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "autotexautoparts-com-sg-home": {
+  "url": "https://autotexautoparts.com.sg/",
+  "err": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://autotexautoparts.com.sg/\nCall log:\nnavigating to \"https://autotexautoparts.com.sg/\", waiting until \"l"
+ },
+ "batteryrescue-sg-home": {
+  "url": "https://batteryrescue.sg/",
+  "err": "Page.goto: Navigation to \"https://batteryrescue.sg/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\nnavigating to \""
+ },
+ "batteryrescue-sg-art": {
+  "url": "https://batteryrescue.sg/articles/where-to-buy-delkor-car-battery-singapore/",
+  "err": "Page.goto: Navigation to \"https://batteryrescue.sg/articles/where-to-buy-delkor-car-battery-singapore/\" is interrupted by another navigation to \"https"
+ },
+ "benzworld-my-home": {
+  "url": "https://benzworld.my/",
+  "err": "Page.goto: Navigation to \"https://benzworld.my/\" is interrupted by another navigation to \"https://batteryrescue.sg/articles/where-to-buy-delkor-car-ba"
+ },
+ "benzworld-my-art": {
+  "url": "https://benzworld.my/articles/wheel-alignment-vs-balancing-when-you-need-each/",
+  "err": "Page.goto: Navigation to \"https://benzworld.my/articles/wheel-alignment-vs-balancing-when-you-need-each/\" is interrupted by another navigation to \"htt"
+ },
+ "carzyworld-com-my-home": {
+  "url": "https://carzyworld.com.my/",
+  "err": "Page.goto: Navigation to \"https://carzyworld.com.my/\" is interrupted by another navigation to \"https://benzworld.my/articles/wheel-alignment-vs-balanc"
+ },
+ "carzyworld-com-my-art": {
+  "url": "https://carzyworld.com.my/articles/sedan-deep-water-ecu-damage-klang/",
+  "err": "Page.goto: Navigation to \"https://carzyworld.com.my/articles/sedan-deep-water-ecu-damage-klang/\" is interrupted by another navigation to \"https://carz"
+ },
+ "cchautomotive-my-home": {
+  "url": "https://cchautomotive.my/",
+  "err": "Page.goto: Navigation to \"https://cchautomotive.my/\" is interrupted by another navigation to \"https://carzyworld.com.my/articles/sedan-deep-water-ecu-"
+ },
+ "cchautomotive-my-art": {
+  "url": "https://cchautomotive.my/articles/module-programming-coding-explained-kota-kinabalu/",
+  "err": "Page.goto: Navigation to \"https://cchautomotive.my/articles/module-programming-coding-explained-kota-kinabalu/\" is interrupted by another navigation t"
+ },
+ "christinaprudential-my-home": {
+  "url": "https://christinaprudential.my/",
+  "err": "Page.goto: Navigation to \"https://christinaprudential.my/\" is interrupted by another navigation to \"https://cchautomotive.my/articles/module-programmi"
+ },
+ "christinaprudential-my-art": {
+  "url": "https://christinaprudential.my/articles/questions-to-ask-before-choosing-life-insurance/",
+  "err": "Page.goto: Navigation to \"https://christinaprudential.my/articles/questions-to-ask-before-choosing-life-insurance/\" is interrupted by another navigati"
+ },
+ "cleanicdetailing-com-home": {
+  "url": "https://cleanicdetailing.com/",
+  "err": "Page.goto: Navigation to \"https://cleanicdetailing.com/\" is interrupted by another navigation to \"https://christinaprudential.my/articles/questions-to"
+ },
+ "commercialfitout-sg-home": {
+  "url": "https://commercialfitout.sg/",
+  "err": "Page.goto: Navigation to \"https://commercialfitout.sg/\" is interrupted by another navigation to \"https://www.cleanicdetailing.com/\"\nCall log:\nnavigati"
+ },
+ "commercialfitout-sg-art": {
+  "url": "https://commercialfitout.sg/guides/small-showroom-layout-planning/",
+  "err": "Page.goto: Navigation to \"https://commercialfitout.sg/guides/small-showroom-layout-planning/\" is interrupted by another navigation to \"https://commerc"
+ },
+ "contiexpert-sg-home": {
+  "url": "https://contiexpert.sg/",
+  "err": "Page.goto: Navigation to \"https://contiexpert.sg/\" is interrupted by another navigation to \"https://commercialfitout.sg/guides/small-showroom-layout-p"
+ },
+ "cskatrading-com-home": {
+  "url": "https://cskatrading.com/",
+  "err": "Page.goto: Navigation to \"https://cskatrading.com/\" is interrupted by another navigation to \"https://contiexpert.sg/\"\nCall log:\nnavigating to \"https:/"
+ },
+ "cskatrading-com-art": {
+  "url": "https://cskatrading.com/articles/static-vs-dynamic-adas-calibration-explained/",
+  "err": "Page.goto: Navigation to \"https://cskatrading.com/articles/static-vs-dynamic-adas-calibration-explained/\" is interrupted by another navigation to \"htt"
+ },
+ "dannychuafinancial-com-home": {
+  "url": "https://dannychuafinancial.com/",
+  "err": "Page.goto: Navigation to \"https://dannychuafinancial.com/\" is interrupted by another navigation to \"https://cskatrading.com/articles/static-vs-dynamic"
+ },
+ "dannychuafinancial-com-art": {
+  "url": "https://dannychuafinancial.com/insights/why-does-your-investment-time-horizon-matter",
+  "err": "Page.goto: Navigation to \"https://dannychuafinancial.com/insights/why-does-your-investment-time-horizon-matter\" is interrupted by another navigation t"
+ },
+ "donutgrandhome-com-home": {
+  "url": "https://donutgrandhome.com/",
+  "err": "Page.goto: Navigation to \"https://donutgrandhome.com/\" is interrupted by another navigation to \"https://dannychuafinancial.com/insights/why-does-your-"
+ },
+ "donutgrandhome-com-art": {
+  "url": "https://donutgrandhome.com/articles/planning-a-pattaya-property-viewing-trip/",
+  "err": "Page.goto: Navigation to \"https://donutgrandhome.com/articles/planning-a-pattaya-property-viewing-trip/\" is interrupted by another navigation to \"http"
+ },
+ "ecumats-my-home": {
+  "url": "https://ecumats.my/",
+  "err": "Page.goto: Navigation to \"https://ecumats.my/\" is interrupted by another navigation to \"https://donutgrandhome.com/articles/planning-a-pattaya-propert"
+ },
+ "ecumats-my-art": {
+  "url": "https://ecumats.my/articles/what-is-component-level-ecu-repair/",
+  "err": "Page.goto: Navigation to \"https://ecumats.my/articles/what-is-component-level-ecu-repair/\" is interrupted by another navigation to \"https://ecumats.my"
+ },
+ "eunicesimgifts-com-home": {
+  "url": "https://eunicesimgifts.com/",
+  "err": "Page.goto: Navigation to \"https://eunicesimgifts.com/\" is interrupted by another navigation to \"https://ecumats.my/articles/what-is-component-level-ec"
+ },
+ "eunicesimgifts-com-art": {
+  "url": "https://eunicesimgifts.com/articles/christmas-gift-exchange-ideas-for-work/",
+  "err": "Page.goto: Navigation to \"https://eunicesimgifts.com/articles/christmas-gift-exchange-ideas-for-work/\" is interrupted by another navigation to \"https:"
+ },
+ "evbodyparts-sg-home": {
+  "url": "https://evbodyparts.sg/",
+  "err": "Page.goto: Navigation to \"https://evbodyparts.sg/\" is interrupted by another navigation to \"https://eunicesimgifts.com/articles/christmas-gift-exchang"
+ },
+ "evbodyparts-sg-art": {
+  "url": "https://evbodyparts.sg/articles/workshop-checklist-ordering-china-ev-body-parts/",
+  "err": "Page.goto: Navigation to \"https://evbodyparts.sg/articles/workshop-checklist-ordering-china-ev-body-parts/\" is interrupted by another navigation to \"h"
+ },
+ "gphfood-my-home": {
+  "url": "https://gphfood.my/",
+  "err": "Page.goto: Navigation to \"https://gphfood.my/\" is interrupted by another navigation to \"https://evbodyparts.sg/articles/workshop-checklist-ordering-ch"
+ },
+ "gphfood-my-art": {
+  "url": "https://gphfood.my/articles/how-to-order-lnp-pontian-flavor-on-whatsapp/",
+  "err": "Page.goto: Navigation to \"https://gphfood.my/articles/how-to-order-lnp-pontian-flavor-on-whatsapp/\" is interrupted by another navigation to \"https://g"
+ },
+ "hxautoservice-com-my-home": {
+  "url": "https://hxautoservice.com.my/",
+  "err": "Page.goto: Navigation to \"https://hxautoservice.com.my/\" is interrupted by another navigation to \"https://gphfood.my/articles/how-to-order-lnp-pontian"
+ },
+ "hxautoservice-com-my-art": {
+  "url": "https://hxautoservice.com.my/articles/car-electrical-faults-nusajaya-horizon-hills/",
+  "err": "Page.goto: Navigation to \"https://hxautoservice.com.my/articles/car-electrical-faults-nusajaya-horizon-hills/\" is interrupted by another navigation to"
+ },
+ "hybridworld-com-my-home": {
+  "url": "https://hybridworld.com.my/",
+  "err": "Page.goto: Navigation to \"https://hybridworld.com.my/\" is interrupted by another navigation to \"https://hxautoservice.com.my/articles/car-electrical-f"
+ },
+ "hybridworld-com-my-art": {
+  "url": "https://hybridworld.com.my/articles/signs-of-failing-hybrid-battery/",
+  "err": "Page.goto: Navigation to \"https://hybridworld.com.my/articles/signs-of-failing-hybrid-battery/\" is interrupted by another navigation to \"https://hybri"
+ },
+ "ieg-interior-com-sg-home": {
+  "url": "https://ieg-interior.com.sg/",
+  "err": "Page.goto: Navigation to \"https://ieg-interior.com.sg/\" is interrupted by another navigation to \"https://hybridworld.com.my/articles/signs-of-failing-"
+ },
+ "ieg-interior-com-sg-art": {
+  "url": "https://ieg-interior.com.sg/articles/renovation-process/",
+  "err": "Page.goto: Navigation to \"https://ieg-interior.com.sg/articles/renovation-process/\" is interrupted by another navigation to \"https://ieg-interior.com."
+ },
+ "jackygearbox-com-home": {
+  "url": "https://jackygearbox.com/",
+  "err": "Page.goto: Navigation to \"https://jackygearbox.com/\" is interrupted by another navigation to \"https://ieg-interior.com.sg/articles/renovation-process/"
+ },
+ "jackygearbox-com-art": {
+  "url": "https://jackygearbox.com/articles/gearbox-repair-singapore/",
+  "err": "Page.goto: Navigation to \"https://jackygearbox.com/articles/gearbox-repair-singapore/\" is interrupted by another navigation to \"https://jackygearbox.c"
+ },
+ "jayvenang-sg-home": {
+  "url": "https://jayvenang.sg/",
+  "err": "Page.goto: Navigation to \"https://jayvenang.sg/\" is interrupted by another navigation to \"https://jackygearbox.com/articles/gearbox-repair-singapore/\""
+ },
+ "jayvenang-sg-art": {
+  "url": "https://jayvenang.sg/articles/yishun-sembawang-new-launches-how-to-compare/",
+  "err": "Page.goto: Navigation to \"https://jayvenang.sg/articles/yishun-sembawang-new-launches-how-to-compare/\" is interrupted by another navigation to \"https:"
+ },
+ "jbstaycations-com-home": {
+  "url": "https://jbstaycations.com/",
+  "err": "Page.goto: Navigation to \"https://jbstaycations.com/\" is interrupted by another navigation to \"https://jayvenang.sg/articles/yishun-sembawang-new-laun"
+ },
+ "jbstaycations-com-art": {
+  "url": "https://jbstaycations.com/articles/jb-staycation-cost-per-person-splitting-the-house/",
+  "err": "Page.goto: Navigation to \"https://jbstaycations.com/articles/jb-staycation-cost-per-person-splitting-the-house/\" is interrupted by another navigation "
+ },
+ "jktransmissionspecialist-com-home": {
+  "url": "https://jktransmissionspecialist.com/",
+  "err": "Page.goto: Navigation to \"https://jktransmissionspecialist.com/\" is interrupted by another navigation to \"https://jbstaycations.com/articles/jb-stayca"
+ },
+ "jktransmissionspecialist-com-art": {
+  "url": "https://jktransmissionspecialist.com/articles/what-happens-during-a-gearbox-overhaul/",
+  "err": "Page.goto: Navigation to \"https://jktransmissionspecialist.com/articles/what-happens-during-a-gearbox-overhaul/\" is interrupted by another navigation "
+ },
+ "khdieselfuelpump-my-home": {
+  "url": "https://khdieselfuelpump.my/",
+  "err": "Page.goto: Navigation to \"https://khdieselfuelpump.my/\" is interrupted by another navigation to \"https://jktransmissionspecialist.com/articles/what-ha"
+ },
+ "khdieselfuelpump-my-art": {
+  "url": "https://khdieselfuelpump.my/articles/common-rail-pump-problems-kidurong-haulage-lorries/",
+  "err": "Page.goto: Navigation to \"https://khdieselfuelpump.my/articles/common-rail-pump-problems-kidurong-haulage-lorries/\" is interrupted by another navigati"
+ },
+ "klardetails-com-sg-home": {
+  "url": "https://klardetails.com.sg/",
+  "err": "Page.goto: Navigation to \"https://klardetails.com.sg/\" is interrupted by another navigation to \"https://khdieselfuelpump.my/articles/common-rail-pump-"
+ },
+ "klardetails-com-sg-art": {
+  "url": "https://klardetails.com.sg/articles/premium-hand-wash-what-is-included-how-often/",
+  "err": "Page.goto: Navigation to \"https://klardetails.com.sg/articles/premium-hand-wash-what-is-included-how-often/\" is interrupted by another navigation to \""
+ },
+ "ktech-my-home": {
+  "url": "https://ktech.my/",
+  "err": "Page.goto: Navigation to \"https://ktech.my/\" is interrupted by another navigation to \"https://klardetails.com.sg/articles/premium-hand-wash-what-is-in"
+ },
+ "ktech-my-art": {
+  "url": "https://ktech.my/articles/ev-diagnostics-for-workshops-getting-started/",
+  "err": "Page.goto: Navigation to \"https://ktech.my/articles/ev-diagnostics-for-workshops-getting-started/\" is interrupted by another navigation to \"https://kt"
+ },
+ "lilianproperties-com-home": {
+  "url": "https://lilianproperties.com/",
+  "err": "Page.goto: Navigation to \"https://lilianproperties.com/\" is interrupted by another navigation to \"https://ktech.my/articles/ev-diagnostics-for-worksho"
+ },
+ "lilianproperties-com-art": {
+  "url": "https://lilianproperties.com/articles/straight-line-vs-walking-distance-to-mrt-condo/",
+  "err": "Page.goto: Navigation to \"https://lilianproperties.com/articles/straight-line-vs-walking-distance-to-mrt-condo/\" is interrupted by another navigation "
+ },
+ "ltautomart-my-home": {
+  "url": "https://ltautomart.my/",
+  "err": "Page.goto: Navigation to \"https://ltautomart.my/\" is interrupted by another navigation to \"https://lilianproperties.com/articles/straight-line-vs-walk"
+ },
+ "ltautomart-my-art": {
+  "url": "https://ltautomart.my/articles/alphard-vellfire-interior-upgrade-ideas-johor-bahru/",
+  "err": "Page.goto: Navigation to \"https://ltautomart.my/articles/alphard-vellfire-interior-upgrade-ideas-johor-bahru/\" is interrupted by another navigation to"
+ },
+ "maisoninteriordesign-sg-home": {
+  "url": "https://maisoninteriordesign.sg/",
+  "err": "Page.goto: Navigation to \"https://maisoninteriordesign.sg/\" is interrupted by another navigation to \"https://ltautomart.my/articles/alphard-vellfire-i"
+ },
+ "maisoninteriordesign-sg-art": {
+  "url": "https://maisoninteriordesign.sg/articles/new-launch-condo-renovation-planning-guide/",
+  "err": "Page.goto: Navigation to \"https://maisoninteriordesign.sg/articles/new-launch-condo-renovation-planning-guide/\" is interrupted by another navigation t"
+ },
+ "mcsautospray-com-my-home": {
+  "url": "https://mcsautospray.com.my/",
+  "err": "Page.goto: Navigation to \"https://mcsautospray.com.my/\" is interrupted by another navigation to \"https://maisoninteriordesign.sg/articles/new-launch-c"
+ },
+ "mcsautospray-com-my-art": {
+  "url": "https://mcsautospray.com.my/articles/candy-pearl-colour-flip-paint-johor-bahru/",
+  "err": "Page.goto: Navigation to \"https://mcsautospray.com.my/articles/candy-pearl-colour-flip-paint-johor-bahru/\" is interrupted by another navigation to \"ht"
+ },
+ "mrsmartkey-com-home": {
+  "url": "https://mrsmartkey.com/",
+  "err": "Page.goto: Navigation to \"https://mrsmartkey.com/\" is interrupted by another navigation to \"https://mcsautospray.com.my/articles/candy-pearl-colour-fl"
+ },
+ "mykar-my-home": {
+  "url": "https://mykar.my/",
+  "err": "Page.goto: Navigation to \"https://mykar.my/\" is interrupted by another navigation to \"https://mrsmartkey.com/\"\nCall log:\nnavigating to \"https://mykar."
+ },
+ "mykar-my-art": {
+  "url": "https://mykar.my/articles/what-to-expect-on-ev-handover-day/",
+  "err": "Page.goto: Navigation to \"https://mykar.my/articles/what-to-expect-on-ev-handover-day/\" is interrupted by another navigation to \"https://mykar.my/\"\nCa"
+ },
+ "newlaunches-ls2-com-sg-home": {
+  "url": "https://newlaunches.ls2.com.sg/",
+  "err": "Page.goto: Navigation to \"https://newlaunches.ls2.com.sg/\" is interrupted by another navigation to \"https://mykar.my/articles/what-to-expect-on-ev-han"
+ },
+ "newlaunches-ls2-com-sg-art": {
+  "url": "https://newlaunches.ls2.com.sg/articles/new-condo-key-collection-checklist-singapore/",
+  "err": "Page.goto: Navigation to \"https://newlaunches.ls2.com.sg/articles/new-condo-key-collection-checklist-singapore/\" is interrupted by another navigation "
+ },
+ "newzenwerkz-com-sg-home": {
+  "url": "https://newzenwerkz.com.sg/",
+  "err": "Page.goto: Navigation to \"https://newzenwerkz.com.sg/\" is interrupted by another navigation to \"https://newlaunches.ls2.com.sg/articles/new-condo-key-"
+ },
+ "newzenwerkz-com-sg-art": {
+  "url": "https://newzenwerkz.com.sg/articles/what-does-a-routine-car-service-include/",
+  "err": "Page.goto: Navigation to \"https://newzenwerkz.com.sg/articles/what-does-a-routine-car-service-include/\" is interrupted by another navigation to \"https"
+ },
+ "nygroup-com-sg-home": {
+  "url": "https://nygroup.com.sg/",
+  "err": "Page.goto: Navigation to \"https://nygroup.com.sg/\" is interrupted by another navigation to \"https://newzenwerkz.com.sg/articles/what-does-a-routine-ca"
+ },
+ "overseastyre-my-home": {
+  "url": "https://overseastyre.my/",
+  "err": "Page.goto: Navigation to \"https://overseastyre.my/\" is interrupted by another navigation to \"https://nygroup.com.sg/\"\nCall log:\nnavigating to \"https:/"
+ },
+ "overseastyre-my-art": {
+  "url": "https://overseastyre.my/articles/michelin-tyre-fitting-bukit-indah/",
+  "err": "Page.goto: Navigation to \"https://overseastyre.my/articles/michelin-tyre-fitting-bukit-indah/\" is interrupted by another navigation to \"https://overse"
+ },
+ "pageonesingapore-com-home": {
+  "url": "https://pageonesingapore.com/",
+  "err": "Page.goto: Navigation to \"https://pageonesingapore.com/\" is interrupted by another navigation to \"https://overseastyre.my/articles/michelin-tyre-fitti"
+ },
+ "pageonesingapore-com-art": {
+  "url": "https://pageonesingapore.com/articles/seo-vs-aeo-vs-geo-difference-small-business-singapore/",
+  "err": "Page.goto: Navigation to \"https://pageonesingapore.com/articles/seo-vs-aeo-vs-geo-difference-small-business-singapore/\" is interrupted by another navi"
+ },
+ "planwithben-sg-home": {
+  "url": "https://planwithben.sg/",
+  "err": "Page.goto: Navigation to \"https://planwithben.sg/\" is interrupted by another navigation to \"https://pageonesingapore.com/articles/seo-vs-aeo-vs-geo-di"
+ },
+ "planwithben-sg-art": {
+  "url": "https://planwithben.sg/guides/will-planner-vs-lawyer-what-is-the-difference/",
+  "err": "Page.goto: Navigation to \"https://planwithben.sg/guides/will-planner-vs-lawyer-what-is-the-difference/\" is interrupted by another navigation to \"https"
+ },
+ "rasasayangautomotive-com-home": {
+  "url": "https://rasasayangautomotive.com/",
+  "err": "Page.goto: Navigation to \"https://rasasayangautomotive.com/\" is interrupted by another navigation to \"https://planwithben.sg/guides/will-planner-vs-la"
+ },
+ "rasasayangautomotive-com-art": {
+  "url": "https://rasasayangautomotive.com/articles/supercar-repair-shah-alam-what-to-expect/",
+  "err": "Page.goto: Navigation to \"https://rasasayangautomotive.com/articles/supercar-repair-shah-alam-what-to-expect/\" is interrupted by another navigation to"
+ },
+ "rockyfitnessgym-com-home": {
+  "url": "https://rockyfitnessgym.com/",
+  "err": "Page.goto: Navigation to \"https://rockyfitnessgym.com/\" is interrupted by another navigation to \"https://rasasayangautomotive.com/articles/supercar-re"
+ },
+ "rockyfitnessgym-com-art": {
+  "url": "https://rockyfitnessgym.com/articles/personal-coaching-or-plan-a-gym-singapore/",
+  "err": "Page.goto: Navigation to \"https://rockyfitnessgym.com/articles/personal-coaching-or-plan-a-gym-singapore/\" is interrupted by another navigation to \"ht"
+ },
+ "sgautobots-com-home": {
+  "url": "https://sgautobots.com/",
+  "err": "Page.goto: Navigation to \"https://sgautobots.com/\" is interrupted by another navigation to \"https://rockyfitnessgym.com/articles/personal-coaching-or-"
+ },
+ "sgautobots-com-art": {
+  "url": "https://sgautobots.com/articles/sonax-ccpro-vs-ccevo-ceramic-coating-bukit-timah/",
+  "err": "Page.goto: Navigation to \"https://sgautobots.com/articles/sonax-ccpro-vs-ccevo-ceramic-coating-bukit-timah/\" is interrupted by another navigation to \""
+ },
+ "sgcaraccident-sg-home": {
+  "url": "https://sgcaraccident.sg/",
+  "err": "Page.goto: Navigation to \"https://sgcaraccident.sg/\" is interrupted by another navigation to \"https://sgautobots.com/articles/sonax-ccpro-vs-ccevo-cer"
+ },
+ "sgcaraccident-sg-art": {
+  "url": "https://sgcaraccident.sg/guides/what-photos-to-take-after-a-car-accident/",
+  "err": "Page.goto: Navigation to \"https://sgcaraccident.sg/guides/what-photos-to-take-after-a-car-accident/\" is interrupted by another navigation to \"https://"
+ },
+ "sgcarworkshop-sg-home": {
+  "url": "https://sgcarworkshop.sg/",
+  "err": "Page.goto: Navigation to \"https://sgcarworkshop.sg/\" is interrupted by another navigation to \"https://sgcaraccident.sg/guides/what-photos-to-take-afte"
+ },
+ "sgcarworkshop-sg-art": {
+  "url": "https://sgcarworkshop.sg/workshops/hon-win-motor/articles/engine-overhaul-hougang-top-or-full-overhaul/",
+  "err": "Page.goto: Navigation to \"https://sgcarworkshop.sg/workshops/hon-win-motor/articles/engine-overhaul-hougang-top-or-full-overhaul/\" is interrupted by a"
+ },
+ "shenghengauto-my-home": {
+  "url": "https://shenghengauto.my/",
+  "err": "Page.goto: Navigation to \"https://shenghengauto.my/\" is interrupted by another navigation to \"https://sgcarworkshop.sg/workshops/hon-win-motor/article"
+ },
+ "shenghengauto-my-art": {
+  "url": "https://shenghengauto.my/articles/toyota-alphard-adas-calibration-skudai/",
+  "err": "Page.goto: Navigation to \"https://shenghengauto.my/articles/toyota-alphard-adas-calibration-skudai/\" is interrupted by another navigation to \"https://"
+ },
+ "snapsg-com-home": {
+  "url": "https://snapsg.com/",
+  "err": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://snapsg.com/\nCall log:\nnavigating to \"https://snapsg.com/\", waiting until \"load\"\n"
+ },
+ "sofacaresg-com-home": {
+  "url": "https://sofacaresg.com/",
+  "err": "Page.goto: Navigation to \"https://sofacaresg.com/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\nnavigating to \"ht"
+ },
+ "sofacaresg-com-art": {
+  "url": "https://sofacaresg.com/articles/sofa-cleaning-cost-singapore.html",
+  "err": "Page.goto: Navigation to \"https://sofacaresg.com/articles/sofa-cleaning-cost-singapore.html\" is interrupted by another navigation to \"https://sofacare"
+ },
+ "spprecisionparts-my-home": {
+  "url": "https://spprecisionparts.my/",
+  "err": "Page.goto: Navigation to \"https://spprecisionparts.my/\" is interrupted by another navigation to \"https://sofacaresg.com/articles/sofa-cleaning-cost-si"
+ },
+ "spprecisionparts-my-art": {
+  "url": "https://spprecisionparts.my/articles/when-to-change-brake-pads-malaysia/",
+  "err": "Page.goto: Navigation to \"https://spprecisionparts.my/articles/when-to-change-brake-pads-malaysia/\" is interrupted by another navigation to \"https://s"
+ },
+ "starperformancemotor-com-home": {
+  "url": "https://starperformancemotor.com/",
+  "err": "Page.goto: Navigation to \"https://starperformancemotor.com/\" is interrupted by another navigation to \"https://spprecisionparts.my/articles/when-to-cha"
+ },
+ "starperformancemotor-com-art": {
+  "url": "https://starperformancemotor.com/articles/what-to-bring-when-you-view-and-buy-a-used-car/",
+  "err": "Page.goto: Navigation to \"https://starperformancemotor.com/articles/what-to-bring-when-you-view-and-buy-a-used-car/\" is interrupted by another navigat"
+ },
+ "studio87-com-my-home": {
+  "url": "https://studio87.com.my/",
+  "err": "Page.goto: Navigation to \"https://studio87.com.my/\" is interrupted by another navigation to \"https://starperformancemotor.com/articles/what-to-bring-w"
+ },
+ "studio87-com-my-art": {
+  "url": "https://studio87.com.my/articles/hair-colour-before-chinese-new-year-kuantan/",
+  "err": "Page.goto: Navigation to \"https://studio87.com.my/articles/hair-colour-before-chinese-new-year-kuantan/\" is interrupted by another navigation to \"http"
+ },
+ "superrichauto-my-home": {
+  "url": "https://superrichauto.my/",
+  "err": "Page.goto: Navigation to \"https://superrichauto.my/\" is interrupted by another navigation to \"https://studio87.com.my/articles/hair-colour-before-chin"
+ },
+ "theecuclinicsg-com-home": {
+  "url": "https://theecuclinicsg.com/",
+  "err": "Page.goto: Navigation to \"https://theecuclinicsg.com/\" is interrupted by another navigation to \"https://superrichauto.my/\"\nCall log:\nnavigating to \"ht"
+ },
+ "theecuclinicsg-com-art": {
+  "url": "https://theecuclinicsg.com/articles/mercedes-limp-mode-gearbox-what-to-do/",
+  "err": "Page.goto: Navigation to \"https://theecuclinicsg.com/articles/mercedes-limp-mode-gearbox-what-to-do/\" is interrupted by another navigation to \"https:/"
+ },
+ "tkparts-my-home": {
+  "url": "https://tkparts.my/",
+  "err": "Page.goto: Navigation to \"https://tkparts.my/\" is interrupted by another navigation to \"https://theecuclinicsg.com/articles/mercedes-limp-mode-gearbox"
+ },
+ "tkparts-my-art": {
+  "url": "https://tkparts.my/articles/xtool-scanner-updates-registration-support/",
+  "err": "Page.goto: Navigation to \"https://tkparts.my/articles/xtool-scanner-updates-registration-support/\" is interrupted by another navigation to \"https://tk"
+ },
+ "tnnauto-my-home": {
+  "url": "https://tnnauto.my/",
+  "err": "Page.goto: Navigation to \"https://tnnauto.my/\" is interrupted by another navigation to \"https://tkparts.my/articles/xtool-scanner-updates-registration"
+ },
+ "tnnauto-my-art": {
+  "url": "https://tnnauto.my/articles/why-automatic-gearbox-jerks-when-shifting/",
+  "err": "Page.goto: Navigation to \"https://tnnauto.my/articles/why-automatic-gearbox-jerks-when-shifting/\" is interrupted by another navigation to \"https://tnn"
+ },
+ "urbanecosolutions-com-home": {
+  "url": "https://urbanecosolutions.com/",
+  "err": "Page.goto: Navigation to \"https://urbanecosolutions.com/\" is interrupted by another navigation to \"https://tnnauto.my/articles/why-automatic-gearbox-j"
+ },
+ "urbanecosolutions-com-art": {
+  "url": "https://urbanecosolutions.com/articles/hydroponics-vs-soil-gardening-indoors-singapore/",
+  "err": "Page.goto: Navigation to \"https://urbanecosolutions.com/articles/hydroponics-vs-soil-gardening-indoors-singapore/\" is interrupted by another navigatio"
+ },
+ "wrapstarautostyle-com-home": {
+  "url": "https://wrapstarautostyle.com/",
+  "err": "Page.goto: Navigation to \"https://wrapstarautostyle.com/\" is interrupted by another navigation to \"https://urbanecosolutions.com/articles/hydroponics-"
+ },
+ "wrapstarautostyle-com-art": {
+  "url": "https://wrapstarautostyle.com/articles/what-does-70-percent-window-tint-mean/",
+  "err": "Page.goto: Navigation to \"https://wrapstarautostyle.com/articles/what-does-70-percent-window-tint-mean/\" is interrupted by another navigation to \"http"
+ },
+ "www-biyhomestore-com-home": {
+  "url": "https://www.biyhomestore.com/",
+  "err": "Page.goto: Navigation to \"https://www.biyhomestore.com/\" is interrupted by another navigation to \"https://wrapstarautostyle.com/articles/what-does-70-"
+ },
+ "www-biyhomestore-com-art": {
+  "url": "https://www.biyhomestore.com/articles/safety-gear-for-diy-work-in-johor/",
+  "err": "Page.goto: Navigation to \"https://www.biyhomestore.com/articles/safety-gear-for-diy-work-in-johor/\" is interrupted by another navigation to \"https://w"
+ },
+ "www-sggarage-com-home": {
+  "url": "https://www.sggarage.com/",
+  "err": "Page.goto: Navigation to \"https://www.sggarage.com/\" is interrupted by another navigation to \"https://www.biyhomestore.com/articles/safety-gear-for-di"
+ },
+ "www-sggarage-com-art": {
+  "url": "https://www.sggarage.com/articles/car-repair-photos-evidence-singapore.html",
+  "err": "Page.goto: Navigation to \"https://www.sggarage.com/articles/car-repair-photos-evidence-singapore.html\" is interrupted by another navigation to \"https:"
+ },
+ "xado-shop-sg-home": {
+  "url": "https://xado-shop.sg/",
+  "err": "Page.goto: Navigation to \"https://xado-shop.sg/\" is interrupted by another navigation to \"https://www.sggarage.com/articles/car-repair-photos-evidence"
+ },
+ "xado-shop-sg-art": {
+  "url": "https://xado-shop.sg/articles/what-is-ceramic-metal-cermet-layer-in-engine.html",
+  "err": "Page.goto: Navigation to \"https://xado-shop.sg/articles/what-is-ceramic-metal-cermet-layer-in-engine.html\" is interrupted by another navigation to \"ht"
+ },
+ "zats-my-home": {
+  "url": "https://zats.my/",
+  "err": "Page.goto: Navigation to \"https://zats.my/\" is interrupted by another navigation to \"https://xado-shop.sg/articles/what-is-ceramic-metal-cermet-layer-"
+ },
+ "zats-my-art": {
+  "url": "https://zats.my/articles/board-level-ecu-repair-in-kuching/",
+  "err": "Page.goto: Navigation to \"https://zats.my/articles/board-level-ecu-repair-in-kuching/\" is interrupted by another navigation to \"https://zats.my/\"\nCall"
+ },
+ "zxauto-my-home": {
+  "url": "https://zxauto.my/",
+  "err": "Page.goto: Navigation to \"https://zxauto.my/\" is interrupted by another navigation to \"https://zats.my/articles/board-level-ecu-repair-in-kuching/\"\nCa"
+ },
+ "zxauto-my-art": {
+  "url": "https://zxauto.my/articles/mercedes-hybrid-battery-warning-signs/",
+  "err": "Page.goto: Navigation to \"https://zxauto.my/articles/mercedes-hybrid-battery-warning-signs/\" is interrupted by another navigation to \"https://zxauto.m"
+ }
+}
