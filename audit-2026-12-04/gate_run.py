@@ -30,7 +30,11 @@ for host in cfg["live"]:
         if not new: res.append({"u": u, "lastmod": lm, "err": "fetch"}); continue
         try: fails, warns = gate.check_article(new, prev, hub, host.replace("www.", ""), style)
         except Exception as e: fails, warns = [f"gate crashed {e!r}"], []
-        res.append({"u": u, "lastmod": lm, "fails": fails, "warns": warns})
+        def ogi(h):
+            m = re.search(r'property=["\']og:image["\'][^>]*content=["\']([^"\']+)', h or "") or re.search(r'content=["\']([^"\']+)["\'][^>]*property=["\']og:image["\']', h or "")
+            return m.group(1) if m else None
+        ldimg = re.findall(r'"image"\s*:\s*"([^"]+)"', new)[:3]
+        res.append({"u": u, "lastmod": lm, "fails": fails, "warns": warns, "og": ogi(new), "prev_og": ogi(prev), "ld_img": ldimg})
         time.sleep(0.3)
     out[host] = res; print(host, sum(len(r.get("fails", [])) for r in res), flush=True)
 import os; os.makedirs("audit-2026-12-04/out", exist_ok=True)
