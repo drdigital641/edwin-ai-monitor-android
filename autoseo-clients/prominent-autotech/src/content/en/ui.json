@@ -97,5 +97,20 @@
  "footer_services": "Services",
  "footer_site": "Workshop",
  "footer_note": "Independent service centre. Mercedes-Benz and BMW are trademarks of their owners; we are not an authorised dealer.",
- "privacy": "Privacy"
+ "privacy": "Privacy",
+ "floor_label": "Top-down illustration of a workshop floor with 10 service bays, cars on hoists in most bays",
+ "floor_caption": "Illustration: our 10 working bays with hoists.",
+ "stat_sqft_n": "20,000",
+ "stat_sqft": "sq ft built up (about)",
+ "stat_park_n": "20",
+ "stat_park": "parking bays",
+ "stat_since_n": "2010",
+ "stat_since": "serving owners since",
+ "hero_kicker": "Independent 2S service centre",
+ "photos_h2": "Inside the workshop",
+ "photos_p": "Real photos from our workshop in Kota Damansara.",
+ "cap_floor": "The workshop floor in Kota Damansara.",
+ "cap_engine": "Engine and gearbox out for an overhaul.",
+ "cap_gearbox": "Gearbox parts on the bench during a rebuild.",
+ "cap_brake": "Brake disc and caliper, wheel off on the hoist."
 }

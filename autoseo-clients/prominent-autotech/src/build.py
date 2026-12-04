@@ -118,6 +118,31 @@ def plan_svg(label, uid='p'):
 </svg>'''
 
 
+def floor_svg(label):
+    """Hero graphic: top-down workshop floor, 10 bays (2 rows of 5) with hoist posts; cars in 7 bays. Authored illustration."""
+    y = '#F2B300'; ln = '#2E4B69'; car = '#C9D6E2'
+    full = {0, 1, 3, 4, 5, 7, 8}
+    out = [f'<svg viewBox="0 0 640 380" role="img" aria-label="{E(label)}">',
+           f'<path d="M14 190H626" stroke="{y}" stroke-width="3" stroke-dasharray="18 14" opacity=".7"/>']
+    for i in range(10):
+        row, col = divmod(i, 5)
+        x = 16 + col * 122; top = 18 if row == 0 else 206; h = 156
+        out.append(f'<g class="bay" style="--i:{i}"><rect x="{x}" y="{top}" width="110" height="{h}" rx="6" fill="#132B44" stroke="{ln}" stroke-width="2"/>')
+        py = top + h / 2 - 9
+        out.append(f'<rect x="{x + 6}" y="{py}" width="8" height="18" rx="2" fill="{y}"/><rect x="{x + 96}" y="{py}" width="8" height="18" rx="2" fill="{y}"/>')
+        ny = top + 22 if row == 0 else top + h - 10
+        out.append(f'<text x="{x + 55}" y="{ny}" text-anchor="middle" fill="#6F879E" font-family="Archivo,sans-serif" font-size="14" font-weight="800" letter-spacing="1">{i + 1:02d}</text>')
+        if i in full:
+            cy = top + 30 if row == 0 else top + 22
+            out.append(f'<g class="car" style="--i:{i}" fill="none" stroke="{car}" stroke-width="2.2" stroke-linejoin="round">'
+                       f'<rect x="{x + 22}" y="{cy}" width="66" height="104" rx="22" fill="#0F2236"/>'
+                       f'<rect x="{x + 32}" y="{cy + 30}" width="46" height="44" rx="9"/>'
+                       f'<path d="M{x + 30} {cy + 26}q25 -10 50 0M{x + 30} {cy + 80}q25 8 50 0"/></g>')
+        out.append('</g>')
+    out.append('</svg>')
+    return ''.join(out)
+
+
 # ---------------------------------------------------------------- CTAs (tracked by p1-cta.js; data-ref per placement)
 def wa(L, text, ref, label=None, cls='btn btn-wa'):
     ui = C[L['code']]['ui']
@@ -334,6 +359,25 @@ def km(L, a):
 
 
 # ---------------------------------------------------------------- pages
+PHOTOS = {'floor': ('ws-workshop-floor', 1400, 646), 'engine': ('ws-engine-gearbox', 1400, 1050),
+          'gearbox': ('ws-gearbox-parts', 1400, 788), 'brake': ('ws-brake-disc', 1400, 1866)}
+SVC_PHOTO = {'engine-repair': 'engine', 'gearbox-repair': 'gearbox', 'brakes-suspension': 'brake', 'mercedes-bmw-servicing': 'floor'}
+
+
+def photo(L, key, cls='ph', lazy=True, sizes='(min-width:900px) 50vw, 100vw'):
+    ui = C[L['code']]['ui']; f, w, h = PHOTOS[key]; cap = ui['cap_' + key]
+    return (f'<figure class="{cls}"><img src="{u("images/" + f + "-720.jpg")}" srcset="{u("images/" + f + "-720.jpg")} 720w, {u("images/" + f + "-1400.jpg")} 1400w" '
+            f'sizes="{sizes}" width="{w}" height="{h}" alt="{E(cap)}"{" loading=\"lazy\"" if lazy else ""} decoding="async"><figcaption>{E(cap)}</figcaption></figure>')
+
+
+def hl(t):
+    """Escape a headline and mark the two marque names in yellow."""
+    t = E(t)
+    for m in ('Mercedes-Benz', 'BMW'):
+        t = t.replace(m, f'<em>{m}</em>', 1)
+    return t
+
+
 def page_home(L):
     c = L['code']; ui = C[c]['ui']; h = C[c]['pages']['home']
     why_icons = ['scan', 'parts', 'award', 'lounge']
@@ -346,13 +390,16 @@ def page_home(L):
         marques += f'<a class="marque" href="{lp(L, b + "/")}"><h3>{E(x["name"])}</h3><p>{E(x["short"])}</p><div class="chips">{chips}</div><span class="go">{E(ui["brand_go"])}{ico("arrow")}</span></a>'
     body = f'''{header(L, '')}
 <main id="main">
-<section class="hero"><div class="wrap">
-<div><h1>{E(h['h1'])}</h1><p class="lede">{E(h['lede'])}</p>{ctas(L, h['wa'], 'hero')}
-<div class="meta"><span>{ico('clock')}{E(ui['open_days'])}</span><span>{ico('pin')}{E(ui['where'])}</span><span>{ico('cal')}{E(ui['since'])}</span></div></div>
-<figure class="plan" style="margin:0">{plan_svg(ui['plan_label'])}<figcaption>{E(ui['plan_caption'])}</figcaption></figure>
+<section class="hero hero-x"><div class="wrap">
+<div class="hx-copy"><p class="kick"><span class="dot"></span>{E(ui['since'])} · {E(ui['where'])}</p><h1>{hl(h['h1'])}</h1><p class="lede">{E(h['lede'])}</p>{ctas(L, h['wa'], 'hero')}
+<div class="meta"><span>{ico('clock')}{E(ui['open_days'])}</span></div></div>
+<figure class="floor">{floor_svg(ui['floor_label'])}<figcaption>{E(ui['floor_caption'])}</figcaption></figure>
+<ul class="stats"><li><b>{E(ui['proof_big'])}</b><span>{E(ui['proof_big_label'])}</span></li><li><b>{E(ui['stat_sqft_n'])}</b><span>{E(ui['stat_sqft'])}</span></li><li><b>{E(ui['stat_park_n'])}</b><span>{E(ui['stat_park'])}</span></li><li><b>{E(ui['stat_since_n'])}</b><span>{E(ui['stat_since'])}</span></li></ul>
 </div></section>
-<section class="sec white"><div class="wrap"><div class="sec-head"><h2>{E(ui['brands_h2'])}</h2><p>{E(h['intro'])}</p></div><div class="duo">{marques}</div><p style="margin-top:16px;color:var(--ink-2)">{E(ui['brands_p'])}</p></div></section>
-<section class="sec"><div class="wrap"><div class="sec-head"><h2>{E(ui['services_h2'])}</h2><p>{E(ui['services_p'])}</p></div>{board(L, SVCS)}</div></section>
+<section class="sec white shots"><div class="wrap"><div class="sec-head"><h2>{E(ui['photos_h2'])}</h2><p>{E(ui['photos_p'])}</p></div>
+<div class="mosaic">{photo(L, 'floor', 'ph big', sizes='(min-width:900px) 66vw, 100vw')}{photo(L, 'engine')}{photo(L, 'gearbox')}{photo(L, 'brake', 'ph tall')}</div></div></section>
+<section class="sec"><div class="wrap"><div class="sec-head"><h2>{E(ui['brands_h2'])}</h2><p>{E(h['intro'])}</p></div><div class="duo">{marques}</div><p style="margin-top:16px;color:var(--ink-2)">{E(ui['brands_p'])}</p></div></section>
+<section class="sec white"><div class="wrap"><div class="sec-head"><h2>{E(ui['services_h2'])}</h2><p>{E(ui['services_p'])}</p></div>{board(L, SVCS)}</div></section>
 <section class="band on-navy"><div class="wrap grid">
 <div><h2>{E(ui['proof_h2'])}</h2><div class="bigfact"><strong>{E(ui['proof_big'])}</strong><span>{E(ui['proof_big_label'])}</span></div><p style="margin-top:18px">{E(ui['proof_p'])}</p></div>
 <ul class="creds">{creds}</ul></div></section>
@@ -385,7 +432,7 @@ def page_service(L, kind, slug):
     body = f'''{header(L, path)}
 <main id="main">{phero(L, trail, x['h1'], x['lede'], x['wa'], 'hero')}
 <div class="page"><div class="wrap layout"><article>
-<div class="answer"><b>{E(ui['answer_label'])}</b><p>{E(x['answer'])}</p></div>
+<div class="answer"><b>{E(ui['answer_label'])}</b><p>{E(x['answer'])}</p></div>{photo(L, SVC_PHOTO[slug], 'ph inline') if slug in SVC_PHOTO else ''}
 {models}
 <div class="signs"><h2>{E(ui['signs_h2'])}</h2><ul>{signs}</ul></div>
 <div class="prose">{prose(x['sections'])}</div>
@@ -463,7 +510,7 @@ def page_about(L):
     body = f'''{header(L, path)}
 <main id="main">{phero(L, trail, h['h1'], h['lede'], ui['wa_default'], 'hero')}
 <div class="page"><div class="wrap layout"><article><div class="prose">{prose(h['sections'])}</div>{creds}
-<figure class="plan" style="margin:28px 0 0">{plan_svg(ui['plan_label'])}<figcaption>{E(ui['plan_caption'])}</figcaption></figure></article>
+<div style="margin-top:28px">{photo(L, 'floor', 'ph inline')}</div></article>
 {side(L, ui['wa_default'], 'about', [('services/', ui['nav_services']), ('faq/', ui['nav_faq']), ('contact/', ui['nav_contact'])])}</div></div>
 {cta_band(L, ui['wa_default'])}</main>
 {footer(L)}'''
