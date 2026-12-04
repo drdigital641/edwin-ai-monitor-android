@@ -3,7 +3,7 @@
   "https://pageonesingapore.com/": {
    "status": 200,
    "final": "https://pageonesingapore.com/",
-   "ms": 53,
+   "ms": 24,
    "bytes": 40805,
    "title": "Automotive & Affordable SEO Singapore | Page One SG",
    "desc": "Automotive SEO Singapore from a workshop owner since 2010: get found on Google, Maps and AI search. Website included, S$100/month, no contract. WhatsApp Edwin.",
@@ -170,7 +170,7 @@
   "https://pageonesingapore.com/about/": {
    "status": 200,
    "final": "https://pageonesingapore.com/about/",
-   "ms": 1410,
+   "ms": 1765,
    "bytes": 20569,
    "title": "About Page One Singapore: Built by a Business Owner",
    "desc": "Page One Singapore was built by Edwin, a graduate with an Upper Honours in Computer Science (NUS) with 18+ years in business, and proven on real Singapore businesses first.",
@@ -245,7 +245,7 @@
   "https://pageonesingapore.com/affordable-seo-services-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/affordable-seo-services-singapore/",
-   "ms": 496,
+   "ms": 48,
    "bytes": 36637,
    "title": "Affordable SEO Services Singapore: S$100/month, No Contract",
    "desc": "Affordable SEO services in Singapore for S$100/month: website included, a new article every 2 days, daily technical audits. No setup fee, no contract.",
@@ -343,7 +343,7 @@
   "https://pageonesingapore.com/ai-seo-vs-traditional-seo/": {
    "status": 200,
    "final": "https://pageonesingapore.com/ai-seo-vs-traditional-seo/",
-   "ms": 39,
+   "ms": 38,
    "bytes": 38943,
    "title": "AI SEO vs Traditional SEO: Cheap, Not Low Quality | Page One",
    "desc": "Why AI-powered SEO costs less than traditional, labour-based SEO without cutting quality. A side-by-side comparison, GEO for AI search, and real Google results.",
@@ -439,7 +439,7 @@
   "https://pageonesingapore.com/articles/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/",
-   "ms": 105,
+   "ms": 20,
    "bytes": 38760,
    "title": "Cheap SEO Tips for Singapore Businesses | Page One SG",
    "desc": "Guides on cheap SEO, Google Maps and AI search for Singapore small businesses, from the team behind the S$100/month Get Found plan.",
@@ -584,13 +584,13 @@
   "https://pageonesingapore.com/articles/affordable-seo-services-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/affordable-seo-services-singapore/",
-   "ms": 2025,
-   "bytes": 20526,
+   "ms": 7127,
+   "bytes": 20517,
    "title": "Affordable SEO Services Singapore: What to Look For",
    "desc": "Looking for affordable SEO services Singapore? Learn what to compare, which red flags to avoid, and what a low monthly fee should and should not promise.",
    "robots": "index, follow, max-image-preview:large",
    "xrt": null,
-   "canon": "https://pageonesingapore.com/articles/affordable-seo-services-singapore/",
+   "canon": "https://pageonesingapore.com/affordable-seo-services-singapore/",
    "h1": [
     "Affordable SEO Services Singapore: What to Look For"
    ],
@@ -668,7 +668,7 @@
   "https://pageonesingapore.com/articles/affordable-website-for-small-business-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/affordable-website-for-small-business-singapore/",
-   "ms": 36,
+   "ms": 3530,
    "bytes": 31568,
    "title": "Affordable Website for Small Business Singapore | Page One SG",
    "desc": "Need an affordable website for your small business in Singapore? What it costs, what to look for, and how to get online from S$100 a month with no contract.",
@@ -764,9 +764,9 @@
   "https://pageonesingapore.com/articles/aircon-servicing-get-customers-from-google-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/aircon-servicing-get-customers-from-google-singapore/",
-   "ms": 431,
-   "bytes": 18475,
-   "title": "How Aircon Servicing Companies in Singapore Can Get More Customers from Google",
+   "ms": 537,
+   "bytes": 18390,
+   "title": "Aircon Servicing in Singapore: Get More Customers from Google",
    "desc": "How an aircon servicing company can get customers from Google in Singapore: pages for each job, named service areas, and a one-tap WhatsApp route.",
    "robots": "index, follow, max-image-preview:large",
    "xrt": null,
@@ -799,7 +799,7 @@
     "WebSite"
    ],
    "ldbad": 0,
-   "words": 685,
+   "words": 682,
    "links": [
     "https://pageonesingapore.com/",
     "https://pageonesingapore.com/about/",
@@ -852,7 +852,7 @@
   "https://pageonesingapore.com/articles/carousell-seller-need-website-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/carousell-seller-need-website-singapore/",
-   "ms": 109,
+   "ms": 465,
    "bytes": 28309,
    "title": "Do Carousell Sellers Need a Website? | Page One SG",
    "desc": "Selling on Carousell in Singapore? Your listings and reviews live on someone else's platform. See what your own website adds and how to get one from S$100/month.",
@@ -944,7 +944,7 @@
   "https://pageonesingapore.com/articles/cheap-seo-singapore-for-small-business/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/cheap-seo-singapore-for-small-business/",
-   "ms": 73,
+   "ms": 414,
    "bytes": 33126,
    "title": "How Much Does SEO Cost a Small Business in Singapore? | Page One",
    "desc": "What SEO costs a small business in Singapore: DIY for free, a S$100/month no-contract plan, or an agency retainer, and what each level should include.",
@@ -1038,7 +1038,7 @@
   "https://pageonesingapore.com/articles/cheapest-seo-service-singapore-no-contract/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/cheapest-seo-service-singapore-no-contract/",
-   "ms": 30,
+   "ms": 461,
    "bytes": 36363,
    "title": "No-Contract SEO in Singapore: How Month-to-Month SEO Works | Page One",
    "desc": "How no-contract, month-to-month SEO works in Singapore: what you pay, how cancelling works, what you keep, and what to check before you sign up.",
@@ -1134,7 +1134,7 @@
   "https://pageonesingapore.com/articles/cleaning-company-website-singapore-what-to-include/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/cleaning-company-website-singapore-what-to-include/",
-   "ms": 87,
+   "ms": 41,
    "bytes": 18388,
    "title": "What Should a Cleaning Company Website in Singapore Include?",
    "desc": "A cleaning company website in Singapore should list each service, the areas you cover and a WhatsApp button. Here is the checklist from our cleaning page.",
@@ -1217,7 +1217,7 @@
   "https://pageonesingapore.com/articles/do-i-need-a-website-if-i-have-a-facebook-page-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/do-i-need-a-website-if-i-have-a-facebook-page-singapore/",
-   "ms": 1712,
+   "ms": 29,
    "bytes": 32614,
    "title": "Do I Need a Website If I Have a Facebook Page? Singapore",
    "desc": "Facebook page or website \u00e2\u0080\u0094 what does a Singapore small business really need? Honest guide covering Google search, costs and what actually gets you found.",
@@ -1313,7 +1313,7 @@
   "https://pageonesingapore.com/articles/does-cheap-seo-actually-work-small-business-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/does-cheap-seo-actually-work-small-business-singapore/",
-   "ms": 89,
+   "ms": 69,
    "bytes": 32649,
    "title": "Does Cheap SEO Actually Work for Small Business Singapore?",
    "desc": "Does cheap SEO actually work for small businesses in Singapore? Honest answer, real results, and what S$100/month actually gets you. No contracts.",
@@ -1408,9 +1408,9 @@
   "https://pageonesingapore.com/articles/does-google-business-profile-need-a-website-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/does-google-business-profile-need-a-website-singapore/",
-   "ms": 36,
-   "bytes": 30079,
-   "title": "Does a Google Business Profile Need a Website? | Page One SG",
+   "ms": 24,
+   "bytes": 30070,
+   "title": "Business.site Gone? Does a Google Profile Need a Website?",
    "desc": "Does a Google Business Profile need a website in Singapore? No, but it limits you. See what a profile can and cannot do, and how to add a site cheaply.",
    "robots": "index, follow, max-image-preview:large",
    "xrt": null,
@@ -1449,7 +1449,7 @@
     "WebSite"
    ],
    "ldbad": 0,
-   "words": 2198,
+   "words": 2197,
    "links": [
     "https://pageonesingapore.com/",
     "https://pageonesingapore.com/about/",
@@ -1503,7 +1503,7 @@
   "https://pageonesingapore.com/articles/first-website-checklist-newly-opened-shop-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/first-website-checklist-newly-opened-shop-singapore/",
-   "ms": 60,
+   "ms": 29,
    "bytes": 31482,
    "title": "First Website Checklist for a Newly Opened Shop Singapore",
    "desc": "Use this first website checklist for a newly opened shop in Singapore to set up your domain, hosting and Google tools correctly before you launch.",
@@ -1599,7 +1599,7 @@
   "https://pageonesingapore.com/articles/get-customers-from-google-instead-of-only-social-media-singa/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/get-customers-from-google-instead-of-only-social-media-singa/",
-   "ms": 28,
+   "ms": 188,
    "bytes": 31721,
    "title": "Get Customers from Google Not Just Social Media Singapore",
    "desc": "Tired of relying on social media alone? Learn how to get customers from Google instead of only social media in Singapore with these practical steps.",
@@ -1695,7 +1695,7 @@
   "https://pageonesingapore.com/articles/google-maps-listing-free-website-gone-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/google-maps-listing-free-website-gone-singapore/",
-   "ms": 90,
+   "ms": 94,
    "bytes": 29719,
    "title": "Google Maps Listing Free Website Gone? What to Do",
    "desc": "Google Maps listing free business.site website gone in Singapore? See what still works, how to replace it step by step, and what it costs: S$100 a month.",
@@ -1787,7 +1787,7 @@
   "https://pageonesingapore.com/articles/how-long-does-seo-take-new-small-business-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/how-long-does-seo-take-new-small-business-singapore/",
-   "ms": 75,
+   "ms": 640,
    "bytes": 31871,
    "title": "How Long Does SEO Take for a New Small Business in Singapore?",
    "desc": "Wondering how long SEO takes for a new small business in Singapore? Get honest expectations, real results data, and a low-cost plan at S$100 a month.",
@@ -1882,7 +1882,7 @@
   "https://pageonesingapore.com/articles/how-to-appear-on-google-maps-small-business-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/how-to-appear-on-google-maps-small-business-singapore/",
-   "ms": 23,
+   "ms": 29,
    "bytes": 33756,
    "title": "How to Appear on Google Maps for Small Business Singapore",
    "desc": "Step-by-step guide on how to appear on Google Maps for small business Singapore. Set up your Google Business Profile and get found by local customers.",
@@ -1976,7 +1976,7 @@
   "https://pageonesingapore.com/articles/how-to-get-my-business-recommended-by-chatgpt-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/how-to-get-my-business-recommended-by-chatgpt-singapore/",
-   "ms": 28,
+   "ms": 596,
    "bytes": 31304,
    "title": "How to Get My Business Recommended by ChatGPT Singapore",
    "desc": "Want ChatGPT to recommend your Singapore business? Learn exactly what signals AI assistants use and how to set up your online presence to get found.",
@@ -2068,7 +2068,7 @@
   "https://pageonesingapore.com/articles/how-to-get-new-business-on-google-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/how-to-get-new-business-on-google-singapore/",
-   "ms": 29,
+   "ms": 24,
    "bytes": 34580,
    "title": "How to Get a New Business on Google Singapore | Page One SG",
    "desc": "Learn how to get a new business on Google Singapore with this step-by-step guide covering Search, Maps, and AI tools for Singapore small-business owners.",
@@ -2166,7 +2166,7 @@
   "https://pageonesingapore.com/articles/how-to-judge-an-seo-proposal-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/how-to-judge-an-seo-proposal-singapore/",
-   "ms": 41,
+   "ms": 3554,
    "bytes": 32604,
    "title": "How to Judge an SEO Proposal Singapore | Page One Singapore",
    "desc": "Received an SEO quote in Singapore? This honest checklist shows you exactly how to judge an SEO proposal before you pay, including red flags and key questions.",
@@ -2261,7 +2261,7 @@
   "https://pageonesingapore.com/articles/how-to-show-google-reviews-on-business-website-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/how-to-show-google-reviews-on-business-website-singapore/",
-   "ms": 654,
+   "ms": 3164,
    "bytes": 30865,
    "title": "How to Show Google Reviews on Your Business Website",
    "desc": "Learn how to show Google reviews on a business website in Singapore. Step-by-step options for every budget, plus what to do if you don't have a website yet.",
@@ -2355,7 +2355,7 @@
   "https://pageonesingapore.com/articles/how-to-start-a-website-new-business-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/how-to-start-a-website-new-business-singapore/",
-   "ms": 24,
+   "ms": 23,
    "bytes": 33202,
    "title": "How to Start a Website for a New Business in Singapore",
    "desc": "Step-by-step guide on how to start a website for a new business in Singapore \u00e2\u0080\u0094 what you need, what it costs, and the affordable way to get found on Google.",
@@ -2451,7 +2451,7 @@
   "https://pageonesingapore.com/articles/lead-generation-case-study-singapore-cleanic-detailing/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/lead-generation-case-study-singapore-cleanic-detailing/",
-   "ms": 38,
+   "ms": 29,
    "bytes": 31098,
    "title": "Lead Generation Case Study: Cleanic Detailing | Page One SG",
    "desc": "A Singapore lead generation case study: how Cleanic Detailing, a mobile car detailer, reached page one of Google for 1,210 searches. Real Google data.",
@@ -2542,7 +2542,7 @@
   "https://pageonesingapore.com/articles/link-in-bio-vs-website-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/link-in-bio-vs-website-singapore/",
-   "ms": 95,
+   "ms": 511,
    "bytes": 28253,
    "title": "Is a Link in Bio Enough Without a Website? | Page One SG",
    "desc": "Using a Linktree-style page on Instagram or TikTok? See what a link in bio does, what it cannot, and how a real website from S$100/month fits beside it.",
@@ -2634,7 +2634,7 @@
   "https://pageonesingapore.com/articles/many-google-reviews-but-no-website-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/many-google-reviews-but-no-website-singapore/",
-   "ms": 1258,
+   "ms": 26,
    "bytes": 31608,
    "title": "Many Google Reviews but No Website Singapore | Page One SG",
    "desc": "Many Google reviews but no website in Singapore may not be enough. Discover what a website adds to your visibility, credibility, and growth online.",
@@ -2730,7 +2730,7 @@
   "https://pageonesingapore.com/articles/old-website-not-working-mature-domain-seo-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/old-website-not-working-mature-domain-seo-singapore/",
-   "ms": 46,
+   "ms": 38,
    "bytes": 29303,
    "title": "Old Website Not Working? Your Old Domain Is an Asset",
    "desc": "Old website not working for SEO in Singapore? An old domain can have more potential than a new one. See the real case, the usual mistakes and what to fix.",
@@ -2821,7 +2821,7 @@
   "https://pageonesingapore.com/articles/questions-to-ask-seo-agency-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/questions-to-ask-seo-agency-singapore/",
-   "ms": 33,
+   "ms": 463,
    "bytes": 30765,
    "title": "Questions to Ask an SEO Agency in Singapore | Page One SG",
    "desc": "Not sure how to vet an SEO agency in Singapore? Here are the exact questions to ask before you sign anything, plus red flags to watch for. Updated 2026.",
@@ -2918,7 +2918,7 @@
   "https://pageonesingapore.com/articles/seo-agency-vs-monthly-subscription-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/seo-agency-vs-monthly-subscription-singapore/",
-   "ms": 55,
+   "ms": 63,
    "bytes": 32303,
    "title": "SEO Agency vs Monthly Subscription Singapore | Page One SG",
    "desc": "Choosing between an SEO agency vs monthly subscription Singapore businesses offer? Compare real costs and find the right fit for your small business.",
@@ -3013,7 +3013,7 @@
   "https://pageonesingapore.com/articles/seo-case-study-singapore-car-workshop/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/seo-case-study-singapore-car-workshop/",
-   "ms": 41,
+   "ms": 47,
    "bytes": 32205,
    "title": "SEO Case Study Singapore Car Workshop | Page One Singapore",
    "desc": "Real SEO case study for a Singapore car workshop. See how Edwin Garage hit page one for 4,290+ searches. Learn what works and what it costs.",
@@ -3112,9 +3112,9 @@
   "https://pageonesingapore.com/articles/seo-landing-page-next-to-existing-website-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/seo-landing-page-next-to-existing-website-singapore/",
-   "ms": 507,
-   "bytes": 17927,
-   "title": "SEO Landing Page for Existing Website Singapore: Can You Add One Without Changing Your Site?",
+   "ms": 34,
+   "bytes": 17732,
+   "title": "Add an SEO Landing Page Without Changing Your Website",
    "desc": "Want an SEO landing page for your existing website in Singapore without touching your current site? Here is how the Get Found plan handles it.",
    "robots": "index, follow, max-image-preview:large",
    "xrt": null,
@@ -3149,7 +3149,7 @@
     "WebSite"
    ],
    "ldbad": 0,
-   "words": 645,
+   "words": 639,
    "links": [
     "https://pageonesingapore.com/",
     "https://pageonesingapore.com/about/",
@@ -3201,7 +3201,7 @@
   "https://pageonesingapore.com/articles/seo-vs-aeo-vs-geo-difference-small-business-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/seo-vs-aeo-vs-geo-difference-small-business-singapore/",
-   "ms": 30,
+   "ms": 7134,
    "bytes": 19104,
    "title": "SEO, AEO and GEO: What's the Difference for a Small Business?",
    "desc": "The difference between SEO, AEO and GEO for a small business, in plain words: Google results, quotable answers and AI assistants. From S$100 a month.",
@@ -3282,13 +3282,13 @@
   "https://pageonesingapore.com/articles/website-for-carousell-seller-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/website-for-carousell-seller-singapore/",
-   "ms": 36,
-   "bytes": 29315,
+   "ms": 587,
+   "bytes": 29316,
    "title": "Website for a Carousell Seller in Singapore | Page One SG",
    "desc": "You sell well on Carousell but buyers can't find you on Google. A website for a Carousell seller in Singapore can change that. Here's what it adds.",
    "robots": "index, follow, max-image-preview:large",
    "xrt": null,
-   "canon": "https://pageonesingapore.com/articles/website-for-carousell-seller-singapore/",
+   "canon": "https://pageonesingapore.com/articles/carousell-seller-need-website-singapore/",
    "h1": [
     "Should a Carousell Seller in Singapore Get a Website?"
    ],
@@ -3376,7 +3376,7 @@
   "https://pageonesingapore.com/articles/website-for-home-based-business-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/website-for-home-based-business-singapore/",
-   "ms": 34,
+   "ms": 259,
    "bytes": 31065,
    "title": "Website for Home Based Business Singapore: A Starter Guide",
    "desc": "Starting a home based business in Singapore? This guide explains what your first website needs, what it costs, and how to get found on Google from day one.",
@@ -3472,7 +3472,7 @@
   "https://pageonesingapore.com/articles/website-for-instagram-business-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/website-for-instagram-business-singapore/",
-   "ms": 426,
+   "ms": 25,
    "bytes": 31260,
    "title": "Website for Instagram Business Singapore: Do You Need One?",
    "desc": "Running an Instagram business in Singapore? Find out whether you need a website, what it adds, and how to get one without a big upfront cost. Read this first.",
@@ -3566,7 +3566,7 @@
   "https://pageonesingapore.com/articles/website-for-new-cafe-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/website-for-new-cafe-singapore/",
-   "ms": 47,
+   "ms": 28,
    "bytes": 31014,
    "title": "Website for a New Cafe in Singapore: What You Need",
    "desc": "Opening a cafe in Singapore? Learn what your first website needs, what it costs, and how to get found on Google and Google Maps from day one. Practical guide.",
@@ -3662,7 +3662,7 @@
   "https://pageonesingapore.com/articles/website-for-tiktok-shop-seller-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/website-for-tiktok-shop-seller-singapore/",
-   "ms": 31,
+   "ms": 35,
    "bytes": 29600,
    "title": "Website for TikTok Shop Sellers in Singapore | Page One SG",
    "desc": "Running a TikTok Shop in Singapore? Find out if you need a website alongside it, what a site adds, and how to get one affordably. Read the honest guide.",
@@ -3757,9 +3757,9 @@
   "https://pageonesingapore.com/articles/what-does-a-managed-website-include-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/what-does-a-managed-website-include-singapore/",
-   "ms": 693,
-   "bytes": 18858,
-   "title": "What Does a Managed Website Include? Questions to Ask Before You Sign Up",
+   "ms": 510,
+   "bytes": 18763,
+   "title": "What Does a Managed Website Include? Questions to Ask",
    "desc": "What does a managed website include? Hosting, security, daily audits and an SEO article every 2 days for S$100 a month, with no setup fee and no contract.",
    "robots": "index, follow, max-image-preview:large",
    "xrt": null,
@@ -3795,7 +3795,7 @@
     "WebSite"
    ],
    "ldbad": 0,
-   "words": 818,
+   "words": 814,
    "links": [
     "https://pageonesingapore.com/",
     "https://pageonesingapore.com/about/",
@@ -3840,7 +3840,7 @@
   "https://pageonesingapore.com/articles/what-happens-instagram-business-account-banned-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/what-happens-instagram-business-account-banned-singapore/",
-   "ms": 365,
+   "ms": 39,
    "bytes": 32025,
    "title": "What Happens If My Instagram Business Account Gets Banned?",
    "desc": "Find out what happens if your Instagram business account gets banned in Singapore, why it occurs, and how your own website protects your income.",
@@ -3935,7 +3935,7 @@
   "https://pageonesingapore.com/articles/what-should-a-monthly-seo-plan-include-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/what-should-a-monthly-seo-plan-include-singapore/",
-   "ms": 366,
+   "ms": 22,
    "bytes": 32653,
    "title": "What a Monthly SEO Plan Should Include Singapore",
    "desc": "Wondering what a monthly SEO plan should include in Singapore? Here is an honest checklist so you can judge any proposal before you pay a cent.",
@@ -4031,9 +4031,9 @@
   "https://pageonesingapore.com/articles/what-to-do-after-registering-business-singapore-get-online/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/what-to-do-after-registering-business-singapore-get-online/",
-   "ms": 480,
-   "bytes": 30699,
-   "title": "What to Do After Registering a Business in Singapore to Get",
+   "ms": 60,
+   "bytes": 30696,
+   "title": "Just Registered a Business in Singapore? How to Get Online",
    "desc": "Just registered your business in Singapore? Here are the practical steps to get online and be found on Google from day one. A clear checklist for new owners.",
    "robots": "index, follow, max-image-preview:large",
    "xrt": null,
@@ -4073,7 +4073,7 @@
     "WebSite"
    ],
    "ldbad": 0,
-   "words": 2294,
+   "words": 2293,
    "links": [
     "https://pageonesingapore.com/",
     "https://pageonesingapore.com/about/",
@@ -4126,9 +4126,9 @@
   "https://pageonesingapore.com/articles/why-my-business-website-not-showing-on-google-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/articles/why-my-business-website-not-showing-on-google-singapore/",
-   "ms": 491,
-   "bytes": 17645,
-   "title": "Why Is My Business Website Not Showing on Google? A Singapore Owner's Checklist",
+   "ms": 23,
+   "bytes": 17550,
+   "title": "Website Not Showing on Google? A Singapore Owner's Checklist",
    "desc": "Why is my website not showing on Google in Singapore? A short checklist of problems our own pages list, plus where to run a free website check.",
    "robots": "index, follow, max-image-preview:large",
    "xrt": null,
@@ -4162,7 +4162,7 @@
     "WebSite"
    ],
    "ldbad": 0,
-   "words": 608,
+   "words": 604,
    "links": [
     "https://pageonesingapore.com/",
     "https://pageonesingapore.com/about/",
@@ -4209,9 +4209,9 @@
   "https://pageonesingapore.com/automotive-seo-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/automotive-seo-singapore/",
-   "ms": 502,
-   "bytes": 34123,
-   "title": "Automotive SEO Singapore: Built in a Car Workshop Since 2010",
+   "ms": 391,
+   "bytes": 34107,
+   "title": "Automotive SEO Agency Singapore: Built in a Car Workshop",
    "desc": "Automotive SEO in Singapore from a car workshop owner since 2010: website, Google Maps and AI search for workshops, from S$100/month. WhatsApp Edwin.",
    "robots": "index, follow, max-image-preview:large",
    "xrt": null,
@@ -4256,7 +4256,7 @@
     "WebSite"
    ],
    "ldbad": 0,
-   "words": 1647,
+   "words": 1646,
    "links": [
     "https://pageonesingapore.com/",
     "https://pageonesingapore.com/about/",
@@ -4309,7 +4309,7 @@
   "https://pageonesingapore.com/automotive-seo-singapore/accident-repair-spray-painting/": {
    "status": 200,
    "final": "https://pageonesingapore.com/automotive-seo-singapore/accident-repair-spray-painting/",
-   "ms": 517,
+   "ms": 58,
    "bytes": 28420,
    "title": "Accident Repair & Spray Painting SEO Singapore | Page One",
    "desc": "SEO for accident repair and spray painting workshops in Singapore: claim pages, paint price tables and Google Maps, from S$100/month. WhatsApp Edwin.",
@@ -4408,7 +4408,7 @@
   "https://pageonesingapore.com/automotive-seo-singapore/car-battery-tyre-shops/": {
    "status": 200,
    "final": "https://pageonesingapore.com/automotive-seo-singapore/car-battery-tyre-shops/",
-   "ms": 398,
+   "ms": 997,
    "bytes": 28612,
    "title": "SEO for Car Battery & Tyre Shops Singapore | Page One",
    "desc": "SEO for car battery and tyre shops in Singapore: price tables, near-me pages and one-tap call buttons, from S$100/month. Proven on our own workshop.",
@@ -4507,7 +4507,7 @@
   "https://pageonesingapore.com/automotive-seo-singapore/case-studies/": {
    "status": 200,
    "final": "https://pageonesingapore.com/automotive-seo-singapore/case-studies/",
-   "ms": 625,
+   "ms": 287,
    "bytes": 30120,
    "title": "Automotive SEO Case Studies Singapore: Real Workshop Data",
    "desc": "Automotive SEO case studies from Singapore car businesses: Google Search Console clicks, rankings checked on Google and WhatsApp taps. No made-up numbers.",
@@ -4606,7 +4606,7 @@
   "https://pageonesingapore.com/budget-seo-website-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/budget-seo-website-singapore/",
-   "ms": 537,
+   "ms": 64,
    "bytes": 35180,
    "title": "Website & SEO for S$100 a Month in Singapore | Page One",
    "desc": "Website and SEO bundled for S$100 a month in Singapore: what a small budget buys, one-off tasks vs ongoing SEO, and what a website costs in year one.",
@@ -4702,7 +4702,7 @@
   "https://pageonesingapore.com/cheapest-seo-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/cheapest-seo-singapore/",
-   "ms": 1640,
+   "ms": 491,
    "bytes": 43982,
    "title": "Cheap SEO Services Singapore: S$100/month, No Contract",
    "desc": "Cheap SEO services in Singapore that still work: our AI tools optimise SEO daily, so good SEO costs less. S$100/month, no setup fee, no contract.",
@@ -4808,7 +4808,7 @@
   "https://pageonesingapore.com/cheapest-website-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/cheapest-website-singapore/",
-   "ms": 419,
+   "ms": 26,
    "bytes": 31426,
    "title": "Cheapest Website Maker in Singapore? From S$100/month",
    "desc": "Looking for the cheapest way to get a website in Singapore? Page One builds, hosts and updates it for S$100/month. No lump sum, no setup fee, no contract.",
@@ -4900,7 +4900,7 @@
   "https://pageonesingapore.com/clients/": {
    "status": 200,
    "final": "https://pageonesingapore.com/clients/",
-   "ms": 569,
+   "ms": 610,
    "bytes": 71287,
    "title": "Websites we build, by industry | Page One Singapore",
    "desc": "26 client websites live on their own domains across 9 industries. See what Page One Singapore builds for businesses like yours, from S$100/month.",
@@ -5264,7 +5264,7 @@
   "https://pageonesingapore.com/contact/": {
    "status": 200,
    "final": "https://pageonesingapore.com/contact/",
-   "ms": 620,
+   "ms": 22,
    "bytes": 16511,
    "title": "Contact Page One Singapore: WhatsApp Edwin, +65 9785 6612",
    "desc": "Ask Page One Singapore about websites, SEO and getting found on Google and AI search. WhatsApp Edwin on +65 9785 6612; he replies personally. No obligation.",
@@ -5335,7 +5335,7 @@
   "https://pageonesingapore.com/faq/": {
    "status": 200,
    "final": "https://pageonesingapore.com/faq/",
-   "ms": 46,
+   "ms": 27,
    "bytes": 29638,
    "title": "FAQ: Fees, Contracts, SEO & AI Search | Page One Singapore",
    "desc": "Page One Singapore FAQ: pricing, setup fees, contracts, signing up, SEO landing pages, SEO Boost, ChatGPT visibility and cancelling.",
@@ -5448,7 +5448,7 @@
   "https://pageonesingapore.com/free-website-check/": {
    "status": 200,
    "final": "https://pageonesingapore.com/free-website-check/",
-   "ms": 49,
+   "ms": 24,
    "bytes": 18852,
    "title": "Free Website & SEO Check for Singapore Businesses | Page One",
    "desc": "Free SEO check for your website: Google basics, mobile, speed and ChatGPT readiness, with a score out of 100 and plain-English fixes. No sign-up, under a minute",
@@ -5528,7 +5528,7 @@
   "https://pageonesingapore.com/get-found/": {
    "status": 200,
    "final": "https://pageonesingapore.com/get-found/",
-   "ms": 29,
+   "ms": 31,
    "bytes": 21523,
    "title": "Small Business SEO Singapore: Get Found Plan from S$100/month",
    "desc": "Our S$100/month plan. No website? We build one free. Have one? We fix its technical SEO. Managed daily for Google and AI search. No setup fee or contract.",
@@ -5601,7 +5601,7 @@
   "https://pageonesingapore.com/google-ads-vs-seo-vs-ai-blog-tools/": {
    "status": 200,
    "final": "https://pageonesingapore.com/google-ads-vs-seo-vs-ai-blog-tools/",
-   "ms": 32,
+   "ms": 39,
    "bytes": 28695,
    "title": "Google Ads vs SEO vs AI Blog Tools in Singapore | Page One",
    "desc": "Google Ads, AI blog autopilot tools or a done-for-you website with SEO? What each includes, what it costs, where each fits, with a side-by-side table.",
@@ -5688,7 +5688,7 @@
   "https://pageonesingapore.com/how-it-works/": {
    "status": 200,
    "final": "https://pageonesingapore.com/how-it-works/",
-   "ms": 145,
+   "ms": 38,
    "bytes": 23763,
    "title": "How Page One Works: Get Found, Then Get Enquiries",
    "desc": "How Page One Singapore works in three steps: build your online presence, help customers find you on Google and AI search, and turn visitors into enquiries.",
@@ -5770,7 +5770,7 @@
   "https://pageonesingapore.com/industries/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/",
-   "ms": 758,
+   "ms": 1370,
    "bytes": 22528,
    "title": "SEO & Websites by Industry in Singapore | Page One",
    "desc": "How Page One gets Singapore small businesses found on Google, Maps and ChatGPT, by industry: new bakeries, cafes and studios, workshops, cleaning and more.",
@@ -5868,7 +5868,7 @@
   "https://pageonesingapore.com/industries/aircon-servicing/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/aircon-servicing/",
-   "ms": 27,
+   "ms": 326,
    "bytes": 21541,
    "title": "SEO & Website for Aircon Servicing in Singapore | Page One",
    "desc": "Aircon servicing, chemical wash and repair companies: get found on Google, Google Maps and ChatGPT when customers search. S$100/month, no contract.",
@@ -5962,7 +5962,7 @@
   "https://pageonesingapore.com/industries/beauty-salon/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/beauty-salon/",
-   "ms": 48,
+   "ms": 61,
    "bytes": 20851,
    "title": "SEO & Website for Beauty Salons in Singapore | Page One",
    "desc": "Beauty salons, spas, nail and lash studios: get found on Google, Google Maps and ChatGPT by customers nearby. S$100/month, website included.",
@@ -6056,7 +6056,7 @@
   "https://pageonesingapore.com/industries/cafe/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/cafe/",
-   "ms": 1560,
+   "ms": 104,
    "bytes": 22820,
    "title": "Opening a Cafe in Singapore? Website + Google | Page One",
    "desc": "Opening a cafe in Singapore? Get your website, menu, opening hours and Google Maps listing ready before day one, so people nearby can find you. S$100/month.",
@@ -6152,7 +6152,7 @@
   "https://pageonesingapore.com/industries/car-detailing/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/car-detailing/",
-   "ms": 539,
+   "ms": 35,
    "bytes": 22811,
    "title": "SEO & Website for Car Detailing in Singapore | Page One",
    "desc": "Car grooming, coating and interior cleaning businesses: get found on Google, Maps and ChatGPT. Proven on Cleanic Detailing. S$100/month, no contract.",
@@ -6246,7 +6246,7 @@
   "https://pageonesingapore.com/industries/car-workshop/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/car-workshop/",
-   "ms": 43,
+   "ms": 1112,
    "bytes": 31497,
    "title": "SEO for Car Workshops Singapore: Proven on Edwin Garage",
    "desc": "SEO for car workshops in Singapore, built and proven on Edwin Garage, #1 on Google for car workshop Ang Mo Kio. S$100/month, no contract. WhatsApp Edwin.",
@@ -6353,7 +6353,7 @@
   "https://pageonesingapore.com/industries/cleaning-services/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/cleaning-services/",
-   "ms": 32,
+   "ms": 33,
    "bytes": 21548,
    "title": "SEO & Website for Cleaning Services in Singapore | Page One",
    "desc": "Home, office, sofa and mattress cleaning businesses: get found on Google, Google Maps and ChatGPT. S$100/month, website included, no setup fee.",
@@ -6447,7 +6447,7 @@
   "https://pageonesingapore.com/industries/fitness-studio/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/fitness-studio/",
-   "ms": 123,
+   "ms": 87,
    "bytes": 23072,
    "title": "New Fitness Studio or PT Business? Website + SEO | Page One",
    "desc": "Opening a fitness studio or starting as a personal trainer in Singapore? Get a website, Google Maps and WhatsApp enquiries set up from day one. S$100/month.",
@@ -6543,7 +6543,7 @@
   "https://pageonesingapore.com/industries/home-bakery/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/home-bakery/",
-   "ms": 360,
+   "ms": 29,
    "bytes": 23263,
    "title": "Starting a Home Bakery? Website + Google SEO | Page One",
    "desc": "Starting a home bakery in Singapore? Get a website on your own domain, Google Maps and WhatsApp orders set up before your first bake. S$100/month, no setup fee.",
@@ -6639,7 +6639,7 @@
   "https://pageonesingapore.com/industries/nail-lash-studio/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/nail-lash-studio/",
-   "ms": 79,
+   "ms": 1549,
    "bytes": 22683,
    "title": "Opening a Nail or Lash Studio? Website + SEO | Page One",
    "desc": "Opening a nail or lash studio in Singapore? Get a website with services, prices and WhatsApp booking, plus Google Maps, from day one. S$100/month, no contract.",
@@ -6735,7 +6735,7 @@
   "https://pageonesingapore.com/industries/pest-control/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/pest-control/",
-   "ms": 27,
+   "ms": 62,
    "bytes": 20814,
    "title": "SEO & Website for Pest Control in Singapore | Page One",
    "desc": "Pest control companies: get found on Google, Google Maps and ChatGPT when homes and businesses search for help. S$100/month, no contract.",
@@ -6829,7 +6829,7 @@
   "https://pageonesingapore.com/industries/plumber/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/plumber/",
-   "ms": 34,
+   "ms": 30,
    "bytes": 20799,
    "title": "SEO & Website for Plumbers in Singapore | Page One",
    "desc": "Plumbers and plumbing contractors: get found on Google, Google Maps and ChatGPT when customers need help fast. S$100/month, website included.",
@@ -6923,7 +6923,7 @@
   "https://pageonesingapore.com/industries/property-agent/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/property-agent/",
-   "ms": 42,
+   "ms": 30,
    "bytes": 21488,
    "title": "Website & SEO for Property Agents in Singapore | Page One",
    "desc": "Property agents: a personal website designed to be found on Google and ChatGPT, built and managed for you. S$100/month. We run aliciaongproperty.com.",
@@ -7017,7 +7017,7 @@
   "https://pageonesingapore.com/industries/renovation-contractor/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/renovation-contractor/",
-   "ms": 33,
+   "ms": 31,
    "bytes": 21229,
    "title": "SEO & Website for Renovation Contractors in Singapore",
    "desc": "Renovation, carpentry and home repair contractors: get found on Google, Maps and ChatGPT with a website that shows your work. S$100/month, no contract.",
@@ -7111,7 +7111,7 @@
   "https://pageonesingapore.com/industries/tuition-centre/": {
    "status": 200,
    "final": "https://pageonesingapore.com/industries/tuition-centre/",
-   "ms": 51,
+   "ms": 26,
    "bytes": 21232,
    "title": "SEO & Website for Tuition Centres in Singapore | Page One",
    "desc": "Tuition centres and private tutors: get found on Google, Google Maps and ChatGPT when parents search by subject, level and area. S$100/month.",
@@ -7205,7 +7205,7 @@
   "https://pageonesingapore.com/is-page-one-singapore-legit/": {
    "status": 200,
    "final": "https://pageonesingapore.com/is-page-one-singapore-legit/",
-   "ms": 53,
+   "ms": 35,
    "bytes": 35830,
    "title": "Is Page One Singapore Legit? Verify Us Yourself | Page One",
    "desc": "Is Page One Singapore legit, and is the S$100/month price real? Check it yourself: ACRA-registered company, 22 live client sites, Google results, GSC data.",
@@ -7326,7 +7326,7 @@
   "https://pageonesingapore.com/lead-generation-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/lead-generation-singapore/",
-   "ms": 55,
+   "ms": 69,
    "bytes": 21351,
    "title": "Lead Generation Singapore for Small Businesses, S$100/month",
    "desc": "Organic lead generation for Singapore small businesses: get found on Google and AI search, then turn visitors into WhatsApp enquiries. From S$100/month.",
@@ -7409,7 +7409,7 @@
   "https://pageonesingapore.com/managed-website-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/managed-website-singapore/",
-   "ms": 35,
+   "ms": 21,
    "bytes": 42392,
    "title": "Fully Managed Website Singapore: S$100/month, All-In",
    "desc": "A fully managed website for your Singapore business: design, hosting, security, SEO articles, AEO and GEO, all for S$100/month. No setup fee or contract.",
@@ -7636,7 +7636,7 @@
   "https://pageonesingapore.com/new-business-website/": {
    "status": 200,
    "final": "https://pageonesingapore.com/new-business-website/",
-   "ms": 211,
+   "ms": 578,
    "bytes": 35067,
    "title": "Website for a New Business in Singapore: S$100/month",
    "desc": "Starting a business in Singapore? Website, hosting, content and Google listing for S$100/month, about S$1,215\u00e2\u0080\u00931,230 for year one. No setup fee, live in 7 days.",
@@ -7734,7 +7734,7 @@
   "https://pageonesingapore.com/pricing/": {
    "status": 200,
    "final": "https://pageonesingapore.com/pricing/",
-   "ms": 31,
+   "ms": 39,
    "bytes": 30998,
    "title": "SEO Packages & Pricing Singapore: S$100/month, No Contract",
    "desc": "SEO pricing for Singapore small businesses: S$100/month with a free website, Google Maps and AI search setup, articles every 2 days. No setup fee or contract.",
@@ -7820,7 +7820,7 @@
   "https://pageonesingapore.com/privacy/": {
    "status": 200,
    "final": "https://pageonesingapore.com/privacy/",
-   "ms": 26,
+   "ms": 497,
    "bytes": 15868,
    "title": "Privacy Policy | Page One Singapore",
    "desc": "How Page One Singapore collects, uses and protects your personal data, in line with Singapore's Personal Data Protection Act (PDPA).",
@@ -7889,7 +7889,7 @@
   "https://pageonesingapore.com/results/": {
    "status": 200,
    "final": "https://pageonesingapore.com/results/",
-   "ms": 40,
+   "ms": 53,
    "bytes": 33622,
    "title": "SEO Case Studies Singapore: Real Google Results | Page One",
    "desc": "Real Google Search Console results from Singapore businesses on Page One. Edwin Garage: 2,508 clicks from Google in the 28 days to 28 Oct 2026, position 6.2.",
@@ -7976,7 +7976,7 @@
   "https://pageonesingapore.com/results/sg-car-workshop-directory/": {
    "status": 200,
    "final": "https://pageonesingapore.com/results/sg-car-workshop-directory/",
-   "ms": 30,
+   "ms": 41,
    "bytes": 21278,
    "title": "How SG Car Workshop Works for Workshop Owners | Page One",
    "desc": "How SG Car Workshop, the listings site run by Page One Singapore, matches drivers to workshops, keeps paid placements out of ranking and offers free listings.",
@@ -8059,10 +8059,10 @@
   "https://pageonesingapore.com/seo-aeo-geo-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/seo-aeo-geo-singapore/",
-   "ms": 44,
-   "bytes": 23193,
+   "ms": 30,
+   "bytes": 26976,
    "title": "SEO, AEO and GEO Singapore: All Three from S$100/month",
-   "desc": "SEO for Google, AEO for Google's answers and AI Overviews, GEO for ChatGPT, Gemini and Perplexity: what each means and how we do all three for S$100/month.",
+   "desc": "SEO for Google, AEO and AIO for Google's answers and AI Overviews, GEO for ChatGPT, Gemini and Perplexity: what each means, all three for S$100/month.",
    "robots": "index, follow, max-image-preview:large",
    "xrt": null,
    "canon": "https://pageonesingapore.com/seo-aeo-geo-singapore/",
@@ -8075,6 +8075,10 @@
     "Offer",
     "UnitPriceSpecification",
     "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
     "Question",
     "Answer",
     "Question",
@@ -8097,7 +8101,7 @@
     "WebSite"
    ],
    "ldbad": 0,
-   "words": 1011,
+   "words": 1362,
    "links": [
     "https://pageonesingapore.com/",
     "https://pageonesingapore.com/about/",
@@ -8142,7 +8146,7 @@
   "https://pageonesingapore.com/seo-boost/": {
    "status": 200,
    "final": "https://pageonesingapore.com/seo-boost/",
-   "ms": 54,
+   "ms": 29,
    "bytes": 20933,
    "title": "SEO Boost: S$10 First-Page Competitor Analysis | Page One SG",
    "desc": "An optional S$10 SEO Boost: we analyse Google's first page for one of your search terms, improve your page to compete and send a before/after report.",
@@ -8221,7 +8225,7 @@
   "https://pageonesingapore.com/seo-explained/": {
    "status": 200,
    "final": "https://pageonesingapore.com/seo-explained/",
-   "ms": 43,
+   "ms": 1519,
    "bytes": 37336,
    "title": "SEO Explained Simply: Jargon in Plain English | Page One SG",
    "desc": "SEO, Google Business Profile, structured data, Core Web Vitals, Search Console and AI search, explained in plain English for Singapore business owners.",
@@ -8315,7 +8319,7 @@
   "https://pageonesingapore.com/seo-services-singapore/": {
    "status": 200,
    "final": "https://pageonesingapore.com/seo-services-singapore/",
-   "ms": 34,
+   "ms": 33,
    "bytes": 38308,
    "title": "SEO Services Singapore: Agency vs In-house vs S$100/month",
    "desc": "Comparing SEO services in Singapore? Agency retainers, an in-house SEO executive or Page One at S$100/month: typical costs, what you get, when each makes sense.",
@@ -8412,7 +8416,7 @@
   "https://pageonesingapore.com/signup/": {
    "status": 200,
    "final": "https://pageonesingapore.com/signup/",
-   "ms": 33,
+   "ms": 32,
    "bytes": 17001,
    "title": "Sign Up: Get Found from S$100/month | Page One Singapore",
    "desc": "Sign up for the Get Found plan at S$100/month: free website, Google and AI search setup, articles every 2 days and daily audits. No setup fee or contract.",
@@ -8485,7 +8489,7 @@
   "https://pageonesingapore.com/terms/": {
    "status": 200,
    "final": "https://pageonesingapore.com/terms/",
-   "ms": 34,
+   "ms": 20,
    "bytes": 15176,
    "title": "Terms of Service | Page One Singapore",
    "desc": "The terms for Page One Singapore's Get Found subscription and SEO Boost top-ups: payment, cancellation, domains and what we can and can't promise.",
@@ -8554,7 +8558,7 @@
   "https://pageonesingapore.com/website/": {
    "status": 200,
    "final": "https://pageonesingapore.com/website/",
-   "ms": 57,
+   "ms": 3112,
    "bytes": 41997,
    "title": "Small Business Website Singapore: Built & Managed, S$100/mo",
    "desc": "No website yet? We build a fast, mobile-friendly website for your Singapore business and manage it for you: hosting, updates and Google setup. S$100/month.",
@@ -8840,39 +8844,6 @@
   ]
  },
  "robots": "User-agent: *\nAllow: /\nDisallow: /dmts/\n\n# Search engines and AI assistants are welcome to read this site.\n# Google, Bing (which also feeds ChatGPT search and Copilot), ChatGPT, Perplexity, Claude, Apple, DuckDuckGo and Common Crawl.\n# Summaries for AI tools: /llms.txt and /llms-full.txt\n# /preview/ is not blocked here on purpose (Edwin, 5 Nov 2026): preview pages send an X-Robots-Tag noindex header\n# on this host, and crawlers must be able to fetch them to see it.\n\nUser-agent: Googlebot\nAllow: /\nDisallow: /dmts/\n\nUser-agent: Bingbot\nAllow: /\nDisallow: /dmts/\n\nUser-agent: OAI-SearchBot\nAllow: /\nDisallow: /dmts/\n\nUser-agent: ChatGPT-User\nAllow: /\nDisallow: /dmts/\n\nUser-agent: GPTBot\nAllow: /\nDisallow: /dmts/\n\nUser-agent: PerplexityBot\nAllow: /\nDisallow: /dmts/\n\nUser-agent: Perplexity-User\nAllow: /\nDisallow: /dmts/\n\nUser-agent: ClaudeBot\nAllow: /\nDisallow: /dmts/\n\nUser-agent: Claude-SearchBot\nAllow: /\nDisallow: /dmts/\n\nUser-agent: Claude-User\nAllow: /\nDisallow: /dmts/\n\nUser-agent: Google-Extended\nAllow: /\nDisallow: /dmts/\n\nUser-agent: Applebot\nAllow: /\nDisallow: /dmts/\n\nUser-agent: Applebot-Extended\nAllow: /\nDisallow: /dmts/\n\nUser-agent: DuckAssistBot\nAllow: /\nDisallow: /dmts/\n\nUser-agent: CCBot\nAllow: /\nDisallow: /dmts/\n\nSitemap: https://pageonesingapore.com/sitemap.xml\n",
- "psi": {
-  "https://pageonesingapore.com/": {
-   "score": null,
-   "largest-contentful-paint": null,
-   "cumulative-layout-shift": null,
-   "total-blocking-time": null,
-   "first-contentful-paint": null,
-   "speed-index": null,
-   "server-response-time": null,
-   "render-blocking-resources": null,
-   "unused-css-rules": null,
-   "unused-javascript": null,
-   "uses-text-compression": null,
-   "modern-image-formats": null,
-   "uses-long-cache-ttl": null,
-   "err": "Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number:583797351490'."
-  },
-  "https://pageonesingapore.com/affordable-seo-services-singapore/": {
-   "score": null,
-   "largest-contentful-paint": null,
-   "cumulative-layout-shift": null,
-   "total-blocking-time": null,
-   "first-contentful-paint": null,
-   "speed-index": null,
-   "server-response-time": null,
-   "render-blocking-resources": null,
-   "unused-css-rules": null,
-   "unused-javascript": null,
-   "uses-text-compression": null,
-   "modern-image-formats": null,
-   "uses-long-cache-ttl": null,
-   "err": "Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number:583797351490'."
-  }
- },
+ "psi": {},
  "sitemap": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url>\n    <loc>https://pageonesingapore.com/</loc>\n    <lastmod>2026-11-22</lastmod>\n    <priority>1.0</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/website/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/get-found/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/seo-boost/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/pricing/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/signup/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/how-it-works/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/lead-generation-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/results/</loc>\n    <lastmod>2026-11-22</lastmod>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/results/sg-car-workshop-directory/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/about/</loc>\n    <lastmod>2026-11-22</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/faq/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/seo-explained/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/contact/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/privacy/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.2</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/terms/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.2</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/free-website-check/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/car-workshop/</loc>\n    <lastmod>2026-11-22</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/car-detailing/</loc>\n    <lastmod>2026-11-22</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/cleaning-services/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/aircon-servicing/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/renovation-contractor/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/tuition-centre/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/plumber/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/pest-control/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/beauty-salon/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/property-agent/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/cheapest-seo-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/cheapest-website-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/new-business-website/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/seo-services-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/home-bakery/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/cafe/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/nail-lash-studio/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/industries/fitness-studio/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/ai-seo-vs-traditional-seo/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/is-page-one-singapore-legit/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/clients/</loc>\n    <lastmod>2026-11-12</lastmod>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/managed-website-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/seo-aeo-geo-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/budget-seo-website-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/google-ads-vs-seo-vs-ai-blog-tools/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/affordable-seo-services-singapore/</loc>\n    <lastmod>2026-11-14</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/</loc>\n    <lastmod>2026-12-03</lastmod>\n    <priority>0.7</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/seo-vs-aeo-vs-geo-difference-small-business-singapore/</loc>\n    <lastmod>2026-12-03</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/seo-landing-page-next-to-existing-website-singapore/</loc>\n    <lastmod>2026-12-01</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/cleaning-company-website-singapore-what-to-include/</loc>\n    <lastmod>2026-11-27</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/aircon-servicing-get-customers-from-google-singapore/</loc>\n    <lastmod>2026-11-25</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/what-does-a-managed-website-include-singapore/</loc>\n    <lastmod>2026-11-23</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/why-my-business-website-not-showing-on-google-singapore/</loc>\n    <lastmod>2026-11-21</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/affordable-seo-services-singapore/</loc>\n    <lastmod>2026-11-18</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/google-maps-listing-free-website-gone-singapore/</loc>\n    <lastmod>2026-11-17</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/old-website-not-working-mature-domain-seo-singapore/</loc>\n    <lastmod>2026-11-16</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/website-for-instagram-business-singapore/</loc>\n    <lastmod>2026-11-15</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/how-to-show-google-reviews-on-business-website-singapore/</loc>\n    <lastmod>2026-11-13</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/website-for-tiktok-shop-seller-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/website-for-carousell-seller-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/get-customers-from-google-instead-of-only-social-media-singa/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/first-website-checklist-newly-opened-shop-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/what-to-do-after-registering-business-singapore-get-online/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/link-in-bio-vs-website-singapore/</loc>\n    <lastmod>2026-11-02</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/carousell-seller-need-website-singapore/</loc>\n    <lastmod>2026-10-31</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/lead-generation-case-study-singapore-cleanic-detailing/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/does-google-business-profile-need-a-website-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/many-google-reviews-but-no-website-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/what-happens-instagram-business-account-banned-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/website-for-new-cafe-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/website-for-home-based-business-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/questions-to-ask-seo-agency-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/how-to-get-new-business-on-google-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/seo-agency-vs-monthly-subscription-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/how-to-judge-an-seo-proposal-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/what-should-a-monthly-seo-plan-include-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/do-i-need-a-website-if-i-have-a-facebook-page-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/how-to-start-a-website-new-business-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/cheapest-seo-service-singapore-no-contract/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/affordable-website-for-small-business-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/does-cheap-seo-actually-work-small-business-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/how-long-does-seo-take-new-small-business-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/how-to-appear-on-google-maps-small-business-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/how-to-get-my-business-recommended-by-chatgpt-singapore/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/seo-case-study-singapore-car-workshop/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/articles/cheap-seo-singapore-for-small-business/</loc>\n    <lastmod>2026-11-11</lastmod>\n    <priority>0.6</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/automotive-seo-singapore/</loc>\n    <lastmod>2026-11-22</lastmod>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/automotive-seo-singapore/case-studies/</loc>\n    <lastmod>2026-11-22</lastmod>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/automotive-seo-singapore/accident-repair-spray-painting/</loc>\n    <lastmod>2026-11-22</lastmod>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://pageonesingapore.com/automotive-seo-singapore/car-battery-tyre-shops/</loc>\n    <lastmod>2026-11-22</lastmod>\n    <priority>0.8</priority>\n  </url>\n</urlset>\n"
 }
