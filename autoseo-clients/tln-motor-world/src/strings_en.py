@@ -13,7 +13,7 @@ UI = {
     'prev': 'Previous', 'next': 'Next', 'carousel_aria': 'Recent jobs from the workshop, swipe to see more',
     'faq_h2': 'Questions owners ask', 'related': 'Related services', 'areas_near': 'Nearby areas', 'on_ig': 'View the post on Instagram',
     'reviews': 'See our 5-star reviews on Google', 'review_write': 'Had your car done here? Leave a Google review',
-    'second_line': 'Second line', 'video_thumb': 'Video post', 'km': 'about {km} km by road', 'photo_from': 'Photo from our Instagram',
+    'second_line': 'Second line', 'video_thumb': 'Video post', 'km': 'about {km} km by road', 'photo_from': 'From our Instagram',
     'next_step': 'Next step', 'in_this_page': 'On this page',
 }
 

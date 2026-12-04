@@ -12,7 +12,7 @@ UI = {
     'prev': '上一个', 'next': '下一个', 'carousel_aria': '修车厂近期的工作，滑动查看更多',
     'faq_h2': '车主常问的问题', 'related': '相关服务', 'areas_near': '附近地区', 'on_ig': '在 Instagram 查看帖文',
     'reviews': '看看我们的 5 星 Google 评价', 'review_write': '在这里修过车？欢迎留下 Google 评价',
-    'second_line': '第二条线', 'video_thumb': '视频帖文', 'km': '车程大约 {km} 公里', 'photo_from': '照片来自我们的 Instagram',
+    'second_line': '第二条线', 'video_thumb': '视频帖文', 'km': '车程大约 {km} 公里', 'photo_from': '来自我们的 Instagram',
     'next_step': '下一步', 'in_this_page': '本页内容',
 }
 

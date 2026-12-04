@@ -224,7 +224,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .vi a{color:#fff}
 .vlinks{display:flex;flex-wrap:wrap;gap:4px 18px}
 .visit .tlink{color:var(--bronze-l)}
-.map{position:relative;min-height:260px;background:#2a2d31 url("img/map-tile.svg") center/cover}
+.map{position:relative;min-height:260px;background:linear-gradient(rgba(18,19,21,.55),rgba(18,19,21,.55)),url("img/p/gp-front-800.webp") center/cover #2a2d31}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .map-open{position:absolute;inset:auto 14px 14px 14px;display:flex;gap:8px;align-items:center;justify-content:center;min-height:48px;background:#fff;color:var(--ink);text-decoration:none;font-weight:600;border-radius:var(--r)}
 .g-reviews{display:inline-flex;align-items:center;gap:.5em;min-height:46px;padding:0 16px;border:1px solid currentColor;border-radius:var(--r);text-decoration:none;font-weight:600;margin-top:6px}

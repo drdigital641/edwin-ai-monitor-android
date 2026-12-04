@@ -44,7 +44,7 @@ UI = {'skip': 'Terus ke kandungan',
  'second_line': 'Talian kedua',
  'video_thumb': 'Hantaran video',
  'km': 'kira-kira {km} km melalui jalan raya',
- 'photo_from': 'Foto dari Instagram kami',
+ 'photo_from': 'Dari Instagram kami',
  'next_step': 'Langkah seterusnya',
  'in_this_page': 'Dalam halaman ini'}
 

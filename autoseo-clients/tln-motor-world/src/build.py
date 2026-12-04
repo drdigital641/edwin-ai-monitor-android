@@ -41,9 +41,44 @@ SVC = {c: {s['slug']: s for s in m.SERVICES} for c, m in S.items()}
 SVC_SLUGS = [s['slug'] for s in S['en'].SERVICES]
 CAR_SLUGS = [x['slug'] for x in CARS['en']]
 AREA_SLUGS = [a['slug'] for a in AREAS['en']]
-CAR_PHOTO = {'porsche-service-skudai': 'ig-DLtYnxaTBDU', 'mercedes-service-skudai': 'ig-C1jc7ERysEM',
+CAR_PHOTO = {'porsche-service-skudai': 'gp-porsche-calipers', 'mercedes-service-skudai': 'ig-C1jc7ERysEM',
              'bmw-service-skudai': 'ig-Dfmf83Vkofd', 'audi-service-skudai': 'ig-CuqR3S2SFxA'}
-HERO = 'ig-DgcYo6FkkAC'
+HERO = 'gp-front'
+# Real photos from the business's own Google Business Profile uploads (Edwin 4 Dec: real photos, no AI or drawn graphics)
+GP_ALT = {
+    'gp-front': {'en': 'TLN Motor World workshop front on Jalan Bistari 9, Taman Industri Jaya, with Porsche cars parked outside',
+                 'ms': 'Bahagian depan bengkel TLN Motor World di Jalan Bistari 9, Taman Industri Jaya, dengan kereta Porsche di luar',
+                 'zh': 'TLN Motor World 位于 Taman Industri Jaya 的 Jalan Bistari 9 修车厂门口，外面停着 Porsche'},
+    'gp-718': {'en': 'Yellow Porsche 718 Cayman outside the TLN Motor World workshop',
+               'ms': 'Porsche 718 Cayman kuning di luar bengkel TLN Motor World',
+               'zh': '停在 TLN Motor World 修车厂外的黄色 Porsche 718 Cayman'},
+    'gp-castrol-911': {'en': 'Black Porsche 911 outside the TLN Motor World service centre with Castrol Auto Service signage',
+                       'ms': 'Porsche 911 hitam di luar pusat servis TLN Motor World dengan papan tanda Castrol Auto Service',
+                       'zh': 'TLN Motor World 服务中心外的黑色 Porsche 911，门口挂着 Castrol Auto Service 招牌'},
+    'gp-civic-fl5': {'en': 'Black Honda Civic Type R with the bonnet open outside the TLN Motor World workshop',
+                     'ms': 'Honda Civic Type R hitam dengan bonet terbuka di luar bengkel TLN Motor World',
+                     'zh': 'TLN Motor World 修车厂外打开引擎盖的黑色 Honda Civic Type R'},
+    'gp-alphard': {'en': 'Toyota Alphard on the lift with a set of performance coilovers laid out in front',
+                   'ms': 'Toyota Alphard di atas lif dengan set coilover prestasi di hadapannya',
+                   'zh': '升降机上的 Toyota Alphard，前面摆着一套性能避震'},
+    'gp-caliper': {'en': 'Orange Inspeed big brake caliper with a slotted two-piece disc',
+                   'ms': 'Kaliper brek besar Inspeed oren dengan cakera dua keping beralur',
+                   'zh': '橙色 Inspeed 大卡钳与开槽双片式刹车盘'},
+    'gp-porsche-calipers': {'en': 'Red Porsche brake caliper behind a black multi-spoke wheel',
+                            'ms': 'Kaliper brek Porsche merah di sebalik rim hitam',
+                            'zh': '黑色多辐轮圈后的红色 Porsche 刹车卡钳'},
+    'gp-typer-line': {'en': 'Honda Civic Type R, Toyota GR Supra and Civic parked outside the TLN Motor World workshop',
+                      'ms': 'Honda Civic Type R, Toyota GR Supra dan Civic diparkir di luar bengkel TLN Motor World',
+                      'zh': '停在 TLN Motor World 修车厂外的 Honda Civic Type R、Toyota GR Supra 和 Civic'},
+}
+SVC_GP = {'european-car-service-skudai': 'gp-718', 'oil-change-skudai': 'gp-castrol-911',
+          'car-repair-diagnostics-skudai': 'gp-civic-fl5', 'performance-upgrades-skudai': 'gp-alphard',
+          'brake-upgrade-skudai': 'gp-caliper'}
+for _c, _m in S.items():
+    _m.HOME['hero_alt'] = GP_ALT[HERO][_c]
+    for _sv in _m.SERVICES:
+        if _sv['slug'] in SVC_GP:
+            _sv['photo'] = SVC_GP[_sv['slug']]; _sv['photo_alt'] = GP_ALT[_sv['photo']][_c]
 
 PAGES = ([''] + ['services/'] + [s + '/' for s in SVC_SLUGS] + ['cars/'] + ['cars/' + s + '/' for s in CAR_SLUGS]
          + ['work/', 'areas/'] + ['areas/' + a + '/' for a in AREA_SLUGS] + ['about/', 'contact/', 'articles/', I18N.PRIVACY_PATH])
@@ -75,7 +110,7 @@ def prep_photos():
     out = os.path.join(HERE, 'img', 'p')
     os.makedirs(out, exist_ok=True)
     for f in sorted(os.listdir(src)) if os.path.isdir(src) else []:
-        if not f.startswith('ig-') or not f.endswith('.jpg'):
+        if not f.startswith(('ig-', 'gp-')) or not f.endswith('.jpg'):
             continue
         key = f[:-4]
         im = Image.open(os.path.join(src, f)).convert('RGB')
@@ -249,6 +284,9 @@ ARC_R = 150
 
 
 def arc_svg(text, cls='arc', r=ARC_R):
+    return ''  # Edwin 4 Dec: no drawn graphics over real photos
+
+def _arc_svg_unused(text, cls='arc', r=ARC_R):
     """Tyre-sidewall lettering on a circle (decorative, aria-hidden; the H1 carries the words)."""
     size = r * 2 + 40
     c = size / 2
@@ -463,7 +501,7 @@ def page_car(L, slug):
     secs = ''.join(f'<h2>{E(s["h2"])}</h2><p>{E(s["p"])}</p>' for s in x['sections'])
     graph = [business_node(L), service_node(L, x['h1'], path, x['desc']), crumbs_node(L, trail), faq_node(x['faqs'])]
     body = f'''{header(L, path)}
-<main id="main">{phero(L, trail, x['h1'], x['lead'], CAR_PHOTO[slug], x['h1'], x['wa'])}
+<main id="main">{phero(L, trail, x['h1'], x['lead'], CAR_PHOTO[slug], GP_ALT[CAR_PHOTO[slug]][c] if CAR_PHOTO[slug] in GP_ALT else x['h1'], x['wa'])}
 <div class="page"><div class="wrap cols2"><article class="prose">
 <p class="intro">{E(x['intro'])}</p><div class="jobnote"><span>{E(ui['photo_from'])}</span><p>{E(x['job'])}</p></div>{secs}<p class="models">{E(x['models_line'])}</p>
 <div class="mid-cta"><p>{E(m.HOME['cta_p'])}</p>{cta_row(L, x['wa'], 'mid')}</div>
@@ -527,14 +565,14 @@ def page_about(L):
     tiles = ''.join(f'<li>{pic("ig-" + j["id"], j["car"], "(min-width: 900px) 220px, 45vw")}</li>' for j in m.JOBS[:6])
     graph = [business_node(L), crumbs_node(L, trail), {'@type': 'AboutPage', 'name': a['h1'], 'url': absu(I18N.page_path(L, path))}]
     body = f'''{header(L, path)}
-<main id="main">{phero(L, trail, a['h1'], a['lead'], 'ig-DLtYnxaTBDU', S['en'].SERVICES[4]['photo_alt'] if c == 'en' else SVC[c]['brake-upgrade-skudai']['photo_alt'], m.HOME['wa'])}
+<main id="main">{phero(L, trail, a['h1'], a['lead'], 'gp-typer-line', GP_ALT['gp-typer-line'][c], m.HOME['wa'])}
 <div class="page"><div class="wrap cols2"><article class="prose">{paras}<h2>{E(a['facts_h2'])}</h2><dl class="facts">{facts}</dl>
 <h2>{E(a['follow_h2'])}</h2><p class="social big"><a href="{FACTS['instagram']}" target="_blank" rel="noopener">{ico('ig')}<span>@tlnmotorworld</span></a><a href="{FACTS['facebook']}" target="_blank" rel="noopener">{ico('fb')}<span>TLN Motor World Sdn Bhd</span></a></p></article>
 {side(L, m.HOME['wa'], 'aside', SVC_SLUGS[:4])}</div>
 <div class="wrap"><ul class="mosaic">{tiles}</ul></div></div>
 {racing_line(L)}</main>
 {footer(L)}'''
-    return head(L, path, a['title'], a['desc'], graph, preload='ig-DLtYnxaTBDU') + body
+    return head(L, path, a['title'], a['desc'], graph, preload='gp-typer-line') + body
 
 
 def page_contact(L):
