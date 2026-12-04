@@ -180,8 +180,8 @@ def head(L, path, title, desc, graph, preload=None, art=None):
         tags = re.sub(r'((?:og:image|og:image:secure_url|twitter:image)" content=")[^"]+', lambda m: m.group(1) + aimg, tags)
         tags = tags.replace('og:image:height" content="630"', 'og:image:height" content="800"').replace('og:image:type" content="image/jpeg"', 'og:image:type" content="image/webp"')
         preload = None
-    if preload == 'hero-shop':
-        pre = f'<link rel="preload" as="image" href="{u("images/p/hero-shop-960.webp")}" imagesrcset="{u("images/p/hero-shop-960.webp")} 960w, {u("images/p/hero-shop-1600.webp")} 1600w" imagesizes="100vw" fetchpriority="high">\n'
+    if preload == 'hero-bright':
+        pre = f'<link rel="preload" as="image" href="{u("images/p/hero-bright-960.webp")}" imagesrcset="{u("images/p/hero-bright-960.webp")} 960w, {u("images/p/hero-bright-1600.webp")} 1600w" imagesizes="(min-width: 960px) 620px, 100vw" fetchpriority="high">\n'
         preload = None
     else:
         pre = ''
@@ -326,13 +326,12 @@ def page_home(L):
     graph = [business_node(L), {'@type': 'WebSite', 'name': FACTS['short'], 'url': absu(I18N.page_path(L, '')), 'inLanguage': L['hreflang']}, faq_node(h['faq'])]
     body = f'''{header(L, '')}
 <main id="main">
-<section class="xhero"><div class="xhero-img"><img src="{u('images/p/hero-shop-960.webp')}" srcset="{u('images/p/hero-shop-960.webp')} 960w, {u('images/p/hero-shop-1600.webp')} 1600w" sizes="100vw" width="1600" height="900" alt="{E(m.SERVICES[0]['img_alt'])}" fetchpriority="high" decoding="async"></div>
-<div class="xhero-shade" aria-hidden="true"></div>
-<div class="wrap xhero-in"><p class="kicker">Desa Tun Razak · Kuala Lumpur</p>
+<section class="xhero"><div class="wrap xhero-in"><div class="xhero-t"><p class="kicker">Desa Tun Razak · Kuala Lumpur</p>
 <h1>{E(h['h1'])}</h1><p class="sub">{E(h['sub'])}</p>{cta_row(L, 'hero', hero=True)}
 <p class="xhero-meta">{ico('clock')}<span>{E(ui['mon_fri'])} 9-6 · {E(ui['sat'])} 9-3</span></p>
 <ul class="xhero-chips" role="list">{''.join(f'<li><a href="{lp(L, 'services/' + x['slug'] + '/')}">{E(x['name'])}</a></li>' for x in m.SERVICES)}</ul></div>
-<p class="xhero-cap">{E(ui['illustrative'])}</p></section>
+<figure class="xhero-img"><img src="{u('images/p/hero-bright-960.webp')}" srcset="{u('images/p/hero-bright-960.webp')} 960w, {u('images/p/hero-bright-1600.webp')} 1600w" sizes="(min-width: 960px) 620px, 100vw" width="1000" height="750" alt="{E(m.SERVICES[0]['img_alt'])}" fetchpriority="high" decoding="async"><figcaption>{E(ui['illustrative'])}</figcaption></figure>
+</div></section>
 <section class="band band-paper"><div class="wrap split">
 <div><h2>{E(h['intro_h'])}</h2>{''.join(f'<p>{E(p)}</p>' for p in h['intro'])}</div>
 {figure(c, 'workshop-floor', m.SERVICES[1]['img_alt'], cls='shot tilt')}
@@ -358,7 +357,7 @@ def page_home(L):
 {visit_block(L)}
 </main>
 {footer(L)}'''
-    return head(L, '', h['title'], h['desc'], graph, preload='hero-shop') + body
+    return head(L, '', h['title'], h['desc'], graph, preload='hero-bright') + body
 
 
 def visit_block(L):
@@ -612,8 +611,10 @@ def make_images():
         for tw in (480, 960):
             crop.resize((tw, int(tw * 2 / 3)), Image.LANCZOS).save(os.path.join(out, f'{n}-{tw}.webp'), 'WEBP', quality=74, method=6)
     hc = Image.open(os.path.join(src, 'shopfront.jpg')).convert('RGB')
+    from PIL import ImageEnhance
+    hc = ImageEnhance.Color(ImageEnhance.Contrast(ImageEnhance.Brightness(hc).enhance(1.06)).enhance(1.06)).enhance(1.18)
     for tw in (960, 1600):
-        hc.resize((tw, int(hc.size[1] * tw / hc.size[0])), Image.LANCZOS).save(os.path.join(out, f'hero-shop-{tw}.webp'), 'WEBP', quality=76, method=6)
+        hc.resize((tw, int(hc.size[1] * tw / hc.size[0])), Image.LANCZOS).save(os.path.join(out, f'hero-bright-{tw}.webp'), 'WEBP', quality=76, method=6)
     # article images: own file per slug (Bridge image gate), a real Google listing photo saved as <slug>.webp
     ao = os.path.join(DIST, 'images', 'articles'); os.makedirs(ao, exist_ok=True)
     for sl in ART_SLUGS:
