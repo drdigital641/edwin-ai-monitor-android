@@ -15,11 +15,11 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install requests==2.32.3
-      - run: python pageone-ind-1205/fetch.py
+      - run: python pageone-ind-1205/kw.py
       - run: |
           git config user.name 'github-actions'
           git config user.email 'github-actions@users.noreply.github.com'
-          git add pageone-ind-1205
+          git add pageone-ind-1205/kw.json
           git commit -m 'Page One industry fetch [skip ci]' || echo nothing
           git pull --rebase -q origin claude/project-thread-o09mao || true
           git push origin HEAD:claude/project-thread-o09mao

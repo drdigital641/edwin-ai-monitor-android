@@ -11,7 +11,7 @@ if (calc) {
     const runs = Number(calc.querySelector('input[name="runs"]:checked')?.value || 0);
     total.textContent = "S$" + (PLAN_PRICE + runs * BOOST_PRICE);
     breakdown.textContent = runs
-      ? "S$" + PLAN_PRICE + " Get Found + " + runs + " Ã S$" + BOOST_PRICE + " Boost" + (runs > 1 ? "s" : "")
+      ? "S$" + PLAN_PRICE + " Get Found + " + runs + " × S$" + BOOST_PRICE + " Boost" + (runs > 1 ? "s" : "")
       : "S$" + PLAN_PRICE + " Get Found only";
   };
   calc.addEventListener("change", update);
@@ -85,19 +85,19 @@ function startChatHelper() {
   const root = el("div", "chat-helper");
   root.innerHTML =
     '<div class="chat-teaser" id="chat-teaser" hidden>' +
-      '<button class="chat-teaser-close" type="button" aria-label="Dismiss">Ã</button>' +
-      '<p>Questions about getting found on Google? Chat with Edwin ð</p>' +
+      '<button class="chat-teaser-close" type="button" aria-label="Dismiss">×</button>' +
+      '<p>Questions about getting found on Google? Chat with Edwin 👋</p>' +
     '</div>' +
     '<section class="chat-panel" id="chat-panel" role="dialog" aria-label="Chat with Page One Singapore on WhatsApp" hidden>' +
       '<header class="chat-head">' +
         '<span class="chat-avatar" aria-hidden="true">1</span>' +
         '<div><b>Edwin, Page One Singapore</b><small>Replies personally on WhatsApp</small></div>' +
-        '<button class="chat-close" type="button" aria-label="Close chat">Ã</button>' +
+        '<button class="chat-close" type="button" aria-label="Close chat">×</button>' +
       '</header>' +
       '<div class="chat-body" id="chat-body"></div>' +
       '<form class="chat-form" id="chat-form">' +
         '<label class="sr-only" for="chat-input">Your message</label>' +
-        '<input id="chat-input" type="text" maxlength="600" autocomplete="off" placeholder="Type your questionâ¦">' +
+        '<input id="chat-input" type="text" maxlength="600" autocomplete="off" placeholder="Type your question…">' +
         '<button type="submit" aria-label="Send on WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 20.5 21 12 3 3.5l.01 6.6L15 12 3.01 13.9z"/></svg></button>' +
       '</form>' +
       '<p class="chat-note">Opens WhatsApp with your message. No obligation.</p>' +
@@ -122,7 +122,7 @@ function startChatHelper() {
   const fill = () => {
     if (filled) return;
     filled = true;
-    body.appendChild(el("p", "chat-msg", "Hi! ð I'm Edwin from Page One Singapore."));
+    body.appendChild(el("p", "chat-msg", "Hi! 👋 I'm Edwin from Page One Singapore."));
     body.appendChild(el("p", "chat-msg", "We help Singapore businesses get found on Google, Google Maps and AI, from " + PLAN + " a month. Pick a topic or type your question, and we'll continue on WhatsApp."));
     const list = el("div", "chat-replies");
     const checked = storageGet("p1-check", sessionStorage);
@@ -192,7 +192,7 @@ if (checker) {
   const out = document.getElementById("checker-result");
   const err = document.getElementById("checker-error");
   const btn = checker.querySelector("button[type=\"submit\"]");
-  const ICON = { pass: "â", warn: "!", fail: "â" };
+  const ICON = { pass: "✓", warn: "!", fail: "✕" };
   // Each check in plain words, with the industry term and why it matters to a business owner
   const PLAIN = {
     status: ["Your website opens", "HTTP status", "If the page doesn't open, customers leave and Google drops it."],
@@ -267,7 +267,7 @@ if (checker) {
       ev.preventDefault();
       const c = contact.value.trim();
       if (!/@/.test(c) && c.replace(/\D/g, "").length < 8) { e2.textContent = "Please enter a WhatsApp number (like 9123 4567) or an email address."; e2.hidden = false; contact.focus(); return; }
-      e2.hidden = true; send.disabled = true; send.textContent = "Sendingâ¦";
+      e2.hidden = true; send.disabled = true; send.textContent = "Sending…";
       try {
         const res = await callApi("siteCheckContact", { log_id: r.log_id, log_token: r.log_token, name: name.value.trim(), contact: c, company_url: hp.value });
         if (!res.data || !res.data.ok) { e2.textContent = (res.data && res.data.error) || "That didn't work. Please try again."; e2.hidden = false; return; }
@@ -301,7 +301,7 @@ if (checker) {
     const copy = el("button", "btn btn-small", "Copy result link");
     copy.type = "button";
     copy.addEventListener("click", async () => {
-      try { await navigator.clipboard.writeText(link); copy.textContent = "Link copied â"; }
+      try { await navigator.clipboard.writeText(link); copy.textContent = "Link copied ✓"; }
       catch (e) { window.prompt("Copy this link:", link); }
       setTimeout(() => { copy.textContent = "Copy result link"; }, 2500);
       trackCta("checker_copy_link");
@@ -333,13 +333,13 @@ if (checker) {
     if (r.share_id) out.appendChild(shareBar(r));
     const meaning = el("p", "score-meaning");
     meaning.append("What your score means: ");
-    meaning.appendChild(el("b", "good", "85â100"));
-    meaning.append(" in good shape Â· ");
-    meaning.appendChild(el("b", "ok", "60â84"));
-    meaning.append(" customers can find you, but you're missing some Â· ");
+    meaning.appendChild(el("b", "good", "85–100"));
+    meaning.append(" in good shape · ");
+    meaning.appendChild(el("b", "ok", "60–84"));
+    meaning.append(" customers can find you, but you're missing some · ");
     meaning.appendChild(el("b", "bad", "below 60"));
     meaning.append(" many customers won't find you. Each item shows the plain-English meaning, with the technical name in grey. ");
-    const gl = el("a", "link", "New to these terms? SEO explained simply â");
+    const gl = el("a", "link", "New to these terms? SEO explained simply →");
     gl.href = "/seo-explained/";
     meaning.appendChild(gl);
     out.appendChild(meaning);
@@ -371,7 +371,7 @@ if (checker) {
 
     const speed = el("div", "checker-speed");
     speed.appendChild(el("h4", null, "How fast it loads on a phone (Google PageSpeed)"));
-    const sp = el("p", "fine", "Measuring with Googleâ¦ this can take up to 30 seconds.");
+    const sp = el("p", "fine", "Measuring with Google… this can take up to 30 seconds.");
     speed.appendChild(sp);
     out.appendChild(speed);
 
@@ -397,7 +397,7 @@ if (checker) {
     if (!r || !r.ok || r.score == null) {
       sp.textContent = "";
       sp.append("Google's speed test is busy right now. ");
-      const a = el("a", "link", "Run it on PageSpeed Insights â");
+      const a = el("a", "link", "Run it on PageSpeed Insights ↗");
       a.href = "https://pagespeed.web.dev/analysis?url=" + encodeURIComponent(url);
       a.target = "_blank"; a.rel = "noopener";
       sp.appendChild(a);
@@ -411,7 +411,7 @@ if (checker) {
     if (r.lab && r.lab.lcp) bits.push("main content shows in " + r.lab.lcp + " (LCP)");
     if (r.lab && r.lab.cls) bits.push("page jumps around: " + r.lab.cls + " (CLS, lower is better)");
     if (r.field_overall) bits.push("real visitors' experience: " + r.field_overall.toLowerCase() + " (Core Web Vitals)");
-    sp.append(" " + bits.join(" Â· "));
+    sp.append(" " + bits.join(" · "));
   };
 
   // Input helpers: clear button, example, "no website yet" link, and progress steps
@@ -430,7 +430,7 @@ if (checker) {
     noSite.href = waLink("Hi Edwin, I don't have a website yet. Can Page One build one for my business?\nMy business: ");
     noSite.target = "_blank"; noSite.rel = "noopener";
   }
-  const STEPS = ["Opening your homepageâ¦", "Checking how Google sees itâ¦", "Checking it on a phoneâ¦", "Checking if ChatGPT and AI can read itâ¦", "Working out your scoreâ¦"];
+  const STEPS = ["Opening your homepage…", "Checking how Google sees it…", "Checking it on a phone…", "Checking if ChatGPT and AI can read it…", "Working out your score…"];
   let stepTimer = null;
   const startProgress = () => {
     if (!progress) return;
@@ -493,7 +493,7 @@ if (checker) {
     if (kind) { renderSocial(url, kind); out.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
     input.blur();
     btn.disabled = true;
-    btn.textContent = "Checkingâ¦";
+    btn.textContent = "Checking…";
     out.hidden = true;
     out.textContent = "";
     startProgress();
@@ -545,7 +545,7 @@ if (checker) {
   };
   if (report) {
     reveal();
-    if (progress) { progress.hidden = false; stepText.textContent = "Loading the saved resultâ¦"; if (bar) bar.style.width = "60%"; }
+    if (progress) { progress.hidden = false; stepText.textContent = "Loading the saved result…"; if (bar) bar.style.width = "60%"; }
     callApi("siteCheck", { report }).then((r) => {
       if (progress) progress.hidden = true;
       if (!r.data || !r.data.ok) { showError((r.data && r.data.error) || "This result link didn't work. Run a fresh check below."); return; }
@@ -772,13 +772,13 @@ if (menuBtn && nav) {
   menuBtn.addEventListener("click", () => {
     const open = nav.classList.toggle("open");
     menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-    menuBtn.textContent = open ? "â" : "â°";
+    menuBtn.textContent = open ? "✕" : "☰";
   });
   nav.addEventListener("click", (e) => {
     if (e.target.closest("a")) {
       nav.classList.remove("open");
       menuBtn.setAttribute("aria-expanded", "false");
-      menuBtn.textContent = "â°";
+      menuBtn.textContent = "☰";
     }
   });
 }
