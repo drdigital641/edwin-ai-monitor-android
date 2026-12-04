@@ -139,6 +139,7 @@ https://sgcarworkshop.sg/workshops/advance-tuned-performance/
 https://sgcarworkshop.sg/workshops/af-cars/
 https://sgcarworkshop.sg/workshops/ah-song-motor/
 https://sgcarworkshop.sg/workshops/aha-auto-image/
+https://sgcarworkshop.sg/workshops/ahyi-ngs-automotive/
 https://sgcarworkshop.sg/workshops/ak-workshop/
 https://sgcarworkshop.sg/workshops/akhi-motor-garage/
 https://sgcarworkshop.sg/workshops/alan-s-united-auto/
@@ -179,6 +180,7 @@ https://sgcarworkshop.sg/workshops/bluwel-automotive-service/
 https://sgcarworkshop.sg/workshops/bms-tuning/
 https://sgcarworkshop.sg/workshops/bodyfix/
 https://sgcarworkshop.sg/workshops/boltt-garage/
+https://sgcarworkshop.sg/workshops/boostzone-autosports/
 https://sgcarworkshop.sg/workshops/bosz-autohaus/
 https://sgcarworkshop.sg/workshops/braking-point/
 https://sgcarworkshop.sg/workshops/braveries-garage/
@@ -215,6 +217,7 @@ https://sgcarworkshop.sg/workshops/choon-huat-tyre-battery-co/
 https://sgcarworkshop.sg/workshops/chronos-motorworks/
 https://sgcarworkshop.sg/workshops/cleanic-detailing/
 https://sgcarworkshop.sg/workshops/co2-motorwerkz/
+https://sgcarworkshop.sg/workshops/coatconut/
 https://sgcarworkshop.sg/workshops/codewerx/
 https://sgcarworkshop.sg/workshops/colourkraze-spray-painting-specialist-singapore/
 https://sgcarworkshop.sg/workshops/comland-auto-leather/
@@ -360,6 +363,7 @@ https://sgcarworkshop.sg/workshops/kakis-garage/
 https://sgcarworkshop.sg/workshops/kar-auto-care/
 https://sgcarworkshop.sg/workshops/kc-workshop/
 https://sgcarworkshop.sg/workshops/keeper-labo/
+https://sgcarworkshop.sg/workshops/kenny-wheel-alignment/
 https://sgcarworkshop.sg/workshops/keongkeong-auto/
 https://sgcarworkshop.sg/workshops/kgc-workshop/
 https://sgcarworkshop.sg/workshops/kh-kinetics-autocare-night-friendly/
@@ -567,6 +571,7 @@ https://sgcarworkshop.sg/workshops/tyreplus-toh-guan/
 https://sgcarworkshop.sg/workshops/u-auto-care/
 https://sgcarworkshop.sg/workshops/uber-garage/
 https://sgcarworkshop.sg/workshops/ubi-automobile-services/
+https://sgcarworkshop.sg/workshops/umbratek/
 https://sgcarworkshop.sg/workshops/unicar-cosmetic-mobile-car-detailing-service/
 https://sgcarworkshop.sg/workshops/unicorn-automotive/
 https://sgcarworkshop.sg/workshops/v-shine-auto-spray-painting/
@@ -603,6 +608,7 @@ https://sgcarworkshop.sg/workshops/yong-sing-motor-works/
 https://sgcarworkshop.sg/workshops/ys-garage/
 https://sgcarworkshop.sg/workshops/ysk-auto-workshop/
 https://sgcarworkshop.sg/workshops/zenetics-auto/
+https://sgcarworkshop.sg/workshops/zenex-window-film-zenex-auto/
 https://sgcarworkshop.sg/workshops/zenith-automotive-services/
 https://sgcarworkshop.sg/workshops/zenith-car-detailing/
 https://sgcarworkshop.sg/workshops/zentrum-performance/
