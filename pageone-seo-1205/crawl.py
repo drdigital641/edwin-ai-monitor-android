@@ -59,7 +59,7 @@ for u in sorted(urls):
         inl=sorted(set(urljoin(u,l).split('#')[0] for l in p.links if urlparse(urljoin(u,l)).netloc in('pageonesingapore.com','')))
         out['pages'][u]={'status':r.status_code,'final':r.url,'ms':int(dt*1000),'bytes':len(r.content),'title':p.t.strip(),'desc':p.meta.get('description'),'robots':p.meta.get('robots'),'xrt':r.headers.get('x-robots-tag'),'canon':p.canon,'h1':p.h1,'ld':ld,'ldbad':bad,'words':words,'links':inl,'og':p.meta.get('og:image'),'imgs':p.imgs[:40],'cache':r.headers.get('cache-control'),'enc':r.headers.get('content-encoding')}
     except Exception as e: out['pages'][u]={'err':str(e)}
-for strat in ['mobile']:
+for strat in []:
   for u in [B+'/',B+'/affordable-seo-services-singapore/']:
     try:
         r=requests.get('https://www.googleapis.com/pagespeedonline/v5/runPagespeed',params={'url':u,'strategy':strat,'category':'performance'},timeout=120).json()
