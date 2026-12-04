@@ -196,7 +196,7 @@ def head(L, path, title, desc, graph, preload=None, art=None):
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <meta name="robots" content="max-image-preview:large">
-<meta name="theme-color" content="#0F4C5C">
+<meta name="theme-color" content="#1556C9">
 {tags}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{E(FACTS['short'])}">
@@ -647,11 +647,11 @@ def make_images():
         dd.polygon([(cx, cy - r), (cx + r, cy), (cx, cy + r), (cx - r, cy)], fill=(242, 169, 0))
         ic.save(os.path.join(img, name), optimize=True)
     open(os.path.join(img, 'favicon.svg'), 'w').write(
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect x="1" y="1" width="38" height="38" rx="9" fill="#0F4C5C"/>'
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect x="1" y="1" width="38" height="38" rx="9" fill="#1556C9"/>'
         '<path d="M8 27l6-14h2l6 14M10.5 22h9M24 27V13h5.5a4 4 0 0 1 0 8H24m4.2 0L33 27" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>'
-        '<path d="M33.5 6.5l2 2-2 2-2-2z" fill="#F2A900"/></svg>')
+        '<path d="M33.5 6.5l2 2-2 2-2-2z" fill="#FFC72C"/></svg>')
     open(os.path.join(DIST, 'site.webmanifest'), 'w').write(json.dumps({'name': FACTS['name'], 'short_name': FACTS['short'], 'start_url': u(''), 'display': 'browser',
-                                                                        'background_color': '#F4F0E8', 'theme_color': '#0F4C5C',
+                                                                        'background_color': '#F1F6FD', 'theme_color': '#1556C9',
                                                                         'icons': [{'src': u('img/icon-192.png'), 'sizes': '192x192', 'type': 'image/png'},
                                                                                   {'src': u('img/icon-512.png'), 'sizes': '512x512', 'type': 'image/png'}]}))
 
