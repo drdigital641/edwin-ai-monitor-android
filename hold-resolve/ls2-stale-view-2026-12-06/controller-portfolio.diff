@@ -1,0 +1,20 @@
+--- base44/functions/portfolio/entry.ts
++++ base44/functions/portfolio/entry.ts
+@@ -59,6 +59,9 @@
+ const STALE_VIEW: Record<string, string> = {
+   'rasa-sayang': 'Our cloud checker is shown a different copy of this domain, so there is no score. Edwin: ask Base44 to remove any old custom-domain binding for rasasayangautomotive.com.',
+   'biy-home-store': 'Our cloud checker is shown a bot-protection page for this domain, so there is no score. Edwin: ask Base44 to remove any old custom-domain binding for www.biyhomestore.com.',
++  // 6 Dec 2026: ls2.com.sg is a Wix-managed zone; from the Base44 cloud newlaunches.ls2.com.sg redirects to the client's Wix
++  // site www.ls2.com.sg (score 84 = the Wix page, no articles), while Google/Cloudflare DNS and outside fetches give our Bluehost site.
++  ls2: 'Our cloud checker is shown the client\'s other website (www.ls2.com.sg on Wix) for newlaunches.ls2.com.sg, so there is no score; outside checks see the real site. Articles are judged from the writer\'s own record.',
+ };
+ 
+ const BASE_SITES: Site[] = [
+@@ -517,7 +520,9 @@
+ const wrCantVerify = (row: any, rec: { url: string } | null) => !!row && !!rec && row.wr_check_url === rec.url
+   && WR_NET_REASONS.has(row.wr_check_reason) && !!row.wr_check_net_since
+   && Date.now() - (Date.parse(row.wr_check_net_since) || Date.now()) >= WR_CANT_VERIFY_MS;
++// 6 Dec 2026 (LS2): on a STALE_VIEW site an off_site answer is that known wrong view, not a dead article, so it does not kill the fallback.
+ const recordDead = (row: any, rec: { url: string } | null) => !!row && !!rec && row.wr_check_url === rec.url
++  && !(STALE_VIEW[row.key] && row.wr_check_reason === 'off_site')
+   && (row.wr_check_fail === true || (row.wr_check_fail == null && row.wr_check_status != null && wrFailStatus(Number(row.wr_check_status))));
