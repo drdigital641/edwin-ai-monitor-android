@@ -1,0 +1,64 @@
+{
+ "lede": "Global Auto Specialist (Sin Ming) is a car repair workshop at 176 Sin Ming Dr, #05-14 Sin Ming AutoCare. Its website describes a full-service maintenance and repair workshop, with engine diagnosis, aircon repair, accident claims and 24-hour towing.",
+ "chips": [
+  "Car repair",
+  "Car aircon",
+  "Accident claims"
+ ],
+ "services": [
+  "Servicing and maintenance",
+  "Electronic engine diagnosis",
+  "Brakes and under-car repair",
+  "Electrical repair",
+  "Gearbox and engine repair",
+  "Car aircon repair and servicing",
+  "Accident claims",
+  "24-hour towing",
+  "Pick-up and delivery",
+  "Motor insurance renewal",
+  "Pre-purchase car check"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Global Auto Specialist (Sin Ming) do?",
+   "Its website lists servicing and repair, engine diagnosis, aircon repair, accident claims, 24-hour towing and pick-up and delivery."
+  ],
+  [
+   "Which car brands does it work on?",
+   "Its website shows continental and Japanese brands, including BMW, Mercedes-Benz, Audi, Toyota and Honda."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its own website and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website. Message the workshop on WhatsApp to book.",
+ "specialties": [
+  "24-hour towing",
+  "Pick-up and delivery service",
+  "Also runs a workshop at Toh Guan Road East"
+ ],
+ "makes": [
+  "BMW",
+  "Mercedes-Benz",
+  "Audi",
+  "Porsche",
+  "Volkswagen",
+  "Volvo",
+  "Land Rover",
+  "Toyota",
+  "Honda",
+  "Lexus",
+  "Mazda",
+  "Nissan",
+  "Hyundai",
+  "Subaru",
+  "Mitsubishi"
+ ],
+ "makes_note": "Brands shown on its own website. Ask the workshop about your car."
+}

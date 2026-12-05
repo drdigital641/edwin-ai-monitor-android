@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.3,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention car maintenance, second opinions on repairs and parking space. One customer noted that payment is cash only.",
- "fetched_at": "2026-11-04",
+ "fetched_at": "2026-12-05",
  "place_id": "ChIJH78f7oUX2jERrqu9XFBnnhk",
  "source": "google_places"
 }

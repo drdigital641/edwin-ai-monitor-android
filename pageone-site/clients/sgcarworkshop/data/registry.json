@@ -7027,5 +7027,86 @@
   "mobile": "+6584363432",
   "status": "built",
   "date": "2026-12-04"
+ },
+ {
+  "place_id": "ChIJMwzJ6tkF2jERXlTf3hpaz4I",
+  "slug": "dasu-pte-ltd",
+  "name_norm": "dasu",
+  "postal_code": "627564",
+  "mobile": "+6590920522",
+  "status": "built",
+  "date": "2026-12-05"
+ },
+ {
+  "place_id": "ChIJ4_qxa1QF2jERAhLrtiSfjtk",
+  "slug": "red-ants-engineering-private-limited",
+  "name_norm": "red ants engineering",
+  "postal_code": "627564",
+  "mobile": "+6593809381",
+  "status": "built",
+  "date": "2026-12-05"
+ },
+ {
+  "place_id": "ChIJEdWr6CMZ2jERJpB82dFBVQo",
+  "slug": "acecool",
+  "name_norm": "acecool",
+  "postal_code": "440030",
+  "mobile": "+6593951929",
+  "status": "built",
+  "date": "2026-12-05"
+ },
+ {
+  "place_id": "ChIJK56kSaUX2jERRexoOlujyM0",
+  "slug": "blue-tech-airconditioning-engineering",
+  "name_norm": "blue tech airconditioning engineering",
+  "postal_code": "539213",
+  "mobile": "+6596623869",
+  "status": "built",
+  "date": "2026-12-05"
+ },
+ {
+  "place_id": "ChIJCf-6Q6IX2jERo0QfQS0seuk",
+  "slug": "jing-yit-aircon-service-singapore",
+  "name_norm": "jing yit aircon service",
+  "postal_code": "573969",
+  "mobile": "+6597795666",
+  "status": "built",
+  "date": "2026-12-05"
+ },
+ {
+  "place_id": "ChIJo8AWNiQX2jERiM88FHXLtrU",
+  "slug": "tuffi-imd-pte-ltd",
+  "name_norm": "tuffi imd",
+  "postal_code": "575705",
+  "mobile": "+6582427188",
+  "status": "built",
+  "date": "2026-12-05"
+ },
+ {
+  "place_id": "ChIJGd0Z218X2jERs9sLGDCQM8U",
+  "slug": "global-auto-specialist-sin-ming",
+  "name_norm": "global auto specialist sin ming",
+  "postal_code": "575721",
+  "mobile": "+6596391626",
+  "status": "built",
+  "date": "2026-12-05"
+ },
+ {
+  "place_id": "ChIJnbU5Lqk92jERcj0gaSZsGA8",
+  "slug": "gd-auto-detailing",
+  "name_norm": "gd auto detailing",
+  "postal_code": "519612",
+  "mobile": "+6582274258",
+  "status": "built",
+  "date": "2026-12-05"
+ },
+ {
+  "place_id": "ChIJoXDNIz892jERJTVnnkT1q1c",
+  "slug": "slacag",
+  "name_norm": "slacag",
+  "postal_code": "819643",
+  "mobile": "+6593440489",
+  "status": "built",
+  "date": "2026-12-05"
  }
 ]

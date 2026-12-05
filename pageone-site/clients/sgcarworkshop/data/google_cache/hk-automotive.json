@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
@@ -16,7 +16,7 @@
  "weekdayDescriptions": null,
  "review_count_seen": 1,
  "review_themes": "Its one Google review mentions car servicing with costs explained upfront.",
- "fetched_at": "2026-11-04",
+ "fetched_at": "2026-12-05",
  "place_id": "ChIJIy306I4P2jERhtgq74whfOo",
  "source": "google_places"
 }

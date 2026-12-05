@@ -1,0 +1,38 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_wash",
+  "car_repair",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 5,
+ "userRatingCount": 142,
+ "websiteUri": "https://www.tiktok.com/@gd.auto.detailing",
+ "paymentOptions": {
+  "acceptsCreditCards": true,
+  "acceptsDebitCards": true,
+  "acceptsCashOnly": false,
+  "acceptsNfc": true
+ },
+ "parkingOptions": {
+  "paidParkingLot": true
+ },
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 11:00 AM – 7:00 PM",
+  "Tuesday: 11:00 AM – 7:00 PM",
+  "Wednesday: 11:00 AM – 7:00 PM",
+  "Thursday: 11:00 AM – 7:00 PM",
+  "Friday: 11:00 AM – 7:00 PM",
+  "Saturday: 11:00 AM – 8:00 PM",
+  "Sunday: 11:00 AM – 8:00 PM"
+ ],
+ "review_count_seen": 5,
+ "review_themes": "Customers on Google Maps mention careful attention to detail, paint that looks glossy and fresh after polishing and coating, clear explanations of each step and clear pricing.",
+ "fetched_at": "2026-12-05",
+ "place_id": "ChIJnbU5Lqk92jERcj0gaSZsGA8",
+ "source": "google_places"
+}

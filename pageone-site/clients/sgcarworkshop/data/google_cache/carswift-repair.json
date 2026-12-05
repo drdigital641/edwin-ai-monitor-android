@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
@@ -26,7 +26,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention servicing, an engine overhaul and a Mercedes fuel level sensor repair, in an indoor workshop on an upper floor.",
- "fetched_at": "2026-11-04",
+ "fetched_at": "2026-12-05",
  "place_id": "ChIJc2lFd58F2jERxDfN-KFd01o",
  "source": "google_places"
 }

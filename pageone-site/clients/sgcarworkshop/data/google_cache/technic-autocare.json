@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 117,
+ "userRatingCount": 118,
  "websiteUri": "https://www.technicautocare.com/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention servicing with plug and filter changes, troubleshooting a car problem on a walk-in, and repairs finished within a day.",
- "fetched_at": "2026-11-04",
+ "fetched_at": "2026-12-05",
  "place_id": "ChIJU_GLXSEP2jERPYZHlxUk374",
  "source": "google_places"
 }

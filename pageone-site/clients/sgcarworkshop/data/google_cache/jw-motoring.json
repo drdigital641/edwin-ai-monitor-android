@@ -9,8 +9,8 @@
   "service",
   "establishment"
  ],
- "rating": 4.7,
- "userRatingCount": 98,
+ "rating": 4.8,
+ "userRatingCount": 108,
  "websiteUri": "https://jwmotoring.sg/?utm_source=gbp&utm_medium=organic&utm_campaign=profile",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention aircon system flushing, pre-purchase inspections with printed diagnostic results, and repairs explained without pressure.",
- "fetched_at": "2026-11-04",
+ "fetched_at": "2026-12-05",
  "place_id": "ChIJA2eSDhYX2jERGNUzFwTetkA",
  "source": "google_places"
 }

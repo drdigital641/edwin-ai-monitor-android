@@ -5,13 +5,13 @@
   "tire_shop",
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 97,
+ "userRatingCount": 96,
  "websiteUri": "https://sitelift.site/fusanautoshinepteltdcontinentaljapancarrepairworkshop/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -31,7 +31,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention detailed checks during maintenance, finding worn tyres and a cracked fan, tracing a hard-to-find noise and long-term care of a VW Golf.",
- "fetched_at": "2026-11-04",
+ "fetched_at": "2026-12-05",
  "place_id": "ChIJ_S5Iqqcb2jERBd3tlXCIekQ",
  "source": "google_places"
 }

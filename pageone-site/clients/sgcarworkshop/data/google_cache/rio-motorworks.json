@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 13,
+ "userRatingCount": 12,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention BMW gearbox overhauls with daily updates, an intake manifold replacement and fitting aircon vents bought online.",
- "fetched_at": "2026-11-04",
+ "fetched_at": "2026-12-05",
  "place_id": "ChIJ8XWvxHMR2jER4WJhDghsP0w",
  "source": "google_places"
 }

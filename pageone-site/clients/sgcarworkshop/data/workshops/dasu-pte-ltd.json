@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "dasu-pte-ltd",
+ "place_id": "ChIJMwzJ6tkF2jERXlTf3hpaz4I",
+ "place_id_checked_at": "2026-12-05",
+ "name": "DASU Pte Ltd",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-05",
+ "address": {
+  "block": "",
+  "street": "10 Buroh St, #06-24",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "627564",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-05",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6590920522",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-05"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-05"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-05",
+ "last_verified_at": "2026-12-05",
+ "collector_version": "agent-v5",
+ "hold": "hold: not enough facts (details in the private hold notes)",
+ "hold_code": "not_enough_facts",
+ "held_on": "2026-12-06",
+ "estate": "soon-lee-street-pioneer",
+ "region": "west",
+ "planning_area": "Pioneer"
+}

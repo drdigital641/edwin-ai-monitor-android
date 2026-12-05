@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 101,
+ "userRatingCount": 110,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention car spray painting with a smooth finish, side skirt repair on a new car and help with accident cases.",
- "fetched_at": "2026-11-04",
+ "fetched_at": "2026-12-05",
  "place_id": "ChIJlZxB95Qa2jERJrvs8DNYAhA",
  "source": "google_places"
 }

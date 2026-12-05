@@ -445,5 +445,15 @@
    "whitley road"
   ],
   "intro": "Whitley Road links Thomson Road and Dunearn Road near Novena, in the central region."
+ },
+ {
+  "slug": "pasir-ris-central",
+  "name": "Pasir Ris Central",
+  "town": "pasir-ris",
+  "keywords": [
+   "pasir ris central",
+   "pasir ris mall"
+  ],
+  "intro": "Pasir Ris Central is the town centre of Pasir Ris in the East region, around Pasir Ris Mall and the MRT station, with car care in the mall car park."
  }
 ]

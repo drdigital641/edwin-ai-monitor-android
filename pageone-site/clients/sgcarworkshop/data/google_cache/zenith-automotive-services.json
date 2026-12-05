@@ -10,7 +10,7 @@
   "establishment"
  ],
  "rating": 4.7,
- "userRatingCount": 124,
+ "userRatingCount": 126,
  "websiteUri": "https://www.facebook.com/zenithautomotivesvcs.sg",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a hybrid car with brake and transmission warnings that was fixed without a gearbox swap, suspension replacement and long-time care of Porsche cars.",
- "fetched_at": "2026-11-04",
+ "fetched_at": "2026-12-05",
  "place_id": "ChIJ3dWB98sb2jERf2yRlvBR_94",
  "source": "google_places"
 }

@@ -323,5 +323,17 @@
    "Tuas Checkpoint",
    "Tuas Avenue"
   ]
+ ],
+ "pasir-ris": [
+  "Pasir Ris is a residential town in the north-east corner of the East region, between Tampines and Loyang. It is known for Pasir Ris Park and its beach along the northern coast, and for Downtown East. The town centre around Pasir Ris Mall, White Sands and the bus interchange sits next to Pasir Ris MRT station on the East West Line, and Tampines Avenue 10 and the Tampines Expressway link it to the rest of the east, so the Loyang industrial estate is a short drive away.",
+  [
+   "Pasir Ris",
+   "Tampines"
+  ],
+  [
+   "Pasir Ris Park",
+   "Downtown East",
+   "Pasir Ris Mall"
+  ]
  ]
 }

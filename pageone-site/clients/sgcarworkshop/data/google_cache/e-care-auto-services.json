@@ -5,12 +5,12 @@
   "chauffeur_service",
   "car_repair",
   "transportation_service",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.7,
- "userRatingCount": 15,
+ "userRatingCount": 18,
  "websiteUri": "http://www.ecare.com.sg/",
  "paymentOptions": {
   "acceptsDebitCards": true,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention aircon servicing, regular maintenance and fault repairs explained without overcharging.",
- "fetched_at": "2026-11-04",
+ "fetched_at": "2026-12-05",
  "place_id": "ChIJx8dbB4oZ2jERbc_YOlX3154",
  "source": "google_places"
 }

@@ -523,5 +523,23 @@
    "tuas"
   ],
   "intro": "Tuas is the industrial area at the far west of Singapore, around Tuas Avenue and Tuas South."
+ },
+ {
+  "slug": "pasir-ris",
+  "name": "Pasir Ris",
+  "region": "east",
+  "lat": 1.373,
+  "lon": 103.949,
+  "nearby": [
+   "tampines",
+   "changi-loyang"
+  ],
+  "postal_prefixes": [
+   "51"
+  ],
+  "keywords": [
+   "pasir ris"
+  ],
+  "intro": "Pasir Ris is a town in the East region, next to Tampines and Loyang, with car care shops in mall and HDB car parks."
  }
 ]

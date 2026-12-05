@@ -3,21 +3,19 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.6,
- "userRatingCount": 169,
+ "userRatingCount": 171,
  "websiteUri": "https://www.facebook.com/goodfellasautoservice/",
  "paymentOptions": {
   "acceptsDebitCards": true,
   "acceptsCashOnly": false,
   "acceptsNfc": true
  },
- "parkingOptions": {
-  "paidParkingLot": true
- },
+ "parkingOptions": null,
  "editorialSummary": null,
  "weekdayDescriptions": [
   "Monday: 10:00 AM – 7:00 PM",
@@ -30,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention fixing an engine vibration and a front knocking sound that other workshops could not solve, plus tuning work.",
- "fetched_at": "2026-11-04",
+ "fetched_at": "2026-12-05",
  "place_id": "ChIJQyBd6tgP2jERZnWkY21ZIeM",
  "source": "google_places"
 }

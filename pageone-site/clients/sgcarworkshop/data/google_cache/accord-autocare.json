@@ -11,7 +11,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 184,
+ "userRatingCount": 198,
  "websiteUri": "https://accordautocare.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -19,10 +19,7 @@
   "acceptsCashOnly": false,
   "acceptsNfc": true
  },
- "parkingOptions": {
-  "freeParkingLot": true,
-  "paidParkingLot": true
- },
+ "parkingOptions": null,
  "editorialSummary": null,
  "weekdayDescriptions": [
   "Monday: 9:00 AM – 6:00 PM",
@@ -35,7 +32,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention accident repair with help on insurance claims, including a Malaysian car case, turbo work on a VW Golf, servicing and battery replacement.",
- "fetched_at": "2026-11-04",
+ "fetched_at": "2026-12-05",
  "place_id": "ChIJ5dg1BO8R2jERqFok0ur8IdA",
  "source": "google_places"
 }
