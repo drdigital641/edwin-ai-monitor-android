@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 202,
+ "userRatingCount": 203,
  "websiteUri": "https://www.facebook.com/garagebsingapore/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention repair options with clear costs, progress updates on WhatsApp, a front radar sensor fault diagnosed and fixed, aircon and maintenance work on a Honda Fit, and servicing on a Mercedes GLA 180.",
- "fetched_at": "2026-11-05",
+ "fetched_at": "2026-12-06",
  "place_id": "ChIJzcGhi24Q2jERvf5r_B7tOGI",
  "source": "google_places"
 }

@@ -7108,5 +7108,149 @@
   "mobile": "+6593440489",
   "status": "built",
   "date": "2026-12-05"
+ },
+ {
+  "place_id": "ChIJp45-jvkW2jERORSfzKTliqQ",
+  "slug": "t7-spray-painting",
+  "name_norm": "t7 spray painting",
+  "postal_code": "568047",
+  "mobile": "+6598347552",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJA-02z08T2jERCEEnxWfyORM",
+  "slug": "dct-automotive",
+  "name_norm": "dct automotive",
+  "postal_code": "737869",
+  "mobile": "+6581987782",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJ2dq87BQT2jERP5P1GYWcSfk",
+  "slug": "j-autoworks",
+  "name_norm": "j autoworks",
+  "postal_code": "737869",
+  "mobile": "+6596650345",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJZQ_Bd1wW2jERc2IaTYgFpuc",
+  "slug": "official-brembo-singapore-wholesale-distributor-acg-performa",
+  "name_norm": "official brembo wholesale distributor acg performance",
+  "postal_code": "737869",
+  "mobile": "+6590012337",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJya8J51QT2jERX54POEcN8Bc",
+  "slug": "garage-express",
+  "name_norm": "garage express",
+  "postal_code": "737869",
+  "mobile": "+6592289289",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJkwwCpJgT2jERN3gwQAtZiH8",
+  "slug": "castrol-service-lx-motors-pte-ltd",
+  "name_norm": "castrol service lx motors",
+  "postal_code": "737869",
+  "mobile": "+6587781780",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJ88dN2N1UUEwRyr1znGhz9nk",
+  "slug": "crayon-car-spray-paint-premier-kaki-bukit",
+  "name_norm": "crayon car spray paint premier kaki bukit",
+  "postal_code": "415875",
+  "mobile": "+6589803210",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJV0URXgAX2jER3cOPUJbMzhI",
+  "slug": "carforno-sg",
+  "name_norm": "carforno",
+  "postal_code": "415875",
+  "mobile": "+6588400406",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJBXSvbRYX2jERAC-PBCNoDAE",
+  "slug": "carz-care",
+  "name_norm": "carz care",
+  "postal_code": "415875",
+  "mobile": "+6590293201",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJ4c9KWhEFBBARqsByymDjU_s",
+  "slug": "s-m-spray-painting",
+  "name_norm": "s m spray painting",
+  "postal_code": "417800",
+  "mobile": "+6589660830",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJjcSPnJoX2jERvJC_T-F0XXU",
+  "slug": "divine-splash-spray-painting",
+  "name_norm": "divine splash spray painting",
+  "postal_code": "417800",
+  "mobile": "+6591396664",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJBXGkF8oX2jERjHJdrKuJ3yo",
+  "slug": "spray-technik",
+  "name_norm": "spray technik",
+  "postal_code": "417800",
+  "mobile": "+6581126485",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJv7_Z3kUX2jER8hso_yHA_Mg",
+  "slug": "huat-master-spray-painting",
+  "name_norm": "huat master spray painting",
+  "postal_code": "417800",
+  "mobile": "+6581853567",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJt41DteMX2jERWb3bGKldOi4",
+  "slug": "ceramic-works",
+  "name_norm": "ceramic works car coating pros",
+  "postal_code": "417807",
+  "mobile": "+6581893233",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJvVLW__cR2jERsId4J23a_Eo",
+  "slug": "bg-sprayworks-auto",
+  "name_norm": "bg sprayworks auto",
+  "postal_code": "608586",
+  "mobile": "+6588844044",
+  "status": "built",
+  "date": "2026-12-06"
+ },
+ {
+  "place_id": "ChIJoYIL6KYjJWQRAZuCBxGi0ps",
+  "slug": "lambency-detailing-bukit-batok",
+  "name_norm": "lambency detailing bukit batok",
+  "postal_code": "658064",
+  "mobile": "+6580709008",
+  "status": "built",
+  "date": "2026-12-06"
  }
 ]

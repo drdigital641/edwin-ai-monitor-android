@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.8,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a Skoda coolant leak fixed with parts found within an hour, an aircon gas refill on a Kia, honest advice not to replace parts too early, a big workshop and fast servicing.",
- "fetched_at": "2026-11-05",
+ "fetched_at": "2026-12-06",
  "place_id": "ChIJQ7dhyloR2jERiqbj11bRZb0",
  "source": "google_places"
 }

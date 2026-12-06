@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 83,
+ "userRatingCount": 86,
  "websiteUri": "http://www.contimeister.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a quick OBD scan when an engine warning light came on, help with an accident claim, gearbox and clutch advice, and fast replies even at weekends without pushing unneeded work.",
- "fetched_at": "2026-11-05",
+ "fetched_at": "2026-12-06",
  "place_id": "ChIJofiNIdEX2jERYw3sG2pM460",
  "source": "google_places"
 }

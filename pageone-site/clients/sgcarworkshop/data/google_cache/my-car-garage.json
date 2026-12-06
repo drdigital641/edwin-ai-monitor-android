@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 59,
+ "userRatingCount": 65,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention appointments by WhatsApp, an ATF oil change, all four suspension parts replaced in one visit, wear-and-tear parts for a used car, worn parts shown before work and no hard selling.",
- "fetched_at": "2026-11-05",
+ "fetched_at": "2026-12-06",
  "place_id": "ChIJXSbHmPUX2jEREf4Z8jAV9DU",
  "source": "google_places"
 }

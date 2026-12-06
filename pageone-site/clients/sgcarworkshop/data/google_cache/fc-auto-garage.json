@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a knowledgeable boss and mechanics, fair and honest charges, fast response, and good support for Toyota Hiace vans and diesel engines.",
- "fetched_at": "2026-11-05",
+ "fetched_at": "2026-12-06",
  "place_id": "ChIJUSyL92kX2jERiNOJaXIfWlU",
  "source": "google_places"
 }

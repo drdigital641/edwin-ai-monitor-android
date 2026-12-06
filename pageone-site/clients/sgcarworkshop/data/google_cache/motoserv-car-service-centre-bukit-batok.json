@@ -2,21 +2,21 @@
  "businessStatus": "OPERATIONAL",
  "primaryType": "car_repair",
  "types": [
-  "car_repair",
-  "insurance_agency",
   "tire_shop",
   "auto_parts_store",
+  "car_repair",
   "point_of_interest",
-  "store",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.9,
  "userRatingCount": 95,
- "websiteUri": "https://motoserv.sg/products/car-servicing-in-singapore/",
+ "websiteUri": "https://motoserv.sg/car-servicing-bukit-batok/",
  "paymentOptions": {
   "acceptsCreditCards": true,
   "acceptsDebitCards": true,
+  "acceptsCashOnly": false,
   "acceptsNfc": true
  },
  "parkingOptions": null,
@@ -32,7 +32,8 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention help from towing through to billing, a car returned to its owner after repair, servicing done in under an hour with the work explained, a quick tyre puncture patch and thorough, friendly mechanics.",
- "fetched_at": "2026-11-05",
+ "fetched_at": "2026-12-06",
  "place_id": "ChIJKX7oCUoR2jEREoIkrDu7Fe8",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri_card_source": "https://motoserv.sg/products/car-servicing-in-singapore/"
 }

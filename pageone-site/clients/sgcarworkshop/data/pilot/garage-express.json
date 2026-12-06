@@ -1,0 +1,35 @@
+{
+ "lede": "Garage Express is a car repair workshop at unit #04-68 of Carros Centre, 60 Jalan Lam Huat.",
+ "chips": [
+  "Car repair"
+ ],
+ "services": [
+  "General servicing and repair",
+  "Parts replacement"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Garage Express do?",
+   "Google Maps lists it as a car repair workshop; its review describes repairs with new and used parts sourced for the car."
+  ],
+  [
+   "Where is it?",
+   "Unit #04-68 of Carros Centre, 60 Jalan Lam Huat, Kranji."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Car repair"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing. Ask the shop for its full list.",
+ "specialties": [],
+ "makes": [],
+ "makes_note": "Not listed. It works on all kinds of cars; ask the shop about yours."
+}

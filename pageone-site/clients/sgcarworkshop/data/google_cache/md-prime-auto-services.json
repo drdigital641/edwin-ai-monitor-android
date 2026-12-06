@@ -2,9 +2,12 @@
  "businessStatus": "OPERATIONAL",
  "primaryType": "car_repair",
  "types": [
+  "tire_shop",
+  "auto_parts_store",
   "car_repair",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.8,
@@ -24,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a friendly, patient mechanic who explains the problem clearly and resolved a car issue quickly.",
- "fetched_at": "2026-11-05",
+ "fetched_at": "2026-12-06",
  "place_id": "ChIJeeYbCNIH2jERC5iE6s0LjPQ",
  "source": "google_places"
 }

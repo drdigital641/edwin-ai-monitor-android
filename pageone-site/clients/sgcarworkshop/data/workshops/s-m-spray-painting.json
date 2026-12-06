@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "s-m-spray-painting",
+ "place_id": "ChIJ4c9KWhEFBBARqsByymDjU_s",
+ "place_id_checked_at": "2026-12-06",
+ "name": "S M Spray Painting",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-06",
+ "address": {
+  "block": "",
+  "street": "25 Kaki Bukit Rd 4, #08-30, Synergy@KB 417800",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "417800",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-06",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6589660830",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-06"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-06"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-06",
+ "last_verified_at": "2026-12-06",
+ "collector_version": "agent-v5",
+ "estate": "kaki-bukit-industrial-estate",
+ "planning_area": "Bedok",
+ "region": "east",
+ "lat": 1.339455,
+ "lng": 103.9103417,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-06",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 4.7,
+  "count": 66,
+  "checked": "2026-12-06",
+  "source": "Google Places",
+  "source_date": "2026-12-06"
+ }
+}

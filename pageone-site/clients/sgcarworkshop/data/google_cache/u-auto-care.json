@@ -3,13 +3,13 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.5,
- "userRatingCount": 174,
- "websiteUri": "https://uautocare0309.com/",
+ "userRatingCount": 178,
+ "websiteUri": null,
  "paymentOptions": {
   "acceptsDebitCards": true,
   "acceptsCashOnly": false,
@@ -28,7 +28,8 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention friendly, honest mechanics, clear explanations, thorough checks on a new car, a fuel tank replacement, fair pricing with no hidden charges and no upselling.",
- "fetched_at": "2026-11-05",
+ "fetched_at": "2026-12-06",
  "place_id": "ChIJtdjG1AsR2jERTfYIhOht6os",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri_card_source": "https://uautocare0309.com/"
 }

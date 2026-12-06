@@ -3,14 +3,14 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "car_dealer",
-  "store",
+  "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 57,
+ "userRatingCount": 61,
  "websiteUri": "https://qmotorworkz.lovable.app/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention photos of old and new parts, transparent prices, a car overhaul, a clutch pump fix for a van, quick troubleshooting and fair prices for private hire drivers.",
- "fetched_at": "2026-11-05",
+ "fetched_at": "2026-12-06",
  "place_id": "ChIJG9RnARMR2jERWfyUHGcqzTI",
  "source": "google_places"
 }

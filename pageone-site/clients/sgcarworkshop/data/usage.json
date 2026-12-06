@@ -193,7 +193,7 @@
  },
  "2026-12-06": {
   "text_search": 0,
-  "details": 0,
+  "details": 42,
   "sweep_calls": 20,
   "free_id_calls": 143
  }

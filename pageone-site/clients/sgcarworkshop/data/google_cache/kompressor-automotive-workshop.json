@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.3,
- "userRatingCount": 64,
+ "userRatingCount": 65,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsDebitCards": true,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention help on a Sunday with a fuel door that would not open, servicing with a transmission oil change, clear advice on what must be fixed now and what can wait, and Mercedes-Benz cars including an E200 and a C180.",
- "fetched_at": "2026-11-05",
+ "fetched_at": "2026-12-06",
  "place_id": "ChIJY0-dYyAY2jER4eg-x-OfmzU",
  "source": "google_places"
 }

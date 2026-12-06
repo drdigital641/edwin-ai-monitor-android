@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 4,
  "review_themes": "Customers on Google Maps mention prompt replies, itemised costs, cheaper part options on request, good pricing and many years of repeat visits. It is inside the Esso station on Jalan Buroh.",
- "fetched_at": "2026-11-05",
+ "fetched_at": "2026-12-06",
  "place_id": "ChIJRe6DBl8b2jERbSI2rys8gc4",
  "source": "google_places"
 }

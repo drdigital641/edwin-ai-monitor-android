@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "official-brembo-singapore-wholesale-distributor-acg-performa",
+ "place_id": "ChIJZQ_Bd1wW2jERc2IaTYgFpuc",
+ "place_id_checked_at": "2026-12-06",
+ "name": "Official Brembo Singapore Wholesale Distributor / ACG Performance",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-06",
+ "address": {
+  "block": "",
+  "street": "60 Jln Lam Huat, #05-28 Carros Centre",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "737869",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-06",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6590012337",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-06"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-06"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-06",
+ "last_verified_at": "2026-12-06",
+ "collector_version": "agent-v5",
+ "hold": "hold: complaints (details in the private hold notes)",
+ "hold_code": "complaints",
+ "held_on": "2026-12-07",
+ "estate": "carros-centre-jalan-lam-huat",
+ "region": "north",
+ "planning_area": "Woodlands"
+}
