@@ -2065,7 +2065,7 @@ def refreshed_on(e, pl, g):
     f = os.path.join(HERE, '..', 'data', 'workshops', e['slug'] + '.json')
     if os.path.exists(f):
         rec = json.load(open(f))
-    ds = [str(d)[:10] for d in (rec.get('last_verified_at'), pl.get('card_rules') if isinstance(pl.get('card_rules'), str) else None, g.get('fetched_at')) if d]
+    ds = [str(d)[:10] for d in (rec.get('last_verified_at') or e.get('last_verified_at'), pl.get('card_rules') if isinstance(pl.get('card_rules'), str) else None, g.get('fetched_at')) if d]
     return max(ds) if ds else UPDATED
 
 

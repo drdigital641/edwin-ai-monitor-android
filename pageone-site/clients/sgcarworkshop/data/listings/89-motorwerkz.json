@@ -1,0 +1,186 @@
+{
+ "slug": "89-motorwerkz",
+ "tier": "premium_leadgen",
+ "name": "89 Motorwerkz",
+ "domain": "89motorwerkz.com",
+ "url": "https://89motorwerkz.com/",
+ "category": "general-servicing-repair",
+ "categories": [
+  "general-servicing-repair"
+ ],
+ "estate": "bukit-batok-crescent",
+ "region": "west",
+ "regions": [
+  "west"
+ ],
+ "regions_note": "Bukit Batok is in the West region (URA). Address: WCEGA Plaza, 1 Bukit Batok Crescent.",
+ "area_label": "Bukit Batok · West",
+ "lat": 1.339051107118691,
+ "lon": 103.7590387125838,
+ "place_id": "ChIJhckEZYIR2jERkS0uvvpa8AE",
+ "title": "89 Motorwerkz | Car Servicing and Repair, Bukit Batok",
+ "desc": "89 Motorwerkz is a car workshop at #05-48 WCEGA Plaza, Bukit Batok. Servicing, aircon, brakes, suspension, cooling, engine and gearbox work. WhatsApp 8084 0202.",
+ "card_img": {
+  "f": "89motorwerkz-workshop-bays.webp",
+  "alt": "89 Motorwerkz workshop bays and the blue lit signboard at unit #05-48, WCEGA Plaza"
+ },
+ "card_text": [
+  "Car workshop at WCEGA Plaza, Bukit Batok.",
+  "Servicing and repairs for Japanese, Korean and Continental cars."
+ ],
+ "lede": "89 Motorwerkz is a car workshop at unit #05-48, level 5 of WCEGA Plaza, Bukit Batok. It opened in April 2025 and does servicing, repairs and maintenance for Japanese, Korean and Continental cars. The car is checked first, what it needs is explained, and the price is confirmed before work starts. WhatsApp or call 8084 0202.",
+ "services": [
+  {
+   "n": "Car servicing",
+   "d": "Engine oil and filter changes, tyre rotation and a diagnostic check. Oil brands and package prices are on its website.",
+   "p": null
+  },
+  {
+   "n": "Car aircon repair",
+   "d": "Warm air, weak airflow or a smell, from a gas top-up to a compressor or cooling coil.",
+   "p": null
+  },
+  {
+   "n": "Brake repair",
+   "d": "Squeaking, grinding or a longer stopping distance, including pads, discs and rotors.",
+   "p": null
+  },
+  {
+   "n": "Suspension repair",
+   "d": "Knocking over bumps, a bouncy ride or a humming wheel, including mountings and wheel bearings.",
+   "p": null
+  },
+  {
+   "n": "Engine mountings",
+   "d": "Rough idle or a shaking cabin, with single mounts or a full set replaced.",
+   "p": null
+  },
+  {
+   "n": "Radiator and cooling",
+   "d": "Overheating, coolant leaks, hoses, thermostats and radiator work.",
+   "p": null
+  },
+  {
+   "n": "Engine repair and overhaul",
+   "d": "From an oil leak or misfire to a full engine overhaul, diagnosed first.",
+   "p": null
+  },
+  {
+   "n": "Gearbox and clutch",
+   "d": "Jerky shifts, slipping or a delay in Drive, plus clutch replacement.",
+   "p": null
+  },
+  {
+   "n": "Battery and electrical",
+   "d": "Starting faults, warning lights, batteries, starter motors and lighting.",
+   "p": null
+  },
+  {
+   "n": "Performance and accessories",
+   "d": "Upgrades such as coilovers, fitted at the workshop.",
+   "p": null
+  }
+ ],
+ "price_note": "Servicing packages and some repair jobs are priced on its website. WhatsApp for a quote on anything else.",
+ "phone": "+6580840202",
+ "phone_show": "8084 0202",
+ "whatsapp": "6580840202",
+ "addresses": [
+  {
+   "label": null,
+   "street": "1 Bukit Batok Crescent, #05-48 WCEGA Plaza",
+   "postal": "658064"
+  }
+ ],
+ "map_url": "https://www.google.com/maps/search/?api=1&query=89%20Motorwerkz%201%20Bukit%20Batok%20Cres%2C%20%2305-48%20WCEGA%20Plaza%2C%20Singapore%20658064%20Singapore&query_place_id=ChIJhckEZYIR2jERkS0uvvpa8AE",
+ "hours": [
+  [
+   "Mon to Sat",
+   "10am to 7pm"
+  ],
+  [
+   "Sun",
+   "Closed"
+  ]
+ ],
+ "hours_ld": [
+  [
+   [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+   ],
+   "10:00",
+   "19:00"
+  ]
+ ],
+ "hours_note": null,
+ "social": [],
+ "no_score": true,
+ "reviews": {
+  "text": "Customer reviews are on the workshop's Google profile. Its website quotes some of them but does not state a rating or count (checked 6 December 2026).",
+  "url": "https://www.google.com/maps/search/?api=1&query=89%20Motorwerkz%201%20Bukit%20Batok%20Cres%2C%20%2305-48%20WCEGA%20Plaza%2C%20Singapore%20658064%20Singapore&query_place_id=ChIJhckEZYIR2jERkS0uvvpa8AE",
+  "label": "Open the Google profile"
+ },
+ "photos": [
+  {
+   "f": "89motorwerkz-workshop-bays.webp",
+   "alt": "89 Motorwerkz workshop bays and the blue lit signboard at unit #05-48, WCEGA Plaza",
+   "cap": "The workshop bays and blue signboard at unit #05-48."
+  },
+  {
+   "f": "89motorwerkz-signboard.webp",
+   "alt": "89 Motorwerkz signboard at unit #05-48",
+   "cap": "The signboard at the unit entrance."
+  },
+  {
+   "f": "89motorwerkz-suspension-work.webp",
+   "alt": "Coilover and brake work in the 89 Motorwerkz workshop",
+   "cap": "Suspension and brake work in the workshop."
+  }
+ ],
+ "og_img": "89motorwerkz-og.jpg",
+ "faqs": [
+  [
+   "Where is 89 Motorwerkz?",
+   "Unit #05-48 on level 5 of WCEGA Plaza, 1 Bukit Batok Crescent, Singapore 658064. Look for the blue lit signboard. The building has on-site parking."
+  ],
+  [
+   "What are the opening hours?",
+   "Monday to Saturday, 10am to 7pm. Closed on Sunday."
+  ],
+  [
+   "How do I book?",
+   "WhatsApp or call 8084 0202 with your car model and what you need."
+  ],
+  [
+   "Which cars does it work on?",
+   "Japanese, Korean and Continental cars. Its website names recent jobs on Toyota, Honda, Mazda, Nissan, Hyundai, Kia, BMW, Mercedes-Benz, Audi, Volkswagen and Porsche."
+  ],
+  [
+   "Can a job be done on the same day?",
+   "Many jobs are same-day service and same-day collection, especially servicing and common parts that are in stock. Bigger jobs take longer, and the workshop says so up front."
+  ],
+  [
+   "Where can I see prices?",
+   "Servicing packages and some repair jobs are priced on its website and Carousell listings. WhatsApp for a quote on anything else. The price is confirmed before work starts."
+  ],
+  [
+   "How can I pay?",
+   "Credit and debit cards, contactless mobile payments, and Atome."
+  ]
+ ],
+ "source": {
+  "name": "Live page sgcarworkshop.sg/workshops/89-motorwerkz/ as upgraded by hand on 6 Dec 2026 8:36pm SGT (Edwin: Featured paid premium client, website 89motorwerkz.com)",
+  "photos": "The workshop's own photos as on the live page (assets/img/89motorwerkz-*.webp, og 89motorwerkz-og.jpg)"
+ },
+ "left_out": [
+  "Google rating and count (no_score, as on the live page)"
+ ],
+ "_order": 15,
+ "service_area": "Take the lift to level 5 and look for the blue lit 89 Motorwerkz signboard at unit #05-48.",
+ "last_verified_at": "2026-12-06"
+}
