@@ -61,6 +61,7 @@ https://sgcarworkshop.sg/areas/woodlands-industrial-xchange/
 https://sgcarworkshop.sg/areas/woodlands/
 https://sgcarworkshop.sg/areas/yishun-industrial-park-a/
 https://sgcarworkshop.sg/areas/yishun-industrial-street-1/
+https://sgcarworkshop.sg/areas/yishun-industrial-street-1/spray-painting-bodywork/
 https://sgcarworkshop.sg/areas/yishun-ring-road/
 https://sgcarworkshop.sg/areas/yishun/
 https://sgcarworkshop.sg/brands/bmw-mercedes/
@@ -153,6 +154,7 @@ https://sgcarworkshop.sg/workshops/apex-battery-tyre/
 https://sgcarworkshop.sg/workshops/applied-performance/
 https://sgcarworkshop.sg/workshops/arc-motorworks/
 https://sgcarworkshop.sg/workshops/ardent-research-concept/
+https://sgcarworkshop.sg/workshops/art-automotive-restoration-team/
 https://sgcarworkshop.sg/workshops/asuroo-autocare/
 https://sgcarworkshop.sg/workshops/at-motorworks/
 https://sgcarworkshop.sg/workshops/aurum-performance/
@@ -208,6 +210,7 @@ https://sgcarworkshop.sg/workshops/cars-n-such/
 https://sgcarworkshop.sg/workshops/carswift-repair/
 https://sgcarworkshop.sg/workshops/cartisan/
 https://sgcarworkshop.sg/workshops/cartistry-toh-guan/
+https://sgcarworkshop.sg/workshops/carworkz-sg/
 https://sgcarworkshop.sg/workshops/cas-garage/
 https://sgcarworkshop.sg/workshops/castrol-service/
 https://sgcarworkshop.sg/workshops/ceramic-works/
@@ -222,6 +225,7 @@ https://sgcarworkshop.sg/workshops/cleanic-detailing/
 https://sgcarworkshop.sg/workshops/co2-motorwerkz/
 https://sgcarworkshop.sg/workshops/coatconut/
 https://sgcarworkshop.sg/workshops/codewerx/
+https://sgcarworkshop.sg/workshops/colour-vibe/
 https://sgcarworkshop.sg/workshops/colourkraze-spray-painting-specialist-singapore/
 https://sgcarworkshop.sg/workshops/comland-auto-leather/
 https://sgcarworkshop.sg/workshops/concours-singapore/
@@ -243,6 +247,7 @@ https://sgcarworkshop.sg/workshops/ding-auto/
 https://sgcarworkshop.sg/workshops/divine-splash-spray-painting/
 https://sgcarworkshop.sg/workshops/doctor-cars/
 https://sgcarworkshop.sg/workshops/doctor-gearbox/
+https://sgcarworkshop.sg/workshops/dragon-spraywerkz/
 https://sgcarworkshop.sg/workshops/dreamworks-garage/
 https://sgcarworkshop.sg/workshops/dzem-auto/
 https://sgcarworkshop.sg/workshops/e-care-auto-services/
@@ -300,6 +305,7 @@ https://sgcarworkshop.sg/workshops/godspeed-autotechnik-godspeed-auto/
 https://sgcarworkshop.sg/workshops/goodfellas-auto-service-centre/
 https://sgcarworkshop.sg/workshops/grand-auto-garage/
 https://sgcarworkshop.sg/workshops/green-star-spray-painting/
+https://sgcarworkshop.sg/workshops/groomers-lab/
 https://sgcarworkshop.sg/workshops/gt-auto-garage/
 https://sgcarworkshop.sg/workshops/gt-auto-sg/
 https://sgcarworkshop.sg/workshops/gt-continental/
@@ -460,6 +466,7 @@ https://sgcarworkshop.sg/workshops/neudinamix/
 https://sgcarworkshop.sg/workshops/new-age-polish/
 https://sgcarworkshop.sg/workshops/new-hock-teck-motor-workshop/
 https://sgcarworkshop.sg/workshops/new-zen-werkz/
+https://sgcarworkshop.sg/workshops/ngai-hong-spray-painting/
 https://sgcarworkshop.sg/workshops/nightzconcepts/
 https://sgcarworkshop.sg/workshops/noir-autoworks/
 https://sgcarworkshop.sg/workshops/nsfw-autostyle/
@@ -484,6 +491,7 @@ https://sgcarworkshop.sg/workshops/pitstop-club/
 https://sgcarworkshop.sg/workshops/pro-jex-v2d/
 https://sgcarworkshop.sg/workshops/profi-automotive/
 https://sgcarworkshop.sg/workshops/proline-autowerks/
+https://sgcarworkshop.sg/workshops/protech-paint-protection-solutions/
 https://sgcarworkshop.sg/workshops/ptune/
 https://sgcarworkshop.sg/workshops/q-motorworkz/
 https://sgcarworkshop.sg/workshops/quan-motorworks/
@@ -566,6 +574,7 @@ https://sgcarworkshop.sg/workshops/the-ecu-clinic/
 https://sgcarworkshop.sg/workshops/the-local-workshop/
 https://sgcarworkshop.sg/workshops/the-right-workshop/
 https://sgcarworkshop.sg/workshops/the-tyre-doc/
+https://sgcarworkshop.sg/workshops/thecarstuffs-paintworks-protection/
 https://sgcarworkshop.sg/workshops/thiam-heng-huat/
 https://sgcarworkshop.sg/workshops/thiam-seng-autotronic/
 https://sgcarworkshop.sg/workshops/tian-yi-motor-service/

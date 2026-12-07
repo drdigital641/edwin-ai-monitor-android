@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 2,
  "review_themes": "Customers on Google Maps mention honest, patient explanations, only the repairs needed with no hard selling, and a waiting area with a billiard table.",
- "fetched_at": "2026-11-08",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJoedCA9kR2jERRbvr0-wGYSk",
  "source": "google_places"
 }

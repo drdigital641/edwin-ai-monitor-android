@@ -4,12 +4,12 @@
  "types": [
   "car_wash",
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 64,
+ "userRatingCount": 65,
  "websiteUri": "https://www.instagram.com/rainbowstudiosg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention close colour matching on resprays, flawless matte and gloss finishes, rim and motorbike spraying, scratch removal, and quick replies with fair quotes.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJJdJXdhMX2jER-gPyT0nCxm4",
  "source": "google_places"
 }

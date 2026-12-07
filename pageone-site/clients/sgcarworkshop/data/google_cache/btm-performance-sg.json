@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 75,
+ "userRatingCount": 79,
  "websiteUri": "http://www.btmperformance.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention honest advice with no hard selling, quick replies by WhatsApp, on-time appointments, an aircon issue investigated thoroughly, a broken third brake light fixed, and regular servicing for an Audi Q3.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJd4h2nW0X2jERmHCeji7N7s0",
  "source": "google_places"
 }

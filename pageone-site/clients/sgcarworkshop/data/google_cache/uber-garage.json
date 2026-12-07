@@ -5,15 +5,15 @@
   "auto_parts_store",
   "medical_clinic",
   "car_repair",
-  "health",
-  "point_of_interest",
   "store",
+  "point_of_interest",
+  "health",
   "service",
   "establishment"
  ],
  "rating": 4.7,
  "userRatingCount": 23,
- "websiteUri": "http://www.ubergarage.com.sg/",
+ "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
   "acceptsDebitCards": true,
@@ -28,12 +28,13 @@
   "Wednesday: 10:00 AM – 6:30 PM",
   "Thursday: 10:00 AM – 6:30 PM",
   "Friday: 10:00 AM – 6:30 PM",
-  "Saturday: 10:00 AM – 5:00 PM",
+  "Saturday: 10:00 AM – 4:00 PM",
   "Sunday: Closed"
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention patient, meticulous dyno runs, pre-purchase inspections, tyre balancing, regular servicing, custom work up to engine building, and owners who never upsell.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJnULzyNIb2jERQ1MT5cvWBbc",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri_card_source": "http://www.ubergarage.com.sg/"
 }

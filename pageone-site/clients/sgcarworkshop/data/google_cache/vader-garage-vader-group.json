@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention gearbox and wear-and-tear work on a Porsche Cayman done in two days, BMW brake pads, a transmission fluid change, a Mercedes-Benz supercharger fix and detailed explanations at competitive prices.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJFRig3ycX2jER8xj5P2ynglI",
  "source": "google_places"
 }

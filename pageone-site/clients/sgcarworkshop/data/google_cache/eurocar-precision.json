@@ -4,13 +4,13 @@
  "types": [
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 22,
+ "userRatingCount": 23,
  "websiteUri": "https://www.eurocar.sg/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=5618738325447115122",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention precise digital wheel alignment that fixed problems left by another workshop, high-speed balancing, a big brake kit installed at short notice and a tyre nail found and repaired.",
- "fetched_at": "2026-11-09",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJGwfxK2kT2jER_Tc_g84h6oU",
  "source": "google_places"
 }

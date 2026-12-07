@@ -1,0 +1,50 @@
+{
+ "lede": "ART (Automotive Restoration Team) is a car detailing workshop at unit #05-21, Sin Ming AutoCity, 160 Sin Ming Drive.",
+ "chips": [
+  "Ceramic coating",
+  "Polishing",
+  "Solar film"
+ ],
+ "services": [
+  "Ceramic coating",
+  "Paint polishing",
+  "Solar film",
+  "Headlight restoration",
+  "Leather restoration",
+  "Interior cleaning"
+ ],
+ "themes": "Customers on Google Maps mention careful attention to detail, a deep gloss after polishing and coating, clear explanations and practical advice without hard selling.",
+ "faqs": [
+  [
+   "What does ART do?",
+   "Its website lists ceramic coating, solar film and polishing. Customers on Google Maps also describe headlight and leather restoration and interior cleaning."
+  ],
+  [
+   "Where is it?",
+   "Unit #05-21, Sin Ming AutoCity, 160 Sin Ming Drive."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing and its own website",
+ "stories": [],
+ "mentioned_services": [
+  "Ceramic coating",
+  "Paint polishing",
+  "Headlight restoration",
+  "Leather restoration",
+  "Interior cleaning",
+  "Paint correction"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website and what customers describe on Google Maps. Ask the shop for its full list.",
+ "specialties": [
+  "Ceramic coating with paint correction",
+  "Headlight restoration",
+  "Leather restoration"
+ ],
+ "makes": [],
+ "makes_note": "Not listed. It works on all kinds of cars; ask the shop about yours."
+}

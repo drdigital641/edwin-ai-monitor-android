@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention friendly, unpushy advice, clear explanations of what needs doing, a diagnostic tablet for fault checks, brake tuning that made driving smoother, genuine parts, and a quick late-evening fix for a car that would not start.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJvxiRbd8R2jEReMYQmlVHmPY",
  "source": "google_places"
 }

@@ -44,8 +44,8 @@ def apply(h, index_v):
     if 'sg-pip' in h:
         return h
     pv, mv = PIP_POSTER_V, PIP_MP4_V
-    h = _sub1(h, '<link rel="stylesheet" href="./assets/qw.css?v=20261122">\n',
-              '<link rel="stylesheet" href="./assets/qw.css?v=20261122">\n<link rel="stylesheet" href="./assets/home-pip.css?v=%s">\n' % PIP_CSS_V)
+    h = _sub1(h, '<link rel="stylesheet" href="./assets/qw.css?v=20261207">\n',
+              '<link rel="stylesheet" href="./assets/qw.css?v=20261207">\n<link rel="stylesheet" href="./assets/home-pip.css?v=%s">\n' % PIP_CSS_V)
     h = _sub1(h, '</head>', '<link rel="stylesheet" href="./assets/p1-suggest.css?v=%s">\n%s\n</head>' % (SUGGEST_V, _SUGGEST_STYLE))
     h = _sub1(h, '<section class="finder" id="find"><div class="w">', '<section class="finder sg-has-pip" id="find"><div class="w">' + _PIP_ASIDE.format(pv=pv, mv=mv))
     h = re.sub(r'<textarea id="q" rows="2" maxlength="160" placeholder="[^"]*"',

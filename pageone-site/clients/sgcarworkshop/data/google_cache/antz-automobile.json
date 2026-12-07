@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.2,
- "userRatingCount": 56,
+ "userRatingCount": 57,
  "websiteUri": "https://antzauto.com.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention deep knowledge of Peugeot and Citroën cars, on-the-spot troubleshooting, being upfront about risks, and a thorough check that found a failing BPGA battery control unit behind electrical and starting faults.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJkzvFueUX2jER19jFfgFSOv8",
  "source": "google_places"
 }

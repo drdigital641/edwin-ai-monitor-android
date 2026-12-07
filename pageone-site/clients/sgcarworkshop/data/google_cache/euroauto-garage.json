@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 147,
+ "userRatingCount": 149,
  "websiteUri": "http://www.euroauto.com.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention experience with performance and exotic cars including a Bentley Flying Spur and a Maserati GT, thorough checks, regular progress updates and professional, transparent service.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJm6T6TeQX2jERWdKRvQf_uuU",
  "source": "google_places"
 }

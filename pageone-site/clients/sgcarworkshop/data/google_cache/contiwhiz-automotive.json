@@ -2,11 +2,11 @@
  "businessStatus": "OPERATIONAL",
  "primaryType": "car_repair",
  "types": [
-  "car_dealer",
-  "store",
   "car_repair",
+  "car_dealer",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 5,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a hands-on, knowledgeable boss, careful diagnosis, patient explanations, affordable prices across many brands and a suspension noise that was fixed.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJYTjgvm4X2jERiem4n6D5n_0",
  "source": "google_places"
 }

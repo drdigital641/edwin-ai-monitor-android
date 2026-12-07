@@ -3,15 +3,15 @@
  "primaryType": "car_repair",
  "types": [
   "car_rental",
+  "car_dealer",
   "car_repair",
   "point_of_interest",
-  "car_dealer",
-  "store",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 264,
+ "userRatingCount": 277,
  "websiteUri": "http://www.mtm.sg/",
  "paymentOptions": {
   "acceptsDebitCards": true,
@@ -31,7 +31,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a smooth, no-pressure car buying process with clear paperwork, and careful measurement and neat workmanship on a big brake kit installation.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJY8aF8NoR2jERMkoX6v6pa00",
  "source": "google_places"
 }

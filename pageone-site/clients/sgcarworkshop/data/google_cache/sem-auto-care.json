@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.5,
- "userRatingCount": 31,
+ "userRatingCount": 32,
  "websiteUri": "https://www.instagram.com/jetchoong/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention honest, practical advice, proper diagnostics, clear timelines for ordering parts, transparent pricing, and knowledge of Porsche and BMW cars.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJI9IB76cX2jEROy3zYlORbtQ",
  "source": "google_places"
 }

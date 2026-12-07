@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 14,
+ "userRatingCount": 15,
  "websiteUri": "https://www.facebook.com/xqautoworks",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention honest advice without unnecessary repairs, a gearbox overhaul, same-day aircon repair for a hybrid, aircon compressor replacement, and fair, transparent pricing.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJheA8RRQX2jEReKPvAvwvmf4",
  "source": "google_places"
 }

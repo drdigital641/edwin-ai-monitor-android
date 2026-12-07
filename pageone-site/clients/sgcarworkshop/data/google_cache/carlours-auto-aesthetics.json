@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 91,
+ "userRatingCount": 95,
  "websiteUri": "https://www.carlours.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true
@@ -26,7 +26,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps describe patient, clear explanations with progress updates over WhatsApp, help with insurance claims after accidents, and meticulous bodywork from caliper spray painting to body kit installs.",
- "fetched_at": "2026-11-07",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJ1RPcBSAR2jERRCYaDEliiIM",
  "source": "google_places"
 }

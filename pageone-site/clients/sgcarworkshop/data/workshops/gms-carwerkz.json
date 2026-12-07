@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "gms-carwerkz",
+ "place_id": "ChIJ318p7-EX2jERIyk1W6gbpfM",
+ "place_id_checked_at": "2026-12-07",
+ "name": "GMS CARWERKZ",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-07",
+ "address": {
+  "block": "",
+  "street": "#04-11 ARK@KB, 68 Kaki Bukit Ave 6",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "417894",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-07",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6598520107",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-07"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-07"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-07",
+ "last_verified_at": "2026-12-07",
+ "collector_version": "agent-v5",
+ "hold": "hold: complaints (details in the private hold notes)",
+ "hold_code": "complaints",
+ "held_on": "2026-12-08",
+ "estate": "kaki-bukit-industrial-estate",
+ "region": "east",
+ "planning_area": "Bedok"
+}

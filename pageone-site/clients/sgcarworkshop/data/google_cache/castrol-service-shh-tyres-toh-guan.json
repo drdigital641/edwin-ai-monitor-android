@@ -6,8 +6,8 @@
   "tire_shop",
   "auto_parts_store",
   "point_of_interest",
-  "store",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 5,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 2,
  "review_themes": "Customers on Google Maps mention helpful staff at the tyre counter, efficient service and a membership package with tyre rotation and balancing.",
- "fetched_at": "2026-11-07",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJFTXh8CcR2jERYGZvvs2u2UM",
  "source": "google_places"
 }

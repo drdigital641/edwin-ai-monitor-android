@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "auto_parts_store",
-  "store",
   "car_repair",
+  "store",
   "point_of_interest",
   "service",
   "establishment"
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention an honest boss who checks before advising on repairs, diagnostics with modern equipment, costs given before work with no hidden charges, and very reasonable prices.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJ8aslseUX2jERRFNG0KhIlL8",
  "source": "google_places"
 }

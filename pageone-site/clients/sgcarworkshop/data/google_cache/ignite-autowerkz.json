@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.9,
@@ -26,7 +26,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a brake issue found and fixed on the same day, a complicated electrical fault traced with careful testing, detailed analysis and honest advice.",
- "fetched_at": "2026-11-09",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJFf8kn-UT2jERov_iY39HXbM",
  "source": "google_places"
 }

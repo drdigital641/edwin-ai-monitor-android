@@ -1,0 +1,51 @@
+{
+ "lede": "Carworkz SG Pte Ltd is a car repair workshop at units #01-06/08, 10 Sin Ming Industrial Estate Sector C.",
+ "chips": [
+  "Body repair",
+  "Paint matching",
+  "Suspension diagnosis"
+ ],
+ "services": [
+  "Body work and dent repair",
+  "Scratch repair",
+  "Paint matching",
+  "Bumper and rim repair",
+  "Custom paint",
+  "Suspension noise diagnosis and part replacement"
+ ],
+ "themes": "Customers on Google Maps mention close paint matching on older cars, repairs that left accident damage hard to spot, a part found and fitted within a few hours, and prices they found reasonable.",
+ "faqs": [
+  [
+   "What does Carworkz SG do?",
+   "Customers on Google Maps describe body work, dent and scratch repair, paint matching and suspension diagnosis."
+  ],
+  [
+   "Where is it?",
+   "Units #01-06/08, 10 Sin Ming Industrial Estate Sector C, Sin Ming Drive."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Body work",
+  "Dent repair",
+  "Scratch repair",
+  "Paint matching",
+  "Bumper repair",
+  "Rim repair",
+  "Custom paint",
+  "Suspension diagnosis"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From what customers describe on Google Maps. Ask the shop for its full list.",
+ "specialties": [
+  "Accident repair with paint matching",
+  "Panel repair on tailgates and bumpers"
+ ],
+ "makes": [],
+ "makes_note": "Not listed. It works on all kinds of cars; ask the shop about yours."
+}

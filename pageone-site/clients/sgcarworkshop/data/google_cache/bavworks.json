@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.6,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention strong diagnostic knowledge, pre-purchase inspections followed by wear-and-tear work, long-term care of a BMW M2, a clean and well-organised workshop, and accessories and performance upgrades for BMW and MINI.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJI3pzw0EV2jERJQIABkaEsd4",
  "source": "google_places"
 }

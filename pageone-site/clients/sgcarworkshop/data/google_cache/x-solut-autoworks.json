@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 6,
+ "userRatingCount": 7,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention quick turnaround, solid workmanship, sticker removal and full colour resprays, regular updates, and fair prices.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJx6inKecX2jERY-F0FN6QbII",
  "source": "google_places"
 }

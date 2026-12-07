@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 18,
+ "userRatingCount": 20,
  "websiteUri": "https://www.facebook.com/share/1D9rq9uZxS/",
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps praise honest, detailed explanations and careful troubleshooting, including complex transmission work and coding on Continental cars.",
- "fetched_at": "2026-11-07",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJ74JU1RoR2jERjdTBwrwPGY4",
  "source": "google_places"
 }

@@ -1,0 +1,32 @@
+{
+ "lede": "Mun Zai Painting is a car painting workshop at 05-06 Sin Ming Drive.",
+ "chips": [
+  "Car painting"
+ ],
+ "services": [
+  "Car spray painting"
+ ],
+ "themes": "Customers on Google Maps mention good workmanship.",
+ "faqs": [
+  [
+   "What does Mun Zai Painting do?",
+   "It is listed on Google Maps as a car repair and painting workshop. Ask the shop for its services."
+  ],
+  [
+   "Where is it?",
+   "05-06 Sin Ming Drive."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing. Ask the shop for its full list.",
+ "specialties": [],
+ "makes": [],
+ "makes_note": "Not listed. It works on all kinds of cars; ask the shop about yours."
+}

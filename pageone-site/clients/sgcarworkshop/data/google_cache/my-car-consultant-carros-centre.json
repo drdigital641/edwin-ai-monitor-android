@@ -9,7 +9,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 197,
+ "userRatingCount": 200,
  "websiteUri": "https://www.mycarholdings.asia/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -36,7 +36,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention help with accident repairs, servicing and inspection, OBU installation, battery replacement, pre-trip checks and a quick tow arranged after a breakdown.",
- "fetched_at": "2026-11-09",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJfecL3XUZ2jERBcodqBxSOdk",
  "source": "google_places"
 }

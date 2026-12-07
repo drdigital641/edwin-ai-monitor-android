@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.6,
@@ -20,7 +20,7 @@
  "weekdayDescriptions": null,
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention friendly staff who explain details without being pushy, quick walk-in fixes and fast OBU installation.",
- "fetched_at": "2026-11-08",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJ57hhtyoR2jERBpwF53EeaDA",
  "source": "google_places"
 }

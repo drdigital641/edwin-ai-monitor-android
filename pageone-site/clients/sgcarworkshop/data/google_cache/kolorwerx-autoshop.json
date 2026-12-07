@@ -3,11 +3,11 @@
  "primaryType": "car_repair",
  "types": [
   "building_materials_store",
-  "home_goods_store",
-  "store",
   "car_repair",
-  "point_of_interest",
+  "home_goods_store",
   "service",
+  "store",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.9,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps praise detailed paint preparation, seamless paint blending on touch-ups, rim kerb-rash repair and body kit installs, with clear explanations.",
- "fetched_at": "2026-11-07",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJgcEUd20Q2jERFSh716smC3A",
  "source": "google_places"
 }

@@ -4,13 +4,13 @@
  "types": [
   "car_repair",
   "auto_parts_store",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 79,
+ "userRatingCount": 83,
  "websiteUri": "https://www.smartgarage.com.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention quick, clear diagnosis, honest recommendations without pushing unnecessary repairs, work completed on time and reasonable pricing.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJYyAXa1oX2jER2nz9mOBe_ss",
  "source": "google_places"
 }

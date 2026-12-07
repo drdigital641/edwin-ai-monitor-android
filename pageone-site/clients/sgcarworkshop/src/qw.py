@@ -3,7 +3,7 @@ qwify() adds exactly what Website Manager added on live to a page that uses the 
 the "For workshops" button beside the menu, the "For workshops: get Featured" menu link before About, and qw.js after dir.js."""
 import re
 
-QW_V = '20261122'
+QW_V = '20261207'
 
 
 def qwify(h):

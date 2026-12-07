@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.9,
@@ -32,7 +32,8 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention careful, unhurried spray painting, accurate colour results, body kit work, quick replies, and owners who explain each step without upselling.",
- "fetched_at": "2026-11-06",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJ73xD0CAb2jER2kLbNn8TzaE",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri": "https://wa.me/6587715759"
 }

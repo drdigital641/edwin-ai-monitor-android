@@ -1,0 +1,22 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "point_of_interest",
+  "service",
+  "establishment"
+ ],
+ "rating": 5,
+ "userRatingCount": 3,
+ "websiteUri": null,
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": null,
+ "review_count_seen": 3,
+ "review_themes": "Customers on Google Maps mention good workmanship.",
+ "fetched_at": "2026-12-07",
+ "place_id": "ChIJM7Us1CYX2jER2bjT0unuQZA",
+ "source": "google_places"
+}

@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.8,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps describe a humble, experienced boss who suggests the economical fix without hard selling, with fair prices and solid workmanship.",
- "fetched_at": "2026-11-08",
+ "fetched_at": "2026-12-07",
  "place_id": "ChIJp_5a4IoR2jER-VmDEuxjaf8",
  "source": "google_places"
 }
