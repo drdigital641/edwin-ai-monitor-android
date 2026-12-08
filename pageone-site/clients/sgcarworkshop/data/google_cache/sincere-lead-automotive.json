@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 3.7,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 3,
  "review_themes": null,
- "fetched_at": "2026-11-07",
+ "fetched_at": "2026-12-08",
  "place_id": "ChIJqwUYuTkT2jERZgKH1Q3Rn9k",
  "source": "google_places"
 }

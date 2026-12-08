@@ -202,5 +202,11 @@
   "details": 100,
   "sweep_calls": 20,
   "free_id_calls": 23
+ },
+ "2026-12-08": {
+  "text_search": 0,
+  "details": 33,
+  "sweep_calls": 20,
+  "free_id_calls": 44
  }
 }

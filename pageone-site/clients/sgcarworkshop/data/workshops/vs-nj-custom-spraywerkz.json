@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "vs-nj-custom-spraywerkz",
+ "place_id": "ChIJD1MWR4rIiGcR1uOmfU4JSs4",
+ "place_id_checked_at": "2026-12-08",
+ "name": "VS & NJ CUSTOM SPRAYWERKZ",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-08",
+ "address": {
+  "block": "",
+  "street": "60 Jln Lam Huat, #07-21",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "737869",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-08",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6587832299",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-08"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-08"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-08",
+ "last_verified_at": "2026-12-08",
+ "collector_version": "agent-v5",
+ "estate": "carros-centre-jalan-lam-huat",
+ "planning_area": "Woodlands",
+ "region": "north",
+ "lat": 1.430726,
+ "lng": 103.7527495,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-08",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 5,
+  "count": 1,
+  "checked": "2026-12-08",
+  "source": "Google Places",
+  "source_date": "2026-12-08"
+ }
+}

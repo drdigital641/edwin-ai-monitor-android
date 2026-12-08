@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 83,
+ "userRatingCount": 101,
  "websiteUri": "https://carousell.app.link/M3hswLUBA5b",
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-08",
+ "fetched_at": "2026-12-08",
  "place_id": "ChIJd_oVUgYR2jERousemuH0S1g",
  "source": "google_places"
 }

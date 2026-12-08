@@ -1,0 +1,30 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 5,
+ "userRatingCount": 19,
+ "websiteUri": "https://www.instagram.com/davinci_wash?igsh=Y3ljYW4zY3oxd3Iy",
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 10:00 AM – 7:00 PM",
+  "Tuesday: 10:00 AM – 7:00 PM",
+  "Wednesday: 10:00 AM – 7:00 PM",
+  "Thursday: 10:00 AM – 7:00 PM",
+  "Friday: 10:00 AM – 7:00 PM",
+  "Saturday: 10:00 AM – 3:30 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 5,
+ "review_themes": "Customers on Google Maps mention ceramic coating, swirl mark and fine scratch removal, thorough interior cleaning, clear explanations of the work and prices they found reasonable.",
+ "fetched_at": "2026-12-08",
+ "place_id": "ChIJP4iqUpgT2jERwr7xqPs9LVg",
+ "source": "google_places"
+}

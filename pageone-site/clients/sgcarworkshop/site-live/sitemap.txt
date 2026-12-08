@@ -13,6 +13,7 @@ https://sgcarworkshop.sg/areas/bukit-batok/
 https://sgcarworkshop.sg/areas/bukit-merah-lane-3/
 https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/
 https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/car-aircon-repair/
+https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/spray-painting-bodywork/
 https://sgcarworkshop.sg/areas/central/
 https://sgcarworkshop.sg/areas/corporation-drive-jurong-east/
 https://sgcarworkshop.sg/areas/defu-industrial-estate/
@@ -241,6 +242,7 @@ https://sgcarworkshop.sg/workshops/d-auto-access/
 https://sgcarworkshop.sg/workshops/da-sheng-motoring/
 https://sgcarworkshop.sg/workshops/daiha-auto-service/
 https://sgcarworkshop.sg/workshops/daily-exotics/
+https://sgcarworkshop.sg/workshops/davinci-wash/
 https://sgcarworkshop.sg/workshops/de-sheng-trading/
 https://sgcarworkshop.sg/workshops/dhm-otomotive-werkz/
 https://sgcarworkshop.sg/workshops/ding-auto/
@@ -596,6 +598,7 @@ https://sgcarworkshop.sg/workshops/ubi-automobile-services/
 https://sgcarworkshop.sg/workshops/umbratek/
 https://sgcarworkshop.sg/workshops/unicar-cosmetic-mobile-car-detailing-service/
 https://sgcarworkshop.sg/workshops/unicorn-automotive/
+https://sgcarworkshop.sg/workshops/united-automobile-services-3m-car-grooming/
 https://sgcarworkshop.sg/workshops/v-shine-auto-spray-painting/
 https://sgcarworkshop.sg/workshops/v-tech-auto-service/
 https://sgcarworkshop.sg/workshops/v8-motor-werkz/

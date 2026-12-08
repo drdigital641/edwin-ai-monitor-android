@@ -1,0 +1,42 @@
+{
+ "lede": "Davinci Wash is a car wash, detailing and coating shop at unit #03-26, Carros Centre, 60 Jalan Lam Huat.",
+ "chips": [
+  "Car wash",
+  "Ceramic coating",
+  "Detailing"
+ ],
+ "services": [
+  "Car wash",
+  "Ceramic coating",
+  "Swirl mark and fine scratch removal",
+  "Polishing",
+  "Interior cleaning"
+ ],
+ "themes": "Customers on Google Maps mention ceramic coating, swirl mark and fine scratch removal, thorough interior cleaning, clear explanations of the work and prices they found reasonable.",
+ "faqs": [
+  [
+   "What does Davinci Wash do?",
+   "Customers on Google Maps describe car washes, ceramic coating, paint polishing to remove swirl marks and interior cleaning."
+  ],
+  [
+   "Where is it?",
+   "Unit #03-26, Carros Centre, 60 Jalan Lam Huat."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Car wash",
+  "Ceramic coating",
+  "Paint correction",
+  "Interior cleaning"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From customer descriptions on Google Maps. Ask the shop for its full list.",
+ "makes": [],
+ "makes_note": "Not listed. It works on all kinds of cars; ask the shop about yours."
+}

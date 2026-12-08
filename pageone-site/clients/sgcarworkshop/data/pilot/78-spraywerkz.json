@@ -1,0 +1,36 @@
+{
+ "lede": "78 Spraywerkz is a spray painting workshop at unit #07-22, Carros Centre, 60 Jalan Lam Huat.",
+ "chips": [
+  "Spray painting"
+ ],
+ "services": [
+  "Spray painting",
+  "Carbon part spraying",
+  "Fitment adjustment"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does 78 Spraywerkz do?",
+   "Google Maps lists it as a car repair workshop. A customer describes spray painting of carbon fenders and fitment adjustment."
+  ],
+  [
+   "Where is it?",
+   "Unit #07-22, Carros Centre, 60 Jalan Lam Huat."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Carbon part spraying",
+  "Fitment adjustment"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From customer descriptions on Google Maps. Ask the shop for its full list.",
+ "makes": [],
+ "makes_note": "Not listed. It works on all kinds of cars; ask the shop about yours."
+}

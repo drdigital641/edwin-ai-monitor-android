@@ -1,0 +1,42 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_wash",
+  "car_repair",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 5,
+ "userRatingCount": 292,
+ "websiteUri": "https://unitedautomobile572394463.wordpress.com/",
+ "paymentOptions": {
+  "acceptsCreditCards": true,
+  "acceptsCashOnly": false,
+  "acceptsNfc": true
+ },
+ "parkingOptions": {
+  "freeParkingLot": false,
+  "paidParkingLot": true,
+  "freeStreetParking": false,
+  "paidStreetParking": false,
+  "freeGarageParking": false,
+  "paidGarageParking": true
+ },
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 9:30 AM – 5:00 PM",
+  "Tuesday: 9:30 AM – 5:00 PM",
+  "Wednesday: 9:30 AM – 5:00 PM",
+  "Thursday: 9:30 AM – 5:00 PM",
+  "Friday: 9:30 AM – 5:00 PM",
+  "Saturday: 8:00 AM – 12:00 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 5,
+ "review_themes": "Customers on Google Maps mention clear advice on which solar film to choose, tidy workmanship, cars finished sooner than quoted and helpful aftercare tips.",
+ "fetched_at": "2026-12-08",
+ "place_id": "ChIJl2trFJIR2jERAOcxWULZSjo",
+ "source": "google_places"
+}

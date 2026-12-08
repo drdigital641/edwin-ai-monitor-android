@@ -2,14 +2,16 @@
  "businessStatus": "OPERATIONAL",
  "primaryType": "car_repair",
  "types": [
+  "truck_dealer",
   "car_repair",
-  "point_of_interest",
   "service",
+  "store",
+  "point_of_interest",
   "establishment"
  ],
- "rating": 3.9,
- "userRatingCount": 11,
- "websiteUri": null,
+ "rating": 4,
+ "userRatingCount": 12,
+ "websiteUri": "https://rnsgroup.com.sg/",
  "paymentOptions": null,
  "parkingOptions": null,
  "editorialSummary": null,
@@ -24,7 +26,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-05",
+ "fetched_at": "2026-12-08",
  "place_id": "ChIJgagFKcEF2jERXzwlhkHLUsg",
  "source": "google_places"
 }
