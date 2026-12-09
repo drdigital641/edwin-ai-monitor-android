@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "ghee-seng-paint-spraying-works",
+ "place_id": "ChIJ_8YZtGsF2jERpGOPfoo50WI",
+ "place_id_checked_at": "2026-12-09",
+ "name": "Ghee Seng Paint Spraying Works",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-09",
+ "address": {
+  "block": "",
+  "street": "10 Buroh Street, WestConnect #08-22",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "627564",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-09",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6596605755",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-09"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-09"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-09",
+ "last_verified_at": "2026-12-09",
+ "collector_version": "agent-v5",
+ "estate": "soon-lee-street-pioneer",
+ "planning_area": "Pioneer",
+ "region": "west",
+ "lat": 1.312162,
+ "lng": 103.702416,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-09",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 4.7,
+  "count": 3,
+  "checked": "2026-12-09",
+  "source": "Google Places",
+  "source_date": "2026-12-09"
+ }
+}

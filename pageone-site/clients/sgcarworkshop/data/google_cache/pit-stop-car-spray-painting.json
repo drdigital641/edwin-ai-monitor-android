@@ -1,0 +1,22 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "point_of_interest",
+  "service",
+  "establishment"
+ ],
+ "rating": null,
+ "userRatingCount": null,
+ "websiteUri": "https://www.facebook.com/Pit-Stop-Spray-Paint-144296959597277/",
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": null,
+ "review_count_seen": 0,
+ "review_themes": null,
+ "fetched_at": "2026-12-09",
+ "place_id": "ChIJ20ST4wYT2jERnr0Rb462kTI",
+ "source": "google_places"
+}

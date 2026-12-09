@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 39,
+ "userRatingCount": 41,
  "websiteUri": "https://honwin.sg/",
  "paymentOptions": {
   "acceptsCreditCards": false,
@@ -24,12 +24,12 @@
   "Wednesday: 10:00 AM – 7:00 PM",
   "Thursday: 10:00 AM – 7:00 PM",
   "Friday: 10:00 AM – 7:00 PM",
-  "Saturday: 10:00 AM – 3:00 PM",
+  "Saturday: Closed",
   "Sunday: Closed"
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention Mercedes oil leak and coolant repairs, spray paint and repair work, full servicing and a classic open-air workshop in Defu Lane.",
- "fetched_at": "2026-11-03",
+ "fetched_at": "2026-12-09",
  "place_id": "ChIJ-bSN1ssX2jER-SbNNJfI4WM",
  "source": "google_places"
 }

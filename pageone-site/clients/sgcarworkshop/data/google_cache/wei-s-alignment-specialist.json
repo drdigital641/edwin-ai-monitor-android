@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.8,
@@ -26,7 +26,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention wheel alignment and high-speed balancing, a Tesla Model Y with aftermarket suspension aligned, a car fixed after failing alignment at inspection, test drives after the work and modern equipment.",
- "fetched_at": "2026-11-10",
+ "fetched_at": "2026-12-09",
  "place_id": "ChIJ7_dB_G4X2jER5YvIbTTV8ek",
  "source": "google_places"
 }

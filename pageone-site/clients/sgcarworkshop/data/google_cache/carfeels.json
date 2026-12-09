@@ -4,8 +4,8 @@
  "types": [
   "car_repair",
   "auto_parts_store",
-  "service",
   "point_of_interest",
+  "service",
   "store",
   "establishment"
  ],
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention an emergency wheel and jerking problem sorted, a gearbox fixed with clear options and no pushing, a brake noise solved in one visit after other shops could not, and detailed servicing checks.",
- "fetched_at": "2026-11-10",
+ "fetched_at": "2026-12-09",
  "place_id": "ChIJgbMXcSMX2jERfG-0SSZAfVI",
  "source": "google_places"
 }

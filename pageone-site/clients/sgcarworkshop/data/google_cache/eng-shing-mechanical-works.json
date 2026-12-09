@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.6,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention servicing after the agent warranty ended, a car grille replaced efficiently, checks and servicing on a BMW F10, regulars of more than a decade and advance booking advised.",
- "fetched_at": "2026-11-10",
+ "fetched_at": "2026-12-09",
  "place_id": "ChIJy6OYeQAP2jER8wywCdauGUs",
  "source": "google_places"
 }

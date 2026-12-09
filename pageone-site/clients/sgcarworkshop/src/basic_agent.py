@@ -421,8 +421,10 @@ def refresh_cache(a, key):
         c['weekdayDescriptions'] = (g.get('regularOpeningHours') or {}).get('weekdayDescriptions')
         c['fetched_at'] = TODAY; c['source'] = 'google_places'
         jsave('google_cache/%s.json' % slug, c)
-        r = json.load(open(os.path.join(DATA, 'workshops', slug + '.json')))
-        sync_rating(r, c)
+        rp = os.path.join(DATA, 'workshops', slug + '.json')
+        if not os.path.exists(rp): rp = os.path.join(DATA, 'listings', slug + '.json')   # Featured listings (hon-win-motor etc.) live in data/listings
+        r = json.load(open(rp)) if os.path.exists(rp) else {}
+        if r.get('slug') and os.path.dirname(rp).endswith('workshops'): sync_rating(r, c)
         gm = re.sub(r'\D', '', g.get('internationalPhoneNumber', '')); gm = '+' + gm if gm else ''
         note = []
         if g.get('businessStatus') != 'OPERATIONAL': note.append('Google status %s (listing kept, report only)' % g.get('businessStatus'))

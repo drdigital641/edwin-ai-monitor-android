@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "pit-stop-car-spray-painting",
+ "place_id": "ChIJ20ST4wYT2jERnr0Rb462kTI",
+ "place_id_checked_at": "2026-12-09",
+ "name": "Pit Stop Car Spray Painting",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-09",
+ "address": {
+  "block": "",
+  "street": "12 Aljunied Rd, #06-01H KH Plaza @ Aljunied",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "389801",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-09",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6584813970",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-09"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-09"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-09",
+ "last_verified_at": "2026-12-09",
+ "collector_version": "agent-v5",
+ "estate": "macpherson-road",
+ "planning_area": "Geylang",
+ "region": "central",
+ "lat": 1.3137206,
+ "lng": 103.8821964,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-09",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": null,
+  "count": null,
+  "checked": "2026-12-09",
+  "source": "Google Places",
+  "source_date": "2026-12-09"
+ }
+}

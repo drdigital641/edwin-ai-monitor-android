@@ -7,7 +7,7 @@
   "point_of_interest",
   "establishment"
  ],
- "rating": 5,
+ "rating": 4.9,
  "userRatingCount": 30,
  "websiteUri": null,
  "paymentOptions": {
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention years of looking after several family cars, creative repair solutions, clear explanations, servicing and advice that makes the spend worthwhile.",
- "fetched_at": "2026-11-10",
+ "fetched_at": "2026-12-09",
  "place_id": "ChIJqTSLvCQX2jERdlkf7YGzvIM",
  "source": "google_places"
 }

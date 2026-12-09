@@ -4,13 +4,13 @@
  "types": [
   "car_repair",
   "auto_parts_store",
-  "service",
   "point_of_interest",
+  "service",
   "store",
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 23,
+ "userRatingCount": 24,
  "websiteUri": "https://revu.website/164153",
  "paymentOptions": {
   "acceptsDebitCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention diagnostic-based repairs with no pushing, transparent and fair pricing, continental cars looked after over the years and car rental as well as servicing.",
- "fetched_at": "2026-11-10",
+ "fetched_at": "2026-12-09",
  "place_id": "ChIJM-uGffMX2jERu_Jw61rFKvI",
  "source": "google_places"
 }

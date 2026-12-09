@@ -1,0 +1,32 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "chauffeur_service",
+  "car_repair",
+  "transportation_service",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 4.7,
+ "userRatingCount": 3,
+ "websiteUri": null,
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 9:00 AM – 6:00 PM",
+  "Tuesday: 9:00 AM – 6:00 PM",
+  "Wednesday: 9:00 AM – 6:00 PM",
+  "Thursday: 9:00 AM – 6:00 PM",
+  "Friday: 9:00 AM – 6:00 PM",
+  "Saturday: 9:00 AM – 6:00 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 3,
+ "review_themes": "Customers on Google Maps mention neat spray paint work, a fast turnaround and fair prices.",
+ "fetched_at": "2026-12-09",
+ "place_id": "ChIJ_8YZtGsF2jERpGOPfoo50WI",
+ "source": "google_places"
+}

@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 112,
+ "userRatingCount": 114,
  "websiteUri": "https://tecauto.co/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a complex Audi A3 electrical fault with warning lights and a stuck gearbox fixed, tuning and servicing, a side mirror bracket repair, clear explanations before work starts and transparent pricing.",
- "fetched_at": "2026-11-10",
+ "fetched_at": "2026-12-09",
  "place_id": "ChIJCbm5czIR2jERNemKj_uxllU",
  "source": "google_places"
 }

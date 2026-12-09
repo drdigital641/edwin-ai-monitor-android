@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.9,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention quick, clear replies, accident repairs, a bumper fixed in minutes for a regular customer, transparent quotes well below agent prices, a wash and interior clean after the job and car delivery to the workplace.",
- "fetched_at": "2026-11-10",
+ "fetched_at": "2026-12-09",
  "place_id": "ChIJa7YnBiQX2jERajhQVU98bes",
  "source": "google_places"
 }

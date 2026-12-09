@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.5,
- "userRatingCount": 447,
+ "userRatingCount": 462,
  "websiteUri": "https://carro.co/sg/en/carro-care",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention absorber replacement at a competitive price, patient technicians who explain the issues, servicing with extra parts handled smoothly, a neat and clean workshop and an air-conditioned customer lounge.",
- "fetched_at": "2026-11-10",
+ "fetched_at": "2026-12-09",
  "place_id": "ChIJR_XmhGEX2jERBwP7imsUM20",
  "source": "google_places"
 }

@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
- "rating": 4.9,
- "userRatingCount": 176,
+ "rating": 5,
+ "userRatingCount": 191,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention thorough checks with clear explanations of what is needed and what can wait, no hard selling, reasonable pricing and a quick van battery replacement with advice on battery life.",
- "fetched_at": "2026-11-10",
+ "fetched_at": "2026-12-09",
  "place_id": "ChIJszJ3l0kX2jERqnXTAsfHHj0",
  "source": "google_places"
 }

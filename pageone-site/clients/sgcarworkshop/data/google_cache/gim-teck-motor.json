@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.8,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention routine servicing, brake pad changes, a bonnet insignia fixed promptly, confirmation before any work starts and advice not to replace parts that are not worn.",
- "fetched_at": "2026-11-10",
+ "fetched_at": "2026-12-09",
  "place_id": "ChIJ7dIYmSQX2jERI-2ka3fEYxk",
  "source": "google_places"
 }

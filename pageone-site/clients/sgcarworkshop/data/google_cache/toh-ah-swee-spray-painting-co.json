@@ -1,0 +1,30 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 4.7,
+ "userRatingCount": 78,
+ "websiteUri": "https://revu.website/164174",
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 8:30 AM – 6:30 PM",
+  "Tuesday: 8:30 AM – 6:30 PM",
+  "Wednesday: 8:30 AM – 6:30 PM",
+  "Thursday: 8:30 AM – 6:30 PM",
+  "Friday: 8:30 AM – 6:30 PM",
+  "Saturday: 8:30 AM – 1:00 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 5,
+ "review_themes": "Customers on Google Maps mention a clean finish on scratch and dent repairs, a quote before work starts, short downtime (often next day) and fair prices.",
+ "fetched_at": "2026-12-09",
+ "place_id": "ChIJz9Ez9lwS2jER1sTb6WZlHZo",
+ "source": "google_places"
+}

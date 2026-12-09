@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "sprayboxx",
+ "place_id": "ChIJ3WUB648X2jEReiYnBw7nPoc",
+ "place_id_checked_at": "2026-12-09",
+ "name": "SprayBoxx",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-09",
+ "address": {
+  "block": "",
+  "street": "10 Ang Mo Kio Industrial Park 2A #04-18, AMK Autopoint",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "568047",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-09",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6598896985",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-09"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-09"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-09",
+ "last_verified_at": "2026-12-09",
+ "collector_version": "agent-v5",
+ "estate": "amk-industrial-park-2",
+ "planning_area": "Ang Mo Kio",
+ "region": "north-east",
+ "lat": 1.3770706,
+ "lng": 103.8690919,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-09",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 4.6,
+  "count": 30,
+  "checked": "2026-12-09",
+  "source": "Google Places",
+  "source_date": "2026-12-09"
+ }
+}

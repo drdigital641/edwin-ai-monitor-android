@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 257,
+ "userRatingCount": 258,
  "websiteUri": "http://bmstuning.sg/",
  "paymentOptions": {
   "acceptsNfc": true
@@ -26,7 +26,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention ECU tuning and re-tunes that make cars smoother and more responsive, gains even on small naturally aspirated engines such as a Honda Vezel, and a friendly boss who explains the options.",
- "fetched_at": "2026-11-10",
+ "fetched_at": "2026-12-09",
  "place_id": "ChIJxXpu2VgW2jERqU1kTgfYhn8",
  "source": "google_places"
 }
