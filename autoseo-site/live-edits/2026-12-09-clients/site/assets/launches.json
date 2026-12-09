@@ -1,0 +1,383 @@
+{
+  "note": "Newest launch shows as the 'Just launched' card on the homepages for 30 days. Only sites already live and listed on /clients/.",
+  "launches": [
+    {
+      "id": "protoolsgroup-2026-12-09",
+      "name": "Pro Tools Group",
+      "url": "https://protoolsgroup.my/",
+      "host": "protoolsgroup.my",
+      "image": "https://protoolsgroup.my/og.jpg",
+      "launched": "2026-12-09",
+      "trade": {
+        "en": "workshop equipment supplier",
+        "ms": "pembekal peralatan bengkel",
+        "zh": "修车厂设备供应商"
+      },
+      "line": {
+        "en": "Car lifts and workshop equipment, Bukit Mertajam, Penang",
+        "ms": "Lif kereta dan peralatan bengkel, Bukit Mertajam, Pulau Pinang",
+        "zh": "槟城大山脚汽车升降机与修车厂设备"
+      }
+    },
+    {
+      "id": "carhubppf-2026-12-09",
+      "name": "Car Hub PPF",
+      "url": "https://carhubppf.my/",
+      "host": "carhubppf.my",
+      "image": "https://carhubppf.my/og.jpg",
+      "launched": "2026-12-09",
+      "trade": {
+        "en": "PPF and detailing shop",
+        "ms": "kedai PPF dan detailing",
+        "zh": "汽车美容与贴膜店"
+      },
+      "line": {
+        "en": "PPF, car wraps and window tint, Kuching, Sarawak",
+        "ms": "PPF, balutan kereta dan tint tingkap, Kuching, Sarawak",
+        "zh": "砂拉越古晋 PPF 漆面保护膜、改色膜与隔热膜"
+      }
+    },
+    {
+      "id": "europerformance-2026-12-08",
+      "name": "Euro Performance Automotive",
+      "url": "https://europerformance.my/",
+      "host": "europerformance.my",
+      "image": "https://europerformance.my/og.jpg",
+      "launched": "2026-12-08",
+      "trade": {
+        "en": "car workshop",
+        "ms": "bengkel kereta",
+        "zh": "修车厂"
+      },
+      "line": {
+        "en": "German car repair and performance upgrades, Bandar Jaya Putra, Johor Bahru",
+        "ms": "Pembaikan kereta Jerman dan naik taraf prestasi, Bandar Jaya Putra, Johor Bahru",
+        "zh": "新山 Bandar Jaya Putra 德国车维修与性能改装"
+      }
+    },
+    {
+      "id": "gwmotornparts-2026-12-06",
+      "name": "GW Motor n Parts",
+      "url": "https://gwmotornparts.my/",
+      "host": "gwmotornparts.my",
+      "image": "https://gwmotornparts.my/media/img/og.jpg",
+      "launched": "2026-12-06",
+      "trade": {
+        "en": "tyre shop",
+        "ms": "kedai tayar",
+        "zh": "轮胎店"
+      },
+      "line": {
+        "en": "Tyres, alignment and car repair, Matang and Kuching, Sarawak",
+        "ms": "Tayar, penjajaran dan pembaikan kereta, Matang dan Kuching, Sarawak",
+        "zh": "砂拉越古晋与马当轮胎、四轮定位与汽车维修"
+      }
+    },
+    {
+      "id": "gprocarservice-2026-12-05",
+      "name": "G Pro Car Service Center",
+      "url": "https://gprocarservice.my/",
+      "host": "gprocarservice.my",
+      "image": "/assets/clients/gpro-car-service.webp",
+      "launched": "2026-12-05",
+      "trade": {
+        "en": "car workshop",
+        "ms": "bengkel kereta",
+        "zh": "修车厂"
+      },
+      "line": {
+        "en": "Car service and repair by appointment, Bandar Uda Utama, Johor Bahru",
+        "ms": "Servis dan pembaikan kereta melalui temu janji, Bandar Uda Utama, Johor Bahru",
+        "zh": "新山 Bandar Uda Utama 预约制汽车保养与维修"
+      }
+    },
+    {
+      "id": "mbddiagnosis-2026-12-05",
+      "name": "MBD Diagnosis Automotive Care",
+      "url": "https://mbddiagnosis.my/",
+      "host": "mbddiagnosis.my",
+      "image": "/assets/clients/mbd-diagnosis.webp",
+      "launched": "2026-12-05",
+      "trade": {
+        "en": "car workshop",
+        "ms": "bengkel kereta",
+        "zh": "修车厂"
+      },
+      "line": {
+        "en": "Mercedes-Benz specialist workshop, Shah Alam, Selangor",
+        "ms": "Bengkel pakar Mercedes-Benz, Shah Alam, Selangor",
+        "zh": "雪兰莪莎阿南奔驰专门修车厂"
+      }
+    },
+    {
+      "id": "maysincarauto-2026-12-05",
+      "name": "May Sin Car Auto Service",
+      "url": "https://maysincarauto.my/",
+      "host": "maysincarauto.my",
+      "image": "/assets/clients/may-sin-car-auto.webp",
+      "launched": "2026-12-05",
+      "trade": {
+        "en": "car workshop",
+        "ms": "bengkel kereta",
+        "zh": "修车厂"
+      },
+      "line": {
+        "en": "Mobile lorry repair and car servicing, Tampoi, Johor Bahru",
+        "ms": "Pembaikan lori di lokasi dan servis kereta, Tampoi, Johor Bahru",
+        "zh": "新山淡杯罗里上门维修与汽车保养"
+      }
+    },
+    {
+      "id": "mrsmartkey-2026-12-04",
+      "name": "MR SMART KEY",
+      "url": "https://mrsmartkey.com/",
+      "host": "mrsmartkey.com",
+      "image": "/assets/clients/mr-smart-key.webp",
+      "launched": "2026-12-04",
+      "trade": {
+        "en": "car key specialist",
+        "ms": "pakar kunci kereta",
+        "zh": "汽车钥匙专门店"
+      },
+      "line": {
+        "en": "Smart key duplication and programming, Skudai, Johor Bahru",
+        "ms": "Pendua dan pengaturcaraan kunci pintar, Skudai, Johor Bahru",
+        "zh": "新山士姑来智能钥匙复制与编程"
+      }
+    },
+    {
+      "id": "superrichauto-2026-12-03",
+      "name": "Super Rich Auto",
+      "url": "https://superrichauto.my/",
+      "host": "superrichauto.my",
+      "image": "/assets/clients/super-rich-auto.webp",
+      "launched": "2026-12-03",
+      "trade": {
+        "en": "gearbox specialist",
+        "ms": "pakar gearbox",
+        "zh": "变速箱专门店"
+      },
+      "line": {
+        "en": "Auto gearbox repair and gearbox parts, Taman Seri Austin, Johor Bahru",
+        "ms": "Pembaikan gearbox auto dan alat ganti gearbox, Taman Seri Austin, Johor Bahru",
+        "zh": "新山 Taman Seri Austin 自动变速箱维修与零件"
+      }
+    },
+    {
+      "id": "zxauto-2026-12-03",
+      "name": "ZX Auto Care",
+      "url": "https://zxauto.my/",
+      "host": "zxauto.my",
+      "image": "/assets/clients/zx-auto-care.webp",
+      "launched": "2026-12-03",
+      "trade": {
+        "en": "car workshop",
+        "ms": "bengkel kereta",
+        "zh": "修车厂"
+      },
+      "line": {
+        "en": "Continental and Japanese car workshop, Skudai, Johor Bahru",
+        "ms": "Bengkel kereta kontinental dan Jepun, Skudai, Johor Bahru",
+        "zh": "新山士姑来欧洲车与日本车修车厂"
+      }
+    },
+    {
+      "id": "tnnauto-2026-12-03",
+      "name": "T&N Auto Transmission Rebuilt",
+      "url": "https://tnnauto.my/",
+      "host": "tnnauto.my",
+      "image": "https://tnnauto.my/og.jpg",
+      "launched": "2026-12-03",
+      "trade": {
+        "en": "gearbox specialist",
+        "ms": "pakar gearbox",
+        "zh": "变速箱专门店"
+      },
+      "line": {
+        "en": "Automatic transmission rebuild, Mount Austin, Johor Bahru",
+        "ms": "Baik pulih transmisi automatik, Mount Austin, Johor Bahru",
+        "zh": "新山 Mount Austin 自动变速箱翻新"
+      }
+    },
+    {
+      "id": "zats-2026-11-30",
+      "name": "ZENITH Advanced Technical Solutions (ZATS)",
+      "url": "https://zats.my/",
+      "host": "zats.my",
+      "image": "https://zats.my/images/og.jpg?v=1",
+      "launched": "2026-11-30",
+      "trade": {
+        "en": "car workshop",
+        "ms": "bengkel kereta",
+        "zh": "修车厂"
+      },
+      "line": {
+        "en": "ECU, ABS module and wiring repair, Kuching, Sarawak",
+        "ms": "Pembaikan ECU, modul ABS dan pendawaian, Kuching, Sarawak",
+        "zh": "砂拉越古晋 ECU、ABS 模块与线路维修"
+      }
+    },
+    {
+      "id": "ltautomart-2026-11-30",
+      "name": "LT Automart",
+      "url": "https://ltautomart.my/",
+      "host": "ltautomart.my",
+      "image": "https://ltautomart.my/media/og.jpg",
+      "launched": "2026-11-30",
+      "trade": {
+        "en": "car accessories shop",
+        "ms": "kedai aksesori kereta",
+        "zh": "汽车配件店"
+      },
+      "line": {
+        "en": "Car accessories, audio and MPV upgrades, Taman Century, Johor Bahru",
+        "ms": "Aksesori kereta, audio dan naik taraf MPV, Taman Century, Johor Bahru",
+        "zh": "新山 Taman Century 汽车配件、音响与 MPV 改装"
+      }
+    },
+    {
+      "id": "gphfood-2026-11-30",
+      "name": "LNP Pontian Flavor",
+      "url": "https://gphfood.my/",
+      "host": "gphfood.my",
+      "image": "https://gphfood.my/img/og-gphfood-1200x630.jpg",
+      "launched": "2026-11-30",
+      "trade": {
+        "en": "local business",
+        "ms": "perniagaan tempatan",
+        "zh": "本地商家"
+      },
+      "line": {
+        "en": "Pontian-style bak kut teh restaurant, Pulai Mutiara, Johor",
+        "ms": "Restoran bak kut teh gaya Pontian, Pulai Mutiara, Johor",
+        "zh": "柔佛 Pulai Mutiara 笨珍风味肉骨茶餐馆"
+      }
+    },
+    {
+      "id": "biyhomestore-2026-11-27",
+      "name": "BIY Home Store",
+      "url": "https://www.biyhomestore.com/",
+      "host": "www.biyhomestore.com",
+      "image": "https://www.biyhomestore.com/images/og.jpg",
+      "launched": "2026-11-27",
+      "trade": {
+        "en": "local business",
+        "ms": "perniagaan tempatan",
+        "zh": "本地商家"
+      },
+      "line": {
+        "en": "Hardware and home improvement store, Kota Tinggi, Johor",
+        "ms": "Kedai perkakasan dan barangan rumah, Kota Tinggi, Johor",
+        "zh": "柔佛哥打丁宜五金与家居用品店"
+      }
+    },
+    {
+      "id": "khdiesel-2026-11-23",
+      "name": "KH Diesel Fuel Pump",
+      "url": "https://khdieselfuelpump.my/",
+      "host": "khdieselfuelpump.my",
+      "image": "https://khdieselfuelpump.my/images/og/og-kh-diesel-1200x630.jpg",
+      "launched": "2026-11-23",
+      "trade": {
+        "en": "car workshop",
+        "ms": "bengkel kereta",
+        "zh": "修车厂"
+      },
+      "line": {
+        "en": "Diesel fuel pump, injector and turbo repair, Bintulu, Sarawak",
+        "ms": "Pembaikan pam bahan api diesel, injektor dan turbo, Bintulu, Sarawak",
+        "zh": "砂拉越民都鲁柴油泵、喷油嘴与涡轮维修"
+      }
+    },
+    {
+      "id": "sheng-heng-auto-2026-11-25",
+      "name": "Sheng Heng Auto Service Centre",
+      "url": "https://shenghengauto.my/",
+      "host": "shenghengauto.my",
+      "image": "/assets/clients/sheng-heng-auto.webp",
+      "launched": "2026-11-25",
+      "trade": {
+        "en": "car workshop",
+        "ms": "bengkel kereta",
+        "zh": "修车厂"
+      },
+      "line": {
+        "en": "Car workshop in Skudai, Johor",
+        "ms": "Bengkel kereta di Skudai, Johor",
+        "zh": "柔佛士姑来修车厂"
+      }
+    },
+    {
+      "id": "sp-precision-parts-2026-11-22",
+      "name": "S & P Precision Parts",
+      "url": "https://spprecisionparts.my/",
+      "host": "spprecisionparts.my",
+      "image": "/assets/clients/sp-precision-parts.webp",
+      "launched": "2026-11-22",
+      "trade": {
+        "en": "brake parts supplier",
+        "ms": "pembekal alat ganti brek",
+        "zh": "刹车配件供应商"
+      },
+      "line": {
+        "en": "Monaer brake parts supplier, Skudai, Johor",
+        "ms": "Pembekal alat ganti brek Monaer, Skudai, Johor",
+        "zh": "柔佛士姑来 Monaer 刹车配件供应商"
+      }
+    },
+    {
+      "id": "overseas-tyre-2026-11-21",
+      "name": "Overseas Tyre And Services",
+      "url": "https://overseastyre.my/",
+      "host": "overseastyre.my",
+      "image": "/assets/clients/overseas-tyre.webp",
+      "launched": "2026-11-21",
+      "trade": {
+        "en": "tyre shop",
+        "ms": "kedai tayar",
+        "zh": "轮胎店"
+      },
+      "line": {
+        "en": "Michelin tyre shop and car service, Bukit Indah, Johor Bahru",
+        "ms": "Kedai tayar Michelin dan servis kereta, Bukit Indah, Johor Bahru",
+        "zh": "新山武吉英达米其林轮胎店与汽车保养"
+      }
+    },
+    {
+      "id": "rasa-sayang-2026-11-20",
+      "name": "Rasa Sayang Automotive",
+      "url": "https://rasasayangautomotive.com/",
+      "host": "rasasayangautomotive.com",
+      "image": "/assets/clients/rasa-sayang.webp",
+      "launched": "2026-11-20",
+      "trade": {
+        "en": "hybrid, EV and supercar workshop",
+        "ms": "bengkel hibrid, EV dan superkar",
+        "zh": "混合动力、电动车与超跑维修厂"
+      },
+      "line": {
+        "en": "Hybrid, EV and supercar repair, Shah Alam",
+        "ms": "Pembaikan hibrid, EV dan superkar, Shah Alam",
+        "zh": "莎阿南混合动力车、电动车与超跑维修"
+      }
+    },
+    {
+      "id": "benz-world-2026-11-14",
+      "name": "Benz World",
+      "url": "https://benzworld.my/",
+      "host": "benzworld.my",
+      "image": "/assets/clients/benz-world.webp",
+      "launched": "2026-11-14",
+      "trade": {
+        "en": "car workshop",
+        "ms": "bengkel kereta",
+        "zh": "汽车维修厂"
+      },
+      "line": {
+        "en": "Mercedes and BMW workshop, Johor Bahru",
+        "ms": "Bengkel Mercedes dan BMW, Johor Bahru",
+        "zh": "新山百万镇奔驰与宝马修车厂"
+      }
+    }
+  ]
+}
