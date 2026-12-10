@@ -10,6 +10,16 @@ BAN = re.compile(r"\b(" + '|'.join(__import__('json').load(open(os.path.join(os.
 bad = 0
 from html import unescape as html_unescape
 
+
+_RP = []
+def _refresh_paused():
+    """Edwin 11 Dec 2026: refresh-cache is paused until every grid square x query is swept once; stale caches are then a warning, not a fail."""
+    if not _RP:
+        try:
+            import basic_agent as _B; _RP.append(_B.sweep_squares_left() > 0)
+        except Exception: _RP.append(False)
+    return _RP[0]
+
 # Edwin 3 Nov 2026 (PERMANENT): listings use the exact Google Business Profile name, so a workshop's own name
 # (e.g. "Best Auto Service @ Toh Guan") is masked before the wording checks; our own copy is still checked.
 class _NameMasked:
@@ -171,7 +181,9 @@ for e in ENTRIES:
             if not gc or gc.get('source') != 'google_places' or not gc.get('fetched_at'): print('PILOT google section needs a google_places cache with fetched_at', e['slug']); bad += 1
             else:
                 import datetime as _dt
-                if (_dt.date.today() - _dt.date.fromisoformat(gc['fetched_at'])).days > 30: print('PILOT google cache older than 30 days', e['slug']); bad += 1
+                if (_dt.date.today() - _dt.date.fromisoformat(gc['fetched_at'])).days > 30:
+                    if _refresh_paused(): print('WARN google cache older than 30 days (refresh paused until the whole-SG sweep is done, Edwin 11 Dec 2026)', e['slug'])
+                    else: print('PILOT google cache older than 30 days', e['slug']); bad += 1
                 if 'Google Maps' not in gtxt: print('PILOT google section lacks attribution', e['slug']); bad += 1
                 _hero = re.search(r'<p class="rtg"><b>([0-9.]+)</b> \(([\d,]+)\+? Google rating', pg)
                 if gc.get('rating') and gc.get('userRatingCount') and (not _hero or _hero.group(1) != '%.1f' % float(gc['rating']) or _hero.group(2) != format(gc['userRatingCount'], ',')): print('PILOT hero rating does not match cache', e['slug']); bad += 1

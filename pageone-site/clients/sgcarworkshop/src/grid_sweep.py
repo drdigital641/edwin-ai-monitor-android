@@ -12,7 +12,7 @@ How it works:
   * data/sweep_grid.json logs each square: when swept, how many listings, how many new. A square is due again after --recheck-days (default 90).
   * Order: squares with the most listed workshops first (industrial estates), then the rest.
 
-    PLACES_SERVER_KEY=... python3 grid_sweep.py run --max-paid 20 [--max-free 300] [--recheck-days 90]
+    PLACES_SERVER_KEY=... python3 grid_sweep.py run [--max-paid N, clamped to basic_agent.night_sweep_paid() = paced daily share, Edwin 11 Dec 2026] [--max-free 300] [--recheck-days 90]
     python3 grid_sweep.py status            # no Google calls: coverage and yield so far
 Cards are still built only from data/candidate_queue.json via enrich-queue (Google is the source of truth).
 
@@ -171,7 +171,7 @@ def run(a, key):
                 for p in hit: seen.setdefault(p, ['known', today, c])   # listed in the free step but not reached: keep as known
             cell['ne_checked'] = today
     B.jsave('sweep_grid.json', g); B.jsave('seen_places.json', seen); B.jsave('candidate_queue.json', q); B.jsave('usage.json', u)
-    st['queue_size'] = len(q); st['nights_of_supply'] = round(len(q) / 22.0, 1)
+    st['queue_size'] = len(q); st['nights_of_supply'] = round(len(q) / max(1, B.night_card_limit()), 1)
     st['squares_still_due'] = {qq: sum(1 for c in g.values() if due(c, a.recheck_days, qq)) for qq in queries}
     st['old_not_eligible_left'] = sum(1 for v in seen.values() if v and v[0] == 'not_eligible')
     print(json.dumps(st, indent=1, ensure_ascii=False))
@@ -203,7 +203,7 @@ def status(a):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('cmd', choices=['run', 'status', 'yield'])
     ap.add_argument('--queries', default=''); ap.add_argument('--squares', type=int, default=10); ap.add_argument('--no-recheck-old', action='store_true')
-    ap.add_argument('--max-paid', type=int, default=20); ap.add_argument('--max-free', type=int, default=300); ap.add_argument('--recheck-days', type=int, default=90)
+    ap.add_argument('--max-paid', type=int, default=100); ap.add_argument('--max-free', type=int, default=600); ap.add_argument('--recheck-days', type=int, default=90)
     a = ap.parse_args()
     if a.cmd == 'status': status(a)
     else:

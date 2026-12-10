@@ -56,11 +56,17 @@ def usage_today():
 
 # ZERO EXTRA SPEND (Edwin, 6 Nov 2026 8:24am SGT): stay inside Google's free monthly caps (about 1000 per billable SKU), target $0 on
 # Cloud Billing. Soft ceiling 800 calls per billable SKU per month: Text Search Enterprise (paid searches) and Place Details
-# Enterprise + Atmosphere. IDs-only Text Search (Essentials) is free and not counted. Nightly caps: grid sweep --max-paid 20,
-# enrich-queue --limit 22 in Nov 2026 and 25 from Dec, HARD_CAP 100 Details a day; one Places-heavy sweep per Google day.
+# Enterprise + Atmosphere. IDs-only Text Search (Essentials) is free and not counted. Nightly caps: until 10 Dec 2026 fixed (grid sweep
+# --max-paid 20, enrich-queue 22 Nov / 25 Dec); from 11 Dec 2026 PACED (below). HARD_CAP 100 Details a day; one Places-heavy sweep per Google day.
 # Never raise these caps, never enable paid overage or buy quota without Edwin's own-words OK via Website Manager.
+# PACING (Edwin 11 Dec 2026, own words: "I felt the left usage is wasted ... sweep more cards per night while not crossing the limits"):
+# the fixed nightly caps (sweep 20, cards 25) are replaced by an even split of what is left this month. Each Google day gets
+# (PACE_TARGET - month-to-date before today) // Google days left in the month, so the free calls are spent evenly to month end,
+# a quiet night's leftover moves to later nights, and the plan stops 30 under the 800 soft ceiling (gcall still hard-stops at 800).
 MONTHLY_SOFT_CAP = 800
-NIGHT_SWEEP_MAX_PAID = 20
+PACE_TARGET = 770
+PACE_MAX = {'text': 60, 'details': 100}   # per Google day, whatever the pace says
+NIGHT_SWEEP_MAX_PAID = 20                 # old fixed cap, kept for reference only
 _RUN = {'text': 0, 'details': 0}   # calls made in this process (usage.json is saved at the end of a run)
 
 
@@ -68,15 +74,42 @@ _RUN = {'text': 0, 'details': 0}   # calls made in this process (usage.json is s
 NIGHT_OVERRIDES = {'2026-11-06': {'cards': 40, 'sweep_paid': 36}}
 
 
+def google_days_left(day=None):
+    """Google days (09:00 UTC windows) from day to the end of its month, day included. The 1am SGT run of 1 Jan is Google day 31 Dec."""
+    d = dt.date.fromisoformat(day or TODAY); nxt = (d.replace(day=28) + dt.timedelta(days=4)).replace(day=1)
+    return (nxt - d).days
+
+
+def mtd_before_today(sku):
+    """Billable calls this month on Google days before today (data/usage.json), so tonight's own calls never shrink tonight's pace."""
+    t = 0
+    for k, v in jload('usage.json', {}).items():
+        if k.startswith(TODAY[:7]) and k < TODAY:
+            t += (v.get('text_search', 0) + v.get('sweep_calls', 0)) if sku == 'text' else v.get('details', 0)
+    return t
+
+
+def paced_allowance(sku):
+    """Calls allowed this Google day for sku ('text' or 'details'): even split of PACE_TARGET - MTD over the days left (Edwin 11 Dec 2026)."""
+    return max(0, min(PACE_MAX[sku], (PACE_TARGET - mtd_before_today(sku)) // google_days_left()))
+
+
 def night_card_limit():
     o = NIGHT_OVERRIDES.get(TODAY)
     if o: return o['cards']
-    return 22 if TODAY < '2026-12-01' else 25
+    return paced_allowance('details')
 
 
 def night_sweep_paid():
     o = NIGHT_OVERRIDES.get(TODAY)
-    return o['sweep_paid'] if o else NIGHT_SWEEP_MAX_PAID
+    return o['sweep_paid'] if o else paced_allowance('text')
+
+
+def sweep_squares_left():
+    """Grid squares x queries never swept yet (whole-Singapore first pass). 0 = the sweep has covered all Singapore for every query."""
+    import grid_sweep as G
+    g, _ = G.load(); qs = [G.QUERY] + G.EXTRA_QUERIES
+    return sum(1 for c in g.values() if not c.get('split') for q in qs if not G.qstate(c, q).get('swept'))
 
 
 def month_totals(month=None):
@@ -402,6 +435,10 @@ def refresh_cache(a, key):
     """Cache refresh (Edwin 4 Dec 2026): ONE Place Details call per slug (no reviews), oldest google_cache first. Updates only the cached
     Google fields + fetched_at; review_count_seen / review_themes, the record, status, mobile and pin are never touched, and no listing
     is dropped or hidden. A closed or changed-mobile result is only reported. Stops at the daily HARD_CAP and (in gcall) the monthly soft cap."""
+    left = sweep_squares_left()
+    if left and not a.edwin_ok:
+        sys.exit('SKIP refresh-cache (Edwin 11 Dec 2026: no refresh of old Google caches until the sweep covers all Singapore): %d square x query sweeps still to do. '
+                 'Details budget goes to new cards. Pass --edwin-ok only on Edwin\'s own words.' % left)
     u, ut = usage_today(); cd = os.path.join(DATA, 'google_cache'); out = []
     slugs = [x for x in a.slugs.split(',') if x][:a.limit]
     for slug in slugs:
@@ -551,12 +588,12 @@ def main():
     qa = sub.add_parser('queue-add'); qa.add_argument('--json', required=True, help='JSON list of {name,address,postal,mobile}')
     sw = sub.add_parser('sweep'); sw.add_argument('--towns', required=True); sw.add_argument('--pages', type=int, default=3); sw.add_argument('--max-calls', type=int, default=6); sw.add_argument('--radius', type=int, default=2500)
     sub.add_parser('usage');
-    rc = sub.add_parser('refresh-cache'); rc.add_argument('--slugs', required=True); rc.add_argument('--limit', type=int, default=20)
-    eq = sub.add_parser('enrich-queue'); eq.add_argument('--limit', type=int, default=10); eq.add_argument('--raw-dir', required=True)
+    rc = sub.add_parser('refresh-cache'); rc.add_argument('--slugs', required=True); rc.add_argument('--limit', type=int, default=20); rc.add_argument('--edwin-ok', action='store_true')
+    eq = sub.add_parser('enrich-queue'); eq.add_argument('--limit', type=int, default=100); eq.add_argument('--raw-dir', required=True)
     en = sub.add_parser('enrich'); en.add_argument('--slugs', required=True); en.add_argument('--raw-dir', required=True)
     a = ap.parse_args()
     a.__dict__['place_id'] = a.__dict__.get('place_id'); a.__dict__['planning_area'] = a.__dict__.get('planning_area')
-    if a.cmd == 'usage': t = month_totals(); print(json.dumps({'month': TODAY[:7], 'text_search_enterprise': t['text'], 'place_details_enterprise_atmosphere': t['details'], 'ids_only_free': t['free_ids'], 'soft_cap_per_sku': MONTHLY_SOFT_CAP, 'night_card_limit': night_card_limit()}, indent=1)); return
+    if a.cmd == 'usage': t = month_totals(); print(json.dumps({'month': TODAY[:7], 'text_search_enterprise': t['text'], 'place_details_enterprise_atmosphere': t['details'], 'ids_only_free': t['free_ids'], 'soft_cap_per_sku': MONTHLY_SOFT_CAP, 'pace_target': PACE_TARGET, 'google_days_left': google_days_left(), 'night_card_limit': night_card_limit(), 'night_sweep_paid': night_sweep_paid(), 'sweep_squares_left': sweep_squares_left()}, indent=1)); return
     if a.cmd in ('discover', 'stage', 'screen', 'resume', 'daily'): sys.exit('Retired 3 Nov 2026 (rigid database rules): the workshop data holds only confirmed-mobile records. Candidates go in data/candidate_queue.json (queue-add) and are confirmed by enrich-queue at build time.')
     key = os.environ.get('PLACES_SERVER_KEY')
     if a.cmd in ('discover', 'screen', 'resume', 'closed', 'daily', 'enrich', 'queue-add', 'enrich-queue', 'sweep', 'refresh-cache') and not key: sys.exit('Set PLACES_SERVER_KEY in the environment (server key, Places API New only).')
