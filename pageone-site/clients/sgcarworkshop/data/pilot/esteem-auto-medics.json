@@ -1,0 +1,53 @@
+{
+ "lede": "Esteem Auto Medics is a car workshop at unit #01-14/15, 176 Sin Ming Drive, for servicing, accident repair, spray painting and paint protection film.",
+ "chips": [
+  "Servicing",
+  "Accident repair",
+  "Spray painting",
+  "PPF"
+ ],
+ "services": [
+  "Servicing and maintenance",
+  "Accident repair and insurance claims",
+  "Spray painting and colour change",
+  "Paint protection film (PPF)",
+  "Ceramic coating"
+ ],
+ "themes": "A customer on Google Maps mentions paint protection film that keeps the paint looking new through car washes.",
+ "faqs": [
+  [
+   "What does Esteem Auto Medics do?",
+   "Its website lists servicing, accident repair and insurance claims, spray painting and colour changes, paint protection film and coating."
+  ],
+  [
+   "Where is it?",
+   "Unit #01-14/15, 176 Sin Ming Drive."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing and its own website",
+ "stories": [],
+ "mentioned_services": [
+  "PPF",
+  "Spray painting",
+  "Accident repair",
+  "Servicing",
+  "Ceramic coating"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website and what customers describe on Google Maps. Ask the shop for its full list.",
+ "specialties": [
+  "Paint protection film (PPF)",
+  "Accident repair and claims"
+ ],
+ "good_to_know": [
+  "Its website (checked December 2026) lists a 5-year warranty on its PPF packages, with front-end and full-body options.",
+  "Its website says owners can follow their car's repair progress online.",
+  "Its website says spray painting is done on its own spray floor, separate from the repair floor."
+ ],
+ "makes": [],
+ "makes_note": "Not listed. It works on all kinds of cars; ask the shop about yours."
+}

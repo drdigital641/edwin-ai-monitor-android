@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "csm-service-centre",
+ "place_id": "ChIJwWMjeMYX2jERbkgu3n_D1YM",
+ "place_id_checked_at": "2026-12-10",
+ "name": "CSM SERVICE CENTRE",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-10",
+ "address": {
+  "block": "",
+  "street": "176 Sin Ming Dr, Sin Ming Ave, autocity 575721",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "575721",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-10",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6586080938",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-10"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-10"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-10",
+ "last_verified_at": "2026-12-10",
+ "collector_version": "agent-v5",
+ "estate": "sin-ming-industrial-estate",
+ "planning_area": "Bishan",
+ "region": "central",
+ "lat": 1.3609036,
+ "lng": 103.8394938,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-10",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 5,
+  "count": 1,
+  "checked": "2026-12-10",
+  "source": "Google Places",
+  "source_date": "2026-12-10"
+ }
+}

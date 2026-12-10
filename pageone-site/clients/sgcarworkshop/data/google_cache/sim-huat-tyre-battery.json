@@ -1,0 +1,35 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "tire_shop",
+  "auto_parts_store",
+  "car_repair",
+  "store",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 4.9,
+ "userRatingCount": 112,
+ "websiteUri": "https://www.facebook.com/simhuattyre/",
+ "paymentOptions": {
+  "acceptsCreditCards": false
+ },
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 9:00 AM – 6:00 PM",
+  "Tuesday: 9:00 AM – 6:00 PM",
+  "Wednesday: 9:00 AM – 6:00 PM",
+  "Thursday: 9:00 AM – 6:00 PM",
+  "Friday: 9:00 AM – 6:00 PM",
+  "Saturday: 9:00 AM – 4:00 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 5,
+ "review_themes": "Customers on Google Maps mention careful wheel alignment set to how they drive, honest advice on tyre choice, fast service and reasonable prices.",
+ "fetched_at": "2026-12-10",
+ "place_id": "ChIJUZO-QWI82jERd6cWy08xsrE",
+ "source": "google_places"
+}

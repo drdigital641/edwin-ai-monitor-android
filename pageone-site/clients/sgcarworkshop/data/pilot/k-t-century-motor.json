@@ -1,0 +1,37 @@
+{
+ "lede": "K.T. Century Motor is a car repair workshop at unit #05-121, Enterprise Hub, 48 Toh Guan Road East.",
+ "chips": [
+  "Car repair"
+ ],
+ "services": [
+  "General servicing and repair",
+  "Engine and transmission mounts"
+ ],
+ "themes": "Customers on Google Maps mention professional work, good advice, fast service and value for money, including engine and transmission mount replacement.",
+ "faqs": [
+  [
+   "What does K.T. Century Motor do?",
+   "Google Maps lists it as a car repair workshop. Customers there describe regular servicing and engine and transmission mount replacement."
+  ],
+  [
+   "Where is it?",
+   "Unit #05-121, Enterprise Hub, 48 Toh Guan Road East."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Engine mount replacement",
+  "Transmission mount replacement",
+  "Servicing",
+  "Audi"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing and what customers describe there. Ask the shop for its full list.",
+ "makes": [],
+ "makes_note": "Not listed. A customer on Google Maps describes bringing an Audi for two years; ask the shop about your car."
+}

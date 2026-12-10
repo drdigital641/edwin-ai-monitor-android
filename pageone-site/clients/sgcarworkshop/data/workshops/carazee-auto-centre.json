@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "carazee-auto-centre",
+ "place_id": "ChIJlaFpLGER2jER9Fpqaifqs1A",
+ "place_id_checked_at": "2026-12-10",
+ "name": "Carazee Auto Centre",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-10",
+ "address": {
+  "block": "",
+  "street": "48 Toh Guan Rd E, #04-120/121 Enterprise Hub",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "608586",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-10",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6589385886",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-10"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-10"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-10",
+ "last_verified_at": "2026-12-10",
+ "collector_version": "agent-v5",
+ "hold_code": "duplicate",
+ "held_on": "2026-12-11",
+ "hold": "Held: details in the private hold notes.",
+ "estate": "toh-guan-enterprise-hub",
+ "region": "west",
+ "planning_area": "Jurong East"
+}

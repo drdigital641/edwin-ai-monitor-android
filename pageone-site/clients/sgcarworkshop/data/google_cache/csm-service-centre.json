@@ -1,0 +1,34 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 5,
+ "userRatingCount": 1,
+ "websiteUri": null,
+ "paymentOptions": {
+  "acceptsDebitCards": true,
+  "acceptsCashOnly": false,
+  "acceptsNfc": true
+ },
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 9:00 AM – 7:00 PM",
+  "Tuesday: 9:00 AM – 7:00 PM",
+  "Wednesday: 9:00 AM – 7:00 PM",
+  "Thursday: 9:00 AM – 7:00 PM",
+  "Friday: 9:00 AM – 7:00 PM",
+  "Saturday: 9:00 AM – 7:00 PM",
+  "Sunday: 10:00 AM – 7:00 PM"
+ ],
+ "review_count_seen": 1,
+ "review_themes": "A customer on Google Maps mentions a clear explanation of the problem, several tests to make sure the repair was thorough and a quick turnaround.",
+ "fetched_at": "2026-12-10",
+ "place_id": "ChIJwWMjeMYX2jERbkgu3n_D1YM",
+ "source": "google_places"
+}

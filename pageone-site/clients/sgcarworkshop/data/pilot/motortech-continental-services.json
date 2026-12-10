@@ -1,0 +1,38 @@
+{
+ "lede": "MOTORTECH CONTINENTAL SERVICES is a continental car workshop at unit #04-21, Premier @ Kaki Bukit, 8 Kaki Bukit Avenue 4.",
+ "chips": [
+  "Car repair",
+  "Continental cars"
+ ],
+ "services": [
+  "General servicing and repair",
+  "Engine repair",
+  "Gearbox repair"
+ ],
+ "themes": "A customer on Google Maps mentions experience with BMW engine and gearbox repair.",
+ "faqs": [
+  [
+   "What does MOTORTECH CONTINENTAL SERVICES do?",
+   "Google Maps lists it as a car repair workshop with continental in its name. A customer there mentions BMW engine and gearbox repair."
+  ],
+  [
+   "Where is it?",
+   "Unit #04-21, Premier @ Kaki Bukit, 8 Kaki Bukit Avenue 4."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "BMW",
+  "Engine repair",
+  "Gearbox repair"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing and what a customer describes there. Ask the shop for its full list.",
+ "makes": [],
+ "makes_note": "Not listed. A customer on Google Maps mentions BMW engine and gearbox work; ask the shop about your car."
+}

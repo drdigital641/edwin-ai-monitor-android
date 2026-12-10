@@ -39,6 +39,7 @@ https://sgcarworkshop.sg/areas/paya-ubi-industrial-park/
 https://sgcarworkshop.sg/areas/serangoon-garden-way/
 https://sgcarworkshop.sg/areas/sin-ming-bishan/
 https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/
+https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/car-detailing-coating/
 https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/gearbox-repair/
 https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/spray-painting-bodywork/
 https://sgcarworkshop.sg/areas/soon-lee-street-pioneer/
@@ -48,6 +49,7 @@ https://sgcarworkshop.sg/areas/tampines-north-drive-1/
 https://sgcarworkshop.sg/areas/tampines/
 https://sgcarworkshop.sg/areas/toa-payoh-industrial-park/
 https://sgcarworkshop.sg/areas/toh-guan-enterprise-hub/
+https://sgcarworkshop.sg/areas/toh-guan-enterprise-hub/gearbox-repair/
 https://sgcarworkshop.sg/areas/toh-guan-enterprise-hub/spray-painting-bodywork/
 https://sgcarworkshop.sg/areas/toh-guan-jurong-east/
 https://sgcarworkshop.sg/areas/tuas-industrial-area/
@@ -265,6 +267,7 @@ https://sgcarworkshop.sg/workshops/eng-seng-motor/
 https://sgcarworkshop.sg/workshops/eng-shing-mechanical-works/
 https://sgcarworkshop.sg/workshops/entrust-motorworks/
 https://sgcarworkshop.sg/workshops/era-auto/
+https://sgcarworkshop.sg/workshops/esteem-auto-medics/
 https://sgcarworkshop.sg/workshops/eunos-motor-service/
 https://sgcarworkshop.sg/workshops/euroauto-bodywerkz/
 https://sgcarworkshop.sg/workshops/euroauto-garage/
@@ -533,6 +536,7 @@ https://sgcarworkshop.sg/workshops/sg-car-services/
 https://sgcarworkshop.sg/workshops/sg-zoom-garage/
 https://sgcarworkshop.sg/workshops/shan-auto-services/
 https://sgcarworkshop.sg/workshops/shi-fu-automobile/
+https://sgcarworkshop.sg/workshops/sim-huat-tyre-battery/
 https://sgcarworkshop.sg/workshops/sin-heng-long-motor-work/
 https://sgcarworkshop.sg/workshops/sin-hwee-motor/
 https://sgcarworkshop.sg/workshops/sk-garage-motorsports/

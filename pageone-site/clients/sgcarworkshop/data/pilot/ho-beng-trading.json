@@ -1,0 +1,33 @@
+{
+ "lede": "Ho Beng Trading is a car workshop at unit #01-29, Block 3019A Ubi Road 1.",
+ "chips": [
+  "Car repair"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "themes": "Customers on Google Maps mention fast service and a good experience.",
+ "faqs": [
+  [
+   "What does Ho Beng Trading do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "Where is it?",
+   "Unit #01-29, Block 3019A Ubi Road 1."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Servicing"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing. Ask the shop for its full list.",
+ "makes": [],
+ "makes_note": "Not listed. It works on all kinds of cars; ask the shop about yours."
+}
