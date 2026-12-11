@@ -1,0 +1,24 @@
+name: Weekly site gate (GET-only)
+# Edwin 11 Dec 2026 guardrail: thin pages (Rule no. 1), FAQ visible Q&A, schema/entity, MY twins. A failed run = e-mail to the repo owner.
+on:
+  schedule:
+    - cron: '0 1 * * 1'   # Monday 09:00 SGT
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-39axzb]
+    paths: ['guardrails/*.py']
+permissions:
+  contents: write
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 guardrails/weekly_gate.py
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name 'github-actions'; git config user.email 'github-actions@users.noreply.github.com'
+          git add guardrails/out; git commit -qm 'Weekly site gate: results [skip ci]' || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin HEAD:"${GITHUB_REF_NAME}" && break; sleep 5; done
