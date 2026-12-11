@@ -1,0 +1,26 @@
+name: Thin fix mirror 11 Dec (GET-only)
+on:
+  push:
+    branches: [claude/project-thread-ngu4fm]
+    paths: ['thinfix-1211/hosts.txt', 'thinfix-1211/mirror.py', '.github/workflows/thinfix-mirror-1211.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests==2.32.3
+      - run: rm -rf thinfix-1211/mirror && python thinfix-1211/mirror.py
+      - name: Commit
+        run: |
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git add -A thinfix-1211/mirror
+          git commit -q -m 'Thin fix: live mirror [skip ci]' || echo nothing
+          for i in 1 2 3; do git pull --rebase -q origin claude/project-thread-ngu4fm && git push origin HEAD:claude/project-thread-ngu4fm && break; sleep 10; done
