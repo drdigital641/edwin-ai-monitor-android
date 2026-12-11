@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-11",
+ "since": "2026-12-04",
+ "hosts": [
+  {
+   "host": "pageonesingapore.com",
+   "urls": 25,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "www.sggarage.com",
+   "urls": 52,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "aliciaongproperty.com",
+   "urls": 13,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "dannychuafinancial.com",
+   "urls": 77,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "superrichauto.my",
+   "urls": 84,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "zxauto.my",
+   "urls": 12,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "tnnauto.my",
+   "urls": 6,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "ieg-interior.com.sg",
+   "urls": 115,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "zats.my",
+   "urls": 134,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "gphfood.my",
+   "urls": 15,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "christinaprudential.my",
+   "urls": 80,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "donutgrandhome.com",
+   "urls": 87,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "newlaunches.ls2.com.sg",
+   "urls": 55,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "rockyfitnessgym.com",
+   "urls": 8,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "eunicesimgifts.com",
+   "urls": 259,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "www.biyhomestore.com",
+   "urls": 3281,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "shenghengauto.my",
+   "urls": 40,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "tkparts.my",
+   "urls": 8,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "khdieselfuelpump.my",
+   "urls": 17,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "sgautobots.com",
+   "urls": 13,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "mrsmartkey.com",
+   "urls": 178,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "autoseo.sg",
+   "urls": 8,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "spprecisionparts.my",
+   "urls": 13,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "sgcarworkshop.sg",
+   "urls": 473,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "ltautomart.my",
+   "urls": 8,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "studio87.com.my",
+   "urls": 8,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "mcsautospray.com.my",
+   "urls": 6,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "overseastyre.my",
+   "urls": 12,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "jktransmissionspecialist.com",
+   "urls": 11,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "sgcaraccident.sg",
+   "urls": 32,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "hxautoservice.com.my",
+   "urls": 11,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "rasasayangautomotive.com",
+   "urls": 21,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "cchautomotive.my",
+   "urls": 62,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "benzworld.my",
+   "urls": 31,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "lilianproperties.com",
+   "urls": 228,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "autoseo.my",
+   "urls": 17,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "ktech.my",
+   "urls": 23,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "apcar.com.my",
+   "urls": 35,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "urbanecosolutions.com",
+   "urls": 13,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "jayvenang.sg",
+   "urls": 59,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "hybridworld.com.my",
+   "urls": 118,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "ecumats.my",
+   "urls": 82,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "carzyworld.com.my",
+   "urls": 33,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "jbstaycations.com",
+   "urls": 16,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "sofacaresg.com",
+   "urls": 31,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "xado-shop.sg",
+   "urls": 8,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "contiexpert.sg",
+   "urls": 6,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "maisoninteriordesign.sg",
+   "urls": 64,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "klardetails.com.sg",
+   "urls": 9,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "evbodyparts.sg",
+   "urls": 42,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "batteryrescue.sg",
+   "urls": 31,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "commercialfitout.sg",
+   "urls": 67,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "cleanicdetailing.com",
+   "urls": 7,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "planwithben.sg",
+   "urls": 16,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "cskatrading.com",
+   "urls": 13,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "mykar.my",
+   "urls": 14,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "wrapstarautostyle.com",
+   "urls": 27,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "aivs.sg",
+   "urls": 51,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "starperformancemotor.com",
+   "urls": 31,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "newzenwerkz.com.sg",
+   "urls": 18,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "theecuclinicsg.com",
+   "urls": 29,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "jackygearbox.com",
+   "urls": 16,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "maysincarauto.my",
+   "urls": 156,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "gprocarservice.my",
+   "urls": 228,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "carhubppf.my",
+   "urls": 292,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "gwmotornparts.my",
+   "urls": 114,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "89motorwerkz.com",
+   "urls": 30,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "sgfinestgold.com",
+   "urls": 31,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "gearboxmaster.my",
+   "urls": 280,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "protoolsgroup.my",
+   "urls": 262,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "mbddiagnosis.my",
+   "urls": 133,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "digitallockspecialist.my",
+   "urls": 289,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "europerformance.my",
+   "urls": 377,
+   "http": 200,
+   "result": "ok"
+  },
+  {
+   "host": "quickautorepair.my",
+   "urls": 295,
+   "http": 200,
+   "result": "ok"
+  }
+ ]
+}

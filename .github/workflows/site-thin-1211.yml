@@ -1,0 +1,26 @@
+name: Site thin pages 11 Dec (GET-only)
+on:
+  push:
+    branches: [claude/project-thread-whgk3v]
+    paths: ['audit-2026-12-11/thin.py', '.github/workflows/site-thin-1211.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  thin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests==2.32.3
+      - run: mkdir -p audit-2026-12-11/out && python audit-2026-12-11/thin.py
+      - name: Commit results
+        run: |
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git add audit-2026-12-11/out/thin.json
+          git commit -m 'Site audit 11 Dec: thin pages [skip ci]' || echo nothing
+          for i in 1 2 3; do git pull --rebase -q origin claude/project-thread-whgk3v && git push origin HEAD:claude/project-thread-whgk3v && break; sleep 10; done

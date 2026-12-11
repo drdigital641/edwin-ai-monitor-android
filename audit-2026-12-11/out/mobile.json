@@ -1,0 +1,917 @@
+{
+ "89motorwerkz-com-home": {
+  "url": "https://89motorwerkz.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "89motorwerkz-com-art": {
+  "url": "https://89motorwerkz.com/articles/recommendation-for-car-workshop-bukit-batok/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "aivs-sg-home": {
+  "url": "https://aivs.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "aivs-sg-art": {
+  "url": "https://aivs.sg/articles/what-warranty-comes-with-a-refurbished-vending-machine/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "aliciaongproperty-com-home": {
+  "url": "https://aliciaongproperty.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "aliciaongproperty-com-art": {
+  "url": "https://aliciaongproperty.com/articles/urgent-after-hours-repairs-landlord-guide-singapore/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "apcar-com-my-home": {
+  "url": "https://apcar.com.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "apcar-com-my-art": {
+  "url": "https://apcar.com.my/articles/japan-import-car-acc-lane-keep-warning-fix/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "autoseo-my-home": {
+  "url": "https://autoseo.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "autoseo-my-art": {
+  "url": "https://autoseo.my/articles/workshop-service-pages-that-attract-enquiries/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "autoseo-sg-home": {
+  "url": "https://autoseo.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "autoseo-sg-art": {
+  "url": "https://autoseo.sg/articles/custom-plan-online-store-or-booking-system/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "batteryrescue-sg-home": {
+  "url": "https://batteryrescue.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "batteryrescue-sg-art": {
+  "url": "https://batteryrescue.sg/articles/car-jump-start-service-price/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "benzworld-my-home": {
+  "url": "https://benzworld.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": [
+   "",
+   ""
+  ]
+ },
+ "benzworld-my-art": {
+  "url": "https://benzworld.my/articles/how-to-describe-a-car-noise-to-a-mechanic/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "carhubppf-my-home": {
+  "url": "https://carhubppf.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "carhubppf-my-art": {
+  "url": "https://carhubppf.my/articles/yellow-headlamps-restore-or-replace/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "carzyworld-com-my-home": {
+  "url": "https://carzyworld.com.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "carzyworld-com-my-art": {
+  "url": "https://carzyworld.com.my/articles/signs-of-a-failing-radiator-overheating-coolant-leak/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "cchautomotive-my-home": {
+  "url": "https://cchautomotive.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": [
+   ""
+  ]
+ },
+ "cchautomotive-my-art": {
+  "url": "https://cchautomotive.my/articles/hybrid-electrical-faults-continental-cars-sabah/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": [
+   ""
+  ]
+ },
+ "christinaprudential-my-home": {
+  "url": "https://christinaprudential.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "christinaprudential-my-art": {
+  "url": "https://christinaprudential.my/articles/home-insurance-questions-worth-asking/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "cleanicdetailing-com-home": {
+  "url": "https://cleanicdetailing.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "commercialfitout-sg-home": {
+  "url": "https://commercialfitout.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "commercialfitout-sg-art": {
+  "url": "https://commercialfitout.sg/guides/soundproofing-a-meeting-or-consultation-room/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "contiexpert-sg-home": {
+  "url": "https://contiexpert.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "cskatrading-com-home": {
+  "url": "https://cskatrading.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "cskatrading-com-art": {
+  "url": "https://cskatrading.com/articles/what-happens-when-a-workshop-tool-is-handed-over/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "dannychuafinancial-com-home": {
+  "url": "https://dannychuafinancial.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "dannychuafinancial-com-art": {
+  "url": "https://dannychuafinancial.com/insights/are-ilp-returns-guaranteed-and-how-much-can-i-potentially-lose",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "digitallockspecialist-my-home": {
+  "url": "https://digitallockspecialist.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "digitallockspecialist-my-art": {
+  "url": "https://digitallockspecialist.my/articles/old-lock-to-digital-lock-checklist/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "donutgrandhome-com-home": {
+  "url": "https://donutgrandhome.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "donutgrandhome-com-art": {
+  "url": "https://donutgrandhome.com/articles/bringing-money-into-thailand-to-buy-a-condo/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "ecumats-my-home": {
+  "url": "https://ecumats.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "ecumats-my-art": {
+  "url": "https://ecumats.my/articles/abs-module-no-communication-scan-tool-checks/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "eunicesimgifts-com-home": {
+  "url": "https://eunicesimgifts.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "eunicesimgifts-com-art": {
+  "url": "https://eunicesimgifts.com/articles/year-end-gift-ideas/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "europerformance-my-home": {
+  "url": "https://europerformance.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "europerformance-my-art": {
+  "url": "https://europerformance.my/articles/what-a-diagnostic-scan-shows/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "evbodyparts-sg-home": {
+  "url": "https://evbodyparts.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "evbodyparts-sg-art": {
+  "url": "https://evbodyparts.sg/articles/blue-ev-number-plate-singapore-bumper-check/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "gearboxmaster-my-home": {
+  "url": "https://gearboxmaster.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "gearboxmaster-my-art": {
+  "url": "https://gearboxmaster.my/articles/why-cvt-runs-hot/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "gphfood-my-home": {
+  "url": "https://gphfood.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "gphfood-my-art": {
+  "url": "https://gphfood.my/articles/dry-curry-bak-kut-teh-on-the-menu/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "gprocarservice-my-home": {
+  "url": "https://gprocarservice.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "gprocarservice-my-art": {
+  "url": "https://gprocarservice.my/articles/car-overheating-fan-and-coolant/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "gwmotornparts-my-home": {
+  "url": "https://gwmotornparts.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "gwmotornparts-my-art": {
+  "url": "https://gwmotornparts.my/articles/signs-your-tyres-need-changing/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "hxautoservice-com-my-home": {
+  "url": "https://hxautoservice.com.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": [
+   ""
+  ]
+ },
+ "hxautoservice-com-my-art": {
+  "url": "https://hxautoservice.com.my/articles/tyres-wear-unevenly-wheel-alignment-bukit-indah/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": [
+   ""
+  ]
+ },
+ "hybridworld-com-my-home": {
+  "url": "https://hybridworld.com.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "hybridworld-com-my-art": {
+  "url": "https://hybridworld.com.my/articles/can-every-hybrid-battery-be-reconditioned/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "ieg-interior-com-sg-home": {
+  "url": "https://ieg-interior.com.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "ieg-interior-com-sg-art": {
+  "url": "https://ieg-interior.com.sg/articles/new-bto-toilet-renovation-first-three-years/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "jackygearbox-com-home": {
+  "url": "https://jackygearbox.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "jackygearbox-com-art": {
+  "url": "https://jackygearbox.com/articles/why-does-my-automatic-car-jerk-when-changing-gear/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "jayvenang-sg-home": {
+  "url": "https://jayvenang.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "jayvenang-sg-art": {
+  "url": "https://jayvenang.sg/articles/how-new-launch-whatsapp-updates-work/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "jbstaycations-com-home": {
+  "url": "https://jbstaycations.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "jbstaycations-com-art": {
+  "url": "https://jbstaycations.com/articles/rainy-day-things-to-do-in-jb-with-a-group/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "jktransmissionspecialist-com-home": {
+  "url": "https://jktransmissionspecialist.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "jktransmissionspecialist-com-art": {
+  "url": "https://jktransmissionspecialist.com/articles/gearbox-repair-near-jurong-west/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "khdieselfuelpump-my-home": {
+  "url": "https://khdieselfuelpump.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "khdieselfuelpump-my-art": {
+  "url": "https://khdieselfuelpump.my/articles/contaminated-diesel-common-rail-pump-bintulu-town/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "klardetails-com-sg-home": {
+  "url": "https://klardetails.com.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "klardetails-com-sg-art": {
+  "url": "https://klardetails.com.sg/articles/what-is-car-fumigation-and-when-does-a-cabin-need-it/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "ktech-my-home": {
+  "url": "https://ktech.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "ktech-my-art": {
+  "url": "https://ktech.my/articles/ms908s3-key-programming-johor-workshops/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "lilianproperties-com-home": {
+  "url": "https://lilianproperties.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "lilianproperties-com-art": {
+  "url": "https://lilianproperties.com/articles/new-launch-price-not-released-what-to-do/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "ltautomart-my-home": {
+  "url": "https://ltautomart.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "ltautomart-my-art": {
+  "url": "https://ltautomart.my/articles/car-speaker-upgrade-sound-tuning-johor-bahru/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "maisoninteriordesign-sg-home": {
+  "url": "https://maisoninteriordesign.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "maisoninteriordesign-sg-art": {
+  "url": "https://maisoninteriordesign.sg/articles/office-fit-out-landlord-guidelines-checklist/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "maysincarauto-my-home": {
+  "url": "https://maysincarauto.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "maysincarauto-my-art": {
+  "url": "https://maysincarauto.my/articles/what-to-tell-mobile-lorry-mechanic/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "mbddiagnosis-my-home": {
+  "url": "https://mbddiagnosis.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "mbddiagnosis-my-art": {
+  "url": "https://mbddiagnosis.my/articles/used-mercedes-pre-purchase-inspection-checklist/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "mcsautospray-com-my-home": {
+  "url": "https://mcsautospray.com.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "mcsautospray-com-my-art": {
+  "url": "https://mcsautospray.com.my/articles/motorbike-spray-painting-what-to-send-first/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "mrsmartkey-com-home": {
+  "url": "https://mrsmartkey.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "mrsmartkey-com-art": {
+  "url": "https://mrsmartkey.com/articles/porsche-boxster-head-display-repair/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "mykar-my-home": {
+  "url": "https://mykar.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "mykar-my-art": {
+  "url": "https://mykar.my/articles/service-dongfeng-ev-bought-from-another-dealer/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "newlaunches-ls2-com-sg-home": {
+  "url": "https://newlaunches.ls2.com.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "newlaunches-ls2-com-sg-art": {
+  "url": "https://newlaunches.ls2.com.sg/articles/plan-your-condo-renovation-before-vacant-possession/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "newzenwerkz-com-sg-home": {
+  "url": "https://newzenwerkz.com.sg/",
+  "scrollWidth": 396,
+  "overflow": true,
+  "broken_imgs": []
+ },
+ "newzenwerkz-com-sg-art": {
+  "url": "https://newzenwerkz.com.sg/articles/why-does-my-car-battery-keep-going-flat/",
+  "scrollWidth": 396,
+  "overflow": true,
+  "broken_imgs": []
+ },
+ "nygroup-com-sg-home": {
+  "url": "https://nygroup.com.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "overseastyre-my-home": {
+  "url": "https://overseastyre.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "overseastyre-my-art": {
+  "url": "https://overseastyre.my/articles/sport-rims-and-fitting-bukit-indah/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "pageone-sg-home": {
+  "url": "https://pageone.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "pageone-sg-art": {
+  "url": "https://pageonesingapore.com/articles/seo-for-niche-businesses-singapore/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "pageonesingapore-com-home": {
+  "url": "https://pageonesingapore.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "pageonesingapore-com-art": {
+  "url": "https://pageonesingapore.com/articles/seo-for-niche-businesses-singapore/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "planwithben-sg-home": {
+  "url": "https://planwithben.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "planwithben-sg-art": {
+  "url": "https://planwithben.sg/guides/indoor-or-outdoor-columbarium-niche-which-to-choose/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "protoolsgroup-my-home": {
+  "url": "https://protoolsgroup.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "protoolsgroup-my-art": {
+  "url": "https://protoolsgroup.my/articles/ultra-thin-vs-mid-rise-scissor-lift/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "quickautorepair-my-home": {
+  "url": "https://quickautorepair.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "quickautorepair-my-art": {
+  "url": "https://quickautorepair.my/articles/when-to-do-wheel-alignment/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "rasasayangautomotive-com-home": {
+  "url": "https://rasasayangautomotive.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": [
+   ""
+  ]
+ },
+ "rasasayangautomotive-com-art": {
+  "url": "https://rasasayangautomotive.com/articles/aircond-repair-at-the-subang-jaya-branch/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": [
+   ""
+  ]
+ },
+ "rockyfitnessgym-com-home": {
+  "url": "https://rockyfitnessgym.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "rockyfitnessgym-com-art": {
+  "url": "https://rockyfitnessgym.com/articles/strength-training-for-seniors-singapore/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "sgautobots-com-home": {
+  "url": "https://sgautobots.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": [
+   ""
+  ]
+ },
+ "sgautobots-com-art": {
+  "url": "https://sgautobots.com/articles/car-odour-removal-fumigation-newton/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": [
+   ""
+  ]
+ },
+ "sgcaraccident-sg-home": {
+  "url": "https://sgcaraccident.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "sgcaraccident-sg-art": {
+  "url": "https://sgcaraccident.sg/guides/ev-blue-licence-plates-accident-safety/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "sgcarworkshop-sg-home": {
+  "url": "https://sgcarworkshop.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "sgcarworkshop-sg-art": {
+  "url": "https://sgcarworkshop.sg/workshops/hon-win-motor/articles/car-will-not-start-hougang-towing-diagnosis-repair/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "sgfinestgold-com-home": {
+  "url": "https://sgfinestgold.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "sgfinestgold-com-art": {
+  "url": "https://sgfinestgold.com/articles/gold-long-service-award-ideas-singapore/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "shenghengauto-my-home": {
+  "url": "https://shenghengauto.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "shenghengauto-my-art": {
+  "url": "https://shenghengauto.my/articles/car-diagnostic-warning-lights-taman-universiti-mutiara-rini/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "sofacaresg-com-home": {
+  "url": "https://sofacaresg.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "sofacaresg-com-art": {
+  "url": "https://sofacaresg.com/articles/late-night-sofa-cleaning-singapore.html",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "spprecisionparts-my-home": {
+  "url": "https://spprecisionparts.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "spprecisionparts-my-art": {
+  "url": "https://spprecisionparts.my/articles/how-to-become-an-listed-monaer-workshop/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "starperformancemotor-com-home": {
+  "url": "https://starperformancemotor.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "starperformancemotor-com-art": {
+  "url": "https://starperformancemotor.com/articles/questions-to-ask-a-dealer-before-you-trade-in-your-car/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "studio87-com-my-home": {
+  "url": "https://studio87.com.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": [
+   ""
+  ]
+ },
+ "studio87-com-my-art": {
+  "url": "https://studio87.com.my/articles/mens-haircut-styling-kuantan/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "superrichauto-my-home": {
+  "url": "https://superrichauto.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "superrichauto-my-art": {
+  "url": "https://superrichauto.my/articles/what-a-proton-cvt-whine-usually-means/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "theecuclinicsg-com-home": {
+  "url": "https://theecuclinicsg.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "theecuclinicsg-com-art": {
+  "url": "https://theecuclinicsg.com/articles/benz-5001-there-is-an-internal-fault-in-component-n30-4-electronic-stability-program-control-unit/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "tkparts-my-home": {
+  "url": "https://tkparts.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "tkparts-my-art": {
+  "url": "https://tkparts.my/articles/scanner-demo-senai-kulai-workshops/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "tnnauto-my-home": {
+  "url": "https://tnnauto.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "tnnauto-my-art": {
+  "url": "https://tnnauto.my/articles/what-torque-converter-shudder-feels-like/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "urbanecosolutions-com-home": {
+  "url": "https://urbanecosolutions.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "urbanecosolutions-com-art": {
+  "url": "https://urbanecosolutions.com/articles/do-indoor-hydroponic-plants-need-sunlight-led-grow-light/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "wrapstarautostyle-com-home": {
+  "url": "https://wrapstarautostyle.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "wrapstarautostyle-com-art": {
+  "url": "https://wrapstarautostyle.com/articles/ceramic-coating-myths-what-it-does-not-do/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "www-biyhomestore-com-home": {
+  "url": "https://www.biyhomestore.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "www-biyhomestore-com-art": {
+  "url": "https://www.biyhomestore.com/articles/safety-gear-for-diy-work-in-johor/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "www-sggarage-com-home": {
+  "url": "https://www.sggarage.com/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "www-sggarage-com-art": {
+  "url": "https://www.sggarage.com/articles/panel-beating-vs-spray-painting-difference-car-repair.html",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "xado-shop-sg-home": {
+  "url": "https://xado-shop.sg/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "xado-shop-sg-art": {
+  "url": "https://xado-shop.sg/articles/my-workshop-does-not-offer-xado-what-to-do.html",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "zats-my-home": {
+  "url": "https://zats.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "zats-my-art": {
+  "url": "https://zats.my/articles/custom-car-parts-when-a-standard-part-will-not-do/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "zxauto-my-home": {
+  "url": "https://zxauto.my/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ },
+ "zxauto-my-art": {
+  "url": "https://zxauto.my/articles/turbo-failure-symptoms-continental-cars/",
+  "scrollWidth": 390,
+  "overflow": false,
+  "broken_imgs": []
+ }
+}
