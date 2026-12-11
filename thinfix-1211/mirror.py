@@ -20,11 +20,11 @@ def locs(xmlbytes):
     return [e.text.strip() for e in root.iter(ns + 'loc') if e.text], root.tag.endswith('sitemapindex')
 def save(host, path, body):
     p = os.path.join(OUT, host, path.lstrip('/'))
-    if path.endswith('/') or path == '': p = os.path.join(p, 'index.html')
+    if path.endswith('/') or path == '' or '.' not in path.rsplit('/', 1)[-1]: p = os.path.join(p, 'index.html')
     os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, 'wb').write(body)
     return os.path.relpath(p, os.path.join(OUT, host))
-for host in HOSTS:
+def run(host):
     man = {'host': host, 'files': {}}
     urls = []
     for extra in ['/sitemap.xml', '/llms.txt', '/robots.txt']:
@@ -55,3 +55,6 @@ for host in HOSTS:
     os.makedirs(os.path.join(OUT, host), exist_ok=True)
     json.dump(man, open(os.path.join(OUT, host, '_manifest.json'), 'w'), indent=1)
     print(host, len(man['files']))
+for host in HOSTS:
+    try: run(host)
+    except Exception as e: print('FAIL', host, e)
