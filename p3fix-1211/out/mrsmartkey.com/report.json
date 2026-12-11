@@ -12,140 +12,140 @@
   {
    "path": "/ms/areas/car-key-duplicate-bukit-indah/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24775
   },
   {
    "path": "/ms/areas/car-key-duplicate-gelang-patah/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24648
   },
   {
    "path": "/ms/areas/car-key-duplicate-iskandar-puteri/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24925
   },
   {
    "path": "/ms/areas/car-key-duplicate-johor-bahru/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24993
   },
   {
    "path": "/ms/areas/car-key-duplicate-johor-jaya/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24643
   },
   {
    "path": "/ms/areas/car-key-duplicate-kangkar-pulai/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24682
   },
   {
    "path": "/ms/areas/car-key-duplicate-kempas/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24138
   },
   {
    "path": "/ms/areas/car-key-duplicate-kulai/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24143
   },
   {
    "path": "/ms/areas/car-key-duplicate-larkin/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24052
   },
   {
    "path": "/ms/areas/car-key-duplicate-lima-kedai/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24393
   },
   {
    "path": "/ms/areas/car-key-duplicate-mutiara-rini/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24826
   },
   {
    "path": "/ms/areas/car-key-duplicate-nusa-bestari/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24655
   },
   {
    "path": "/ms/areas/car-key-duplicate-permas-jaya/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24374
   },
   {
    "path": "/ms/areas/car-key-duplicate-senai/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24275
   },
   {
    "path": "/ms/areas/car-key-duplicate-skudai/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24568
   },
   {
    "path": "/ms/areas/car-key-duplicate-taman-ungku-tun-aminah/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 25125
   },
   {
    "path": "/ms/areas/car-key-duplicate-taman-universiti/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 25138
   },
   {
    "path": "/ms/areas/car-key-duplicate-tampoi/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24372
   },
   {
    "path": "/ms/areas/car-key-duplicate-tebrau-mount-austin/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 25180
   },
   {
    "path": "/ms/areas/car-key-duplicate-ulu-tiram/",
    "did": [
-    "faq-schema-from-visible4"
+    "faq-schema-from-visible3"
    ],
    "bytes": 24327
   },
@@ -215,14 +215,14 @@
   {
    "path": "/ms/remote-control/",
    "did": [
-    "faq-schema-from-visible6"
+    "faq-schema-from-visible5"
    ],
    "bytes": 33868
   },
   {
    "path": "/ms/remote-key/",
    "did": [
-    "faq-schema-from-visible6"
+    "faq-schema-from-visible5"
    ],
    "bytes": 82551
   },
@@ -236,14 +236,14 @@
   {
    "path": "/ms/smart-key/",
    "did": [
-    "faq-schema-from-visible6"
+    "faq-schema-from-visible5"
    ],
    "bytes": 87173
   },
   {
    "path": "/ms/transponder-key/",
    "did": [
-    "faq-schema-from-visible6"
+    "faq-schema-from-visible5"
    ],
    "bytes": 63087
   },
@@ -397,7 +397,7 @@
   {
    "path": "/zh/car-key-duplication/",
    "did": [
-    "faq-schema-from-visible7"
+    "faq-schema-from-visible6"
    ],
    "bytes": 55388
   },
@@ -425,7 +425,7 @@
   {
    "path": "/zh/ecu-programming-coding/",
    "did": [
-    "faq-schema-from-visible5"
+    "faq-schema-from-visible4"
    ],
    "bytes": 32892
   },
@@ -439,56 +439,56 @@
   {
    "path": "/zh/head-unit-display-repair/",
    "did": [
-    "faq-schema-from-visible5"
+    "faq-schema-from-visible4"
    ],
    "bytes": 38606
   },
   {
    "path": "/zh/immobilizer-programming/",
    "did": [
-    "faq-schema-from-visible5"
+    "faq-schema-from-visible4"
    ],
    "bytes": 29055
   },
   {
    "path": "/zh/instrument-cluster-repair/",
    "did": [
-    "faq-schema-from-visible5"
+    "faq-schema-from-visible4"
    ],
    "bytes": 35635
   },
   {
    "path": "/zh/remote-control/",
    "did": [
-    "faq-schema-from-visible6"
+    "faq-schema-from-visible4"
    ],
    "bytes": 32789
   },
   {
    "path": "/zh/remote-key/",
    "did": [
-    "faq-schema-from-visible6"
+    "faq-schema-from-visible5"
    ],
    "bytes": 81676
   },
   {
    "path": "/zh/smart-key-programming/",
    "did": [
-    "faq-schema-from-visible9"
+    "faq-schema-from-visible8"
    ],
    "bytes": 37684
   },
   {
    "path": "/zh/smart-key/",
    "did": [
-    "faq-schema-from-visible6"
+    "faq-schema-from-visible4"
    ],
    "bytes": 86194
   },
   {
    "path": "/zh/transponder-key/",
    "did": [
-    "faq-schema-from-visible6"
+    "faq-schema-from-visible5"
    ],
    "bytes": 61749
   }

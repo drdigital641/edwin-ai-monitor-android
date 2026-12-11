@@ -1,6 +1,6 @@
 {
  "urls": 136,
- "changed": 5,
+ "changed": 6,
  "report": [
   {
    "path": "/guides/cremation-or-burial-how-families-decide-singapore/",
@@ -36,6 +36,13 @@
     "faq-visible-added"
    ],
    "bytes": 21440
+  },
+  {
+   "path": "/zh/funeral-help/",
+   "did": [
+    "faq-schema-from-visible7"
+   ],
+   "bytes": 29512
   }
  ]
 }
