@@ -1,0 +1,1170 @@
+{
+ "host": "lilianproperties.com",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "25e79d51d6a0964985d6cbc4ac52fbc3122539eff342917b878bd649550f2cd0",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "57af2b3957e00d3937c8e87f94f84822033b90058ea791f56ffb77bf7fc21199",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "4d37312121847cba00f8ea33223684f35c42f05381d2f3c9d77c0f31f34dd59d",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "f461678ee3d27e9807037235e91efdbc0bac2529a28787216bc49cf8757429c6",
+   "st": 200
+  },
+  "district-14-geylang-eunos-paya-lebar/index.html": {
+   "url": "/district-14-geylang-eunos-paya-lebar",
+   "sha256": "de49bfc2415a016aa900cfd9ece0e535ec118547f7f47be623b88cb9a2b3a409",
+   "st": 200
+  },
+  "district-15-katong-marine-parade/index.html": {
+   "url": "/district-15-katong-marine-parade",
+   "sha256": "21591c84cebf1caa66ed5b4f3e62a5aa8feab167ef9ba65bf4ba9743161cd04e",
+   "st": 200
+  },
+  "district-16-bedok-upper-east-coast/index.html": {
+   "url": "/district-16-bedok-upper-east-coast",
+   "sha256": "ee5845b3fbb5a5f9085b81c6fc122d745077c8b1efcf851338c1daa20de54ec3",
+   "st": 200
+  },
+  "project-detail/579-THE-SERRA-RESIDENCES/index.html": {
+   "url": "/project-detail/579-THE-SERRA-RESIDENCES",
+   "sha256": "1bc22f4c6148ad31a9d034e3fdfae765ea785a1d4366ed15571d039bb4809218",
+   "st": 200
+  },
+  "project-detail/523-THOMSON-RESERVE/index.html": {
+   "url": "/project-detail/523-THOMSON-RESERVE",
+   "sha256": "ce37d49eba604061f2a0eb409d2dfdcb2c8e4ccf7fbb5c330b99345f02df34bb",
+   "st": 200
+  },
+  "projects/woodlands-drive-17-ec/index.html": {
+   "url": "/projects/woodlands-drive-17-ec",
+   "sha256": "0811c253602424566c1d219c6a58bb5b1465aa77c6190ab514f7df7fb3a9b402",
+   "st": 200
+  },
+  "projects/senja-close-ec/index.html": {
+   "url": "/projects/senja-close-ec",
+   "sha256": "5496406fd45d5ad6704baeba5f1e00d328ca44983f198e89371b29ecf125eda2",
+   "st": 200
+  },
+  "project-detail/564-CHENCHARU-CENTRAL-RESIDENCES/index.html": {
+   "url": "/project-detail/564-CHENCHARU-CENTRAL-RESIDENCES",
+   "sha256": "85302e1ab7ea8daa98e64a373fdef30c8ff88c4b1e2e7eadbcbc40afd7efc8c8",
+   "st": 200
+  },
+  "projects/one-chuan-grove/index.html": {
+   "url": "/projects/one-chuan-grove",
+   "sha256": "4f13f743a1502f039b6a5292601d17f3ee89dc55391f65e3655475d552c93f9d",
+   "st": 200
+  },
+  "projects/lentor-signature/index.html": {
+   "url": "/projects/lentor-signature",
+   "sha256": "8df5e1b2bae5717dbf7e1bc7813800f69ae33614a1ae73b9c08c101adb9cef53",
+   "st": 200
+  },
+  "projects/the-river-opus/index.html": {
+   "url": "/projects/the-river-opus",
+   "sha256": "1c187903c4bf5cf7ea1808063925451233b6e9f210916ebe011ebe18f53910bd",
+   "st": 200
+  },
+  "projects/sembawang-road-ec/index.html": {
+   "url": "/projects/sembawang-road-ec",
+   "sha256": "9f8553682d023b6462c9cf92f77053166a149b612e7619972c59426196c14c84",
+   "st": 200
+  },
+  "projects/bedok-rise-residences/index.html": {
+   "url": "/projects/bedok-rise-residences",
+   "sha256": "e42b57d9c21c00366fae5fdfbac8143fa32595485f3c5df1280fec38dfa249f5",
+   "st": 200
+  },
+  "projects/dorset-gardens/index.html": {
+   "url": "/projects/dorset-gardens",
+   "sha256": "61e97c01ab65b81be3123681d847b50f4e368ce69f7c6c40207a836895c19719",
+   "st": 200
+  },
+  "projects/telok-blangah-road-gls/index.html": {
+   "url": "/projects/telok-blangah-road-gls",
+   "sha256": "ad530683e5d732527b055e40c9c72c8eedfdb79cae8bf28822f44e6466924f40",
+   "st": 200
+  },
+  "projects/the-island-residence/index.html": {
+   "url": "/projects/the-island-residence",
+   "sha256": "3bc13615ba66efebf243b57940ba1985fa3a7be926ceec1d675a5cab3cd456c6",
+   "st": 200
+  },
+  "projects/impressions-at-dairy-farm/index.html": {
+   "url": "/projects/impressions-at-dairy-farm",
+   "sha256": "1f8519da8ede94b73dc1262b8d29ae48a4301a479e52c44bfd86d9793b781a57",
+   "st": 200
+  },
+  "projects/dover-drive-gls/index.html": {
+   "url": "/projects/dover-drive-gls",
+   "sha256": "3099f803eb2538ed4063b634b954715171d9bb2b3be631c4539cce207641c674",
+   "st": 200
+  },
+  "projects/former-yishun-ten/index.html": {
+   "url": "/projects/former-yishun-ten",
+   "sha256": "06befdc4da27961bb7798c74039708a3ebfa5473ddfccca839cf1aa318f97331",
+   "st": 200
+  },
+  "projects/index.html": {
+   "url": "/projects",
+   "sha256": "091f9c0fdcd205c96d3da8fd769ed87b42ec6616d11ecbb17735b49fb6867aa8",
+   "st": 200
+  },
+  "project-detail/534-RIVER-MODERN/index.html": {
+   "url": "/project-detail/534-RIVER-MODERN",
+   "sha256": "d777e622c682c3af3c6007828999c069c426c8d8b15845fd4d9e874d947e6672",
+   "st": 200
+  },
+  "project-detail/506-PROMENADE-PEAK/index.html": {
+   "url": "/project-detail/506-PROMENADE-PEAK",
+   "sha256": "78905cc921aab373a6cfb5f0bac85b5f12cea40afcac4089852c3a11e1f6251d",
+   "st": 200
+  },
+  "project-detail/201-MIDTOWN-BAY/index.html": {
+   "url": "/project-detail/201-MIDTOWN-BAY",
+   "sha256": "6d36390eff45951f62c09667e59c599fe604f1c97efeaeef385ffe2fb01bb83e",
+   "st": 200
+  },
+  "project-detail/538-SPRINGLEAF-RESIDENCE/index.html": {
+   "url": "/project-detail/538-SPRINGLEAF-RESIDENCE",
+   "sha256": "85e82c0615eaea6c7489a268f411076cdf67a622f5076f432ab6d27126c8fc78",
+   "st": 200
+  },
+  "project-detail/388-SORA/index.html": {
+   "url": "/project-detail/388-SORA",
+   "sha256": "23a680bd7117a73387882717a0b2a51ecdabed142dba656857b4a46a1a2f8005",
+   "st": 200
+  },
+  "project-detail/429-PARKTOWN-RESIDENCE/index.html": {
+   "url": "/project-detail/429-PARKTOWN-RESIDENCE",
+   "sha256": "04a49d7801fbf29ba771fcf9058909e2f4180840cf4a0beea1dac98b857e8db1",
+   "st": 200
+  },
+  "project-detail/278-BELGRAVIA-ACE/index.html": {
+   "url": "/project-detail/278-BELGRAVIA-ACE",
+   "sha256": "883fe5d0c492d1d02f788308dba940b7a992236c40bd2a7482d9e88132b3385c",
+   "st": 200
+  },
+  "project-detail/466-UPPERHOUSE-at-Orchard-Boulevard/index.html": {
+   "url": "/project-detail/466-UPPERHOUSE-at-Orchard-Boulevard",
+   "sha256": "43a335084b72cae4f319e8c2c81ca8e7c75097463458d64713797fd9ef537710",
+   "st": 200
+  },
+  "project-detail/560-CT-GOLD-@-MACPHERSON/index.html": {
+   "url": "/project-detail/560-CT-GOLD-@-MACPHERSON",
+   "sha256": "876f743fb7088993f8655d20902a8bd897adeb893adf72ec1bed5bdf97f697d4",
+   "st": 200
+  },
+  "project-detail/489-108-ROBINSON-ROAD/index.html": {
+   "url": "/project-detail/489-108-ROBINSON-ROAD",
+   "sha256": "788ed64d5d379da77e815e429f49777c6d690dfd667741f887110f4d95ca71c7",
+   "st": 200
+  },
+  "project-detail/505-RIVER-GREEN/index.html": {
+   "url": "/project-detail/505-RIVER-GREEN",
+   "sha256": "b7cb7c43cfdfe2d8bb256f153ca9299b1fb6a179583b90add51e29cc65781101",
+   "st": 200
+  },
+  "project-detail/541-LUCERNE-GRAND/index.html": {
+   "url": "/project-detail/541-LUCERNE-GRAND",
+   "sha256": "0c370a449a13cb05c610057012839b73d9239f60903e71d361f95e2457823afe",
+   "st": 200
+  },
+  "project-detail/452-CHUAN-PARK/index.html": {
+   "url": "/project-detail/452-CHUAN-PARK",
+   "sha256": "69938dfcd4d3a6c806661c658be60b50181cd7c182a5a278bee025d58db6e27e",
+   "st": 200
+  },
+  "project-detail/499-SOPHIA-MEADOW/index.html": {
+   "url": "/project-detail/499-SOPHIA-MEADOW",
+   "sha256": "866d341f34949b46fe04467bef8da83a655f9d35b57f59d676d811f41beab556",
+   "st": 200
+  },
+  "project-detail/471-ARC-380/index.html": {
+   "url": "/project-detail/471-ARC-380",
+   "sha256": "103798f78558dfcbfaccb481a717e8933fce300037cc1e0986b0faffd2f3ab7d",
+   "st": 200
+  },
+  "project-detail/459-ELTA/index.html": {
+   "url": "/project-detail/459-ELTA",
+   "sha256": "59002455fcc384f8f2c92ae920ce7e462653c064413bb2191d63aad8f5497a8e",
+   "st": 200
+  },
+  "project-detail/545-SPRINGLEAF-COLLECTION/index.html": {
+   "url": "/project-detail/545-SPRINGLEAF-COLLECTION",
+   "sha256": "60e499f92190ebfe8eac97966e9ef801ec5d5e49691d351c08314d7bcf28b417",
+   "st": 200
+  },
+  "project-detail/585-AMBERWOOD-AT-HOLLAND/index.html": {
+   "url": "/project-detail/585-AMBERWOOD-AT-HOLLAND",
+   "sha256": "6158729a44e48e25aacfa2d6e9e4fd1a81f92b915be711d98bd8c475f2e1e8dd",
+   "st": 200
+  },
+  "project-detail/390-LENTORIA/index.html": {
+   "url": "/project-detail/390-LENTORIA",
+   "sha256": "af642cfae420f9bf30510e3d66aaa54a1d4b0543828f3fc5eb9f5da3a02eee5a",
+   "st": 200
+  },
+  "project-detail/535-HUDSON-PLACE-RESIDENCES/index.html": {
+   "url": "/project-detail/535-HUDSON-PLACE-RESIDENCES",
+   "sha256": "a68a35445dee7f908dbd612c18c940d64471e05201cd24fc046ae344ad466084",
+   "st": 200
+  },
+  "project-detail/338-10-EVELYN/index.html": {
+   "url": "/project-detail/338-10-EVELYN",
+   "sha256": "191b241a1b617e72001b647a7ab615b0fa3db2aad7021240cd7c4f11af7267aa",
+   "st": 200
+  },
+  "project-detail/493-FORTUNE-CENTRE/index.html": {
+   "url": "/project-detail/493-FORTUNE-CENTRE",
+   "sha256": "968206bedd2be5a143331e3bfc97d50b76ab369b47268e2867f7221bff19e06a",
+   "st": 200
+  },
+  "project-detail/347-NEWPORT-RESIDENCES/index.html": {
+   "url": "/project-detail/347-NEWPORT-RESIDENCES",
+   "sha256": "7c1dcd14000787b37bfc96df052654bab8fb03d810398ce93c2c89cb7dced03d",
+   "st": 200
+  },
+  "project-detail/49-SKIES-MILTONIA/index.html": {
+   "url": "/project-detail/49-SKIES-MILTONIA",
+   "sha256": "ee9beddbe201452ee7ec9c58f559f636ad45eeb89bf2dd71113128b51bf84f56",
+   "st": 200
+  },
+  "project-detail/542-DUNEARN-HOUSE/index.html": {
+   "url": "/project-detail/542-DUNEARN-HOUSE",
+   "sha256": "519bdabcfcedf9ca9dbcc48e3e485efdbc9c967dd741df0b07f72fe86581377e",
+   "st": 200
+  },
+  "project-detail/262-THE-RITZ-CARLTON-RESIDENCES/index.html": {
+   "url": "/project-detail/262-THE-RITZ-CARLTON-RESIDENCES",
+   "sha256": "1e8b0c343a50e0b24b7077b343de6cd1f51ba0a5a1d273a0ec1168ebb26e7776",
+   "st": 200
+  },
+  "project-detail/258-111-SOMERSET/index.html": {
+   "url": "/project-detail/258-111-SOMERSET",
+   "sha256": "ab62e9ffda2784de4ef9257bbbf307722d87ad8e947de507977b4d62c20857a7",
+   "st": 200
+  },
+  "project-detail/128-3-ORCHARD-BY-THE-PARK/index.html": {
+   "url": "/project-detail/128-3-ORCHARD-BY-THE-PARK",
+   "sha256": "8d406d1815e27cace9fd9fac0461c9b0b43fde55f0727193dbb934d83074d1d4",
+   "st": 200
+  },
+  "project-detail/445-THE-RESIDENCES-AT-W-SINGAPORE-SENTOSA-COVE/index.html": {
+   "url": "/project-detail/445-THE-RESIDENCES-AT-W-SINGAPORE-SENTOSA-COVE",
+   "sha256": "764570753a1e8760c2167e05cd56fc47430d680761315e85c2da3026c20b19ef",
+   "st": 200
+  },
+  "project-detail/465-BLOOMSBURY-RESIDENCES/index.html": {
+   "url": "/project-detail/465-BLOOMSBURY-RESIDENCES",
+   "sha256": "b255d308af02677538d7247a57d485a4109986fb91171913ee111c9f12032149",
+   "st": 200
+  },
+  "project-detail/75-REFLECTIONS-AT-KEPPEL-BAY/index.html": {
+   "url": "/project-detail/75-REFLECTIONS-AT-KEPPEL-BAY",
+   "sha256": "2b87c7d62bfae89c4c2e5415da9c432c0d9cf99a617701210279c0f928ef975f",
+   "st": 200
+  },
+  "project-detail/312-TURQUOISE/index.html": {
+   "url": "/project-detail/312-TURQUOISE",
+   "sha256": "1e1060a73f57c10c7405ef0f90ff3cb7a8beead936b84648f15e24c996ce6056",
+   "st": 200
+  },
+  "project-detail/480-THE-GREEN-COLLECTION/index.html": {
+   "url": "/project-detail/480-THE-GREEN-COLLECTION",
+   "sha256": "84c4a82396dfcd9ebefa1521a3d715e3ed96963d5d68f755e7e9b6731bac544f",
+   "st": 200
+  },
+  "project-detail/453-NORWOOD-GRAND/index.html": {
+   "url": "/project-detail/453-NORWOOD-GRAND",
+   "sha256": "ac3e2004997c6c86ce58779041ecd33e7230c2f03a3fcc3f2f4d19c22ee7642a",
+   "st": 200
+  },
+  "project-detail/352-TEMBUSU-GRAND/index.html": {
+   "url": "/project-detail/352-TEMBUSU-GRAND",
+   "sha256": "4d9b5fc3c917794dc29f9cbda20acac0940fbcd9b5bde1c921221bddb663789d",
+   "st": 200
+  },
+  "project-detail/509-PENRITH/index.html": {
+   "url": "/project-detail/509-PENRITH",
+   "sha256": "edbe1dda7e7eba4e6425135b5a4f075e01f01ca31b1c7d1d8f3a7f569b36a5a9",
+   "st": 200
+  },
+  "project-detail/470-AUREA/index.html": {
+   "url": "/project-detail/470-AUREA",
+   "sha256": "77974c7e2f8ab99f7540f1d15c998c39c4b5419502803cda60accc71795b6012",
+   "st": 200
+  },
+  "project-detail/51-PLUS/index.html": {
+   "url": "/project-detail/51-PLUS",
+   "sha256": "8b4264e38459548fa735b5e5591828e0b0d8a40003e12a45fb4502f02060ac23",
+   "st": 200
+  },
+  "project-detail/61-V-ON-SHENTON/index.html": {
+   "url": "/project-detail/61-V-ON-SHENTON",
+   "sha256": "f54e9745ce584071ec11fd791148b9478127f2d0cc7aaa31adb2f37533aee417",
+   "st": 200
+  },
+  "project-detail/356-SOPHIA-REGENCY/index.html": {
+   "url": "/project-detail/356-SOPHIA-REGENCY",
+   "sha256": "1253bac26b24db8da03d942c0b00fa2abd4055c8261b2ff2b891ceec7e8df51b",
+   "st": 200
+  },
+  "project-detail/175-BOULEVARD-88/index.html": {
+   "url": "/project-detail/175-BOULEVARD-88",
+   "sha256": "33222e1404459de93125818a092ef5e97b1561fa10e37e035b461e38b377e812",
+   "st": 200
+  },
+  "project-detail/413-MEYER-BLUE/index.html": {
+   "url": "/project-detail/413-MEYER-BLUE",
+   "sha256": "f26e450cf45045df1633341f0e24df13167e164ce6affa7a3571ce2a14d4cfeb",
+   "st": 200
+  },
+  "project-detail/375-GRAND-DUNMAN/index.html": {
+   "url": "/project-detail/375-GRAND-DUNMAN",
+   "sha256": "1b83eb0128aea39dc3067f2948080403e3025a657628ad726f1a93a78817e3de",
+   "st": 200
+  },
+  "project-detail/428-ONE-MARINA-GARDENS/index.html": {
+   "url": "/project-detail/428-ONE-MARINA-GARDENS",
+   "sha256": "d43399697a71f980bc1b148d0c05b19cb7d1570c2ef470e85a5ff3cd5d676c97",
+   "st": 200
+  },
+  "project-detail/28-MARINA-COLLECTION/index.html": {
+   "url": "/project-detail/28-MARINA-COLLECTION",
+   "sha256": "3d6b3e8dd601f2552dd31a28312a6e06ab2580dc336195566cc547dc624948c7",
+   "st": 200
+  },
+  "project-detail/364-THE-COLLECTIVE-AT-ONE-SOPHIA/index.html": {
+   "url": "/project-detail/364-THE-COLLECTIVE-AT-ONE-SOPHIA",
+   "sha256": "eab5205738ea150e2f7ae85bf1753526f14c7066e393093d0cb57e295b917331",
+   "st": 200
+  },
+  "project-detail/423-THE-SHOREFRONT/index.html": {
+   "url": "/project-detail/423-THE-SHOREFRONT",
+   "sha256": "c0605a257a915275d3ecc8ee782d0dab0721c6518929a6f5c23ef7f18ef61726",
+   "st": 200
+  },
+  "project-detail/481-FOOD-VISION-@-MANDAI/index.html": {
+   "url": "/project-detail/481-FOOD-VISION-@-MANDAI",
+   "sha256": "7cb40ed4bdaa2c1a056925e0f9e9b161aca5ad0add5f5da9b087a3142eba6cda",
+   "st": 200
+  },
+  "project-detail/211-URBAN-TREASURES/index.html": {
+   "url": "/project-detail/211-URBAN-TREASURES",
+   "sha256": "54e0221a0b95c3187bc145571f258b5df27b94bdbf65a91704f6b5cbdddd4771",
+   "st": 200
+  },
+  "project-detail/502-ZYON-GRAND/index.html": {
+   "url": "/project-detail/502-ZYON-GRAND",
+   "sha256": "9c52d8743f407e63816851533f69d73d50f4428b4c10877cf3073d33e5b0ff9e",
+   "st": 200
+  },
+  "project-detail/420-J%27DEN/index.html": {
+   "url": "/project-detail/420-J%27DEN",
+   "sha256": "22dc15831f36a59b9f6d5f7b269d81c2d16bf4b365a5dc602ed44126c02e67d4",
+   "st": 200
+  },
+  "project-detail/87-THE-LINE-@-TANJONG-RHU/index.html": {
+   "url": "/project-detail/87-THE-LINE-@-TANJONG-RHU",
+   "sha256": "d1c81a0699268e45fbdb7164c4e099a54d2eb86f394df5aa780b1770e7d65fa1",
+   "st": 200
+  },
+  "project-detail/496-ONE-SOPHIA/index.html": {
+   "url": "/project-detail/496-ONE-SOPHIA",
+   "sha256": "6901bc3558eaa8c0b6342f3558c9edafa83699fb78875a294ac305ddac0eea3c",
+   "st": 200
+  },
+  "project-detail/410-8@BT/index.html": {
+   "url": "/project-detail/410-8@BT",
+   "sha256": "0092d9a88e31a1d9effcc3ec9c85af836fbdce3af6f7e9da75fcf34ca8f478af",
+   "st": 200
+  },
+  "project-detail/365-ARINA-EAST-RESIDENCES/index.html": {
+   "url": "/project-detail/365-ARINA-EAST-RESIDENCES",
+   "sha256": "fa7f5e46fcd6a48de96bcfd187046e406fbfe9fb1cf13f3e6c750d238342c261",
+   "st": 200
+  },
+  "project-detail/588-SPACE-NOVA/index.html": {
+   "url": "/project-detail/588-SPACE-NOVA",
+   "sha256": "0fccf0663b7aa39bec1f079d3defc4dba0e765e688af6175294dce41b7bb47a5",
+   "st": 200
+  },
+  "project-detail/462-UNION-SQUARE-RESIDENCES/index.html": {
+   "url": "/project-detail/462-UNION-SQUARE-RESIDENCES",
+   "sha256": "7925cd756ef8cd43882f0e61ccd4b332990fdae4c8cbc3572baa9ce54fffc185",
+   "st": 200
+  },
+  "project-detail/55-TAGORE-8/index.html": {
+   "url": "/project-detail/55-TAGORE-8",
+   "sha256": "2bf7f64fc66560172eef1ca12683d57dfb638e009f5e34f23e35786799b204a4",
+   "st": 200
+  },
+  "project-detail/367-THE-HILLSHORE/index.html": {
+   "url": "/project-detail/367-THE-HILLSHORE",
+   "sha256": "4315c63f32573f4c2d2ecbd6e7485604324a2627a0a5528563bf979037d87133",
+   "st": 200
+  },
+  "project-detail/412-BAGNALL-HAUS/index.html": {
+   "url": "/project-detail/412-BAGNALL-HAUS",
+   "sha256": "4d08d0ffee109b2169035ab909c72c993e1c67c90cbee0e058e90870bd44d4f6",
+   "st": 200
+  },
+  "project-detail/520-PINERY-RESIDENCES/index.html": {
+   "url": "/project-detail/520-PINERY-RESIDENCES",
+   "sha256": "940930b7bfce451ce34c75965ff2355a1f6f8e3a5d7110e5673b6b470f9546c2",
+   "st": 200
+  },
+  "project-detail/354-THE-GIVERNY-RESIDENCES/index.html": {
+   "url": "/project-detail/354-THE-GIVERNY-RESIDENCES",
+   "sha256": "0e9b9a27c0424eb01341502f8e394d202d6933fa5be9df6c586c011181f408ab",
+   "st": 200
+  },
+  "project-detail/186-JERVOIS-PRIVE/index.html": {
+   "url": "/project-detail/186-JERVOIS-PRIVE",
+   "sha256": "8f3862d203c1685a6e1b864ab489c5145be6d7e5624215f407986e8693b98f13",
+   "st": 200
+  },
+  "project-detail/361-Cape-Royale/index.html": {
+   "url": "/project-detail/361-Cape-Royale",
+   "sha256": "d0d36b7300623dcc428a6c2cd062000566128ad5a913a583713293e23b81b495",
+   "st": 200
+  },
+  "project-detail/533-THE-ROBERTSON-OPUS/index.html": {
+   "url": "/project-detail/533-THE-ROBERTSON-OPUS",
+   "sha256": "254ad43a632a9785cb6a9ccc579eeb26c0432640d75d8b5d38e465335e46482a",
+   "st": 200
+  },
+  "project-detail/331-GEMS-VILLE/index.html": {
+   "url": "/project-detail/331-GEMS-VILLE",
+   "sha256": "a1c466aaa27dfda3cc0058ae011b7c8d0d5d4ab0d0185d0830472de3863f6593",
+   "st": 200
+  },
+  "project-detail/272-CANNINGHILL-PIERS/index.html": {
+   "url": "/project-detail/272-CANNINGHILL-PIERS",
+   "sha256": "f7e34f578edcf82f2a921e68c0e39b15d6aec59374ee53371e0621779a444cf5",
+   "st": 200
+  },
+  "project-detail/319-THE-RESERVE-RESIDENCES/index.html": {
+   "url": "/project-detail/319-THE-RESERVE-RESIDENCES",
+   "sha256": "550adb9095d85d3329509bf5aa8698649b4ec5fcf6306cf7857f2613f8a077f0",
+   "st": 200
+  },
+  "project-detail/341-SEASCAPE/index.html": {
+   "url": "/project-detail/341-SEASCAPE",
+   "sha256": "31f9098865698c39b9f3d56f814155c886418d88bf8488451636aed695f7a76a",
+   "st": 200
+  },
+  "project-detail/492-SUNSHINE-PLAZA/index.html": {
+   "url": "/project-detail/492-SUNSHINE-PLAZA",
+   "sha256": "ef23bae3aa1e0089a01d363f7adb91d780056810e623d37d921545b6f908da01",
+   "st": 200
+  },
+  "project-detail/460-THE-ORIE/index.html": {
+   "url": "/project-detail/460-THE-ORIE",
+   "sha256": "53ee6b50e029faecbb8078205d2c59a3abf5ec47c5a889fff15d3a1c3452a193",
+   "st": 200
+  },
+  "project-detail/522-FABER-RESIDENCE/index.html": {
+   "url": "/project-detail/522-FABER-RESIDENCE",
+   "sha256": "d2038948f289a23c24560c23f0b7599369a2eedd6900984aea397b986945aac0",
+   "st": 200
+  },
+  "project-detail/379-CT-FOODNEX/index.html": {
+   "url": "/project-detail/379-CT-FOODNEX",
+   "sha256": "3c7f25deacc355245db0b63208f407a0b7751724ac1b3414edef8345ab036be9",
+   "st": 200
+  },
+  "project-detail/58-OUE-@-TWIN-PEAK/index.html": {
+   "url": "/project-detail/58-OUE-@-TWIN-PEAK",
+   "sha256": "63a14d5f5f38ddcc027b0e9b76650c9f10470e57785c0e44e237557394777eef",
+   "st": 200
+  },
+  "project-detail/324-TMW-MAXWELL/index.html": {
+   "url": "/project-detail/324-TMW-MAXWELL",
+   "sha256": "3cd5c787ecfb15e8d646a79f61aac4bdf06a176df8f78c4b1b581c44a88384ed",
+   "st": 200
+  },
+  "project-detail/269-REIGNWOOD-HAMILTON-SCOTTS/index.html": {
+   "url": "/project-detail/269-REIGNWOOD-HAMILTON-SCOTTS",
+   "sha256": "7be807de43f61058c5c310809c56e1f134b4b5ba670a4c1e57d4b51c2572360c",
+   "st": 200
+  },
+  "project-detail/540-LENTOR-GARDENS-RESIDENCES/index.html": {
+   "url": "/project-detail/540-LENTOR-GARDENS-RESIDENCES",
+   "sha256": "66543dfbe89bd5b09ddb527c556721f746f9f3f752ae9c0572c89c7420c542f1",
+   "st": 200
+  },
+  "project-detail/383-THE-MYST/index.html": {
+   "url": "/project-detail/383-THE-MYST",
+   "sha256": "91b447a69edf3c4a76cb2c8dcd4c063f26aaebaca9363e12462dcebd115df236",
+   "st": 200
+  },
+  "project-detail/536-VELA-BAY/index.html": {
+   "url": "/project-detail/536-VELA-BAY",
+   "sha256": "5ec3a2c205101d705b7005bab200e02c77ab6d64ef2ce72aa4a26ba8556ce424",
+   "st": 200
+  },
+  "project-detail/510-COASTAL-CABANA/index.html": {
+   "url": "/project-detail/510-COASTAL-CABANA",
+   "sha256": "a91fb5f2ac6943e4c5d3d98a31a2712e237e92fd6a849538af4838d6d4f90933",
+   "st": 200
+  },
+  "project-detail/386-JANSEN-HOUSE/index.html": {
+   "url": "/project-detail/386-JANSEN-HOUSE",
+   "sha256": "50733ffcbb5a4c078908d0165d5b3658f21585f454823177546ab2af8d2e5c13",
+   "st": 200
+  },
+  "project-detail/530-ARTISAN-8/index.html": {
+   "url": "/project-detail/530-ARTISAN-8",
+   "sha256": "d026bc92140fa83e936cf12a42564af28c14839b073077520f9f8b7df514ba52",
+   "st": 200
+  },
+  "project-detail/54-WOODS-SQUARE/index.html": {
+   "url": "/project-detail/54-WOODS-SQUARE",
+   "sha256": "82a9124691465541cc4172697d7b676b4643066b13a4d3e08cac6c08f12c51e1",
+   "st": 200
+  },
+  "project-detail/507-CANBERRA-CRESCENT-RESIDENCES/index.html": {
+   "url": "/project-detail/507-CANBERRA-CRESCENT-RESIDENCES",
+   "sha256": "47cbe47b0644df02788e1322ba8002f2cbdc44bf6c9403815bf15f2d076ce91f",
+   "st": 200
+  },
+  "project-detail/461-NAVA-GROVE/index.html": {
+   "url": "/project-detail/461-NAVA-GROVE",
+   "sha256": "f6857e29923e95e92595eb6f380fe38a105a04de9410a3c4c787803a6314c618",
+   "st": 200
+  },
+  "project-detail/53-CT-HUB-2/index.html": {
+   "url": "/project-detail/53-CT-HUB-2",
+   "sha256": "57743b969d7fedaa9f348a6a317dd3474954840cd79b2ab8a50cc663d789fa09",
+   "st": 200
+  },
+  "project-detail/306-EDEN-RESIDENCES-CAPITOL/index.html": {
+   "url": "/project-detail/306-EDEN-RESIDENCES-CAPITOL",
+   "sha256": "f913493e5f9bf5d72c83a01993333893325e24959e3a641604231cd2b1fa0948",
+   "st": 200
+  },
+  "project-detail/524-NARRA-RESIDENCES/index.html": {
+   "url": "/project-detail/524-NARRA-RESIDENCES",
+   "sha256": "b981b99ca04e002bb32823e164414ed307bfa3b98dfde3f79eb9c6467d099dfc",
+   "st": 200
+  },
+  "project-detail/381-CLAYDENCE/index.html": {
+   "url": "/project-detail/381-CLAYDENCE",
+   "sha256": "d57bc1abc78b89e6a3233f2ae17e6cb1bce32f7b8a2535367f17038763df98f2",
+   "st": 200
+  },
+  "project-detail/73-LLOYD-SIXTY-FIVE/index.html": {
+   "url": "/project-detail/73-LLOYD-SIXTY-FIVE",
+   "sha256": "7a67fbd9b0db34efaabbfaffa553d9143cdbd23fc8755d1e8f3c786ee2e18993",
+   "st": 200
+  },
+  "project-detail/247-GRANGE-1866/index.html": {
+   "url": "/project-detail/247-GRANGE-1866",
+   "sha256": "568533fe40450f1b5452cbbb6515446723f35f0b2196273c7f55f9a86a1f7e13",
+   "st": 200
+  },
+  "project-detail/387-THE-ARCADY-AT-BOON-KENG/index.html": {
+   "url": "/project-detail/387-THE-ARCADY-AT-BOON-KENG",
+   "sha256": "5b65e89ba0ce465781bca7b071bb6e9e643a5b142af5f505aee69d4ba7e1dede",
+   "st": 200
+  },
+  "project-detail/362-ZYANYA/index.html": {
+   "url": "/project-detail/362-ZYANYA",
+   "sha256": "b6f71a6f278c0aea27f5c90ce738d8f9a62835f5d836dba5c28bc6349162f9de",
+   "st": 200
+  },
+  "project-detail/515-THE-GOLDEN-MILE/index.html": {
+   "url": "/project-detail/515-THE-GOLDEN-MILE",
+   "sha256": "4b2d9980e4812099fe2e08768c34adc17829a23fe17e94b47aa5452578a663df",
+   "st": 200
+  },
+  "project-detail/323-TERRA-HILL/index.html": {
+   "url": "/project-detail/323-TERRA-HILL",
+   "sha256": "37577cdf6b9e215a7c0a6d5f1a612053360982a8581fff366c404e093333da6c",
+   "st": 200
+  },
+  "project-detail/416-21-ANDERSON/index.html": {
+   "url": "/project-detail/416-21-ANDERSON",
+   "sha256": "05e6fe165e2508cd7e2918114b64c4bf316b1340b7eb6caef7ddda4183cad48d",
+   "st": 200
+  },
+  "project-detail/494-THE-VENUE-SHOPPES/index.html": {
+   "url": "/project-detail/494-THE-VENUE-SHOPPES",
+   "sha256": "a37e257ce5150e45e7d983733f09bd3a3ca62062a1f9214a5ca80ebf90046aa6",
+   "st": 200
+  },
+  "project-detail/578-GATE%2B/index.html": {
+   "url": "/project-detail/578-GATE%2B",
+   "sha256": "758d743726a5831b77a2c5b6a300702c6ce0fa750e4d05465c2b47ce7317e7e2",
+   "st": 200
+  },
+  "project-detail/508-THE-SEN/index.html": {
+   "url": "/project-detail/508-THE-SEN",
+   "sha256": "83bb84bae6c38cbf777aceee2875856b49dd1b077d8690693eece8960e16e859",
+   "st": 200
+  },
+  "project-detail/408-KASSIA/index.html": {
+   "url": "/project-detail/408-KASSIA",
+   "sha256": "919807f4b41cb4b4c73db1331383d1a9720d8f48cc4e71476bc4f6cb5b662e82",
+   "st": 200
+  },
+  "project-detail/355-HILL-HOUSE/index.html": {
+   "url": "/project-detail/355-HILL-HOUSE",
+   "sha256": "2a6032dcce392f4f036c80864daa5a8e06a2f34a68d8815c3a28daa5f339b8e6",
+   "st": 200
+  },
+  "project-detail/373-THE-LAKEGARDEN-RESIDENCES/index.html": {
+   "url": "/project-detail/373-THE-LAKEGARDEN-RESIDENCES",
+   "sha256": "afff0674513b8e53a2cb0b68ef5400ce34db19a5c67a7a237cd0e934231ae5e4",
+   "st": 200
+  },
+  "project-detail/374-PINETREE-HILL/index.html": {
+   "url": "/project-detail/374-PINETREE-HILL",
+   "sha256": "b96240269684f02dea071bc00c64553994284498c4e0f0f9cffa83a596118b8e",
+   "st": 200
+  },
+  "project-detail/382-THE-CONTINUUM/index.html": {
+   "url": "/project-detail/382-THE-CONTINUUM",
+   "sha256": "a4716527647532c001e9ae41e792f0ae4b1caba20b2526e69b00a1f986435dba",
+   "st": 200
+  },
+  "project-detail/389-HILLOCK-GREEN/index.html": {
+   "url": "/project-detail/389-HILLOCK-GREEN",
+   "sha256": "1ea0cf14dbfebae610af8ccf5064bd7279cceb93c64caecc4cb60a1101856bde",
+   "st": 200
+  },
+  "project-detail/478-VISIONCREST-ORCHARD/index.html": {
+   "url": "/project-detail/478-VISIONCREST-ORCHARD",
+   "sha256": "89f9fbe505feb0c01576d292cc1273c491ba4f56d7cf7d25f67be302844e2095",
+   "st": 200
+  },
+  "project-detail/498-SPACE-18/index.html": {
+   "url": "/project-detail/498-SPACE-18",
+   "sha256": "f6f328f12d7cfaeb69ba01060fec0ff464b0595f01fe282d1e33c2971c13be9c",
+   "st": 200
+  },
+  "project-detail/503-SKYE-AT-HOLLAND/index.html": {
+   "url": "/project-detail/503-SKYE-AT-HOLLAND",
+   "sha256": "8037020172e602956e4df1616b871262147d0eef1b39d47667041c39f3012f90",
+   "st": 200
+  },
+  "project-detail/525-TENGAH-GARDEN-RESIDENCES/index.html": {
+   "url": "/project-detail/525-TENGAH-GARDEN-RESIDENCES",
+   "sha256": "55a4f439e92950799b9a63c8f8d4c8669f44e0119d443bf7bb0131c51ad15760",
+   "st": 200
+  },
+  "listing-detail/444900-Jervois-Prive/index.html": {
+   "url": "/listing-detail/444900-Jervois-Prive",
+   "sha256": "c42983cbdf486e95ace48f6427ec13ebdd3b5245df6edaf07d1a86653eee1c99",
+   "st": 200
+  },
+  "listing-detail/549587-OUE-Twin-Peaks/index.html": {
+   "url": "/listing-detail/549587-OUE-Twin-Peaks",
+   "sha256": "577620da26f5a493067c82a508240d7effa63d4d71cca8f7706621f520886134",
+   "st": 200
+  },
+  "listing-detail/444811-SOPHIA-REGENCY/index.html": {
+   "url": "/listing-detail/444811-SOPHIA-REGENCY",
+   "sha256": "dbb04cf08fb02326820783a71a9bfc075287c584c1a19fe36002da9739454f08",
+   "st": 200
+  },
+  "listing-detail/514532-Midtown-Bay/index.html": {
+   "url": "/listing-detail/514532-Midtown-Bay",
+   "sha256": "c37777debca73b3b1686bd4c847fbcccde397be41374159a1b9cf358ca0fc779",
+   "st": 200
+  },
+  "listing-detail/444833-The-Line@Tanjong-Rhu/index.html": {
+   "url": "/listing-detail/444833-The-Line@Tanjong-Rhu",
+   "sha256": "0ce3cad41bac071904da78dba78854d9e3e5f6459a14e581a5e34607b852ba89",
+   "st": 200
+  },
+  "about/index.html": {
+   "url": "/about",
+   "sha256": "4587562d49a95054c7cc110dee47460ec12917b1998e93e750b85ead408aa4d9",
+   "st": 200
+  },
+  "contact-me/index.html": {
+   "url": "/contact-me",
+   "sha256": "1bdd608ee423eaa31d94989c6fd56d8e288b9954278a3a58cdfd5a62179bfd35",
+   "st": 200
+  },
+  "sale/index.html": {
+   "url": "/sale",
+   "sha256": "f1be02e12f04bebf92866a5764577accb4d80847a9f1c361cebc7cd37e7e60bc",
+   "st": 200
+  },
+  "rent/index.html": {
+   "url": "/rent",
+   "sha256": "e5e365b7781170fb01485eac116ea29d237f2dcac8fa6bbc20c1fa7e8736d072",
+   "st": 200
+  },
+  "joinme/index.html": {
+   "url": "/joinme",
+   "sha256": "ccf5aac6493c37f45a5e90d578a273323ac444128827f8afe2d7f77c9259cfdf",
+   "st": 200
+  },
+  "privacy-policy/index.html": {
+   "url": "/privacy-policy",
+   "sha256": "e7785fda0020b1bfaac50d4b8bae496a3b55ea1aace95c212d6ccf3bcd50b2de",
+   "st": 200
+  },
+  "news-and-picks/index.html": {
+   "url": "/news-and-picks",
+   "sha256": "249171842cf7fe6993caac9a4e2d3a12543fe9a3091d29c3a405968c5def994e",
+   "st": 200
+  },
+  "news-and-picks/news/index.html": {
+   "url": "/news-and-picks/news",
+   "sha256": "3634322230abf2c923972e8de139eccd2230c3a5ecd41c95fea3c9bda61f07c8",
+   "st": 200
+  },
+  "news-and-picks/picks/index.html": {
+   "url": "/news-and-picks/picks",
+   "sha256": "566124b71917e4aa5e842c2f65f55ad684f404968289d088ab67ba2c39b8fad7",
+   "st": 200
+  },
+  "news-detail/1320/index.html": {
+   "url": "/news-detail/1320",
+   "sha256": "d9090ac23615b87bee532cc138ed3fef01af526d3c7c5c74ef4323610ea7a7ac",
+   "st": 200
+  },
+  "picks-detail/1348/index.html": {
+   "url": "/picks-detail/1348",
+   "sha256": "f9ad6acf51eedafaffdb1219f670621904e539dbb36d09529d46ebe7af1ec47e",
+   "st": 200
+  },
+  "picks-detail/1351/index.html": {
+   "url": "/picks-detail/1351",
+   "sha256": "5fa9fc0fd12a580b6d994947ab2e6610fc33723480f25b50699467b53f38578c",
+   "st": 200
+  },
+  "picks-detail/1350/index.html": {
+   "url": "/picks-detail/1350",
+   "sha256": "adbd01c8dd1c3fe405c4d5411b70b4bfa3076e92f4e5d97602be32fa01df0808",
+   "st": 200
+  },
+  "news-detail/1343/index.html": {
+   "url": "/news-detail/1343",
+   "sha256": "6eab7ed84518bea0c7d254344c9ac6749aa04c460f82620c7c219a1a4d1c9501",
+   "st": 200
+  },
+  "picks-detail/1349/index.html": {
+   "url": "/picks-detail/1349",
+   "sha256": "80a9e93b7d8c3572b8b94ccf16b3b33acc5ca894d61503c4d16e9ddfe45b87c7",
+   "st": 200
+  },
+  "picks-detail/1352/index.html": {
+   "url": "/picks-detail/1352",
+   "sha256": "5f7655ddb2123e57314fbc142ad5e7556a6cffef56b07dcfd1cc43e3cb64b7b0",
+   "st": 200
+  },
+  "news-detail/1338/index.html": {
+   "url": "/news-detail/1338",
+   "sha256": "99e27c8e4ca5035ddcd14c34621337986cc73e58a3fdf0724a4468b3f91aeec1",
+   "st": 200
+  },
+  "news-detail/1330/index.html": {
+   "url": "/news-detail/1330",
+   "sha256": "7a12c52be26a52532323e37e62283af20aa10871d60fca6a248ae1e47bdb40bb",
+   "st": 200
+  },
+  "news-detail/1347/index.html": {
+   "url": "/news-detail/1347",
+   "sha256": "a9229d1d84d555a71b968ad0f0321edfaf921a0cd90e0462046525eb537a54c3",
+   "st": 200
+  },
+  "news-detail/1317/index.html": {
+   "url": "/news-detail/1317",
+   "sha256": "8a0d53656f92bc785ae2f3a43f07f03a1d275e969cac5054b5b1ba1bb0a57d03",
+   "st": 200
+  },
+  "news-detail/1315/index.html": {
+   "url": "/news-detail/1315",
+   "sha256": "c41c9b05bd1fa4be180767ef74ae71eed3a5b346efb1bf120c0d8ae7c9d5f44c",
+   "st": 200
+  },
+  "news-detail/1304/index.html": {
+   "url": "/news-detail/1304",
+   "sha256": "ddb73033518c8f7ae19db28c84e1c15092129d6fdf0dcec65db4c0cd4ed2b42b",
+   "st": 200
+  },
+  "news-detail/1305/index.html": {
+   "url": "/news-detail/1305",
+   "sha256": "463edbd9c83f3e096393799ad4f31b49afe886b8482fbb8151219d1735152620",
+   "st": 200
+  },
+  "news-detail/1309/index.html": {
+   "url": "/news-detail/1309",
+   "sha256": "87a6ef8895e957078d8329bd7c004cdf4c17bca4544b7de06a904627ea8ef202",
+   "st": 200
+  },
+  "news-detail/1300/index.html": {
+   "url": "/news-detail/1300",
+   "sha256": "35b1e3e6f67b7588d835bcb00f8c6eaa577a2195c0c3dd186d17de9bc51e7108",
+   "st": 200
+  },
+  "news-detail/1303/index.html": {
+   "url": "/news-detail/1303",
+   "sha256": "cf19a45a37892aaaae027cb7df71f9e9d09b105e169f4490d03db7866eb13d1f",
+   "st": 200
+  },
+  "picks-detail/1344/index.html": {
+   "url": "/picks-detail/1344",
+   "sha256": "b466a1f819f339deb26a8d714621537b268c228935043c842943a6ed7924772c",
+   "st": 200
+  },
+  "picks-detail/1346/index.html": {
+   "url": "/picks-detail/1346",
+   "sha256": "a33453301099db2c3738126a72f4c96d15ba5d93a383a4cff6dab02e311eae25",
+   "st": 200
+  },
+  "picks-detail/1341/index.html": {
+   "url": "/picks-detail/1341",
+   "sha256": "6c45d280cc18d4bc2b22772fb08fc9036f2c04c11ff03a091b1fe20cb68f58d9",
+   "st": 200
+  },
+  "picks-detail/1342/index.html": {
+   "url": "/picks-detail/1342",
+   "sha256": "dc34c82a39f31dbbf8389683345327feb7987327850b6317ebab635463ca4287",
+   "st": 200
+  },
+  "picks-detail/1340/index.html": {
+   "url": "/picks-detail/1340",
+   "sha256": "55a07b963e16983ae0c27bde7681863d8de13874751a1a99453c1f3d86395363",
+   "st": 200
+  },
+  "picks-detail/1123/index.html": {
+   "url": "/picks-detail/1123",
+   "sha256": "e6f4d384228e9d6d955247598a3dbc9a9909c86ddc6ed6996888bd0a417b206d",
+   "st": 200
+  },
+  "picks-detail/1345/index.html": {
+   "url": "/picks-detail/1345",
+   "sha256": "c475b052f03b165149f707af804b5572d1185860a1fb0c9462be32a0a2249dec",
+   "st": 200
+  },
+  "overseas/index.html": {
+   "url": "/overseas",
+   "sha256": "6dd9bf079dde31a89efc2094ef6a585ddbe9967e5e1a441c755ca62b10b3ff97",
+   "st": 200
+  },
+  "overseas-detail/405-One-Bishopgate-Plaza/index.html": {
+   "url": "/overseas-detail/405-One-Bishopgate-Plaza",
+   "sha256": "d88f0af582fdf37a80b4090f79a168264775e9f680dc64a922801c59ee871c44",
+   "st": 200
+  },
+  "overseas-detail/419-DAMAC-Tower-Nine-Elms-London/index.html": {
+   "url": "/overseas-detail/419-DAMAC-Tower-Nine-Elms-London",
+   "sha256": "0555335c7ceeae86245c47d8a6fcc0277126f97c6f280f66c491ac57487a5276",
+   "st": 200
+  },
+  "overseas-detail/486-ROYAL-PLATINUM/index.html": {
+   "url": "/overseas-detail/486-ROYAL-PLATINUM",
+   "sha256": "7c2c7e4c15015c2535ba1badfee1ed71a534d8e62c47cafe162d5c5c76b0468d",
+   "st": 200
+  },
+  "overseas-detail/422-The-Residences-at-Central-Park-%28Ellerslie%29/index.html": {
+   "url": "/overseas-detail/422-The-Residences-at-Central-Park-%28Ellerslie%29",
+   "sha256": "c91a7085211df1830037c05c243d757973d45ef31ad8caf117cb9ec742d6bce5",
+   "st": 200
+  },
+  "overseas-detail/469-WATERHOUSE-GARDENS/index.html": {
+   "url": "/overseas-detail/469-WATERHOUSE-GARDENS",
+   "sha256": "78324c453a9849e85b50c570f89634672e64a5564c00f39d89285b89e10a1836",
+   "st": 200
+  },
+  "overseas-detail/343-UNO/index.html": {
+   "url": "/overseas-detail/343-UNO",
+   "sha256": "4295ea86e5acba03d4d0ef29bd5c814c6644595c5dc5985dc5b2a425210f6f0f",
+   "st": 200
+  },
+  "overseas-detail/477-Obsidian/index.html": {
+   "url": "/overseas-detail/477-Obsidian",
+   "sha256": "28c0a9cf1fd258f20cef7e1cc1087d484ffa9789742a7875d889f90f5242113b",
+   "st": 200
+  },
+  "overseas-detail/298-TRX-RESIDENCE/index.html": {
+   "url": "/overseas-detail/298-TRX-RESIDENCE",
+   "sha256": "653b4bec5c4ef61a0969cf34a556eb00467f5296e4a752e82cb7df56c4b6dcab",
+   "st": 200
+  },
+  "overseas-detail/296-ROYAL-WHARF/index.html": {
+   "url": "/overseas-detail/296-ROYAL-WHARF",
+   "sha256": "3d0afb1cdd6cb95227e143a0aa168458668d207bdbc391f91ce255aee96ecca0",
+   "st": 200
+  },
+  "overseas-detail/336-OPUS-BAY/index.html": {
+   "url": "/overseas-detail/336-OPUS-BAY",
+   "sha256": "207ee3beb285ee9625ee106edf959ae89c7b09755de28683b942e2ed59f5122a",
+   "st": 200
+  },
+  "overseas-detail/407-Odom/index.html": {
+   "url": "/overseas-detail/407-Odom",
+   "sha256": "1e3da513b7b09f36809c308088c2005674617a665d7bffea667a525f297f1fe6",
+   "st": 200
+  },
+  "overseas-detail/482-Rose-Apple-Square/index.html": {
+   "url": "/overseas-detail/482-Rose-Apple-Square",
+   "sha256": "3fdc3722553a8d8e1a58dadd892434056b3f72f30737ea5e211758998b047151",
+   "st": 200
+  },
+  "overseas-detail/475-ONE-THAMES-QUAY/index.html": {
+   "url": "/overseas-detail/475-ONE-THAMES-QUAY",
+   "sha256": "be25c4955c9d919d58e867b2528a006f5a0c8942750577cd1a80199d8b823bcf",
+   "st": 200
+  },
+  "overseas-detail/468-BOW-GREEN/index.html": {
+   "url": "/overseas-detail/468-BOW-GREEN",
+   "sha256": "68801d3e5bd5d1beb3273b8d875761f42eac53fd2b8482404d188f540e02374b",
+   "st": 200
+  },
+  "overseas-detail/425-Madras-Square/index.html": {
+   "url": "/overseas-detail/425-Madras-Square",
+   "sha256": "8d4c6103207c81f940b3d4d81f307a03a04b00700ea1f56bd31b5b553d67c255",
+   "st": 200
+  },
+  "overseas-detail/434-Fareham/index.html": {
+   "url": "/overseas-detail/434-Fareham",
+   "sha256": "0340a34997f518716bb5093bac6b208aefddcb285c30a8884f09013c7935c9b5",
+   "st": 200
+  },
+  "overseas-detail/295-MAC-@-MIDTOWN/index.html": {
+   "url": "/overseas-detail/295-MAC-@-MIDTOWN",
+   "sha256": "e5dafad47173829109a3da8c58e342950f759ec896035c2e4875c55b58017529",
+   "st": 200
+  },
+  "overseas-detail/439-Grafton-Villas/index.html": {
+   "url": "/overseas-detail/439-Grafton-Villas",
+   "sha256": "ed1c778c9b500b047f6f13ee0c2c5505d2d9e578e5a267cd0e802e25c94771f7",
+   "st": 200
+  },
+  "overseas-detail/495-Cassia-Rama-9/index.html": {
+   "url": "/overseas-detail/495-Cassia-Rama-9",
+   "sha256": "53dd701e4d6d71ec7d31b7532834e6fbda5324bdd87b331be523a162ea6905b2",
+   "st": 200
+  },
+  "overseas-detail/438-Sanubari/index.html": {
+   "url": "/overseas-detail/438-Sanubari",
+   "sha256": "dbf65edc8247beb13891bab967554b36c913eff2d96e1ef480f28ee518a91d7f",
+   "st": 200
+  },
+  "overseas-detail/427-Yarra-Bend/index.html": {
+   "url": "/overseas-detail/427-Yarra-Bend",
+   "sha256": "25b98960f380a61d4f56771b91b59b52a94fa566b3586747945afcd9f0c8aebf",
+   "st": 200
+  },
+  "overseas-detail/488-ANCORA/index.html": {
+   "url": "/overseas-detail/488-ANCORA",
+   "sha256": "3a8d617883915859921ba47b5ada5dce84f1cd2e57e85cd3db9038fa52b014e3",
+   "st": 200
+  },
+  "overseas-detail/441-Echo-Townhomes/index.html": {
+   "url": "/overseas-detail/441-Echo-Townhomes",
+   "sha256": "76dcab28957267184443c14a9b9b97edc3805de3252dee32261d2ff4766564d8",
+   "st": 200
+  },
+  "overseas-detail/333-RIVERSCAPE/index.html": {
+   "url": "/overseas-detail/333-RIVERSCAPE",
+   "sha256": "b4aa271d882b90577c8988b274bc325690a5ae185e5d9e53e14885afbd83c5c0",
+   "st": 200
+  },
+  "overseas-detail/398-Banyan-Tree-Profile/index.html": {
+   "url": "/overseas-detail/398-Banyan-Tree-Profile",
+   "sha256": "24c121ae675b0815e3fe142299d5071720e10f0c091b9c38ebe4620b4b3e0cf9",
+   "st": 200
+  },
+  "overseas-detail/163-FLATIRON-BY-MERIDIAN/index.html": {
+   "url": "/overseas-detail/163-FLATIRON-BY-MERIDIAN",
+   "sha256": "8e31545daca083a86d1315a85ee89f04523c9c37c4aa5a2a31c19b7bffba6f26",
+   "st": 200
+  },
+  "overseas-detail/118-NV-APARTMENTS/index.html": {
+   "url": "/overseas-detail/118-NV-APARTMENTS",
+   "sha256": "8a82ca02495ac0f06fffeab311ac28cfafc833f38614c38484080f6bc3b7c66a",
+   "st": 200
+  },
+  "overseas-detail/121-PREMIER-TOWER/index.html": {
+   "url": "/overseas-detail/121-PREMIER-TOWER",
+   "sha256": "84d319be2fa22e8914acc740fb7fbbe75dfc5010a2d0a58a762c593516da0e78",
+   "st": 200
+  },
+  "overseas-detail/147-BATTERSEA-REACH/index.html": {
+   "url": "/overseas-detail/147-BATTERSEA-REACH",
+   "sha256": "c6a15f874cc99ce5bb29a6b44adfe2634430e0e59c69cbbbef43a4cd89826f04",
+   "st": 200
+  },
+  "financials/index.html": {
+   "url": "/financials",
+   "sha256": "f1edb56e6c9f7ec76ff44bd05889c851150a23dc63118900908846b175360447",
+   "st": 200
+  },
+  "past-transaction/index.html": {
+   "url": "/past-transaction",
+   "sha256": "9259665014e76598bb3a345f5e25c4a20e2e9706527c665a01b8cbbe39433608",
+   "st": 200
+  },
+  "project-comparison/index.html": {
+   "url": "/project-comparison",
+   "sha256": "83dc1710f764104e6574e5d8aac94b7542842a65e7dd581d595635bb72768f3e",
+   "st": 200
+  },
+  "guides/a-weekend-in-katong/index.html": {
+   "url": "/guides/a-weekend-in-katong",
+   "sha256": "c656f6ae9f0009e299ce02e59b1e0ec3f6d7f967873fcb6115ce519ffbd8db0f",
+   "st": 200
+  },
+  "guides/east-coast-park/index.html": {
+   "url": "/guides/east-coast-park",
+   "sha256": "b9afae3c26b1487392db8c99687af58d65ac14ba836725c887280c74964fdf96",
+   "st": 200
+  },
+  "guides/bedok-food-and-parks/index.html": {
+   "url": "/guides/bedok-food-and-parks",
+   "sha256": "4d49840b04797f682baf67a7bb605b414eb56c95780d64f0bdec7d9c3376f6bf",
+   "st": 200
+  },
+  "guides/geylang-paya-lebar-food-trail/index.html": {
+   "url": "/guides/geylang-paya-lebar-food-trail",
+   "sha256": "fd800c1b6957d6411d45629f66604a36a83c8fd3e5d6639b18f06c414a82796d",
+   "st": 200
+  },
+  "guides/index.html": {
+   "url": "/guides",
+   "sha256": "536b6af34b662c98e3ffbfda2c6d6ad1ba0f836700230caf60f2a344c6834bf4",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles",
+   "sha256": "2558039e5ff238ab69b7b104a786cea32327e00944879f0b4e431c22f3a04eb5",
+   "st": 200
+  },
+  "articles/selling-your-home-in-district-15-step-by-step/index.html": {
+   "url": "/articles/selling-your-home-in-district-15-step-by-step/",
+   "sha256": "0bfe93ff703b415964193fafcaa5d230299219585bb19d20bbad2c3d2428a9dc",
+   "st": 200
+  },
+  "articles/selling-in-marine-parade-the-steps/index.html": {
+   "url": "/articles/selling-in-marine-parade-the-steps/",
+   "sha256": "fa80ef5eeb708d5ed18926bd58704b9624a5603c03e9235f7ae50c00e0880db3",
+   "st": 200
+  },
+  "articles/freehold-boutique-condos-district-14-checklist/index.html": {
+   "url": "/articles/freehold-boutique-condos-district-14-checklist/",
+   "sha256": "ea54b7747105d93d8bdb3dd64fa22c2cd83464c1d77cd168b61bba2e5242767a",
+   "st": 200
+  },
+  "articles/schools-within-1km-district-15-condos/index.html": {
+   "url": "/articles/schools-within-1km-district-15-condos/",
+   "sha256": "5752c58f301313ffe3211125241b218d2b0034c0a423c4e972ad645498350c0b",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "6d2fd48d332aead4bd46a60035fce94952e530c87c33ee14a0166b7b2f11e07e",
+   "st": 200
+  },
+  "district-09-orchard-river-valley/index.html": {
+   "url": "/district-09-orchard-river-valley",
+   "sha256": "73941ff16dc844f7524875c7aa264cbb4ee465f09e6334fd42593d10befaaf49",
+   "st": 200
+  },
+  "district-10-bukit-timah-holland/index.html": {
+   "url": "/district-10-bukit-timah-holland",
+   "sha256": "3bee695d581f04dec261083ce2a4d4b9d8fc2829584692521c5db1bd47e96686",
+   "st": 200
+  },
+  "district-11-newton-novena/index.html": {
+   "url": "/district-11-newton-novena",
+   "sha256": "2e9db449753ca0f0689ade6fc658707a21bbea4b3e7cb4fea2697d7018b6357a",
+   "st": 200
+  },
+  "district-12-balestier-toa-payoh-serangoon/index.html": {
+   "url": "/district-12-balestier-toa-payoh-serangoon",
+   "sha256": "24347daa2eb5ed45c1b5455fb303a5d553a8dcc44f454f2cebd47b87d626fd40",
+   "st": 200
+  },
+  "district-13-macpherson-potong-pasir/index.html": {
+   "url": "/district-13-macpherson-potong-pasir",
+   "sha256": "95fb1d4e4a21c8c03a740e26188c0cc0563c0b1cd8edb5b7923a7954fae30e61",
+   "st": 200
+  },
+  "district-17-changi-loyang/index.html": {
+   "url": "/district-17-changi-loyang",
+   "sha256": "19ec0166f8fd2d663dde84df930d3525abf87eec32ab8c46d00ebf26c6146d99",
+   "st": 200
+  },
+  "district-18-tampines-pasir-ris/index.html": {
+   "url": "/district-18-tampines-pasir-ris",
+   "sha256": "0dedb878e32be7629222e6703b3b5bbdb4d15cc1534eb320c8d663531e1fba8d",
+   "st": 200
+  },
+  "articles/new-launch-price-not-released-what-to-do/index.html": {
+   "url": "/articles/new-launch-price-not-released-what-to-do/",
+   "sha256": "54a8f745da0a95c82e666c3d3e66244ecdb6bec6a10b0e021bc22c5a2e9ded4f",
+   "st": 200
+  },
+  "articles/home-valuation-before-selling-east-coast-condo/index.html": {
+   "url": "/articles/home-valuation-before-selling-east-coast-condo/",
+   "sha256": "1bea04313381bdd21825d8a00042bed0fef4f1536442fc7b2dc76fa415483e31",
+   "st": 200
+  },
+  "articles/straight-line-vs-walking-distance-to-mrt-condo/index.html": {
+   "url": "/articles/straight-line-vs-walking-distance-to-mrt-condo/",
+   "sha256": "136cdd305acedeafde2b3ae349c5a9f161666614cdd12de09353dc17063d5084",
+   "st": 200
+  },
+  "articles/new-mrt-stations-bedok-upper-east-coast-home-buyers/index.html": {
+   "url": "/articles/new-mrt-stations-bedok-upper-east-coast-home-buyers/",
+   "sha256": "c5e065514530d5537f458d1de3554bee587f3236604255c7dc719075794d4e2a",
+   "st": 200
+  },
+  "articles/how-to-check-a-property-agent-cea-registration/index.html": {
+   "url": "/articles/how-to-check-a-property-agent-cea-registration/",
+   "sha256": "33061aa116188f2e70545008ec52fd086a6b10f5c2cb5d68f98458722e0b1fc1",
+   "st": 200
+  },
+  "articles/selling-a-landed-home-in-bedok-upper-east-coast-prepare/index.html": {
+   "url": "/articles/selling-a-landed-home-in-bedok-upper-east-coast-prepare/",
+   "sha256": "f59938575e183e6b7ec759df01c9756d0652442326fda98fecab2aea6a21e95d",
+   "st": 200
+  },
+  "projects/new-upper-changi-road-gls/index.html": {
+   "url": "/projects/new-upper-changi-road-gls",
+   "sha256": "f70f606e94362a3a510fd74ddf38f3aba615038036737594009d7baaa000bb06",
+   "st": 200
+  },
+  "projects/bayshore-drive-gls/index.html": {
+   "url": "/projects/bayshore-drive-gls",
+   "sha256": "98b920359fa0892da4789a91f543cc293728e8ccaacebf0470afabd7cbf332df",
+   "st": 200
+  },
+  "projects/east-coast-road-gls/index.html": {
+   "url": "/projects/east-coast-road-gls",
+   "sha256": "54c0490faf3a5695248955a0cd11dd5be2acf7cec03925052cd015497cd55ed9",
+   "st": 200
+  },
+  "projects/tanjong-rhu-close-gls/index.html": {
+   "url": "/projects/tanjong-rhu-close-gls",
+   "sha256": "1f97f934ba39d44bf4f9fa6b06eaca8eddf22993d310feb44f5448fe073e39cc",
+   "st": 200
+  },
+  "articles/buy-first-or-sell-first-when-upgrading-your-home/index.html": {
+   "url": "/articles/buy-first-or-sell-first-when-upgrading-your-home/",
+   "sha256": "bd439e949691a90d7e81e3067cc8bd58ebe66540a628b71d70fff8a9f39c8fd0",
+   "st": 200
+  }
+ }
+}

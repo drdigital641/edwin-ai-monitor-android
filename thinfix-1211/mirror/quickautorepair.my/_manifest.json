@@ -1,0 +1,1490 @@
+{
+ "host": "quickautorepair.my",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "40e43674ff8de64171e75f604ca3d123034162af93c726546f49c7f6a0e24828",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "ee2294f480b69bb5872666193c74c9aeea17a44b55f2a1ab4598789d50615ce1",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "c9bf0679b9caf861d2f145010daa6365d9c97fce144ee0453ea7e0211ae95ac3",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "6a56c9391c13989ae9d080b7d9876967a85d639d238fd63b4701b2ae39ca67f3",
+   "st": 200
+  },
+  "ms/index.html": {
+   "url": "/ms/",
+   "sha256": "98d3a8b83ead5801335e6a9411dbb455153b51f0926852a4a5060921193c665a",
+   "st": 200
+  },
+  "zh/index.html": {
+   "url": "/zh/",
+   "sha256": "7e6aac6f65085680ece209e6b9e94b917beb6518039cd097f2d713e976fd2f09",
+   "st": 200
+  },
+  "services/index.html": {
+   "url": "/services/",
+   "sha256": "5c061e138787760b431bba3a8a86db5aa6792baf4adf1d1599f196cbfba42abb",
+   "st": 200
+  },
+  "ms/services/index.html": {
+   "url": "/ms/services/",
+   "sha256": "ca518535a380743584f0161b28755de6c4f573b16c11b49d73123d38cda71077",
+   "st": 200
+  },
+  "zh/services/index.html": {
+   "url": "/zh/services/",
+   "sha256": "c7d7b323b14ad2589c4bb36f3f30d09bfd456d4e9001006500dee9b921a07018",
+   "st": 200
+  },
+  "services/car-servicing/index.html": {
+   "url": "/services/car-servicing/",
+   "sha256": "f458b3957a22e94bd60ed105ae795aa228723cb17f23afd45e14902549633130",
+   "st": 200
+  },
+  "ms/services/car-servicing/index.html": {
+   "url": "/ms/services/car-servicing/",
+   "sha256": "a06019b6ab111f19cc4860e4e560a30bf1f9bf5aea7aa678b1f187dc5222e0e8",
+   "st": 200
+  },
+  "zh/services/car-servicing/index.html": {
+   "url": "/zh/services/car-servicing/",
+   "sha256": "5de486afd4581ab4cc38f9f693c3cba67a181ff6022a0d52695e46a7ac62f19e",
+   "st": 200
+  },
+  "services/absorber-repair/index.html": {
+   "url": "/services/absorber-repair/",
+   "sha256": "7a1342c509ab02129526df97210bc06e65ebfb445a0c75ea3f28cc089cf2b9a5",
+   "st": 200
+  },
+  "ms/services/absorber-repair/index.html": {
+   "url": "/ms/services/absorber-repair/",
+   "sha256": "653d9b3298a58e68dd080eedb93d08e65cdce6f826275af5c30fa641fa6a029b",
+   "st": 200
+  },
+  "zh/services/absorber-repair/index.html": {
+   "url": "/zh/services/absorber-repair/",
+   "sha256": "dab3c937e1b01aeebfa6ad5ad9c436eb6305e33ad48de16313b426288d84468c",
+   "st": 200
+  },
+  "services/suspension-steering/index.html": {
+   "url": "/services/suspension-steering/",
+   "sha256": "32b34259fd305fa2bd5dd7998fb1584a40177a807e1edca230dc3bf4d3090d2a",
+   "st": 200
+  },
+  "ms/services/suspension-steering/index.html": {
+   "url": "/ms/services/suspension-steering/",
+   "sha256": "b836a8487619d533168aa994112e501e1470fe7d2b0496988b2a906a0611f2cb",
+   "st": 200
+  },
+  "zh/services/suspension-steering/index.html": {
+   "url": "/zh/services/suspension-steering/",
+   "sha256": "c1628a2b7fc824c1c47a73ec2e7c911736a3010234cbe1d05ad49bc90b5c2ed0",
+   "st": 200
+  },
+  "services/performance-damper/index.html": {
+   "url": "/services/performance-damper/",
+   "sha256": "afe798d7d66ec2b5995168b6b111ecae56d1d0c5b81ab4c18ca33736eea0c64c",
+   "st": 200
+  },
+  "ms/services/performance-damper/index.html": {
+   "url": "/ms/services/performance-damper/",
+   "sha256": "774f2022a7f7accfda1bbfb087dc729f0ea666a01fcc3769b9307fec543a4c92",
+   "st": 200
+  },
+  "zh/services/performance-damper/index.html": {
+   "url": "/zh/services/performance-damper/",
+   "sha256": "2a349d72cef7f6abfe4d77cb6fb6c6c837dbad40c1dd3fa60c50076e8b3e8ee8",
+   "st": 200
+  },
+  "services/brake-service/index.html": {
+   "url": "/services/brake-service/",
+   "sha256": "6d42380e31099cc9e11554aa6b19ce9d54017a7ed63b9abc54454491c87b17e0",
+   "st": 200
+  },
+  "ms/services/brake-service/index.html": {
+   "url": "/ms/services/brake-service/",
+   "sha256": "8c0e22f2fa88f36371db765799f1833a93199c9930642d78af6ad8ed9cdd8904",
+   "st": 200
+  },
+  "zh/services/brake-service/index.html": {
+   "url": "/zh/services/brake-service/",
+   "sha256": "5fd35d2b99f8a2a415f2fc857329ece058391254da5f8e0ffe407111486d4579",
+   "st": 200
+  },
+  "services/engine-diagnostics/index.html": {
+   "url": "/services/engine-diagnostics/",
+   "sha256": "2c3489b912ac97d9fc4df10382edd57bc3a9c3893e0f51c49aea53e170d67ce2",
+   "st": 200
+  },
+  "ms/services/engine-diagnostics/index.html": {
+   "url": "/ms/services/engine-diagnostics/",
+   "sha256": "3330dc60815c1e398e8a8ebd82ada4a194b6f86826ba299505c1cf536e7dbc5a",
+   "st": 200
+  },
+  "zh/services/engine-diagnostics/index.html": {
+   "url": "/zh/services/engine-diagnostics/",
+   "sha256": "88e448b91fa7037855a617a0a017a8d1141fdb6d30b2a56437f6a40ad3ce7fd7",
+   "st": 200
+  },
+  "services/battery-electrical/index.html": {
+   "url": "/services/battery-electrical/",
+   "sha256": "9e88ad79bd2ade924782d761dd97216f7a2eca91537fec9263433df3de9182c7",
+   "st": 200
+  },
+  "ms/services/battery-electrical/index.html": {
+   "url": "/ms/services/battery-electrical/",
+   "sha256": "f57873feca848a09c542ddd9800b4b1c5d050fc5b5be492a74dc97716960c472",
+   "st": 200
+  },
+  "zh/services/battery-electrical/index.html": {
+   "url": "/zh/services/battery-electrical/",
+   "sha256": "24bc7ecbb3d51f805b0d0bdd2453bb7b7d0d3a8f72725a2bcf7913d0433194bc",
+   "st": 200
+  },
+  "services/aircond-service/index.html": {
+   "url": "/services/aircond-service/",
+   "sha256": "495db164b874146a2db6fa29668ed002f30067619eddc6c7458fb3482d082495",
+   "st": 200
+  },
+  "ms/services/aircond-service/index.html": {
+   "url": "/ms/services/aircond-service/",
+   "sha256": "47c15c28cc5361d0dc8b1f6e542be9d8f17ca0d2c8ef964b0fed5cf635cfafd0",
+   "st": 200
+  },
+  "zh/services/aircond-service/index.html": {
+   "url": "/zh/services/aircond-service/",
+   "sha256": "e29c451de5147798890c280cdc1218d014429f41ddb24099405a1a4fbeed8d7c",
+   "st": 200
+  },
+  "services/wheel-alignment/index.html": {
+   "url": "/services/wheel-alignment/",
+   "sha256": "5de374da2bc4550ecfffdb6e40bb48cb55bc2d86089637a26f9062428f40fd08",
+   "st": 200
+  },
+  "ms/services/wheel-alignment/index.html": {
+   "url": "/ms/services/wheel-alignment/",
+   "sha256": "65949c0850f664858a045dbb7c0f8d69e5556ff2af3091bae1d493a722f0961f",
+   "st": 200
+  },
+  "zh/services/wheel-alignment/index.html": {
+   "url": "/zh/services/wheel-alignment/",
+   "sha256": "c698e992017d818fff032c4941df9e04602c7156c835f7adf15ab242efcc5238",
+   "st": 200
+  },
+  "services/tyres/index.html": {
+   "url": "/services/tyres/",
+   "sha256": "38cc53bced13e07935e50445ac1e7aa5294ed23e413bdc5bebc530238dc7ab98",
+   "st": 200
+  },
+  "ms/services/tyres/index.html": {
+   "url": "/ms/services/tyres/",
+   "sha256": "b5e5f00ce6e6162ca66b734b0e98bd1fe321ba729b4bbb1bf85c32ed50b70887",
+   "st": 200
+  },
+  "zh/services/tyres/index.html": {
+   "url": "/zh/services/tyres/",
+   "sha256": "ac9c4a3c0dd17c6c306339cfa01edfd5b43ba0ef9b834dcb071aaed5fefd1f0a",
+   "st": 200
+  },
+  "services/car-inspection/index.html": {
+   "url": "/services/car-inspection/",
+   "sha256": "81584b6ac4bb8c9f86532ec5b58df77807ca5fb8e14497a933c0fb047d29a161",
+   "st": 200
+  },
+  "ms/services/car-inspection/index.html": {
+   "url": "/ms/services/car-inspection/",
+   "sha256": "63c6b6110ced892e3f4aeafdf5ae897baf1f74067cb43fc3ebb4a22beadf4f5a",
+   "st": 200
+  },
+  "zh/services/car-inspection/index.html": {
+   "url": "/zh/services/car-inspection/",
+   "sha256": "a611d8170950154b98f37c823ed4f9bdcf94b71febe55e4f6a21a9ee771fa6a9",
+   "st": 200
+  },
+  "services/towing-breakdown/index.html": {
+   "url": "/services/towing-breakdown/",
+   "sha256": "72d07ce66890c0efef6621a375bb5483ea37d41f63d3acba8326677ff6a71e53",
+   "st": 200
+  },
+  "ms/services/towing-breakdown/index.html": {
+   "url": "/ms/services/towing-breakdown/",
+   "sha256": "cc1a8da836dd28fd8614cec7e17893bc75ce16b183837b06ae8da3197d1030f0",
+   "st": 200
+  },
+  "zh/services/towing-breakdown/index.html": {
+   "url": "/zh/services/towing-breakdown/",
+   "sha256": "f72ced0af57f0528b8f03eada2dd92aca7f50fb81728cf94b81387eb846c2db7",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "0b0aa4d98377d11881b719cb64db571d0d623b586bd894a4ce5c10f41635701f",
+   "st": 200
+  },
+  "ms/areas/index.html": {
+   "url": "/ms/areas/",
+   "sha256": "eec9cf08e9f7dcca87396c0b2109834eb3e42ae42e9802c54d17e8a778958740",
+   "st": 200
+  },
+  "zh/areas/index.html": {
+   "url": "/zh/areas/",
+   "sha256": "4858bcf57e01206bcba7bfbc9c35101b2abaa6e751583123ef21a98df4236460",
+   "st": 200
+  },
+  "areas/batu-kawa/index.html": {
+   "url": "/areas/batu-kawa/",
+   "sha256": "c77b96db02430d8caf4915aa2dc18fcffec91d823bfbb5d6226171bc2a3252d5",
+   "st": 200
+  },
+  "ms/areas/batu-kawa/index.html": {
+   "url": "/ms/areas/batu-kawa/",
+   "sha256": "354e609025d63168bad52a2d8a78cc5bbacbcf9f15d1c098df04f6318d431894",
+   "st": 200
+  },
+  "zh/areas/batu-kawa/index.html": {
+   "url": "/zh/areas/batu-kawa/",
+   "sha256": "d63599da4456437b8fffbaec316c9ead5bf21ef94b07ce1a297f728e9c4ad85d",
+   "st": 200
+  },
+  "areas/batu-kawa/car-service/index.html": {
+   "url": "/areas/batu-kawa/car-service/",
+   "sha256": "a8fd806d4a8901bbf3b67ef4b01451e21afe19bef9e0fbc70edef1f738847f9b",
+   "st": 200
+  },
+  "ms/areas/batu-kawa/car-service/index.html": {
+   "url": "/ms/areas/batu-kawa/car-service/",
+   "sha256": "63e24465c407b4607e02f060be2568a154fb5e43e0e0e63175813d7c77f35a49",
+   "st": 200
+  },
+  "zh/areas/batu-kawa/car-service/index.html": {
+   "url": "/zh/areas/batu-kawa/car-service/",
+   "sha256": "65976c2638cf923de046f4bd60124df349f83071dae53d2f11dd75dc4d293b68",
+   "st": 200
+  },
+  "areas/batu-kawa/absorber-repair/index.html": {
+   "url": "/areas/batu-kawa/absorber-repair/",
+   "sha256": "9aed42641a88d1faa29c93529d27b903da46849699a83610df8982262e8bd9ea",
+   "st": 200
+  },
+  "ms/areas/batu-kawa/absorber-repair/index.html": {
+   "url": "/ms/areas/batu-kawa/absorber-repair/",
+   "sha256": "367f17d33d43854a86b4730bb4e50200a0b4eac092017bd0f6c59fc43517ed64",
+   "st": 200
+  },
+  "zh/areas/batu-kawa/absorber-repair/index.html": {
+   "url": "/zh/areas/batu-kawa/absorber-repair/",
+   "sha256": "d85f7e161ae246667603c4f1f7a370a1abda1457e79659ab60e9f377568b0618",
+   "st": 200
+  },
+  "areas/batu-kawa/wheel-alignment/index.html": {
+   "url": "/areas/batu-kawa/wheel-alignment/",
+   "sha256": "f7ca5042b6cff3a6f17085be9f3cdb1df47a9187976596236aa6cae2c6460933",
+   "st": 200
+  },
+  "ms/areas/batu-kawa/wheel-alignment/index.html": {
+   "url": "/ms/areas/batu-kawa/wheel-alignment/",
+   "sha256": "602010e01eebaa186d194271e481f297609e4fe4f874f9c5bef01a2cb25b3462",
+   "st": 200
+  },
+  "zh/areas/batu-kawa/wheel-alignment/index.html": {
+   "url": "/zh/areas/batu-kawa/wheel-alignment/",
+   "sha256": "f19403da2e356a17d7596a6988c1f7ec1426436903cd42624d2b6d7b5b1c3357",
+   "st": 200
+  },
+  "areas/moyan/index.html": {
+   "url": "/areas/moyan/",
+   "sha256": "a6101ecd06eb2ac5a6c8c7f2501a9385b59e5b407f98bfa882f95c7c38a7f6de",
+   "st": 200
+  },
+  "ms/areas/moyan/index.html": {
+   "url": "/ms/areas/moyan/",
+   "sha256": "cb867da660ec7586e29e5d1599332150fd9cacb0a8c65b685baa817afcded27c",
+   "st": 200
+  },
+  "zh/areas/moyan/index.html": {
+   "url": "/zh/areas/moyan/",
+   "sha256": "145460d32cf79083a25e2de4981bc4082b849d901c6070873b86541baf8b8caa",
+   "st": 200
+  },
+  "areas/moyan/car-service/index.html": {
+   "url": "/areas/moyan/car-service/",
+   "sha256": "47eaa0d5961e292c21180e65268b864be7deebfe1ab62c1557ac7b0975c920a9",
+   "st": 200
+  },
+  "ms/areas/moyan/car-service/index.html": {
+   "url": "/ms/areas/moyan/car-service/",
+   "sha256": "1aca095cf1f80826c7673d1650f5e104b35a39fcd13cae67a44f3b4eee8d9c9e",
+   "st": 200
+  },
+  "zh/areas/moyan/car-service/index.html": {
+   "url": "/zh/areas/moyan/car-service/",
+   "sha256": "31fc1e49ec4c92c1584adccee0f26e86c4b6ceffe87fe549ff7c4928c1c69773",
+   "st": 200
+  },
+  "areas/moyan/absorber-repair/index.html": {
+   "url": "/areas/moyan/absorber-repair/",
+   "sha256": "98c1a554598e2363e673a52946f1d75b9754f38fb58f65c7d1640fe7e17bc44c",
+   "st": 200
+  },
+  "ms/areas/moyan/absorber-repair/index.html": {
+   "url": "/ms/areas/moyan/absorber-repair/",
+   "sha256": "2ad85be4bebff06c414ce4d964d0ef297635937be8d5b60ffc1b2dcbcaed41d9",
+   "st": 200
+  },
+  "zh/areas/moyan/absorber-repair/index.html": {
+   "url": "/zh/areas/moyan/absorber-repair/",
+   "sha256": "af2e2c6339150ab39a4ccf6cd8422db1558ed772db882cb8ff95d0935026cb4b",
+   "st": 200
+  },
+  "areas/moyan/wheel-alignment/index.html": {
+   "url": "/areas/moyan/wheel-alignment/",
+   "sha256": "fa81e4f2c50ca8a62e057c9bfc18d9a9cd86bcb7410197bd64e687f2bf442436",
+   "st": 200
+  },
+  "ms/areas/moyan/wheel-alignment/index.html": {
+   "url": "/ms/areas/moyan/wheel-alignment/",
+   "sha256": "43b2a70cc3846d4a648f08851e89c37ceb062eadf9b5da9e3b72fde5c1300dbf",
+   "st": 200
+  },
+  "zh/areas/moyan/wheel-alignment/index.html": {
+   "url": "/zh/areas/moyan/wheel-alignment/",
+   "sha256": "62351f7b0a6bf326b8a32dd105dafc5f9b049ca1ff87846bb69122b5d440a77e",
+   "st": 200
+  },
+  "areas/stapok/index.html": {
+   "url": "/areas/stapok/",
+   "sha256": "3617cca8dbdfaed818d3b0c9472f1668322deab19108ced7828d035bd7fdb680",
+   "st": 200
+  },
+  "ms/areas/stapok/index.html": {
+   "url": "/ms/areas/stapok/",
+   "sha256": "e7c4e86d643ce128cbc0a6d60da06435e72c6cea4d22172e2615dd8cd104201e",
+   "st": 200
+  },
+  "zh/areas/stapok/index.html": {
+   "url": "/zh/areas/stapok/",
+   "sha256": "dee238d62cb62bba7d5708452dedac764ded02bb7a00631a447e468c189a2959",
+   "st": 200
+  },
+  "areas/stapok/car-service/index.html": {
+   "url": "/areas/stapok/car-service/",
+   "sha256": "fefbad13f03d619c6b38845439f72af964fc36981277ea53fd1bfd585474a94a",
+   "st": 200
+  },
+  "ms/areas/stapok/car-service/index.html": {
+   "url": "/ms/areas/stapok/car-service/",
+   "sha256": "27323fc9878bc35cf03930b7effd2bb77f715db29b38e2bfbd702efd96d0ac1d",
+   "st": 200
+  },
+  "zh/areas/stapok/car-service/index.html": {
+   "url": "/zh/areas/stapok/car-service/",
+   "sha256": "67b57d49ef9677dd414957c76cba11d2ceca0819a7d47613ff2a4bd19837b9a7",
+   "st": 200
+  },
+  "areas/stapok/absorber-repair/index.html": {
+   "url": "/areas/stapok/absorber-repair/",
+   "sha256": "cac9d85be750791207938a8ce68791d7bb0aa5474def198c2333cae9d5dba5f0",
+   "st": 200
+  },
+  "ms/areas/stapok/absorber-repair/index.html": {
+   "url": "/ms/areas/stapok/absorber-repair/",
+   "sha256": "8d4c09151b803b3c0a7ac13eae2a4257d17465cd44671dc202653c8b018a6783",
+   "st": 200
+  },
+  "zh/areas/stapok/absorber-repair/index.html": {
+   "url": "/zh/areas/stapok/absorber-repair/",
+   "sha256": "af7d4523654683c2c7c26420873231f0e2eafdf5c890e7ad7ce5aae916e74c48",
+   "st": 200
+  },
+  "areas/stapok/wheel-alignment/index.html": {
+   "url": "/areas/stapok/wheel-alignment/",
+   "sha256": "0e816a0d66597d0fd5aef3c7a833f65d333eefcee1f9eb2057f6253a06538c2f",
+   "st": 200
+  },
+  "ms/areas/stapok/wheel-alignment/index.html": {
+   "url": "/ms/areas/stapok/wheel-alignment/",
+   "sha256": "029aebc95bb2352b607f17d2a8aa08ecc09d939f3ddd3ec77bd0f868b4eb7b9b",
+   "st": 200
+  },
+  "zh/areas/stapok/wheel-alignment/index.html": {
+   "url": "/zh/areas/stapok/wheel-alignment/",
+   "sha256": "8e8fe8e6c44b426ad775cd56a4dbf95b6a4f923b522abe7e858bcac3ce9d8e77",
+   "st": 200
+  },
+  "areas/sungai-tapang/index.html": {
+   "url": "/areas/sungai-tapang/",
+   "sha256": "f2088d6369800dfdf9595f43f96302e3267ae61da91070d57976122fa1973025",
+   "st": 200
+  },
+  "ms/areas/sungai-tapang/index.html": {
+   "url": "/ms/areas/sungai-tapang/",
+   "sha256": "54ebecec521f5a2891911ec424a0a781ba7881e22e0859e8c2cf9dbe44b53666",
+   "st": 200
+  },
+  "zh/areas/sungai-tapang/index.html": {
+   "url": "/zh/areas/sungai-tapang/",
+   "sha256": "1f167abd5719bf4a9a5d96c41c46d3fdd4be3c922612229dc5a60ae0a64e7433",
+   "st": 200
+  },
+  "areas/sungai-tapang/car-service/index.html": {
+   "url": "/areas/sungai-tapang/car-service/",
+   "sha256": "38de27d49054cb5ae0646a8711c6db48679be75dea2226dc493c7e693a9976ce",
+   "st": 200
+  },
+  "ms/areas/sungai-tapang/car-service/index.html": {
+   "url": "/ms/areas/sungai-tapang/car-service/",
+   "sha256": "4b350647eac8fa529c1f320c610d2f743f497832576766f28a59d69edaaff4cc",
+   "st": 200
+  },
+  "zh/areas/sungai-tapang/car-service/index.html": {
+   "url": "/zh/areas/sungai-tapang/car-service/",
+   "sha256": "fec154de000473982a0bc15c35e088bc518216712b43d095380ef8fea6dec950",
+   "st": 200
+  },
+  "areas/sungai-tapang/absorber-repair/index.html": {
+   "url": "/areas/sungai-tapang/absorber-repair/",
+   "sha256": "d48db68091e561e1aafea3f5d4c0c452b4223840b29230b03017d7fcfc60040d",
+   "st": 200
+  },
+  "ms/areas/sungai-tapang/absorber-repair/index.html": {
+   "url": "/ms/areas/sungai-tapang/absorber-repair/",
+   "sha256": "4fd44052a2316865699f468b3511dbeef96e261d08224d15a34bfdae6664b942",
+   "st": 200
+  },
+  "zh/areas/sungai-tapang/absorber-repair/index.html": {
+   "url": "/zh/areas/sungai-tapang/absorber-repair/",
+   "sha256": "892043f38a9ff9cf1b29d968046cdeb7794283da0c1b56b532c073b25e34e8e7",
+   "st": 200
+  },
+  "areas/sungai-tapang/wheel-alignment/index.html": {
+   "url": "/areas/sungai-tapang/wheel-alignment/",
+   "sha256": "61d0fb7d7adcd2688d2a4e3f2e4b2cf6cef34bc8b8349e9e2a7f3fbd53ba326a",
+   "st": 200
+  },
+  "ms/areas/sungai-tapang/wheel-alignment/index.html": {
+   "url": "/ms/areas/sungai-tapang/wheel-alignment/",
+   "sha256": "006863606b407d757c9fe3a94c843a9c4279a374d6f4654d127ba7ca43c1435b",
+   "st": 200
+  },
+  "zh/areas/sungai-tapang/wheel-alignment/index.html": {
+   "url": "/zh/areas/sungai-tapang/wheel-alignment/",
+   "sha256": "68b40bfb9cba733b570df0552fff332eb5e0aa98dd4ca00e830fb34465fcbdc8",
+   "st": 200
+  },
+  "areas/sungai-maong/index.html": {
+   "url": "/areas/sungai-maong/",
+   "sha256": "7e8db08f023e8911b98a63723629163146977924996addb899b1163349593b8f",
+   "st": 200
+  },
+  "ms/areas/sungai-maong/index.html": {
+   "url": "/ms/areas/sungai-maong/",
+   "sha256": "40cab9690a08dea030b0c2f45ebd755f047fc591213fb288f93f69d317d7b5c6",
+   "st": 200
+  },
+  "zh/areas/sungai-maong/index.html": {
+   "url": "/zh/areas/sungai-maong/",
+   "sha256": "710ffb0626d909f3e85c52b54d5f1e07580f8029bae903327aad3715da43789a",
+   "st": 200
+  },
+  "areas/sungai-maong/car-service/index.html": {
+   "url": "/areas/sungai-maong/car-service/",
+   "sha256": "7b0e0997b3fa269be1efec93f7ab94366cf14801f70492aa987b1cb35cd8a33b",
+   "st": 200
+  },
+  "ms/areas/sungai-maong/car-service/index.html": {
+   "url": "/ms/areas/sungai-maong/car-service/",
+   "sha256": "5061b29f887993723d9e83b3375b173853458b48778270332441adcf2ab502f8",
+   "st": 200
+  },
+  "zh/areas/sungai-maong/car-service/index.html": {
+   "url": "/zh/areas/sungai-maong/car-service/",
+   "sha256": "e67a272762a392d6797fe806f3ddc5a3e497f2875a100655c2b304876e7aa254",
+   "st": 200
+  },
+  "areas/sungai-maong/absorber-repair/index.html": {
+   "url": "/areas/sungai-maong/absorber-repair/",
+   "sha256": "e639b9055776df0216578d39ab03ac6eb3eaf4ac332f3734296beb8431100c29",
+   "st": 200
+  },
+  "ms/areas/sungai-maong/absorber-repair/index.html": {
+   "url": "/ms/areas/sungai-maong/absorber-repair/",
+   "sha256": "e4d8925a366344949f3d201fec595a5edd92c3ad9a880e4c0faae6d3a41211c3",
+   "st": 200
+  },
+  "zh/areas/sungai-maong/absorber-repair/index.html": {
+   "url": "/zh/areas/sungai-maong/absorber-repair/",
+   "sha256": "349d2972680aad927b688de993a1e5d3eb58a3fd5c1cb930cf38775e7c67b4c0",
+   "st": 200
+  },
+  "areas/sungai-maong/wheel-alignment/index.html": {
+   "url": "/areas/sungai-maong/wheel-alignment/",
+   "sha256": "d89d3379ab8bb1e004bd28f22678da3efef0f71e91fc628ddff5403da74b73f9",
+   "st": 200
+  },
+  "ms/areas/sungai-maong/wheel-alignment/index.html": {
+   "url": "/ms/areas/sungai-maong/wheel-alignment/",
+   "sha256": "ce50183d731b45f84275ffdda0d7ad8b6d2e86a7aacafc48e51907b62f81f1f3",
+   "st": 200
+  },
+  "zh/areas/sungai-maong/wheel-alignment/index.html": {
+   "url": "/zh/areas/sungai-maong/wheel-alignment/",
+   "sha256": "2dabdded6c5f6b38795a47907c20682d2d05301a45f6af0f97052c5ff94b5f2c",
+   "st": 200
+  },
+  "areas/batu-kitang/index.html": {
+   "url": "/areas/batu-kitang/",
+   "sha256": "aa359fdbf0f27da231c6076af95dbb878a5035e038a49ed2bb6d36f422402289",
+   "st": 200
+  },
+  "ms/areas/batu-kitang/index.html": {
+   "url": "/ms/areas/batu-kitang/",
+   "sha256": "2c31c73447b076da0a85b8c976e28ffbac223ebbefc4d7681bee1f2d3278de33",
+   "st": 200
+  },
+  "zh/areas/batu-kitang/index.html": {
+   "url": "/zh/areas/batu-kitang/",
+   "sha256": "ab9d02355ca724e63d3e37b17cb8c290fb7707ede793e9e03794341586eb6238",
+   "st": 200
+  },
+  "areas/batu-kitang/car-service/index.html": {
+   "url": "/areas/batu-kitang/car-service/",
+   "sha256": "e16865f763bc8890062b41651cc301dc6ecfa3a8e88ca02ad1bf894fabc26855",
+   "st": 200
+  },
+  "ms/areas/batu-kitang/car-service/index.html": {
+   "url": "/ms/areas/batu-kitang/car-service/",
+   "sha256": "cce8b2fe85bc6ae9a5b9515f9a157becdec1938b4f7dafdd89377746bcdb0ad8",
+   "st": 200
+  },
+  "zh/areas/batu-kitang/car-service/index.html": {
+   "url": "/zh/areas/batu-kitang/car-service/",
+   "sha256": "b324e73a5bd4d67d5480f58cf2f9873d8eb9511911cd3338d267ff7fc24e328a",
+   "st": 200
+  },
+  "areas/batu-kitang/absorber-repair/index.html": {
+   "url": "/areas/batu-kitang/absorber-repair/",
+   "sha256": "c4f7d11cab9a94b6983419830ad303920c15ac07ed2914bdb4d4b835395efc74",
+   "st": 200
+  },
+  "ms/areas/batu-kitang/absorber-repair/index.html": {
+   "url": "/ms/areas/batu-kitang/absorber-repair/",
+   "sha256": "3a45cda03a9eecc3ac51d038c6a771bb88836954de51709e27c7b2c7bce3c82a",
+   "st": 200
+  },
+  "zh/areas/batu-kitang/absorber-repair/index.html": {
+   "url": "/zh/areas/batu-kitang/absorber-repair/",
+   "sha256": "ed56d6f5a7973cb0dcffdb673501a988ed9c2a819e224de1f6f56180c66b7d76",
+   "st": 200
+  },
+  "areas/batu-kitang/wheel-alignment/index.html": {
+   "url": "/areas/batu-kitang/wheel-alignment/",
+   "sha256": "707cd7900e7feea47ff1a6925fa699a60aba13d57a9094120ac2faa6144685b6",
+   "st": 200
+  },
+  "ms/areas/batu-kitang/wheel-alignment/index.html": {
+   "url": "/ms/areas/batu-kitang/wheel-alignment/",
+   "sha256": "2dfed62a930e33f91cd6b42eb58561c9e17b2eb55551e78bdc3ef55e79dfc66b",
+   "st": 200
+  },
+  "zh/areas/batu-kitang/wheel-alignment/index.html": {
+   "url": "/zh/areas/batu-kitang/wheel-alignment/",
+   "sha256": "118beec1404cde6c9f460c8a064b5d4bf047825e48fa0bbf9880eed70a0bc56b",
+   "st": 200
+  },
+  "areas/kota-sentosa/index.html": {
+   "url": "/areas/kota-sentosa/",
+   "sha256": "feb0955aafc719df2cb686719465bd8b4e59f6913dfe3359a837971f2b0eb22f",
+   "st": 200
+  },
+  "ms/areas/kota-sentosa/index.html": {
+   "url": "/ms/areas/kota-sentosa/",
+   "sha256": "3f7c9e3257ee0773da307ef17d09eb2c308d47cf77f662401fa3a6d513936bdf",
+   "st": 200
+  },
+  "zh/areas/kota-sentosa/index.html": {
+   "url": "/zh/areas/kota-sentosa/",
+   "sha256": "66a628729ad2678051ce8b5162a41ef99e7ef0dae7179beae74f7b4dafd5b33a",
+   "st": 200
+  },
+  "areas/kota-sentosa/car-service/index.html": {
+   "url": "/areas/kota-sentosa/car-service/",
+   "sha256": "d5ed8127f919262ebb961ec3c9d1af47eaeb59138863487033585da7a8ae6f03",
+   "st": 200
+  },
+  "ms/areas/kota-sentosa/car-service/index.html": {
+   "url": "/ms/areas/kota-sentosa/car-service/",
+   "sha256": "aef099a18ab90bae7be714e12cb57e9afb591d503fe2d596b45b65b65fcaf1e3",
+   "st": 200
+  },
+  "zh/areas/kota-sentosa/car-service/index.html": {
+   "url": "/zh/areas/kota-sentosa/car-service/",
+   "sha256": "31527fa87150035a18d8775afb457e0509f15a97d95f40763ae11ddfbe874e91",
+   "st": 200
+  },
+  "areas/kota-sentosa/absorber-repair/index.html": {
+   "url": "/areas/kota-sentosa/absorber-repair/",
+   "sha256": "563e6e569921626fd5a9cec2e15911ba0a3b48ee2d6b83e493503ce53173c44f",
+   "st": 200
+  },
+  "ms/areas/kota-sentosa/absorber-repair/index.html": {
+   "url": "/ms/areas/kota-sentosa/absorber-repair/",
+   "sha256": "afba05dfd840eb29d50f0c4300f11602d41a3f63d36b19c3e3d540310b9f32b1",
+   "st": 200
+  },
+  "zh/areas/kota-sentosa/absorber-repair/index.html": {
+   "url": "/zh/areas/kota-sentosa/absorber-repair/",
+   "sha256": "14ed0d04099a1dcccc6b9dd0d45add50e2dab392fa1b7906ca27dbaff7c7eb2a",
+   "st": 200
+  },
+  "areas/kota-sentosa/wheel-alignment/index.html": {
+   "url": "/areas/kota-sentosa/wheel-alignment/",
+   "sha256": "0e38ccc73f4928ee816b7e46351100ddf9d4c54c32e184eb397b6b00ab6add76",
+   "st": 200
+  },
+  "ms/areas/kota-sentosa/wheel-alignment/index.html": {
+   "url": "/ms/areas/kota-sentosa/wheel-alignment/",
+   "sha256": "e3ed2eaa0e0a590ba57b96feb5993fa6b4f9d3068ec85ff50e434af8c20d63b9",
+   "st": 200
+  },
+  "zh/areas/kota-sentosa/wheel-alignment/index.html": {
+   "url": "/zh/areas/kota-sentosa/wheel-alignment/",
+   "sha256": "ba559280935f0b1e3f00e0d3471997b94a866b54a9ccedebc1398e045280de3c",
+   "st": 200
+  },
+  "areas/batu-lintang/index.html": {
+   "url": "/areas/batu-lintang/",
+   "sha256": "5923d97bb3505da889a8a0b1df04c9ebdc3c3feabeff8d8418e70ab3a91f4c99",
+   "st": 200
+  },
+  "ms/areas/batu-lintang/index.html": {
+   "url": "/ms/areas/batu-lintang/",
+   "sha256": "3779bf30de8308d3df10102febcd0968dc6d1ed68746708fb3e3099b3bf20dad",
+   "st": 200
+  },
+  "zh/areas/batu-lintang/index.html": {
+   "url": "/zh/areas/batu-lintang/",
+   "sha256": "ee11808a5baee3366913bb6ec0fbcc06246f481879abddbfdaea2b32248e45d0",
+   "st": 200
+  },
+  "areas/batu-lintang/car-service/index.html": {
+   "url": "/areas/batu-lintang/car-service/",
+   "sha256": "e48d968c009a365355716a8603a9576f128a2fa3e9d437aeb271a857a14e7c2a",
+   "st": 200
+  },
+  "ms/areas/batu-lintang/car-service/index.html": {
+   "url": "/ms/areas/batu-lintang/car-service/",
+   "sha256": "dc6693bffc894342eb3c07ad4dd34a4ae897d9b70fe23790591d1dd1f98a65d1",
+   "st": 200
+  },
+  "zh/areas/batu-lintang/car-service/index.html": {
+   "url": "/zh/areas/batu-lintang/car-service/",
+   "sha256": "fa88b1f4f9e1b88f8673c7fa7f71c325cf08e8134ee4785aa384b39d448e8b2f",
+   "st": 200
+  },
+  "areas/batu-lintang/absorber-repair/index.html": {
+   "url": "/areas/batu-lintang/absorber-repair/",
+   "sha256": "84f2afc0afb410a91e0c4fe4708b5bb6e89739951a19806a761bb0edf916d4d4",
+   "st": 200
+  },
+  "ms/areas/batu-lintang/absorber-repair/index.html": {
+   "url": "/ms/areas/batu-lintang/absorber-repair/",
+   "sha256": "b7a059f3142445547c9ff0b8a63b133ed5e0989e0249421b6ff9a42dc95f1f10",
+   "st": 200
+  },
+  "zh/areas/batu-lintang/absorber-repair/index.html": {
+   "url": "/zh/areas/batu-lintang/absorber-repair/",
+   "sha256": "556fe0714144052b67dd0d9cb6a56beb12fa2132b8486e7c7b518ce483c21942",
+   "st": 200
+  },
+  "areas/batu-lintang/wheel-alignment/index.html": {
+   "url": "/areas/batu-lintang/wheel-alignment/",
+   "sha256": "08ce7447565985ba071da2688bd6627bc2210d746996515447685e6c437a1163",
+   "st": 200
+  },
+  "ms/areas/batu-lintang/wheel-alignment/index.html": {
+   "url": "/ms/areas/batu-lintang/wheel-alignment/",
+   "sha256": "4a291f9e8c6f9e8f4a1bcd6a3f82b7f9f5190a262045a86c3900d7ce64993c59",
+   "st": 200
+  },
+  "zh/areas/batu-lintang/wheel-alignment/index.html": {
+   "url": "/zh/areas/batu-lintang/wheel-alignment/",
+   "sha256": "5e7eb820d7767008d52a44c48ee7106c7b25a7962c0a2a1a5f1b922d78b7342b",
+   "st": 200
+  },
+  "areas/satok/index.html": {
+   "url": "/areas/satok/",
+   "sha256": "ff65bc93814380c7d138cb078fd7fe5facc51bc4cc1843d9744c91f9e7d9a9ab",
+   "st": 200
+  },
+  "ms/areas/satok/index.html": {
+   "url": "/ms/areas/satok/",
+   "sha256": "5d9f030ac03f692a9a0b6d2b595b3806a4fa54b4324e1d58314c77baa6303f5c",
+   "st": 200
+  },
+  "zh/areas/satok/index.html": {
+   "url": "/zh/areas/satok/",
+   "sha256": "fc21a6203481727d1f27fbeba5c11e05b38a4c66aca9c4873c4c6f5469368ef4",
+   "st": 200
+  },
+  "areas/satok/car-service/index.html": {
+   "url": "/areas/satok/car-service/",
+   "sha256": "f3b0430e87da8a0e516b5f7951538d05a8517dd4066f6905c458d398a6b94fcd",
+   "st": 200
+  },
+  "ms/areas/satok/car-service/index.html": {
+   "url": "/ms/areas/satok/car-service/",
+   "sha256": "604a9a98e09523977eeaf84d1067301358a5daa40f80035421e1dc5dc715822b",
+   "st": 200
+  },
+  "zh/areas/satok/car-service/index.html": {
+   "url": "/zh/areas/satok/car-service/",
+   "sha256": "7130ace2f312ecd3c09421bac341182438fe2b2d8e0b1cb5a7b94e8965195791",
+   "st": 200
+  },
+  "areas/satok/absorber-repair/index.html": {
+   "url": "/areas/satok/absorber-repair/",
+   "sha256": "8f694543f0c1304554920386ae91ddbb6f74ec851bd4eb454fa4c3c67368c60a",
+   "st": 200
+  },
+  "ms/areas/satok/absorber-repair/index.html": {
+   "url": "/ms/areas/satok/absorber-repair/",
+   "sha256": "60b45fe0bd59f923a25d30b4f9c6f8672fd4a8acb0829d3a7afc0b905124c9fe",
+   "st": 200
+  },
+  "zh/areas/satok/absorber-repair/index.html": {
+   "url": "/zh/areas/satok/absorber-repair/",
+   "sha256": "8bc8480cdf81a578b7b4523bbfd2c8978befd77bff6a3ad06daf7ea26994fe85",
+   "st": 200
+  },
+  "areas/satok/wheel-alignment/index.html": {
+   "url": "/areas/satok/wheel-alignment/",
+   "sha256": "f914b4148fb5cc448891356585a11e035c98dcfcbf34cebc52bf6db0891ca7be",
+   "st": 200
+  },
+  "ms/areas/satok/wheel-alignment/index.html": {
+   "url": "/ms/areas/satok/wheel-alignment/",
+   "sha256": "b3dfe300fdaccbae65742527d322e89b9f1b59e40dfded0909afd3c8adab20a7",
+   "st": 200
+  },
+  "zh/areas/satok/wheel-alignment/index.html": {
+   "url": "/zh/areas/satok/wheel-alignment/",
+   "sha256": "485d5d20019c28ceabc589c73e7a23fd89561f55dc345df9e2c1833788efef17",
+   "st": 200
+  },
+  "areas/kuching-airport/index.html": {
+   "url": "/areas/kuching-airport/",
+   "sha256": "efb26d2e5ffa583721093250ad981237ac4d6a1bf7b9aa8a415f047e023fa2e7",
+   "st": 200
+  },
+  "ms/areas/kuching-airport/index.html": {
+   "url": "/ms/areas/kuching-airport/",
+   "sha256": "0098f069282f4059084025a3807ed5dda70b183166f50c302cd7ad93f7589a01",
+   "st": 200
+  },
+  "zh/areas/kuching-airport/index.html": {
+   "url": "/zh/areas/kuching-airport/",
+   "sha256": "222651faa5dac92c3daa29bcc41206f535f5c68a253e8b28b8a62f9ea8cdf3d3",
+   "st": 200
+  },
+  "areas/kuching-airport/car-service/index.html": {
+   "url": "/areas/kuching-airport/car-service/",
+   "sha256": "90163686c2e46dfada87a490043aacd14b0c9f9a9715b93694bf4f9062d68c82",
+   "st": 200
+  },
+  "ms/areas/kuching-airport/car-service/index.html": {
+   "url": "/ms/areas/kuching-airport/car-service/",
+   "sha256": "deca915fbef7bb8c7503e352c80980ae80d657080ccc2602d233ef2224003a04",
+   "st": 200
+  },
+  "zh/areas/kuching-airport/car-service/index.html": {
+   "url": "/zh/areas/kuching-airport/car-service/",
+   "sha256": "1979aeeb23ea85dba0fe4d83c81c427a2e0b5a3234cd4b08f5a423c8b84d1114",
+   "st": 200
+  },
+  "areas/kuching-airport/absorber-repair/index.html": {
+   "url": "/areas/kuching-airport/absorber-repair/",
+   "sha256": "b1228e9e50e9c66632dafcda303e18099eed7c06c53f7670341011d4e94f2a15",
+   "st": 200
+  },
+  "ms/areas/kuching-airport/absorber-repair/index.html": {
+   "url": "/ms/areas/kuching-airport/absorber-repair/",
+   "sha256": "f4df81da39a54f45fe7ba80c70abdfb2d6f4cef4f443def02aa5e314830487e9",
+   "st": 200
+  },
+  "zh/areas/kuching-airport/absorber-repair/index.html": {
+   "url": "/zh/areas/kuching-airport/absorber-repair/",
+   "sha256": "e03f15fb0c9010ecf0031347e13efa403fe08d17f62f50728f45286d218b551e",
+   "st": 200
+  },
+  "areas/kuching-airport/wheel-alignment/index.html": {
+   "url": "/areas/kuching-airport/wheel-alignment/",
+   "sha256": "6359499d3493bad04c4f7331a8eb548d87c079634a7d8ca108ca1cc142ac30a2",
+   "st": 200
+  },
+  "ms/areas/kuching-airport/wheel-alignment/index.html": {
+   "url": "/ms/areas/kuching-airport/wheel-alignment/",
+   "sha256": "0e31eccf85cd2410039092113332a8c9f6d4e24cc81cdb7810c210a8b64ba207",
+   "st": 200
+  },
+  "zh/areas/kuching-airport/wheel-alignment/index.html": {
+   "url": "/zh/areas/kuching-airport/wheel-alignment/",
+   "sha256": "3cdb0a7d7d26313cc6781bd3fc646e8a12d022a99ebc585b95d1bda398e0afeb",
+   "st": 200
+  },
+  "areas/bdc/index.html": {
+   "url": "/areas/bdc/",
+   "sha256": "ddc13d759a55cc2e0bb20c3837fcf3f17d5f78183e8c684eb2894690944bb2ba",
+   "st": 200
+  },
+  "ms/areas/bdc/index.html": {
+   "url": "/ms/areas/bdc/",
+   "sha256": "f2f89a6414980b9f997741a89d85f4b22d92ae8259d4c8e00f99965066fd2ff5",
+   "st": 200
+  },
+  "zh/areas/bdc/index.html": {
+   "url": "/zh/areas/bdc/",
+   "sha256": "08463d7a55f0c2e6869a11f90c0daf6ae23ef35967c3ccd014b8d94c7dca343b",
+   "st": 200
+  },
+  "areas/bdc/car-service/index.html": {
+   "url": "/areas/bdc/car-service/",
+   "sha256": "339d11a4ec9ca1ebbc1547242dc8cb17b56385ff383a83306aabf8c2350300e9",
+   "st": 200
+  },
+  "ms/areas/bdc/car-service/index.html": {
+   "url": "/ms/areas/bdc/car-service/",
+   "sha256": "afef5004eede04071d6294ffde6ddfca26f0147bd1c609589525141264152246",
+   "st": 200
+  },
+  "zh/areas/bdc/car-service/index.html": {
+   "url": "/zh/areas/bdc/car-service/",
+   "sha256": "55a1f6654dd182890d3b820816ce5b377cd6506e13e374482dfd38e6af46e465",
+   "st": 200
+  },
+  "areas/bdc/absorber-repair/index.html": {
+   "url": "/areas/bdc/absorber-repair/",
+   "sha256": "fdd5412ab8a635b4ea42c958e342762247ce1a260a841aa313200a3b34c3f6c2",
+   "st": 200
+  },
+  "ms/areas/bdc/absorber-repair/index.html": {
+   "url": "/ms/areas/bdc/absorber-repair/",
+   "sha256": "2c7126e9d4d5bc2dfaac70374dc77c6e4972760f538a994875160b919b3217eb",
+   "st": 200
+  },
+  "zh/areas/bdc/absorber-repair/index.html": {
+   "url": "/zh/areas/bdc/absorber-repair/",
+   "sha256": "e87a822daf7c3f10b54bbb331dbb48d9eb165df216ba3685fab02c697e0141b4",
+   "st": 200
+  },
+  "areas/bdc/wheel-alignment/index.html": {
+   "url": "/areas/bdc/wheel-alignment/",
+   "sha256": "9390db068180a516b69b021b0f30005b0f1ab8de4aef77c3325fec285ea5e3d0",
+   "st": 200
+  },
+  "ms/areas/bdc/wheel-alignment/index.html": {
+   "url": "/ms/areas/bdc/wheel-alignment/",
+   "sha256": "5e0617f85fac7039ef90fb830b22e1d98a50de259618c83139b7b31b4987cc37",
+   "st": 200
+  },
+  "zh/areas/bdc/wheel-alignment/index.html": {
+   "url": "/zh/areas/bdc/wheel-alignment/",
+   "sha256": "5b1df7fe0f4bd46dff44c17808eb37b45e993e80620263260140298d8232d203",
+   "st": 200
+  },
+  "areas/kuching-city/index.html": {
+   "url": "/areas/kuching-city/",
+   "sha256": "9f1e5c991950254cc7a0ce0ea4b9948a787b5b697c683f1d0293dab219287782",
+   "st": 200
+  },
+  "ms/areas/kuching-city/index.html": {
+   "url": "/ms/areas/kuching-city/",
+   "sha256": "167fd779ccdae90eb869ca732a225a9e93b71df2d7e72e384c79d6d968976852",
+   "st": 200
+  },
+  "zh/areas/kuching-city/index.html": {
+   "url": "/zh/areas/kuching-city/",
+   "sha256": "a23626f8bdd4e0230ad83f46aa2d837131d2d60afc331f9b1fdc35ac25d1e48b",
+   "st": 200
+  },
+  "areas/kuching-city/car-service/index.html": {
+   "url": "/areas/kuching-city/car-service/",
+   "sha256": "8f925cae5358acc10c3a4eb0c3dda01630dbcaab42df38a9a85b818b0bfb70ee",
+   "st": 200
+  },
+  "ms/areas/kuching-city/car-service/index.html": {
+   "url": "/ms/areas/kuching-city/car-service/",
+   "sha256": "0a5b6da036abf05a6a85cd111fe1b99d044d140d712612ef012198f1cd025f84",
+   "st": 200
+  },
+  "zh/areas/kuching-city/car-service/index.html": {
+   "url": "/zh/areas/kuching-city/car-service/",
+   "sha256": "d4279ff38d6e6ee28c6310b4dc2a73e642a215efded4735642f2eea7751e4828",
+   "st": 200
+  },
+  "areas/kuching-city/absorber-repair/index.html": {
+   "url": "/areas/kuching-city/absorber-repair/",
+   "sha256": "4cdd17d237eaeeb1930e09a59c789673fdbb049887bf777df67698a1ffc51a95",
+   "st": 200
+  },
+  "ms/areas/kuching-city/absorber-repair/index.html": {
+   "url": "/ms/areas/kuching-city/absorber-repair/",
+   "sha256": "732280362bdb0b504aa9fe1b9614f876a98bc0bc32f1db33cbebae6163b98ceb",
+   "st": 200
+  },
+  "zh/areas/kuching-city/absorber-repair/index.html": {
+   "url": "/zh/areas/kuching-city/absorber-repair/",
+   "sha256": "6c6cfc30f254815b4d9c44a5711ed62177ac348ed6f0d506d834644f9ddb3aa0",
+   "st": 200
+  },
+  "areas/kuching-city/wheel-alignment/index.html": {
+   "url": "/areas/kuching-city/wheel-alignment/",
+   "sha256": "cc3e28fc58e4bef5f9feee0e7abe2259a2b6f8fa014d71e3eb44636e04117d6e",
+   "st": 200
+  },
+  "ms/areas/kuching-city/wheel-alignment/index.html": {
+   "url": "/ms/areas/kuching-city/wheel-alignment/",
+   "sha256": "bdbf0d515118ce30d62e31494fa9ac36fbaf1ed1d993a5f29e317b3f2576259b",
+   "st": 200
+  },
+  "zh/areas/kuching-city/wheel-alignment/index.html": {
+   "url": "/zh/areas/kuching-city/wheel-alignment/",
+   "sha256": "40b881a419cb0a08d6f5863cee5c23a9adcae956c7ee8edf40c0077490c7fdc7",
+   "st": 200
+  },
+  "areas/simpang-tiga/index.html": {
+   "url": "/areas/simpang-tiga/",
+   "sha256": "55c06fe6178313df17fd7ebde1e793704d318d36fa9ed8fcb9630c65ed5bb77a",
+   "st": 200
+  },
+  "ms/areas/simpang-tiga/index.html": {
+   "url": "/ms/areas/simpang-tiga/",
+   "sha256": "f795dea90d660387a9def35282d3aff89f566c6aa0ee946fae3fc070d1ac9b3f",
+   "st": 200
+  },
+  "zh/areas/simpang-tiga/index.html": {
+   "url": "/zh/areas/simpang-tiga/",
+   "sha256": "8c3998b84af50dc70856d42f8351fb56e0854cd1cc303894b135ec12064ac901",
+   "st": 200
+  },
+  "areas/padungan/index.html": {
+   "url": "/areas/padungan/",
+   "sha256": "b5fa3edeec1705486c73796317f8f9cf4814d55439ed7ff7cc7928576d3da898",
+   "st": 200
+  },
+  "ms/areas/padungan/index.html": {
+   "url": "/ms/areas/padungan/",
+   "sha256": "7f88de2076270194cb0fea0bc863030f2d145ee3b9eb21d760f907c74c3a0005",
+   "st": 200
+  },
+  "zh/areas/padungan/index.html": {
+   "url": "/zh/areas/padungan/",
+   "sha256": "5ef425d089835f79de75d557950b4fb830603d482e877689dbba4eeacbceef23",
+   "st": 200
+  },
+  "areas/kenyalang/index.html": {
+   "url": "/areas/kenyalang/",
+   "sha256": "def25cc44ccdb4e33361adec9f1c542c69127fa6f9c62f62a57117e6ce931b7d",
+   "st": 200
+  },
+  "ms/areas/kenyalang/index.html": {
+   "url": "/ms/areas/kenyalang/",
+   "sha256": "c7fda1347465763a363135d64c48bf8352f08ac4fefb69243c6d020f05f9c3e8",
+   "st": 200
+  },
+  "zh/areas/kenyalang/index.html": {
+   "url": "/zh/areas/kenyalang/",
+   "sha256": "deefda02b522d5132a6d93f2dc1c1568bf8fcadbfd861e9d746f2c94ae0eed2f",
+   "st": 200
+  },
+  "areas/semariang/index.html": {
+   "url": "/areas/semariang/",
+   "sha256": "37a2066c36df61306d123b37ddb9a3998c6fbe7e7cb40ecd5fc49b0b39e9b8a2",
+   "st": 200
+  },
+  "ms/areas/semariang/index.html": {
+   "url": "/ms/areas/semariang/",
+   "sha256": "0e9016574eee21db5db19087e0c761d305a7b19d3e879097275e6338e912440b",
+   "st": 200
+  },
+  "zh/areas/semariang/index.html": {
+   "url": "/zh/areas/semariang/",
+   "sha256": "26285c02b6b7291c844cdf41ceec66264f1fa82be51300decca0883e2bdb48b0",
+   "st": 200
+  },
+  "areas/kota-padawan/index.html": {
+   "url": "/areas/kota-padawan/",
+   "sha256": "1d95f6664fbd49e7dc603ea8cf2b420ea4f08254d45bfc42a99b4ad8e14eb96e",
+   "st": 200
+  },
+  "ms/areas/kota-padawan/index.html": {
+   "url": "/ms/areas/kota-padawan/",
+   "sha256": "034df037cc942f90d4ea55d99f8d1ea2a1236788f7bbceef99e8071c2fe6a8ca",
+   "st": 200
+  },
+  "zh/areas/kota-padawan/index.html": {
+   "url": "/zh/areas/kota-padawan/",
+   "sha256": "6ced569dabad82cd86b8756769a4a290bcfdd9109dc57e67f60bcc3b90c16d3a",
+   "st": 200
+  },
+  "areas/petra-jaya/index.html": {
+   "url": "/areas/petra-jaya/",
+   "sha256": "317ef81bc621e7a5a1efbd9acbbe7884bcd7da0491fd826c1a93514831d51930",
+   "st": 200
+  },
+  "ms/areas/petra-jaya/index.html": {
+   "url": "/ms/areas/petra-jaya/",
+   "sha256": "f5a741368cdfcd6e121840c7eaf11821835995e324e0fa56d637f44b1f797850",
+   "st": 200
+  },
+  "zh/areas/petra-jaya/index.html": {
+   "url": "/zh/areas/petra-jaya/",
+   "sha256": "88c5d26e0dc6b875193e9bb68d07db9a285cf811346e9f105529c3eac329e3c9",
+   "st": 200
+  },
+  "areas/tabuan-jaya/index.html": {
+   "url": "/areas/tabuan-jaya/",
+   "sha256": "8dacab9a28f503320db358720181f43b25ea2a2cec59640d3308e507447587e3",
+   "st": 200
+  },
+  "ms/areas/tabuan-jaya/index.html": {
+   "url": "/ms/areas/tabuan-jaya/",
+   "sha256": "f1fb12f3864620287d6569f09500cc5349fdd7913a91d7fd3154fcc2633bebd8",
+   "st": 200
+  },
+  "zh/areas/tabuan-jaya/index.html": {
+   "url": "/zh/areas/tabuan-jaya/",
+   "sha256": "292df9097c6913383dacf944c373400652a01aa7db7d4415b8feb3b7974cb298",
+   "st": 200
+  },
+  "areas/tabuan-laru/index.html": {
+   "url": "/areas/tabuan-laru/",
+   "sha256": "74e9a533870d9af8ef37b6dc8b6ec748041fae40fc34bb9a2f2e3895e49ef947",
+   "st": 200
+  },
+  "ms/areas/tabuan-laru/index.html": {
+   "url": "/ms/areas/tabuan-laru/",
+   "sha256": "5fa90b1ce731c79b68e805067896b3503f07f1c702ea728b910c827cbc395c01",
+   "st": 200
+  },
+  "zh/areas/tabuan-laru/index.html": {
+   "url": "/zh/areas/tabuan-laru/",
+   "sha256": "d6b1706bb96ddd77a8ed6b47f2b9d1bc1110e657b987c4d0fe9f12495253027f",
+   "st": 200
+  },
+  "areas/matang/index.html": {
+   "url": "/areas/matang/",
+   "sha256": "e2bbc135cc4ed331fdd12a34807cb3f622bc874d0082162abe877b2f4ac91cc8",
+   "st": 200
+  },
+  "ms/areas/matang/index.html": {
+   "url": "/ms/areas/matang/",
+   "sha256": "139d9ccca872e089ecb05839fc43d8dc7f463636bf51e52c6d3b74b83081e755",
+   "st": 200
+  },
+  "zh/areas/matang/index.html": {
+   "url": "/zh/areas/matang/",
+   "sha256": "a880a479f1f0cda1a2ee256b335d661a71aaadfbb19a3fb176b06e7128336853",
+   "st": 200
+  },
+  "areas/stutong/index.html": {
+   "url": "/areas/stutong/",
+   "sha256": "97be43247f60933548360b6389ac6e45c510a1cb45d075626a0e4b2f51fb9f84",
+   "st": 200
+  },
+  "ms/areas/stutong/index.html": {
+   "url": "/ms/areas/stutong/",
+   "sha256": "9e4297df94ac6fd009997321a5f50ae9a9cf8d671bd00cc9591a851ea8c823ff",
+   "st": 200
+  },
+  "zh/areas/stutong/index.html": {
+   "url": "/zh/areas/stutong/",
+   "sha256": "d45b69a98284f969befd9a7b9ca50427eb88df9f6d85069a3fba1f87c83f0051",
+   "st": 200
+  },
+  "areas/muara-tabuan/index.html": {
+   "url": "/areas/muara-tabuan/",
+   "sha256": "19df92309d88d2a6df1f29fbc73e396147d5c9ed54c94a1312bf41319a6a7287",
+   "st": 200
+  },
+  "ms/areas/muara-tabuan/index.html": {
+   "url": "/ms/areas/muara-tabuan/",
+   "sha256": "3cb4e6b5f534e4ce49ff2c9f1d258ac8c6154bd0b8137efdaca873b60720162f",
+   "st": 200
+  },
+  "zh/areas/muara-tabuan/index.html": {
+   "url": "/zh/areas/muara-tabuan/",
+   "sha256": "edf9731b5a104bf1c6dff0e19e8278617f5a302c8758aabb7ee095a2f02947b1",
+   "st": 200
+  },
+  "areas/tanah-puteh/index.html": {
+   "url": "/areas/tanah-puteh/",
+   "sha256": "78bf537d73fd09def23e8d71ff3641154975783a4ed27f6033ad1a3dc768d8ad",
+   "st": 200
+  },
+  "ms/areas/tanah-puteh/index.html": {
+   "url": "/ms/areas/tanah-puteh/",
+   "sha256": "4f42eb4d03184fbaac29fe720cf1e67f5c1eb013270808e2982c1a8e1f6a6936",
+   "st": 200
+  },
+  "zh/areas/tanah-puteh/index.html": {
+   "url": "/zh/areas/tanah-puteh/",
+   "sha256": "ec02e591ba996d96bbb28d5cfd5ef2572ed8546a98069eb29fbd2ba74839dcc1",
+   "st": 200
+  },
+  "areas/pending/index.html": {
+   "url": "/areas/pending/",
+   "sha256": "caa55084e3b1b6952fcd995aea62ee99c98d1884c2cf81a31f6395ee01619db4",
+   "st": 200
+  },
+  "ms/areas/pending/index.html": {
+   "url": "/ms/areas/pending/",
+   "sha256": "c26c483d34af208d87b26fb639734c9f2f3e998a5f4526b51011a4af17c4f975",
+   "st": 200
+  },
+  "zh/areas/pending/index.html": {
+   "url": "/zh/areas/pending/",
+   "sha256": "2df483ce28f99549ad98f6fddedee7f874a00bdda5de275ed2fec24f68e9aee8",
+   "st": 200
+  },
+  "areas/demak-laut/index.html": {
+   "url": "/areas/demak-laut/",
+   "sha256": "71f03cc485fc74e1e1350be13b23c9ff7ce50e79c9e42ab8016866d4142b4a36",
+   "st": 200
+  },
+  "ms/areas/demak-laut/index.html": {
+   "url": "/ms/areas/demak-laut/",
+   "sha256": "efd5433b97a66bc8a5e9add55ad3a98cbea92fd2dd78dd974ef58629fd6469ea",
+   "st": 200
+  },
+  "zh/areas/demak-laut/index.html": {
+   "url": "/zh/areas/demak-laut/",
+   "sha256": "e4137f86a5e41ad7f06dda1dfb8a6ba24f1e96da9924f521598fb26bb7bdec2c",
+   "st": 200
+  },
+  "areas/telaga-air/index.html": {
+   "url": "/areas/telaga-air/",
+   "sha256": "aa6cd57ab7756455a29f8c23de3aa08302d34b89536a513c1115df2b76c596a3",
+   "st": 200
+  },
+  "ms/areas/telaga-air/index.html": {
+   "url": "/ms/areas/telaga-air/",
+   "sha256": "55ed833246315e319c93caed97d04c90561d6b173805217d43de4e4d13e0521c",
+   "st": 200
+  },
+  "zh/areas/telaga-air/index.html": {
+   "url": "/zh/areas/telaga-air/",
+   "sha256": "3d06268b35cd783f2dc590176cf99b3af744255a2e76d5f56ea0e10f95f31b02",
+   "st": 200
+  },
+  "jobs/index.html": {
+   "url": "/jobs/",
+   "sha256": "e97d70045073d83c7b094dd060689a6ff4b7148da198cedf72c78918d8e5e0ea",
+   "st": 200
+  },
+  "ms/jobs/index.html": {
+   "url": "/ms/jobs/",
+   "sha256": "7df6018cbdf1609872078582891742f70f1a2e1e5b4224d44e6e9714eca19c47",
+   "st": 200
+  },
+  "zh/jobs/index.html": {
+   "url": "/zh/jobs/",
+   "sha256": "23bb0435e49251644f9a6db483758be2222f2c4bda101e5dbc89ea87383b00de",
+   "st": 200
+  },
+  "jobs/honda-hrv-undercarriage-refresh/index.html": {
+   "url": "/jobs/honda-hrv-undercarriage-refresh/",
+   "sha256": "d1972d909eb71fc252b3ad06cb9ee5a956a8f1330b91e264dcc37ec0717f0d8d",
+   "st": 200
+  },
+  "ms/jobs/honda-hrv-undercarriage-refresh/index.html": {
+   "url": "/ms/jobs/honda-hrv-undercarriage-refresh/",
+   "sha256": "f9a43befeae1c04e675b30a61b5fab3f9aa1bc3814508109a2b6d094fb61cecf",
+   "st": 200
+  },
+  "zh/jobs/honda-hrv-undercarriage-refresh/index.html": {
+   "url": "/zh/jobs/honda-hrv-undercarriage-refresh/",
+   "sha256": "1abb96626e70df7bc802fbd0b19e0b877ad2648d17010f067d36684ff3952e18",
+   "st": 200
+  },
+  "jobs/toyota-vios-steering-rack/index.html": {
+   "url": "/jobs/toyota-vios-steering-rack/",
+   "sha256": "d9ea7fa47fe59c91141658fb8d37b5ede00e7b08c272781ce49b4b515894fe02",
+   "st": 200
+  },
+  "ms/jobs/toyota-vios-steering-rack/index.html": {
+   "url": "/ms/jobs/toyota-vios-steering-rack/",
+   "sha256": "9e3689feeabbd47baa19cf136cbef4e669ad2d7d1edded639e8ee8d62aab3cbd",
+   "st": 200
+  },
+  "zh/jobs/toyota-vios-steering-rack/index.html": {
+   "url": "/zh/jobs/toyota-vios-steering-rack/",
+   "sha256": "c708516962be114011668930d36964bf109c6dd0fece953cce9879cff9f7ab17",
+   "st": 200
+  },
+  "jobs/toyota-prius-absorber-repair/index.html": {
+   "url": "/jobs/toyota-prius-absorber-repair/",
+   "sha256": "f34f6f11cc31f380ae3160608dba6972dc82b63f77055b597cf8472bb5ce97ee",
+   "st": 200
+  },
+  "ms/jobs/toyota-prius-absorber-repair/index.html": {
+   "url": "/ms/jobs/toyota-prius-absorber-repair/",
+   "sha256": "c571999ca20835a464badd2f733c20126dd928e016c7dd53ddd50f83780896b7",
+   "st": 200
+  },
+  "zh/jobs/toyota-prius-absorber-repair/index.html": {
+   "url": "/zh/jobs/toyota-prius-absorber-repair/",
+   "sha256": "ba3eeaf33b87d357e2987451e5e45a7cb6cc69433953f32ad6977c4cf40f7cc7",
+   "st": 200
+  },
+  "jobs/toyota-alphard-alignment-day/index.html": {
+   "url": "/jobs/toyota-alphard-alignment-day/",
+   "sha256": "7e78402c4f6237dfec42b88e5de6cbe08869c15ab1adf81d281607c63c24a8c4",
+   "st": 200
+  },
+  "ms/jobs/toyota-alphard-alignment-day/index.html": {
+   "url": "/ms/jobs/toyota-alphard-alignment-day/",
+   "sha256": "e1f2e5bf5a1dc3daaf16e0943abf44375aadc6ee60678d719dd956d50725af1c",
+   "st": 200
+  },
+  "zh/jobs/toyota-alphard-alignment-day/index.html": {
+   "url": "/zh/jobs/toyota-alphard-alignment-day/",
+   "sha256": "05726570e8f56ee68d8d1ea92ec61837a931073ee531660a0207cf2900b7ab75",
+   "st": 200
+  },
+  "jobs/engine-oil-service-on-the-lift/index.html": {
+   "url": "/jobs/engine-oil-service-on-the-lift/",
+   "sha256": "d8d1244ff6ed38ff7969ed03d8ec876a21f7a862d74b19e25d7951ca2f707ed5",
+   "st": 200
+  },
+  "ms/jobs/engine-oil-service-on-the-lift/index.html": {
+   "url": "/ms/jobs/engine-oil-service-on-the-lift/",
+   "sha256": "feb3d24f033b7733f818ff67c68d0cf6e7703c836cd544d09339398a8b04088f",
+   "st": 200
+  },
+  "zh/jobs/engine-oil-service-on-the-lift/index.html": {
+   "url": "/zh/jobs/engine-oil-service-on-the-lift/",
+   "sha256": "8e3702486dec4c5ee68735ea252b3072de9ee597218f5d73d3df21fc9cbb7c95",
+   "st": 200
+  },
+  "jobs/lexus-service-and-scan/index.html": {
+   "url": "/jobs/lexus-service-and-scan/",
+   "sha256": "5cda5509b3547e982648616cbb36f0383f5a1b584bec08d8c04ba688e389a34a",
+   "st": 200
+  },
+  "ms/jobs/lexus-service-and-scan/index.html": {
+   "url": "/ms/jobs/lexus-service-and-scan/",
+   "sha256": "ba665cce858e23821e9fd08a0ac5ab8dd6b05e63082d491867d7497dee46a64a",
+   "st": 200
+  },
+  "zh/jobs/lexus-service-and-scan/index.html": {
+   "url": "/zh/jobs/lexus-service-and-scan/",
+   "sha256": "427d9e472d7720f17a4873cfacc4500ad0018e3841793f35d0efdc0d401429df",
+   "st": 200
+  },
+  "jobs/radiator-hose-thermostat/index.html": {
+   "url": "/jobs/radiator-hose-thermostat/",
+   "sha256": "983dc1fe6cea0b25789d19b31b4003f5f1fac40a7f1c78a037216f4df06ed2c9",
+   "st": 200
+  },
+  "ms/jobs/radiator-hose-thermostat/index.html": {
+   "url": "/ms/jobs/radiator-hose-thermostat/",
+   "sha256": "03909a30af6a16a16c7a99458c5375b427478c687235584842a87861356dcd10",
+   "st": 200
+  },
+  "zh/jobs/radiator-hose-thermostat/index.html": {
+   "url": "/zh/jobs/radiator-hose-thermostat/",
+   "sha256": "d70f0f74ca35dd2d575d7734339fc3e0badef2fb7db74ee94e9d4e294e2a844d",
+   "st": 200
+  },
+  "jobs/mercedes-brake-disc-change/index.html": {
+   "url": "/jobs/mercedes-brake-disc-change/",
+   "sha256": "0990298aa2565b94ae9c38a8ef6aaeccb82ef2d2a91b7496e6497ee806aa366e",
+   "st": 200
+  },
+  "ms/jobs/mercedes-brake-disc-change/index.html": {
+   "url": "/ms/jobs/mercedes-brake-disc-change/",
+   "sha256": "a1dafd933a71c88c46964ff520c20afb83c4d46ff1ea4c84c74baf16bd452c8c",
+   "st": 200
+  },
+  "zh/jobs/mercedes-brake-disc-change/index.html": {
+   "url": "/zh/jobs/mercedes-brake-disc-change/",
+   "sha256": "6b17b7535d805917bccc5fdc7391febe12439d56dc7c5ab85d05f8ac1ec8778e",
+   "st": 200
+  },
+  "jobs/proton-saga-wheel-alignment/index.html": {
+   "url": "/jobs/proton-saga-wheel-alignment/",
+   "sha256": "c97a30676f3c6ff6b6f28ea683a4aa114fe7e0b5716af3328cf791008a0d3ca6",
+   "st": 200
+  },
+  "ms/jobs/proton-saga-wheel-alignment/index.html": {
+   "url": "/ms/jobs/proton-saga-wheel-alignment/",
+   "sha256": "007b87c28c6a214ded613459bb102ece0a4f612996f1083504013f981bd4831e",
+   "st": 200
+  },
+  "zh/jobs/proton-saga-wheel-alignment/index.html": {
+   "url": "/zh/jobs/proton-saga-wheel-alignment/",
+   "sha256": "a1dda5d4963ba37c692c537d030c4befd8d9aedc1281e3a68be803649df60671",
+   "st": 200
+  },
+  "jobs/suspension-parts-major-service/index.html": {
+   "url": "/jobs/suspension-parts-major-service/",
+   "sha256": "5295ccb06d43e973c0cdfb14fd07a3321696599787fafd107899721f39924af4",
+   "st": 200
+  },
+  "ms/jobs/suspension-parts-major-service/index.html": {
+   "url": "/ms/jobs/suspension-parts-major-service/",
+   "sha256": "17f0bdce39463e8739134decb62da43c874a023b8f47f809792499c68dfeb942",
+   "st": 200
+  },
+  "zh/jobs/suspension-parts-major-service/index.html": {
+   "url": "/zh/jobs/suspension-parts-major-service/",
+   "sha256": "3ac8a1147c7e8c3ca972798093b49586aa14cf0ae59e4235503918604edfe8f7",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles/",
+   "sha256": "0e7e39fa18ef0e016f773a15a669f1d9220db2eecef7fa48df47636240e55285",
+   "st": 200
+  },
+  "ms/articles/index.html": {
+   "url": "/ms/articles/",
+   "sha256": "a5ca4036a23586b75df13f2445287fe5aeb85ff0dbe694144887f1163c05fd92",
+   "st": 200
+  },
+  "zh/articles/index.html": {
+   "url": "/zh/articles/",
+   "sha256": "723f6f6253cdd5236fe97145ff66d1113a79a9171d0a068ed0c33b50d70ba13b",
+   "st": 200
+  },
+  "articles/absorber-repair-or-replace/index.html": {
+   "url": "/articles/absorber-repair-or-replace/",
+   "sha256": "376ed66cce081360a857f265870407cc5db57664c7a66408b4e993f8ad138b39",
+   "st": 200
+  },
+  "ms/articles/absorber-repair-or-replace/index.html": {
+   "url": "/ms/articles/absorber-repair-or-replace/",
+   "sha256": "b02aaf5459b3f7acba9250a6e9ead5f28a8bd266dc25bf134c5a6c5a9a139aa9",
+   "st": 200
+  },
+  "zh/articles/absorber-repair-or-replace/index.html": {
+   "url": "/zh/articles/absorber-repair-or-replace/",
+   "sha256": "2b3c6d8c7c3a4235aabf82dff5d356a41c0b78b33d64e90f0cc9a0458dfd1c76",
+   "st": 200
+  },
+  "articles/undercarriage-noise-over-bumps/index.html": {
+   "url": "/articles/undercarriage-noise-over-bumps/",
+   "sha256": "f3b4ea92142a273b8390881f7b88f02ce1992002cb23ba5eded4f54b842a1ae4",
+   "st": 200
+  },
+  "ms/articles/undercarriage-noise-over-bumps/index.html": {
+   "url": "/ms/articles/undercarriage-noise-over-bumps/",
+   "sha256": "f3ac94e767ab8ced0d5e0be4e169880f7c4e253bea2b68b3b165572604980016",
+   "st": 200
+  },
+  "zh/articles/undercarriage-noise-over-bumps/index.html": {
+   "url": "/zh/articles/undercarriage-noise-over-bumps/",
+   "sha256": "b0cf97bc9767c88b382cdc43dfc7f3a9f8cccf870eaca11d887954d37ee55521",
+   "st": 200
+  },
+  "articles/when-to-do-wheel-alignment/index.html": {
+   "url": "/articles/when-to-do-wheel-alignment/",
+   "sha256": "7643f4e60f8353cfebc6ac7b0d10fdabcbf8b315f9a56eb8bbdd79b214a8cce6",
+   "st": 200
+  },
+  "ms/articles/when-to-do-wheel-alignment/index.html": {
+   "url": "/ms/articles/when-to-do-wheel-alignment/",
+   "sha256": "628295949a19d7f3deac68161390c14b85fa32362e7477be10114a02c9ecb694",
+   "st": 200
+  },
+  "zh/articles/when-to-do-wheel-alignment/index.html": {
+   "url": "/zh/articles/when-to-do-wheel-alignment/",
+   "sha256": "a20ba2d39488f07cd9e3cdc405791d05033da1f523e1ce47bdcdd3409e1243ea",
+   "st": 200
+  },
+  "about/index.html": {
+   "url": "/about/",
+   "sha256": "76a1e38323776339f0e87d2ba41388a1e8ba7500d9645e66ee30b4493f43bfe2",
+   "st": 200
+  },
+  "ms/about/index.html": {
+   "url": "/ms/about/",
+   "sha256": "8df0e1bb382a483787a318a39c537e3c658b05af07d10a853972c83b361c0ac0",
+   "st": 200
+  },
+  "zh/about/index.html": {
+   "url": "/zh/about/",
+   "sha256": "b62e39f06489d3f5a3a117d0be57ceffce4ff67123c318fd076a924b6d702924",
+   "st": 200
+  },
+  "contact/index.html": {
+   "url": "/contact/",
+   "sha256": "eb7ad417a65324d8f5cdaa08ed6f0623f6cb6ddf0bae3a839640a089be5154eb",
+   "st": 200
+  },
+  "ms/contact/index.html": {
+   "url": "/ms/contact/",
+   "sha256": "fc605bde976267ae6e2380c5d84e47184c603d766a53ba8e55160e5c94506c29",
+   "st": 200
+  },
+  "zh/contact/index.html": {
+   "url": "/zh/contact/",
+   "sha256": "776fe5d3b664585b63c95b31cd1c8f67b64b83a1ecda4d08a66ce931445234e5",
+   "st": 200
+  },
+  "faq/index.html": {
+   "url": "/faq/",
+   "sha256": "da39bb21776155a96cfe192b997e0b3ba3225c06bc9fed47132c5d3a792137f0",
+   "st": 200
+  },
+  "ms/faq/index.html": {
+   "url": "/ms/faq/",
+   "sha256": "5c21bc5bcfe20cbdb1fda57b93bae625f3a9b029450e69d2a0e8fb8aad9dc962",
+   "st": 200
+  },
+  "zh/faq/index.html": {
+   "url": "/zh/faq/",
+   "sha256": "3a88ba5540c5c989df27f5819eb325a3137534af35060177838e8b7ef6a396f8",
+   "st": 200
+  },
+  "privacy/index.html": {
+   "url": "/privacy/",
+   "sha256": "30855b06dc81e7a9feb0668d27d89a0006df84d2d5a5f56b8dc131195223d9a4",
+   "st": 200
+  },
+  "ms/privacy/index.html": {
+   "url": "/ms/privacy/",
+   "sha256": "4dce532605912b80947f9e849a34bc4d013cf90b8cbe921bb6ce78a917b3c5ad",
+   "st": 200
+  },
+  "zh/privacy/index.html": {
+   "url": "/zh/privacy/",
+   "sha256": "9aeac42130ce673675466cfbdf2d481ef5ed0ff7fdd11984b0f2b0b286e3b182",
+   "st": 200
+  },
+  "search/index.html": {
+   "url": "/search/",
+   "sha256": "32afc14b6f4cc401a870d0204a59df9bf150d1ef75b299bcdca7fc97bf7f2645",
+   "st": 200
+  },
+  "ms/search/index.html": {
+   "url": "/ms/search/",
+   "sha256": "dfa633fb7efdd7b25ed9b059e1943a0a1a10eb80acb5c9d023967d0f0388a047",
+   "st": 200
+  },
+  "zh/search/index.html": {
+   "url": "/zh/search/",
+   "sha256": "4fe951618b8e4f6a494c97c3d340e46f1c52ccbf43e1c16322281d3b551b83b1",
+   "st": 200
+  }
+ }
+}

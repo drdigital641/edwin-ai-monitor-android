@@ -1,0 +1,1475 @@
+{
+ "host": "carhubppf.my",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "c789784ad3a7e36ab105b69103d3764e8963c7f6e4ed59712b60e3e1122fd347",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "0cc50d18d552bec32feb6b0dd79a8705e7508f7a4c1a33152d68ea3ec8a36edc",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "5a711ae95666c84a0e763f544366777f442114cae49a46cbc65981bdd80e328a",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "6e6dae3f580469b2c4d2a830aa0f53c764d50b9b68c47f4927f8e15df1f74fe4",
+   "st": 200
+  },
+  "ms/index.html": {
+   "url": "/ms/",
+   "sha256": "5af4ed35f522106a69a5344eb24dbfa069247704fb12302077aa31f3e4bfb04f",
+   "st": 200
+  },
+  "zh/index.html": {
+   "url": "/zh/",
+   "sha256": "df5cdcb6a48f49434464b9aded863c8acad6fb1ffadee26019b37d34d2794f0c",
+   "st": 200
+  },
+  "services/index.html": {
+   "url": "/services/",
+   "sha256": "93e3897b46cf6a9bd0d81a0341ebd358b1628caf3968d1ec3c80cc6503fb1d70",
+   "st": 200
+  },
+  "ms/services/index.html": {
+   "url": "/ms/services/",
+   "sha256": "c8c903da221c9dca07c8ba0b45d98ba716b9ea079ed1f67a1149962d28355d36",
+   "st": 200
+  },
+  "zh/services/index.html": {
+   "url": "/zh/services/",
+   "sha256": "847a2276cf6a7c3723fe0f5ea152ca3ac3074f090c1125d60163bd6018e86c13",
+   "st": 200
+  },
+  "services/headlamp-restoration/index.html": {
+   "url": "/services/headlamp-restoration/",
+   "sha256": "ce0d393d7d89d8e32ca59c89278ceef2c9dc848002e7de0868f74585815c34d9",
+   "st": 200
+  },
+  "ms/services/headlamp-restoration/index.html": {
+   "url": "/ms/services/headlamp-restoration/",
+   "sha256": "487bcebc55ed95cec017907340ee7d977010ebea003568d280db228accf0fda6",
+   "st": 200
+  },
+  "zh/services/headlamp-restoration/index.html": {
+   "url": "/zh/services/headlamp-restoration/",
+   "sha256": "b9014a225e39e3daed56a5faa05a996769ed3f134a4dff93f4e37cf6f790f977",
+   "st": 200
+  },
+  "services/daylight-headlamp-repair/index.html": {
+   "url": "/services/daylight-headlamp-repair/",
+   "sha256": "329213116a1dd34ed476cb437f4d0b08726061ed00eef9e96499c6a77e8900dc",
+   "st": 200
+  },
+  "ms/services/daylight-headlamp-repair/index.html": {
+   "url": "/ms/services/daylight-headlamp-repair/",
+   "sha256": "490bd9175b5e3ab4d759abb72414e165b13f6bf7b9620ad958e013fdf0223414",
+   "st": 200
+  },
+  "zh/services/daylight-headlamp-repair/index.html": {
+   "url": "/zh/services/daylight-headlamp-repair/",
+   "sha256": "b58f52013680700b84134ac75f8a3cf48fc2bfdf14d32a8ad76c2cddc2c9c879",
+   "st": 200
+  },
+  "services/paint-protection-film/index.html": {
+   "url": "/services/paint-protection-film/",
+   "sha256": "80585801d6dd74e941f12626447ee574b0a57d0f7d6891ddaa99cb26fc5e0712",
+   "st": 200
+  },
+  "ms/services/paint-protection-film/index.html": {
+   "url": "/ms/services/paint-protection-film/",
+   "sha256": "12e84181d0f4200cfd639b0ed49a29dca12d3a57477bad1f25dddd8ab593ba28",
+   "st": 200
+  },
+  "zh/services/paint-protection-film/index.html": {
+   "url": "/zh/services/paint-protection-film/",
+   "sha256": "71ba782afc5f863f4569ec1755fd98b1b45b6849bcc5fd8f353e2e39835b5e43",
+   "st": 200
+  },
+  "services/headlamp-ppf/index.html": {
+   "url": "/services/headlamp-ppf/",
+   "sha256": "4dc4958f90f1a4c7ef787f9b4e1f308dc18f3e58e7c2fc030f5aa78d3c1cd179",
+   "st": 200
+  },
+  "ms/services/headlamp-ppf/index.html": {
+   "url": "/ms/services/headlamp-ppf/",
+   "sha256": "86048ddd4294739b56eb03dddcbd96892582c93b95b69dfc9b33a1ff6584779d",
+   "st": 200
+  },
+  "zh/services/headlamp-ppf/index.html": {
+   "url": "/zh/services/headlamp-ppf/",
+   "sha256": "4c3fd882879741cf9cbe8ea5ab15556262cc5de0a4ff90497f4a2fe08fa63e92",
+   "st": 200
+  },
+  "services/car-wrap/index.html": {
+   "url": "/services/car-wrap/",
+   "sha256": "7059329110dc3a661b684ff918902ac43415d00304d4f8fbb39086033bf26048",
+   "st": 200
+  },
+  "ms/services/car-wrap/index.html": {
+   "url": "/ms/services/car-wrap/",
+   "sha256": "5e8db66ad1567238f8ecf95d9f9b9140287d06cf5fb3ed58e5aa30ca86edd98b",
+   "st": 200
+  },
+  "zh/services/car-wrap/index.html": {
+   "url": "/zh/services/car-wrap/",
+   "sha256": "957f656a85a154aaebce7124e7ceb8cee506b596ddbaa46ba9afa3e57d11c34b",
+   "st": 200
+  },
+  "services/interior-wrap/index.html": {
+   "url": "/services/interior-wrap/",
+   "sha256": "1fc976244a7a980d3726fa83a1ec655dba18a695ad2112c6823ad75720b99f3e",
+   "st": 200
+  },
+  "ms/services/interior-wrap/index.html": {
+   "url": "/ms/services/interior-wrap/",
+   "sha256": "56785796b90a7d9ae5f86a0ff9dfd16fe51518fe022a7dffd23407c77abd791a",
+   "st": 200
+  },
+  "zh/services/interior-wrap/index.html": {
+   "url": "/zh/services/interior-wrap/",
+   "sha256": "20f8cd1c60ea98961e018e1901da0c54a5a10ebe01c27bda82a93929f6b92b92",
+   "st": 200
+  },
+  "services/window-tint/index.html": {
+   "url": "/services/window-tint/",
+   "sha256": "f23d158cf20c454b2c16a4099673d4b53e03ed68b235b0e6da47b62181f49e49",
+   "st": 200
+  },
+  "ms/services/window-tint/index.html": {
+   "url": "/ms/services/window-tint/",
+   "sha256": "d2a0ed04931eef07af5486a901b6948def5cb314707a471f048e67d489a0ad42",
+   "st": 200
+  },
+  "zh/services/window-tint/index.html": {
+   "url": "/zh/services/window-tint/",
+   "sha256": "4e4a9cfdd2eb0a2f3b7a1101a98bd6a2e9e3c8754182c93ac80e9f763e8d084b",
+   "st": 200
+  },
+  "services/android-player/index.html": {
+   "url": "/services/android-player/",
+   "sha256": "0e9bd780bbff27b24f5a0f73ad0723cc432bb938bf07cc525a071c0e5da367b3",
+   "st": 200
+  },
+  "ms/services/android-player/index.html": {
+   "url": "/ms/services/android-player/",
+   "sha256": "2a5a38ca685ef0499871f2ef871655dbd6f0d9d225458c2f525efe670545b084",
+   "st": 200
+  },
+  "zh/services/android-player/index.html": {
+   "url": "/zh/services/android-player/",
+   "sha256": "98a3540b9267ffe94b328729d4acff9f4cb3952f3ab00efaef8aaff1511b7629",
+   "st": 200
+  },
+  "services/dashcam-installation/index.html": {
+   "url": "/services/dashcam-installation/",
+   "sha256": "63026b1fe3f7ac28147bf28c464fd8e80486eb17c71169729f4efd79c47fc476",
+   "st": 200
+  },
+  "ms/services/dashcam-installation/index.html": {
+   "url": "/ms/services/dashcam-installation/",
+   "sha256": "ba3bb4d144bf081cf72f22c99a5a49e9cc51914cccf63d55f83598a214573445",
+   "st": 200
+  },
+  "zh/services/dashcam-installation/index.html": {
+   "url": "/zh/services/dashcam-installation/",
+   "sha256": "1d3750b30689ac792a4eeef25b680129d642c4b133938cfc0930641416719d83",
+   "st": 200
+  },
+  "services/bodykit-installation/index.html": {
+   "url": "/services/bodykit-installation/",
+   "sha256": "f3a4326a8862f90cc1ea8731728fbd5470f80cc51952965a29cb1505d2dfe461",
+   "st": 200
+  },
+  "ms/services/bodykit-installation/index.html": {
+   "url": "/ms/services/bodykit-installation/",
+   "sha256": "90fd758ec839d63f8879bec74c5b74773462d8e6d6a10079d865f4ec4308fca0",
+   "st": 200
+  },
+  "zh/services/bodykit-installation/index.html": {
+   "url": "/zh/services/bodykit-installation/",
+   "sha256": "9d1771f2b5879494c0c819488f442fa2d0bdddde76a8de5d8c91fbdf81ebcea6",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "5228a3266a5bac2272c976e79136b6937e9800ed5cd559a39ef2513b5069da0a",
+   "st": 200
+  },
+  "ms/areas/index.html": {
+   "url": "/ms/areas/",
+   "sha256": "815bcb169db0e488c21aa2c574ed0582e11ff0329ae3e565f26b5202b7d341b1",
+   "st": 200
+  },
+  "zh/areas/index.html": {
+   "url": "/zh/areas/",
+   "sha256": "f75416f35d374dddb8e488080adf5522b949bccc2e3db3102f271c7fdf5f97c8",
+   "st": 200
+  },
+  "areas/pending/index.html": {
+   "url": "/areas/pending/",
+   "sha256": "9a7fbb81b3265f0f193f628ac977aafc5f4cacd6986be2829ccd097823c853c0",
+   "st": 200
+  },
+  "ms/areas/pending/index.html": {
+   "url": "/ms/areas/pending/",
+   "sha256": "4dfae4bb7d6cc8bd9ee5a31f69fb49aa9e8915e5c21f70de47022cf1537ea17d",
+   "st": 200
+  },
+  "zh/areas/pending/index.html": {
+   "url": "/zh/areas/pending/",
+   "sha256": "fa67afcf227a683b84a6c2d14bd5ae3fe146f40555cf38683d7b3359927b1585",
+   "st": 200
+  },
+  "areas/pending/ppf/index.html": {
+   "url": "/areas/pending/ppf/",
+   "sha256": "ff11b22bb2761e5b88d3b43950e5b1a62ed93a123b471f7c4aeb023891d43e3b",
+   "st": 200
+  },
+  "ms/areas/pending/ppf/index.html": {
+   "url": "/ms/areas/pending/ppf/",
+   "sha256": "2b09251d450a0dc07e68182dc29baf3cb6a8dfd7ddc5bb9c99359d5409b2f56e",
+   "st": 200
+  },
+  "zh/areas/pending/ppf/index.html": {
+   "url": "/zh/areas/pending/ppf/",
+   "sha256": "4d5aeb9b76179cb7a73728ec0461f1dcf32b0838b23fab183670d25a223b6a38",
+   "st": 200
+  },
+  "areas/pending/headlamp-restoration/index.html": {
+   "url": "/areas/pending/headlamp-restoration/",
+   "sha256": "ed481164780ab7ae7c278d88c655f4cc7d81be12d6ec5e4748e20cc5d377b52d",
+   "st": 200
+  },
+  "ms/areas/pending/headlamp-restoration/index.html": {
+   "url": "/ms/areas/pending/headlamp-restoration/",
+   "sha256": "ed312e6c4983498dab7e46077673caa7f29dfd65bf074d15235edf28e13b7471",
+   "st": 200
+  },
+  "zh/areas/pending/headlamp-restoration/index.html": {
+   "url": "/zh/areas/pending/headlamp-restoration/",
+   "sha256": "15a3dd99a85788d9988d681cecf6eae20db06fd3dd6a5a104688d1b724283807",
+   "st": 200
+  },
+  "areas/pending/window-tint/index.html": {
+   "url": "/areas/pending/window-tint/",
+   "sha256": "8baf29a4c18080cc30ce86825685de55af7950471d91491025c3771d83e83350",
+   "st": 200
+  },
+  "ms/areas/pending/window-tint/index.html": {
+   "url": "/ms/areas/pending/window-tint/",
+   "sha256": "5a5a886efb129497e42d7b054d9dc540a79501088bf272d222ccbd24d3fc8443",
+   "st": 200
+  },
+  "zh/areas/pending/window-tint/index.html": {
+   "url": "/zh/areas/pending/window-tint/",
+   "sha256": "31e4ada9809b0461ec526e4a30483c202d8d9d10591438eabbaa699c25ea5306",
+   "st": 200
+  },
+  "areas/muara-tabuan/index.html": {
+   "url": "/areas/muara-tabuan/",
+   "sha256": "c105c144a5fc601bc191f343db983a5ee9f38c0ceaec6c6057a4e1ed63bcf48e",
+   "st": 200
+  },
+  "ms/areas/muara-tabuan/index.html": {
+   "url": "/ms/areas/muara-tabuan/",
+   "sha256": "d35456aec0b0b048d20bb9e5bd9cdd57f0a697ceb735cb5b81e84c3507d17306",
+   "st": 200
+  },
+  "zh/areas/muara-tabuan/index.html": {
+   "url": "/zh/areas/muara-tabuan/",
+   "sha256": "521b8295bbcb4ab7fc79e4343d57ec25340eed5dde7272def1422c9e1d907866",
+   "st": 200
+  },
+  "areas/muara-tabuan/ppf/index.html": {
+   "url": "/areas/muara-tabuan/ppf/",
+   "sha256": "0dad0759947465cdb76418fa2e608e44a9a3d6daf4ad1189822522af883a62c7",
+   "st": 200
+  },
+  "ms/areas/muara-tabuan/ppf/index.html": {
+   "url": "/ms/areas/muara-tabuan/ppf/",
+   "sha256": "4628797d55cadf777a1906396f3b374e985ac858cad384b18561eccfdb53d113",
+   "st": 200
+  },
+  "zh/areas/muara-tabuan/ppf/index.html": {
+   "url": "/zh/areas/muara-tabuan/ppf/",
+   "sha256": "3ac594ad6f293bba9ef4ed8e8a01fb9130d9532bcccd63c530e93d97cc73eaa6",
+   "st": 200
+  },
+  "areas/muara-tabuan/headlamp-restoration/index.html": {
+   "url": "/areas/muara-tabuan/headlamp-restoration/",
+   "sha256": "9662c7ec82409996a74ea139a086af579997f2cf1ef29f55ffb2cd102d56185e",
+   "st": 200
+  },
+  "ms/areas/muara-tabuan/headlamp-restoration/index.html": {
+   "url": "/ms/areas/muara-tabuan/headlamp-restoration/",
+   "sha256": "926c7bba58faef26e05d7d989c1f12db7e265e9c7611754ac195fa75f2a0ec1e",
+   "st": 200
+  },
+  "zh/areas/muara-tabuan/headlamp-restoration/index.html": {
+   "url": "/zh/areas/muara-tabuan/headlamp-restoration/",
+   "sha256": "e61d1a315f055cc878438b17d0abf03d50f004dfa8fb249b52af606d70760f67",
+   "st": 200
+  },
+  "areas/muara-tabuan/window-tint/index.html": {
+   "url": "/areas/muara-tabuan/window-tint/",
+   "sha256": "588569f8319c7a2809dc5fa44f86dd350aa063bc416bf9becc94b921a6f17d60",
+   "st": 200
+  },
+  "ms/areas/muara-tabuan/window-tint/index.html": {
+   "url": "/ms/areas/muara-tabuan/window-tint/",
+   "sha256": "8a248eca0f557ab909d8425d835daea9fd5688ab1b076769c40d4c19b116fbba",
+   "st": 200
+  },
+  "zh/areas/muara-tabuan/window-tint/index.html": {
+   "url": "/zh/areas/muara-tabuan/window-tint/",
+   "sha256": "cd773b8a9d77408ba2ec0ed2d03b3c55873be63738ca65848a571d26daafbe1f",
+   "st": 200
+  },
+  "areas/tabuan-laru/index.html": {
+   "url": "/areas/tabuan-laru/",
+   "sha256": "7207d42c8b6e5e3b20440e3161d7a0185cdc468110cc2992f39efd8eaadcf51e",
+   "st": 200
+  },
+  "ms/areas/tabuan-laru/index.html": {
+   "url": "/ms/areas/tabuan-laru/",
+   "sha256": "3b4ca2ced42ca032385d2580a5b86edc191b15ccd9a4ec703f269f79dd0aacfe",
+   "st": 200
+  },
+  "zh/areas/tabuan-laru/index.html": {
+   "url": "/zh/areas/tabuan-laru/",
+   "sha256": "0350e8b3a1a8a2ef4fdd7c9f9fd43c5e4290201b6be0a2d09e9d2cb9335cf02d",
+   "st": 200
+  },
+  "areas/tabuan-laru/ppf/index.html": {
+   "url": "/areas/tabuan-laru/ppf/",
+   "sha256": "0fa1ecb070dbb120cd9ef85109487d0f710b01ad84c31331729867a20ac2f330",
+   "st": 200
+  },
+  "ms/areas/tabuan-laru/ppf/index.html": {
+   "url": "/ms/areas/tabuan-laru/ppf/",
+   "sha256": "9c09a86df0233a53ced8968e4137ca7649ae3c5e4389ae5fbcd362826977b0c0",
+   "st": 200
+  },
+  "zh/areas/tabuan-laru/ppf/index.html": {
+   "url": "/zh/areas/tabuan-laru/ppf/",
+   "sha256": "d2c9a7a9174ac6370983f57b9db9d3066a5bd5eef2b3d4dfa4f7e1a562903448",
+   "st": 200
+  },
+  "areas/tabuan-laru/headlamp-restoration/index.html": {
+   "url": "/areas/tabuan-laru/headlamp-restoration/",
+   "sha256": "0bf82b8f8b707f277fe74992bc99cb83d3302632e50fc693288e6ade6875daee",
+   "st": 200
+  },
+  "ms/areas/tabuan-laru/headlamp-restoration/index.html": {
+   "url": "/ms/areas/tabuan-laru/headlamp-restoration/",
+   "sha256": "315c0e02001620d8de16599ef808480988a4577c5d1007d7dc977290b235f5af",
+   "st": 200
+  },
+  "zh/areas/tabuan-laru/headlamp-restoration/index.html": {
+   "url": "/zh/areas/tabuan-laru/headlamp-restoration/",
+   "sha256": "ab37d20067ab543a2b50a5fac992d7937face3605db9a33768ca3171a738a8ee",
+   "st": 200
+  },
+  "areas/tabuan-laru/window-tint/index.html": {
+   "url": "/areas/tabuan-laru/window-tint/",
+   "sha256": "6cadbc9aa13ad6713079d782ddd455ec8558c4510186701bfccd3c1ec55c0bfd",
+   "st": 200
+  },
+  "ms/areas/tabuan-laru/window-tint/index.html": {
+   "url": "/ms/areas/tabuan-laru/window-tint/",
+   "sha256": "baa76f3bf37710365f0cc807bda2ffb8097c3fd8531635f6dd2698ee0e8e26f6",
+   "st": 200
+  },
+  "zh/areas/tabuan-laru/window-tint/index.html": {
+   "url": "/zh/areas/tabuan-laru/window-tint/",
+   "sha256": "62f4905447cfd99729a293daa9f98dfbee1dd344128aaaa22559dc771b8b3d49",
+   "st": 200
+  },
+  "areas/tabuan-jaya/index.html": {
+   "url": "/areas/tabuan-jaya/",
+   "sha256": "53e6a5820787ccb699b9a979d199801b9bf952ec06a161ca70dfc62aa1892089",
+   "st": 200
+  },
+  "ms/areas/tabuan-jaya/index.html": {
+   "url": "/ms/areas/tabuan-jaya/",
+   "sha256": "0155c523f534a15ededd9ac10012c0df7ce49f2ba5ae930bebf7f91992840e25",
+   "st": 200
+  },
+  "zh/areas/tabuan-jaya/index.html": {
+   "url": "/zh/areas/tabuan-jaya/",
+   "sha256": "a52840758e297bb80a45750f5dd279c0af782dcc885ee6d67f6d379ba1c7e25a",
+   "st": 200
+  },
+  "areas/tabuan-jaya/ppf/index.html": {
+   "url": "/areas/tabuan-jaya/ppf/",
+   "sha256": "01a7d8b71af4e1c19e2d79294a1dea072d5c72fa85de63d019a4eaf6886339a8",
+   "st": 200
+  },
+  "ms/areas/tabuan-jaya/ppf/index.html": {
+   "url": "/ms/areas/tabuan-jaya/ppf/",
+   "sha256": "849959d6f0bc6d1eeea89ed49295e4a4c4bcc16b5fec2c21766169b788ca6da5",
+   "st": 200
+  },
+  "zh/areas/tabuan-jaya/ppf/index.html": {
+   "url": "/zh/areas/tabuan-jaya/ppf/",
+   "sha256": "0ba0122f6c719008446e0d01ff4aa47257aa2c26f3c9fee90b4078e9de4cd0b0",
+   "st": 200
+  },
+  "areas/tabuan-jaya/headlamp-restoration/index.html": {
+   "url": "/areas/tabuan-jaya/headlamp-restoration/",
+   "sha256": "311c82d48445a90dda30a6ec61cfe9354887753916e9ea4cdec2190509f6492d",
+   "st": 200
+  },
+  "ms/areas/tabuan-jaya/headlamp-restoration/index.html": {
+   "url": "/ms/areas/tabuan-jaya/headlamp-restoration/",
+   "sha256": "43b5e26afb49b91603e4b4d61811a57148f50288cddc0278d13ae295ae468fd0",
+   "st": 200
+  },
+  "zh/areas/tabuan-jaya/headlamp-restoration/index.html": {
+   "url": "/zh/areas/tabuan-jaya/headlamp-restoration/",
+   "sha256": "1c27ad8e48960f7d986e87e1a4c91deda628370b4e6719b4603500651abeb7fd",
+   "st": 200
+  },
+  "areas/tabuan-jaya/window-tint/index.html": {
+   "url": "/areas/tabuan-jaya/window-tint/",
+   "sha256": "9c38b146c1c4b3ecd00311d37c238b5b8280d9dc23e8e17cf4347d4c8a3e1ef9",
+   "st": 200
+  },
+  "ms/areas/tabuan-jaya/window-tint/index.html": {
+   "url": "/ms/areas/tabuan-jaya/window-tint/",
+   "sha256": "740ab8a31bbd4284d53acbba25605546c9121c5cd94025821df73a6b3b63a42f",
+   "st": 200
+  },
+  "zh/areas/tabuan-jaya/window-tint/index.html": {
+   "url": "/zh/areas/tabuan-jaya/window-tint/",
+   "sha256": "0340dc629fb22b09e9bcce0dd722db24c7c1465e68f0bf0d989e13a43707bd3a",
+   "st": 200
+  },
+  "areas/stutong/index.html": {
+   "url": "/areas/stutong/",
+   "sha256": "2b359bdac98b4bcafe0d98dc2908b3ce87e0ef7cd830370f53c8557781fa5607",
+   "st": 200
+  },
+  "ms/areas/stutong/index.html": {
+   "url": "/ms/areas/stutong/",
+   "sha256": "4bdd463e6bb48f4ce43cf20c84184477d9abe1f80381f8c07dee0d338a474256",
+   "st": 200
+  },
+  "zh/areas/stutong/index.html": {
+   "url": "/zh/areas/stutong/",
+   "sha256": "6ac6815e6a51b36b615a5e6cfde7f1b4fd7c1a6136216f4c3921b578ef4c688f",
+   "st": 200
+  },
+  "areas/stutong/ppf/index.html": {
+   "url": "/areas/stutong/ppf/",
+   "sha256": "3ecfaff2ec7c6eb1da629380de46346e2e96d8bcdf266f9af8af03d820013a79",
+   "st": 200
+  },
+  "ms/areas/stutong/ppf/index.html": {
+   "url": "/ms/areas/stutong/ppf/",
+   "sha256": "d6bd85cf50ebf51f0de058c77f477bf5eee6743738dcbf32bcba59397854b12d",
+   "st": 200
+  },
+  "zh/areas/stutong/ppf/index.html": {
+   "url": "/zh/areas/stutong/ppf/",
+   "sha256": "bf2e0a47a7878d795a96b137ef68bc2fcf4ff54b61ae97c232e9ffcf9b181a4a",
+   "st": 200
+  },
+  "areas/stutong/headlamp-restoration/index.html": {
+   "url": "/areas/stutong/headlamp-restoration/",
+   "sha256": "88af5a041b57048e6591d5a278f596f0bb40988e489d821ce71c00059f53e5ea",
+   "st": 200
+  },
+  "ms/areas/stutong/headlamp-restoration/index.html": {
+   "url": "/ms/areas/stutong/headlamp-restoration/",
+   "sha256": "0923f92fee63098d6361e5fa2475e5f68a9861aa8a5eafbbab6bd29f8dad78d2",
+   "st": 200
+  },
+  "zh/areas/stutong/headlamp-restoration/index.html": {
+   "url": "/zh/areas/stutong/headlamp-restoration/",
+   "sha256": "8c3967e51cd7d005e55227f84e390bfcd8bf2f316a545c58aefe1c10ede0c141",
+   "st": 200
+  },
+  "areas/stutong/window-tint/index.html": {
+   "url": "/areas/stutong/window-tint/",
+   "sha256": "7d21f1481ef0bfb0f30e65a63923c6d645e0cb7de10b2427300cab72f8f8f20a",
+   "st": 200
+  },
+  "ms/areas/stutong/window-tint/index.html": {
+   "url": "/ms/areas/stutong/window-tint/",
+   "sha256": "8a3ce5ba74e030f223f85cffb8692cd74db63adad62ce672d8882d3afd17ce20",
+   "st": 200
+  },
+  "zh/areas/stutong/window-tint/index.html": {
+   "url": "/zh/areas/stutong/window-tint/",
+   "sha256": "24e0c459816588a4e97c984c0c9049517a7b7166e514479b1489db42b2a47b01",
+   "st": 200
+  },
+  "areas/stampin/index.html": {
+   "url": "/areas/stampin/",
+   "sha256": "fd67dc6e8d5b240cc2f3b11e2ea4440f1134d9e9354aff73934bf1841cca2088",
+   "st": 200
+  },
+  "ms/areas/stampin/index.html": {
+   "url": "/ms/areas/stampin/",
+   "sha256": "cc08848cd91da99670b618a875411684ae258c1cc8b50cf7e47a43d1bb7ef375",
+   "st": 200
+  },
+  "zh/areas/stampin/index.html": {
+   "url": "/zh/areas/stampin/",
+   "sha256": "d5e405ff7f80e7bc058733a6cef7d90f66fb84a34eafa35cf399e43593f76484",
+   "st": 200
+  },
+  "areas/stampin/ppf/index.html": {
+   "url": "/areas/stampin/ppf/",
+   "sha256": "99337dca16635691a5419a5555d705a2b2c06f66f10f445c3ba26479cbac1a57",
+   "st": 200
+  },
+  "ms/areas/stampin/ppf/index.html": {
+   "url": "/ms/areas/stampin/ppf/",
+   "sha256": "120edd7207cc85639434ffb25269726dfd4c8031361dc7e64f60d0d8d117e6d8",
+   "st": 200
+  },
+  "zh/areas/stampin/ppf/index.html": {
+   "url": "/zh/areas/stampin/ppf/",
+   "sha256": "b54bdcdff43f0ddb82e8327b081a99c94d94e755008d5719297c588cc5711c6b",
+   "st": 200
+  },
+  "areas/stampin/headlamp-restoration/index.html": {
+   "url": "/areas/stampin/headlamp-restoration/",
+   "sha256": "ec01a9e7935c675adf1388aea06b6d21de893a5bcce5f30ed403de545bf78332",
+   "st": 200
+  },
+  "ms/areas/stampin/headlamp-restoration/index.html": {
+   "url": "/ms/areas/stampin/headlamp-restoration/",
+   "sha256": "385e440c6ce8399b02502d0d735be72e5616bbeadd8473e591c9cb3c5b823e8c",
+   "st": 200
+  },
+  "zh/areas/stampin/headlamp-restoration/index.html": {
+   "url": "/zh/areas/stampin/headlamp-restoration/",
+   "sha256": "176273d417ea160490972d85eab5f185be3c61b715f21655a855c9501ad9e094",
+   "st": 200
+  },
+  "areas/stampin/window-tint/index.html": {
+   "url": "/areas/stampin/window-tint/",
+   "sha256": "a414f45f2bbb6e04a19d0525ca30aa2e7e56b11e873e621b97ab21c5f6093164",
+   "st": 200
+  },
+  "ms/areas/stampin/window-tint/index.html": {
+   "url": "/ms/areas/stampin/window-tint/",
+   "sha256": "09b66c4438879e56abc73fbc489aeb4a5faebbd52ef427dfdde4198d1e5a5503",
+   "st": 200
+  },
+  "zh/areas/stampin/window-tint/index.html": {
+   "url": "/zh/areas/stampin/window-tint/",
+   "sha256": "3102ecee30202d86dab38ea587190392981b92ada56f1beac422b2b533413434",
+   "st": 200
+  },
+  "areas/kenyalang/index.html": {
+   "url": "/areas/kenyalang/",
+   "sha256": "5d13a18c1f324c48e3ddfc6fe2df5b04f578d9d3fa10ccf9dd17bbf0808e3409",
+   "st": 200
+  },
+  "ms/areas/kenyalang/index.html": {
+   "url": "/ms/areas/kenyalang/",
+   "sha256": "21d9a0299f321fd8eb989b25fe60c945464bde4622cf649a81d0aba9d6e74c55",
+   "st": 200
+  },
+  "zh/areas/kenyalang/index.html": {
+   "url": "/zh/areas/kenyalang/",
+   "sha256": "a18a23d61b0caf51b45760c740cde77221a071aa963b058931a9a85cfaddf16f",
+   "st": 200
+  },
+  "areas/kenyalang/ppf/index.html": {
+   "url": "/areas/kenyalang/ppf/",
+   "sha256": "e97348f5988cef68bd83c5ba12b7b732181cb5573e5008e4ccbee209dd073cd9",
+   "st": 200
+  },
+  "ms/areas/kenyalang/ppf/index.html": {
+   "url": "/ms/areas/kenyalang/ppf/",
+   "sha256": "c10dcf89d486954fa7eca528f800dab17fd9edda66a8b3f91171c5b9d88a9334",
+   "st": 200
+  },
+  "zh/areas/kenyalang/ppf/index.html": {
+   "url": "/zh/areas/kenyalang/ppf/",
+   "sha256": "46f8852a9cfc711e149c8b21fb227c10eeb22fbeaab84d9ea74b5d5767c7a3c3",
+   "st": 200
+  },
+  "areas/kenyalang/headlamp-restoration/index.html": {
+   "url": "/areas/kenyalang/headlamp-restoration/",
+   "sha256": "09f7275aed779e58daa60813a53d293bba4a850f0a592f334d1f246bdfcf0f3e",
+   "st": 200
+  },
+  "ms/areas/kenyalang/headlamp-restoration/index.html": {
+   "url": "/ms/areas/kenyalang/headlamp-restoration/",
+   "sha256": "9d230367eaca57c9f9f9cac2444bb3ff950668203b9506791d49ef23b5319408",
+   "st": 200
+  },
+  "zh/areas/kenyalang/headlamp-restoration/index.html": {
+   "url": "/zh/areas/kenyalang/headlamp-restoration/",
+   "sha256": "bedd531bdefee35b68d631be44ee4fccac06caa51d78a193a49c3f45a2f15ceb",
+   "st": 200
+  },
+  "areas/kenyalang/window-tint/index.html": {
+   "url": "/areas/kenyalang/window-tint/",
+   "sha256": "1aa66f05d4135fe3c21cf5aa2fa9d1d30f9717d5d80ef03f92c8665eb888bab5",
+   "st": 200
+  },
+  "ms/areas/kenyalang/window-tint/index.html": {
+   "url": "/ms/areas/kenyalang/window-tint/",
+   "sha256": "df16919c89d0ee1308892b4e5b273426139b94d87d221d9eff3b07a0467a9753",
+   "st": 200
+  },
+  "zh/areas/kenyalang/window-tint/index.html": {
+   "url": "/zh/areas/kenyalang/window-tint/",
+   "sha256": "c28b41ef8bd782d0b575835cfbff8dab7bfaeb26272bbb6763d9af8b5e383714",
+   "st": 200
+  },
+  "areas/simpang-tiga/index.html": {
+   "url": "/areas/simpang-tiga/",
+   "sha256": "efd5fdae1f6c0aa58c8e97d42e988872361eb8be58a78150644b14d0de7755b8",
+   "st": 200
+  },
+  "ms/areas/simpang-tiga/index.html": {
+   "url": "/ms/areas/simpang-tiga/",
+   "sha256": "fa98850fa8765316a98dbaadbe18c778133d5ef26b86c7bfaf8b899faf737f74",
+   "st": 200
+  },
+  "zh/areas/simpang-tiga/index.html": {
+   "url": "/zh/areas/simpang-tiga/",
+   "sha256": "50222222a2a332c32a7a68c5fe93fbfb37d79f1472beb4a50b3c2cac205b74a6",
+   "st": 200
+  },
+  "areas/simpang-tiga/ppf/index.html": {
+   "url": "/areas/simpang-tiga/ppf/",
+   "sha256": "c6ac51e3c53b16cfae6527c20d3b8b7e76ea2c43c95dd805e268a14cdc643d3b",
+   "st": 200
+  },
+  "ms/areas/simpang-tiga/ppf/index.html": {
+   "url": "/ms/areas/simpang-tiga/ppf/",
+   "sha256": "f8f72064dfd99ff7f230bf0ad492fa2ce4e87b5a43d625ec039c62df7d898f1a",
+   "st": 200
+  },
+  "zh/areas/simpang-tiga/ppf/index.html": {
+   "url": "/zh/areas/simpang-tiga/ppf/",
+   "sha256": "d11821d91432774b64e18c603bd63d30f7405ca54f8d547d23a28ac047d305be",
+   "st": 200
+  },
+  "areas/simpang-tiga/headlamp-restoration/index.html": {
+   "url": "/areas/simpang-tiga/headlamp-restoration/",
+   "sha256": "8022d278d2a6fb4fea3536a9900b39409ee4e26d59bde7c2123164c425af8630",
+   "st": 200
+  },
+  "ms/areas/simpang-tiga/headlamp-restoration/index.html": {
+   "url": "/ms/areas/simpang-tiga/headlamp-restoration/",
+   "sha256": "4a0b3bab893d80455b07cf75d95a14ca10739db0841e26839a418a44f5e3aa49",
+   "st": 200
+  },
+  "zh/areas/simpang-tiga/headlamp-restoration/index.html": {
+   "url": "/zh/areas/simpang-tiga/headlamp-restoration/",
+   "sha256": "a05b054a38758fee0ad4ee87e90b349044eb9a79c90a13d30d251f1e0e234088",
+   "st": 200
+  },
+  "areas/simpang-tiga/window-tint/index.html": {
+   "url": "/areas/simpang-tiga/window-tint/",
+   "sha256": "8b04ec15d26084479829a23d624be0633637428e9530bf506224351e1a75936e",
+   "st": 200
+  },
+  "ms/areas/simpang-tiga/window-tint/index.html": {
+   "url": "/ms/areas/simpang-tiga/window-tint/",
+   "sha256": "09a7994336b634e446b5b532be824263a2e55e89c5d22530084af7b63e6c4dce",
+   "st": 200
+  },
+  "zh/areas/simpang-tiga/window-tint/index.html": {
+   "url": "/zh/areas/simpang-tiga/window-tint/",
+   "sha256": "6aa0767e157a2897857a14e5bba21ea6a34d0958ca72d6528335b75e5eb35ad9",
+   "st": 200
+  },
+  "areas/bdc/index.html": {
+   "url": "/areas/bdc/",
+   "sha256": "dc36c0990add891baa987a99616326cb0b3ebfd75667f3ebd6890a68eaff4463",
+   "st": 200
+  },
+  "ms/areas/bdc/index.html": {
+   "url": "/ms/areas/bdc/",
+   "sha256": "70113e420445dfee3c98f33f8e95b86dcbb39044924eced6bec1bb1f765500b2",
+   "st": 200
+  },
+  "zh/areas/bdc/index.html": {
+   "url": "/zh/areas/bdc/",
+   "sha256": "5c3be55b023f7599a5fa2c2d760205b78dad34dc795beb0a5041e85312552f1b",
+   "st": 200
+  },
+  "areas/bdc/ppf/index.html": {
+   "url": "/areas/bdc/ppf/",
+   "sha256": "670e64b58b97ea0d595a537197c952313e96b27895b3ace02526634f79eac3be",
+   "st": 200
+  },
+  "ms/areas/bdc/ppf/index.html": {
+   "url": "/ms/areas/bdc/ppf/",
+   "sha256": "e58aa118d908fb00348620ff50aefc604762a7778780752d64d6fb048ce274b7",
+   "st": 200
+  },
+  "zh/areas/bdc/ppf/index.html": {
+   "url": "/zh/areas/bdc/ppf/",
+   "sha256": "78597c428701aebbb0e75b719dd2026c90a5726c956deaf7d77f550aa06ce096",
+   "st": 200
+  },
+  "areas/bdc/headlamp-restoration/index.html": {
+   "url": "/areas/bdc/headlamp-restoration/",
+   "sha256": "d7216247e29993a18fecd06dceb822f88fda40c07a681f9183599e70f62e6c67",
+   "st": 200
+  },
+  "ms/areas/bdc/headlamp-restoration/index.html": {
+   "url": "/ms/areas/bdc/headlamp-restoration/",
+   "sha256": "74788a22d1cd3bf3b7eabb61ae86967b54319fcd2a3cabfec5053634f89a94ea",
+   "st": 200
+  },
+  "zh/areas/bdc/headlamp-restoration/index.html": {
+   "url": "/zh/areas/bdc/headlamp-restoration/",
+   "sha256": "b51c1999ec97b8f24b5dec00a36ed2d8955ee16d36ac5e47aeced2f052b31f34",
+   "st": 200
+  },
+  "areas/bdc/window-tint/index.html": {
+   "url": "/areas/bdc/window-tint/",
+   "sha256": "9d6ad017726ebb4e8b601bfa96f5fcd41855f100c5eebd72ead4d0b9cc1d9646",
+   "st": 200
+  },
+  "ms/areas/bdc/window-tint/index.html": {
+   "url": "/ms/areas/bdc/window-tint/",
+   "sha256": "0556c4e756b9090ebf9d9ea85084d4c45ddee2006af5a9918bc5f1c081e00fae",
+   "st": 200
+  },
+  "zh/areas/bdc/window-tint/index.html": {
+   "url": "/zh/areas/bdc/window-tint/",
+   "sha256": "b543c545ad71093c3bab3826a3eea4c56cac0ff5f60339b58d96342c3ddbf49f",
+   "st": 200
+  },
+  "areas/tanah-puteh/index.html": {
+   "url": "/areas/tanah-puteh/",
+   "sha256": "41e52831bf610e03d81f53d546a0c8e98f59bb2265ff135f851c01301715a6f9",
+   "st": 200
+  },
+  "ms/areas/tanah-puteh/index.html": {
+   "url": "/ms/areas/tanah-puteh/",
+   "sha256": "4ae55f8e385fafd20633005f4a63f36957a00138856027df3faa51eb8d9f3b0e",
+   "st": 200
+  },
+  "zh/areas/tanah-puteh/index.html": {
+   "url": "/zh/areas/tanah-puteh/",
+   "sha256": "d1e64e49167bb929de49c0c447ac460c5e54a0a7d1148dc7e459bbffef5c99c2",
+   "st": 200
+  },
+  "areas/tanah-puteh/ppf/index.html": {
+   "url": "/areas/tanah-puteh/ppf/",
+   "sha256": "f07321a26eb6665d7a31a8a65ca36abffcbd371e8b3b485105dee52eaaf78627",
+   "st": 200
+  },
+  "ms/areas/tanah-puteh/ppf/index.html": {
+   "url": "/ms/areas/tanah-puteh/ppf/",
+   "sha256": "14274942dfad54b3512df29ffac30e5082b24fc74503da27eaea864857706dd2",
+   "st": 200
+  },
+  "zh/areas/tanah-puteh/ppf/index.html": {
+   "url": "/zh/areas/tanah-puteh/ppf/",
+   "sha256": "51e146da285b6c1194d78f566a8c6d20510a72384af1f5da441dbdd1eb328d8f",
+   "st": 200
+  },
+  "areas/tanah-puteh/headlamp-restoration/index.html": {
+   "url": "/areas/tanah-puteh/headlamp-restoration/",
+   "sha256": "de950f2ce7d99d41d61a3957080dbdcb42212252752cc5d353dad013359b76cd",
+   "st": 200
+  },
+  "ms/areas/tanah-puteh/headlamp-restoration/index.html": {
+   "url": "/ms/areas/tanah-puteh/headlamp-restoration/",
+   "sha256": "05ce0b0c3fd617ec242fbbda19686d95822d277997119c7ab713eba137e63479",
+   "st": 200
+  },
+  "zh/areas/tanah-puteh/headlamp-restoration/index.html": {
+   "url": "/zh/areas/tanah-puteh/headlamp-restoration/",
+   "sha256": "86c64577346e7455fd85c0e8180e775351c0ff124d47e7e4c53f0075b6eab19d",
+   "st": 200
+  },
+  "areas/tanah-puteh/window-tint/index.html": {
+   "url": "/areas/tanah-puteh/window-tint/",
+   "sha256": "5ef9112560296ac8066a278003d5e563b130631dacaeeef2e2ba08f8c28b616c",
+   "st": 200
+  },
+  "ms/areas/tanah-puteh/window-tint/index.html": {
+   "url": "/ms/areas/tanah-puteh/window-tint/",
+   "sha256": "f805349d95b7883fbb4e04a68fe5b298ce0c8bc06fcdb4780dd5e64afe527593",
+   "st": 200
+  },
+  "zh/areas/tanah-puteh/window-tint/index.html": {
+   "url": "/zh/areas/tanah-puteh/window-tint/",
+   "sha256": "616b9672b3ab22d5bb7365256c5359d6f3817fa06c6474c39fb678b7037ac5d4",
+   "st": 200
+  },
+  "areas/padungan/index.html": {
+   "url": "/areas/padungan/",
+   "sha256": "932018dd7157b9aee53aa57e3d7caaf5af7077bd2175302a928efb3e5144e10d",
+   "st": 200
+  },
+  "ms/areas/padungan/index.html": {
+   "url": "/ms/areas/padungan/",
+   "sha256": "e8046dc2e6ab03614dc381595bf8e9ab48238432bd23832a716d3353a38cf963",
+   "st": 200
+  },
+  "zh/areas/padungan/index.html": {
+   "url": "/zh/areas/padungan/",
+   "sha256": "44c8e5f061186816bbca22531fd820eaef0355f71fcabee145f57cf3edff450c",
+   "st": 200
+  },
+  "areas/padungan/ppf/index.html": {
+   "url": "/areas/padungan/ppf/",
+   "sha256": "c21c0430b8122a3c3978e22cb9e31a4ec9707569601ac9f55764f898df44fe11",
+   "st": 200
+  },
+  "ms/areas/padungan/ppf/index.html": {
+   "url": "/ms/areas/padungan/ppf/",
+   "sha256": "701689064c1e0248926b6d8804883dba90c2676fb7cd441f3b8457aadd337c3a",
+   "st": 200
+  },
+  "zh/areas/padungan/ppf/index.html": {
+   "url": "/zh/areas/padungan/ppf/",
+   "sha256": "3c0f4c1e5f3da668d1fb01487e7242d015d827e483fd4136bf079d1dd5299340",
+   "st": 200
+  },
+  "areas/padungan/headlamp-restoration/index.html": {
+   "url": "/areas/padungan/headlamp-restoration/",
+   "sha256": "8c40d8dee3882f6d1cf8919b765b9eeaab92749eaf345db7fd90105b4791782f",
+   "st": 200
+  },
+  "ms/areas/padungan/headlamp-restoration/index.html": {
+   "url": "/ms/areas/padungan/headlamp-restoration/",
+   "sha256": "a862c1f4af31d2bba267ce410e07357bb861dea8d7478064ee042f7cf14c7a29",
+   "st": 200
+  },
+  "zh/areas/padungan/headlamp-restoration/index.html": {
+   "url": "/zh/areas/padungan/headlamp-restoration/",
+   "sha256": "7adda4f6ffb2bab024df9c474213563a949bce0c7c517da0ee494a7065140e8f",
+   "st": 200
+  },
+  "areas/padungan/window-tint/index.html": {
+   "url": "/areas/padungan/window-tint/",
+   "sha256": "320899704f5b08c8fa993e691f8cd5cd79b12f27b294f444c357b8242db27176",
+   "st": 200
+  },
+  "ms/areas/padungan/window-tint/index.html": {
+   "url": "/ms/areas/padungan/window-tint/",
+   "sha256": "7efad3a1a6a24e57a134de69fca81c81b85c76ae99d417fbfeab9fb6fe26f7e6",
+   "st": 200
+  },
+  "zh/areas/padungan/window-tint/index.html": {
+   "url": "/zh/areas/padungan/window-tint/",
+   "sha256": "0ddf86f1aa07122e7b971f4d9ae61936497e62f221bb5df22c403646e58a7757",
+   "st": 200
+  },
+  "areas/batu-lintang/index.html": {
+   "url": "/areas/batu-lintang/",
+   "sha256": "5b095db9d52768012fc7192212ab3aad006253413d6e8974176bf7ae27151ede",
+   "st": 200
+  },
+  "ms/areas/batu-lintang/index.html": {
+   "url": "/ms/areas/batu-lintang/",
+   "sha256": "af0d4060d860378cdcc8b4002004a92cb13f079a5a948683014ad0311a273c92",
+   "st": 200
+  },
+  "zh/areas/batu-lintang/index.html": {
+   "url": "/zh/areas/batu-lintang/",
+   "sha256": "0ec8e4ef92580c6be918a691953a414cec66ee0bdca6f5b3cdcf5eb2e9421b4d",
+   "st": 200
+  },
+  "areas/batu-lintang/ppf/index.html": {
+   "url": "/areas/batu-lintang/ppf/",
+   "sha256": "9eb3a2a515f6036bd5c81b0e9c6ad9ce04814523fae712bfaf2d04890e97d6fb",
+   "st": 200
+  },
+  "ms/areas/batu-lintang/ppf/index.html": {
+   "url": "/ms/areas/batu-lintang/ppf/",
+   "sha256": "5b9a7a129fbca0c43042a996ad32664b9d1ce9d1f706065aae09df9a9fa4f9d1",
+   "st": 200
+  },
+  "zh/areas/batu-lintang/ppf/index.html": {
+   "url": "/zh/areas/batu-lintang/ppf/",
+   "sha256": "3f2c8b60e45066d97ffdb9a418af0f59d80da375f595c3fbf64775ab72d7c06f",
+   "st": 200
+  },
+  "areas/batu-lintang/headlamp-restoration/index.html": {
+   "url": "/areas/batu-lintang/headlamp-restoration/",
+   "sha256": "6f40481ae33683506430ec11364e32cd5bd29829a794519b7fe751ef1b96c743",
+   "st": 200
+  },
+  "ms/areas/batu-lintang/headlamp-restoration/index.html": {
+   "url": "/ms/areas/batu-lintang/headlamp-restoration/",
+   "sha256": "e6a0f206f235e94a17b86bbb3be20a4f79290f0e8a4d7df98c409ffd414a7cf0",
+   "st": 200
+  },
+  "zh/areas/batu-lintang/headlamp-restoration/index.html": {
+   "url": "/zh/areas/batu-lintang/headlamp-restoration/",
+   "sha256": "5b986e5deb5d51b803ff0a2b770d51f3732d1dd056d23d2836a1e45882c6456a",
+   "st": 200
+  },
+  "areas/batu-lintang/window-tint/index.html": {
+   "url": "/areas/batu-lintang/window-tint/",
+   "sha256": "a3af5400bf93fdf72da73fb27fd07ed2e54e0a164efa002ab8f76dfb997f7b65",
+   "st": 200
+  },
+  "ms/areas/batu-lintang/window-tint/index.html": {
+   "url": "/ms/areas/batu-lintang/window-tint/",
+   "sha256": "a4a977a3418f03a88395e602b97b3d90f623a393eb649c7529b74fd49025ffba",
+   "st": 200
+  },
+  "zh/areas/batu-lintang/window-tint/index.html": {
+   "url": "/zh/areas/batu-lintang/window-tint/",
+   "sha256": "abec1c513dbed2b24e1200e096a08d1b82bd2bf2bbcdf4c4df4336bcdea11fbf",
+   "st": 200
+  },
+  "areas/kuching-airport/index.html": {
+   "url": "/areas/kuching-airport/",
+   "sha256": "f14eeec019e83d038881e8131bf36a3a73073268a7543221d4f757074993d664",
+   "st": 200
+  },
+  "ms/areas/kuching-airport/index.html": {
+   "url": "/ms/areas/kuching-airport/",
+   "sha256": "ec0fcecc9f7ff9ecef761a0b7cc9c707d41edadfe395972458b91c355a283a59",
+   "st": 200
+  },
+  "zh/areas/kuching-airport/index.html": {
+   "url": "/zh/areas/kuching-airport/",
+   "sha256": "ebe47a8050eaee49aeb9df64225380d45519b1e6df10197147f12548842f672b",
+   "st": 200
+  },
+  "areas/kuching-city/index.html": {
+   "url": "/areas/kuching-city/",
+   "sha256": "9c0661e5ae5f029f62f3a66cec239f7f9b5d5b71219be111ab0f55e8b65f4fb5",
+   "st": 200
+  },
+  "ms/areas/kuching-city/index.html": {
+   "url": "/ms/areas/kuching-city/",
+   "sha256": "19849472c9286d9cf08e021ac9bf863068af574d21bd6666cfde8e44fcb8ff8f",
+   "st": 200
+  },
+  "zh/areas/kuching-city/index.html": {
+   "url": "/zh/areas/kuching-city/",
+   "sha256": "3ba54743b1c662a6cf081e7d21d5820c649bdef6e9cd916206df05f7a702fbae",
+   "st": 200
+  },
+  "areas/satok/index.html": {
+   "url": "/areas/satok/",
+   "sha256": "3d6cd6145b8b8442af39e76644e50390804a054dcba081b1d33fdcbcc9d66874",
+   "st": 200
+  },
+  "ms/areas/satok/index.html": {
+   "url": "/ms/areas/satok/",
+   "sha256": "23a68964955b4ea124c77920765d2f4188a510d4f4f858f7efcb4bff478e53e7",
+   "st": 200
+  },
+  "zh/areas/satok/index.html": {
+   "url": "/zh/areas/satok/",
+   "sha256": "c681069e17504895f79aa3bb600c34c11abbedaac9992ba2067ac9c846a948ea",
+   "st": 200
+  },
+  "areas/petra-jaya/index.html": {
+   "url": "/areas/petra-jaya/",
+   "sha256": "636a0f5697a2fa53d1ad2657879fff6a3a9bf2f2b7438c37288e60d3fd622ae2",
+   "st": 200
+  },
+  "ms/areas/petra-jaya/index.html": {
+   "url": "/ms/areas/petra-jaya/",
+   "sha256": "4c3ff65e06d4c3132bce0df655b17a8bc0ec39f9bf5aa588dc8750dbba2d0736",
+   "st": 200
+  },
+  "zh/areas/petra-jaya/index.html": {
+   "url": "/zh/areas/petra-jaya/",
+   "sha256": "119e58d2edcb0157b6acc297407a54af4398e0ffe7f255378866cffcb521fa03",
+   "st": 200
+  },
+  "areas/demak-laut/index.html": {
+   "url": "/areas/demak-laut/",
+   "sha256": "e52cb30efcff2a6cabde646ea6568490c05aadbacce5a986114defef7700be02",
+   "st": 200
+  },
+  "ms/areas/demak-laut/index.html": {
+   "url": "/ms/areas/demak-laut/",
+   "sha256": "5f545ba4dde3d4363e14eb22a0bc3f60002df2bab12e6a5bcdd7754f535f4d53",
+   "st": 200
+  },
+  "zh/areas/demak-laut/index.html": {
+   "url": "/zh/areas/demak-laut/",
+   "sha256": "9ba256cbf1f1df1efd947ed7785bdb4e6b94b2ec14a71552d0c477832b23cb90",
+   "st": 200
+  },
+  "areas/kota-sentosa/index.html": {
+   "url": "/areas/kota-sentosa/",
+   "sha256": "b1db75c2a6e98352b9fb646eb6626124efe5bf56be53586b464cf0d9985bdb8c",
+   "st": 200
+  },
+  "ms/areas/kota-sentosa/index.html": {
+   "url": "/ms/areas/kota-sentosa/",
+   "sha256": "0ee34398101378dd566a491b64c5e26445a9d5d565a3cbcd8806d5d889dbdcd9",
+   "st": 200
+  },
+  "zh/areas/kota-sentosa/index.html": {
+   "url": "/zh/areas/kota-sentosa/",
+   "sha256": "8b4e036ca9178560383e3471864748898bed225ab8787e3e19425156a4f09530",
+   "st": 200
+  },
+  "areas/sungai-maong/index.html": {
+   "url": "/areas/sungai-maong/",
+   "sha256": "f5d6ee709027627fe6426b2a56500b3474b173faaddf9937ba223e99a91325eb",
+   "st": 200
+  },
+  "ms/areas/sungai-maong/index.html": {
+   "url": "/ms/areas/sungai-maong/",
+   "sha256": "7674eea52cefedc2107071fb252259be67deca7fae6da14aefefe3972ae299e2",
+   "st": 200
+  },
+  "zh/areas/sungai-maong/index.html": {
+   "url": "/zh/areas/sungai-maong/",
+   "sha256": "637f9bb09719815e9d94b70ed051e67d1f76a26d461442d2a1d4b06a3bb06086",
+   "st": 200
+  },
+  "areas/semariang/index.html": {
+   "url": "/areas/semariang/",
+   "sha256": "0d0f2bbe6b0ae79e2787ac7e10ad8b74e3d405688aa76b443450c99e29271c2b",
+   "st": 200
+  },
+  "ms/areas/semariang/index.html": {
+   "url": "/ms/areas/semariang/",
+   "sha256": "2802d61271c9360f117b1dc8ccf8c416ee45c69c2704c965b80cf1b31734a3e8",
+   "st": 200
+  },
+  "zh/areas/semariang/index.html": {
+   "url": "/zh/areas/semariang/",
+   "sha256": "64ddb1348f2fa6058815395642a514eff88a42f521c31d92ac313f44c92d9b33",
+   "st": 200
+  },
+  "areas/kota-samarahan/index.html": {
+   "url": "/areas/kota-samarahan/",
+   "sha256": "e03493b1238f8943127e99cce76943b94d1ced5e8470a015173bf01d7a2184cd",
+   "st": 200
+  },
+  "ms/areas/kota-samarahan/index.html": {
+   "url": "/ms/areas/kota-samarahan/",
+   "sha256": "add2bef7a9a58d364db16e1ab03329246a7155973e53dba707e29731f9a1d414",
+   "st": 200
+  },
+  "zh/areas/kota-samarahan/index.html": {
+   "url": "/zh/areas/kota-samarahan/",
+   "sha256": "143e2104a10b7d8f39706108da660f1d73b6608500f4639a424fd525b7878f75",
+   "st": 200
+  },
+  "areas/kota-padawan/index.html": {
+   "url": "/areas/kota-padawan/",
+   "sha256": "91d9685c3516c6a7cdf3a1185612fe46fdffa97808055db8e27a746a39ddbbcd",
+   "st": 200
+  },
+  "ms/areas/kota-padawan/index.html": {
+   "url": "/ms/areas/kota-padawan/",
+   "sha256": "9256e5c01b6d9d3a3863af3b66c9022cc0f906b5bc647d411c5228f345d3d3cf",
+   "st": 200
+  },
+  "zh/areas/kota-padawan/index.html": {
+   "url": "/zh/areas/kota-padawan/",
+   "sha256": "2d8211636170d567e16691878fe9a0a27aa783aa0d9f949550fd63f1c0673bfc",
+   "st": 200
+  },
+  "areas/batu-kawa/index.html": {
+   "url": "/areas/batu-kawa/",
+   "sha256": "421f95151c19fe0d2ab89a601204a00afa2eb7fd685f160eddbae66f6a6dea65",
+   "st": 200
+  },
+  "ms/areas/batu-kawa/index.html": {
+   "url": "/ms/areas/batu-kawa/",
+   "sha256": "8348fa95a827f4f48771e6ed39431c2db97b6a165e7ce53b2525e8a4128d6905",
+   "st": 200
+  },
+  "zh/areas/batu-kawa/index.html": {
+   "url": "/zh/areas/batu-kawa/",
+   "sha256": "1f6e9091739150559a0e4602e44248c8664d403ab51c772754c73b3d6c459570",
+   "st": 200
+  },
+  "areas/siburan/index.html": {
+   "url": "/areas/siburan/",
+   "sha256": "0554be10707b471a4aacc12bbf558e48113e857e95e867eb61d8af0226249753",
+   "st": 200
+  },
+  "ms/areas/siburan/index.html": {
+   "url": "/ms/areas/siburan/",
+   "sha256": "a35d8afb837bb9ed724f0ce1b3d275326767e2834a66338acb7dca5cab81cccc",
+   "st": 200
+  },
+  "zh/areas/siburan/index.html": {
+   "url": "/zh/areas/siburan/",
+   "sha256": "1efa5f503ce63e5284d80072fff35d1d464e1afa040d1f19791e5c4049da6d78",
+   "st": 200
+  },
+  "jobs/index.html": {
+   "url": "/jobs/",
+   "sha256": "6e4ada4385af5f85c71a0ac52d435b96ff8118c486d2121bacd58fd88c15679c",
+   "st": 200
+  },
+  "ms/jobs/index.html": {
+   "url": "/ms/jobs/",
+   "sha256": "b8aa75d91bfbb5b2ab1a3305ab69b3d08ad1e779ce9111da5154e54473fdf214",
+   "st": 200
+  },
+  "zh/jobs/index.html": {
+   "url": "/zh/jobs/",
+   "sha256": "958b7c68a7b517eb08a293bb1c530237bb7022730296f16a2308e7c56ce083d2",
+   "st": 200
+  },
+  "jobs/mercedes-headlamp-restoration/index.html": {
+   "url": "/jobs/mercedes-headlamp-restoration/",
+   "sha256": "ff99b0ee760ca92944fbadffd71856389c16361433ca5fab65521e922ee13eb8",
+   "st": 200
+  },
+  "ms/jobs/mercedes-headlamp-restoration/index.html": {
+   "url": "/ms/jobs/mercedes-headlamp-restoration/",
+   "sha256": "bc100d337bc945bcacede0455091fc3a08244651d43ebd88c2381608a2856567",
+   "st": 200
+  },
+  "zh/jobs/mercedes-headlamp-restoration/index.html": {
+   "url": "/zh/jobs/mercedes-headlamp-restoration/",
+   "sha256": "7309a06e4f3bc31507a38ec9be1dcd5df369a07ecc7fc43a10a9f492e59e6386",
+   "st": 200
+  },
+  "jobs/bmw-f30-headlamp-daylight/index.html": {
+   "url": "/jobs/bmw-f30-headlamp-daylight/",
+   "sha256": "8862eba5bd090ef389ca23687b400b3ba6e67e40db4556af1607da0b6a83dfeb",
+   "st": 200
+  },
+  "ms/jobs/bmw-f30-headlamp-daylight/index.html": {
+   "url": "/ms/jobs/bmw-f30-headlamp-daylight/",
+   "sha256": "20dc3e5c0650572cf565ecc4c29c3672a8cfc7db28a877da83adb082fa6972c4",
+   "st": 200
+  },
+  "zh/jobs/bmw-f30-headlamp-daylight/index.html": {
+   "url": "/zh/jobs/bmw-f30-headlamp-daylight/",
+   "sha256": "4957aebe9d57d94c92f1e7dc0cf9313f82a02e8c3a1a358066ac9c1fbf5add48",
+   "st": 200
+  },
+  "jobs/bmw-g30-headlamp-daylight/index.html": {
+   "url": "/jobs/bmw-g30-headlamp-daylight/",
+   "sha256": "9706ce675a0820d1df40e155b98639270b71a93f17e119bcad751329abe58abb",
+   "st": 200
+  },
+  "ms/jobs/bmw-g30-headlamp-daylight/index.html": {
+   "url": "/ms/jobs/bmw-g30-headlamp-daylight/",
+   "sha256": "73843c4bf8c3f046075b8c29f07a2caf77d620751007317d85a16eff7ef70431",
+   "st": 200
+  },
+  "zh/jobs/bmw-g30-headlamp-daylight/index.html": {
+   "url": "/zh/jobs/bmw-g30-headlamp-daylight/",
+   "sha256": "e3bc1e8997a7f9f51f26bb60a9799555bfec0ba45188909f74a036f5d7d8822f",
+   "st": 200
+  },
+  "jobs/mercedes-headlamp-drl-tube/index.html": {
+   "url": "/jobs/mercedes-headlamp-drl-tube/",
+   "sha256": "05995aac7eb34dbcf207e5746eae3cce15ac79aae0a32ec4a8bfeb7209c3db9c",
+   "st": 200
+  },
+  "ms/jobs/mercedes-headlamp-drl-tube/index.html": {
+   "url": "/ms/jobs/mercedes-headlamp-drl-tube/",
+   "sha256": "66e8d17242a4fc72f56e9964cfb1e8e2dc7f567c198e91f73524ae453d9d3c96",
+   "st": 200
+  },
+  "zh/jobs/mercedes-headlamp-drl-tube/index.html": {
+   "url": "/zh/jobs/mercedes-headlamp-drl-tube/",
+   "sha256": "7c43a7713df994041447bb6ca782d17ec4a632989bfa78596d0488f7ead84492",
+   "st": 200
+  },
+  "jobs/mazda-cx5-headlamp-restoration/index.html": {
+   "url": "/jobs/mazda-cx5-headlamp-restoration/",
+   "sha256": "2cc7f633022a9f1a9598d9e7599b5140ee736d02940bf0cc4c44c5a36734c20d",
+   "st": 200
+  },
+  "ms/jobs/mazda-cx5-headlamp-restoration/index.html": {
+   "url": "/ms/jobs/mazda-cx5-headlamp-restoration/",
+   "sha256": "6cc036930194c8c56f122068846e10e9b05429b0d52202cbf6ab892c3f328ad2",
+   "st": 200
+  },
+  "zh/jobs/mazda-cx5-headlamp-restoration/index.html": {
+   "url": "/zh/jobs/mazda-cx5-headlamp-restoration/",
+   "sha256": "7f82029c37d54fae885f32332a488aa467ce5ee58ebf0cc0a8ac196e71ff1c91",
+   "st": 200
+  },
+  "jobs/defender-daylight-repair/index.html": {
+   "url": "/jobs/defender-daylight-repair/",
+   "sha256": "6538b07eb18a05a301d513a7be919250fff83993c7b14a69f6edb5cfdd010cec",
+   "st": 200
+  },
+  "ms/jobs/defender-daylight-repair/index.html": {
+   "url": "/ms/jobs/defender-daylight-repair/",
+   "sha256": "3d6f1f2bf3d694c0130f313040490e374deb8c6313dad160fac8c9dbe5a195c2",
+   "st": 200
+  },
+  "zh/jobs/defender-daylight-repair/index.html": {
+   "url": "/zh/jobs/defender-daylight-repair/",
+   "sha256": "888dc6c3140e12ca54943ffbd19b4aefd8338e7fe3474a6c7aa8437850940a0c",
+   "st": 200
+  },
+  "jobs/g63-full-matte-ppf/index.html": {
+   "url": "/jobs/g63-full-matte-ppf/",
+   "sha256": "5d0b5a741f518d1e099ca42da6b55b21768129232f18295fe3034ee4a98332ba",
+   "st": 200
+  },
+  "ms/jobs/g63-full-matte-ppf/index.html": {
+   "url": "/ms/jobs/g63-full-matte-ppf/",
+   "sha256": "52c0487fc0c56fdaf259c9cfba00e23740cf7aa6389602cb13bc4a3c235d5311",
+   "st": 200
+  },
+  "zh/jobs/g63-full-matte-ppf/index.html": {
+   "url": "/zh/jobs/g63-full-matte-ppf/",
+   "sha256": "5414b18d908531bf8a7e454395ccede020baa0282d095ddc2a25e08b1b68d8fe",
+   "st": 200
+  },
+  "jobs/lotus-eletre-wrap-matte-ppf/index.html": {
+   "url": "/jobs/lotus-eletre-wrap-matte-ppf/",
+   "sha256": "019d19d07842b5c3332c39ee7c632e409f7de00e7632a87b40268625434d4655",
+   "st": 200
+  },
+  "ms/jobs/lotus-eletre-wrap-matte-ppf/index.html": {
+   "url": "/ms/jobs/lotus-eletre-wrap-matte-ppf/",
+   "sha256": "b4081f09ed14e77b9272406956d4a1a1deb414248953e288ca4bd18a29f8f9c8",
+   "st": 200
+  },
+  "zh/jobs/lotus-eletre-wrap-matte-ppf/index.html": {
+   "url": "/zh/jobs/lotus-eletre-wrap-matte-ppf/",
+   "sha256": "e7a8e483d7bb4138dfbf6c8728810f27da62c7ef2dbd305bb86bfe0f4e472a24",
+   "st": 200
+  },
+  "jobs/ferrari-488-red-wrap/index.html": {
+   "url": "/jobs/ferrari-488-red-wrap/",
+   "sha256": "f50ad7025f46fa5783d1dea44f1ed006f8b864edd3cc5f450a7e175ac8b2b629",
+   "st": 200
+  },
+  "ms/jobs/ferrari-488-red-wrap/index.html": {
+   "url": "/ms/jobs/ferrari-488-red-wrap/",
+   "sha256": "4fd196beb596da46017c0a8a4b254a9bd398c4a91329aa919e6f5f58232f1b1c",
+   "st": 200
+  },
+  "zh/jobs/ferrari-488-red-wrap/index.html": {
+   "url": "/zh/jobs/ferrari-488-red-wrap/",
+   "sha256": "f3cfbd7fcb5d914e94b036c57f874fbc9197230c3a30bedadb5843357fe21709",
+   "st": 200
+  },
+  "jobs/bmw-f30-android-player/index.html": {
+   "url": "/jobs/bmw-f30-android-player/",
+   "sha256": "e4cfed63885ab36f6ccd27676cb61926de28f1d91447271011c88581c43fb5d6",
+   "st": 200
+  },
+  "ms/jobs/bmw-f30-android-player/index.html": {
+   "url": "/ms/jobs/bmw-f30-android-player/",
+   "sha256": "5e51ac1380aef8719ff61bb1e9e6835a9c933554b989beb961b8a65f963c8d0d",
+   "st": 200
+  },
+  "zh/jobs/bmw-f30-android-player/index.html": {
+   "url": "/zh/jobs/bmw-f30-android-player/",
+   "sha256": "8b0254369f841771730d5614d5f16b93aed8b16f68e7a503f76117d5931c0f97",
+   "st": 200
+  },
+  "jobs/porsche-360-camera/index.html": {
+   "url": "/jobs/porsche-360-camera/",
+   "sha256": "1023fb13beb9b0b78f94e240f326dabc22a6f428bb1e3a1c5d040a32595addc4",
+   "st": 200
+  },
+  "ms/jobs/porsche-360-camera/index.html": {
+   "url": "/ms/jobs/porsche-360-camera/",
+   "sha256": "b1f88acc2332f7f4d6386ea785d84a1de196ef9332860ada26d72fbb5f874e32",
+   "st": 200
+  },
+  "zh/jobs/porsche-360-camera/index.html": {
+   "url": "/zh/jobs/porsche-360-camera/",
+   "sha256": "3653e824340f27d9ae083b16dd832b8e10eee73bf4a5aaf2d44b183b18a4e8d9",
+   "st": 200
+  },
+  "jobs/bmw-x5-interior-carbon-wrap/index.html": {
+   "url": "/jobs/bmw-x5-interior-carbon-wrap/",
+   "sha256": "47df578bf52ced5ceb4d113ec4146e9c053dfe35f416f40773a09a0e692a0524",
+   "st": 200
+  },
+  "ms/jobs/bmw-x5-interior-carbon-wrap/index.html": {
+   "url": "/ms/jobs/bmw-x5-interior-carbon-wrap/",
+   "sha256": "5d447ee187acb83c643db76652efa0e6b7e6ae5bbf0fb84ad242609d8a1dca3c",
+   "st": 200
+  },
+  "zh/jobs/bmw-x5-interior-carbon-wrap/index.html": {
+   "url": "/zh/jobs/bmw-x5-interior-carbon-wrap/",
+   "sha256": "036a675d4139d2887f2a4c8705606699f0de86d8d4a2bb5781fbdfd3de61ec51",
+   "st": 200
+  },
+  "jobs/porsche-macan-ev-dashcam/index.html": {
+   "url": "/jobs/porsche-macan-ev-dashcam/",
+   "sha256": "d7266b0d64444cab0fb70856bfb79a9efab6916124d7f06378c1076ed461dca3",
+   "st": 200
+  },
+  "ms/jobs/porsche-macan-ev-dashcam/index.html": {
+   "url": "/ms/jobs/porsche-macan-ev-dashcam/",
+   "sha256": "507a5b5172c53b8a523ed97237d48ba82a583e8dc025c7fd35de391797e52724",
+   "st": 200
+  },
+  "zh/jobs/porsche-macan-ev-dashcam/index.html": {
+   "url": "/zh/jobs/porsche-macan-ev-dashcam/",
+   "sha256": "d42be263dd85aa309d7e56c01bebd7dfc356e58f46773d79854626bf610cdd78",
+   "st": 200
+  },
+  "jobs/bmw-r1200-pannier-wrap/index.html": {
+   "url": "/jobs/bmw-r1200-pannier-wrap/",
+   "sha256": "25ce27abd388378c8892658f01cbebeb44526234004ca8a81829bc9804f86ff8",
+   "st": 200
+  },
+  "ms/jobs/bmw-r1200-pannier-wrap/index.html": {
+   "url": "/ms/jobs/bmw-r1200-pannier-wrap/",
+   "sha256": "91b4ba148b6b235a5edc336536e178befc134c00c0bda8af2043f8dbae4f3519",
+   "st": 200
+  },
+  "zh/jobs/bmw-r1200-pannier-wrap/index.html": {
+   "url": "/zh/jobs/bmw-r1200-pannier-wrap/",
+   "sha256": "98b589a7213ccbd039ef8b6cdb8cf3213bb6b04286253a7d1b81257f29d56deb",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles/",
+   "sha256": "04de7e75e2653868e4e731104bb7460f9f78ae726e3db92a1553cef8f29c6679",
+   "st": 200
+  },
+  "ms/articles/index.html": {
+   "url": "/ms/articles/",
+   "sha256": "95d4c3008a2392a7a1fcd3fc695c65092d1ab2ecd9c652f3b7ce90952479fb2b",
+   "st": 200
+  },
+  "zh/articles/index.html": {
+   "url": "/zh/articles/",
+   "sha256": "1e38b69f666a75cb6f3646acce6d3621b272b6c7be8d6cae2ca7aa85387659f2",
+   "st": 200
+  },
+  "articles/gloss-or-matte-ppf/index.html": {
+   "url": "/articles/gloss-or-matte-ppf/",
+   "sha256": "aabb4873c039f11ac43c36ed98ceeced299dfe20da0da6461a188c239846941a",
+   "st": 200
+  },
+  "ms/articles/gloss-or-matte-ppf/index.html": {
+   "url": "/ms/articles/gloss-or-matte-ppf/",
+   "sha256": "ba9a229a796704308e9355645f221677a58f659bbd23a0bd00bb6d5091f73162",
+   "st": 200
+  },
+  "zh/articles/gloss-or-matte-ppf/index.html": {
+   "url": "/zh/articles/gloss-or-matte-ppf/",
+   "sha256": "f07bcf96969d5a11db0f780c07b389bbb620ddab6357288805e528877a0a2e19",
+   "st": 200
+  },
+  "articles/yellow-headlamps-restore-or-replace/index.html": {
+   "url": "/articles/yellow-headlamps-restore-or-replace/",
+   "sha256": "4298be2082aee253df11bdee6cdc0b1d9ae112226221fb90dac19408feb5492a",
+   "st": 200
+  },
+  "ms/articles/yellow-headlamps-restore-or-replace/index.html": {
+   "url": "/ms/articles/yellow-headlamps-restore-or-replace/",
+   "sha256": "930c6c9ea82244010ca1275fc81b36bdc67de3cc0fb69b120a42eae099c66d26",
+   "st": 200
+  },
+  "zh/articles/yellow-headlamps-restore-or-replace/index.html": {
+   "url": "/zh/articles/yellow-headlamps-restore-or-replace/",
+   "sha256": "272194980c599e7737af47f3d3fcc3258da0d4fec80cc942b23bc3b6f0b780a0",
+   "st": 200
+  },
+  "articles/full-car-or-partial-ppf/index.html": {
+   "url": "/articles/full-car-or-partial-ppf/",
+   "sha256": "d72cc1ba141c79e15727c77410712550b2e7fc897808103dcff015e30918a1ac",
+   "st": 200
+  },
+  "ms/articles/full-car-or-partial-ppf/index.html": {
+   "url": "/ms/articles/full-car-or-partial-ppf/",
+   "sha256": "b06c66d2988a61ae19b7221ee4a007587cde7a58b5e77feba2233cc051b7f55e",
+   "st": 200
+  },
+  "zh/articles/full-car-or-partial-ppf/index.html": {
+   "url": "/zh/articles/full-car-or-partial-ppf/",
+   "sha256": "8e4328a8c98d716280078ca97f09f53e1d980c3fc626e288b54b481ce0bb6f68",
+   "st": 200
+  },
+  "about/index.html": {
+   "url": "/about/",
+   "sha256": "5b2d21913c804970c0ba18eb10c3268d263deb370d379a1d4c637ecbcd22c93f",
+   "st": 200
+  },
+  "ms/about/index.html": {
+   "url": "/ms/about/",
+   "sha256": "40695d919378d51aa66f358fcda715d78da0a53b428e25f9022bb5e8fede1a11",
+   "st": 200
+  },
+  "zh/about/index.html": {
+   "url": "/zh/about/",
+   "sha256": "453501175acfc3882dcaf63b0b53167df9f2c16915fd2628ee060a521d6c2153",
+   "st": 200
+  },
+  "contact/index.html": {
+   "url": "/contact/",
+   "sha256": "21ca21af7286ba80d5896c9a714669bfa3f88a4c6271d36a8b7e85bafe3a80cb",
+   "st": 200
+  },
+  "ms/contact/index.html": {
+   "url": "/ms/contact/",
+   "sha256": "55e7bd7d7eb27b7c62cb746261f3e0cfbf9eb1ed5bda7eeece676b5ce7dcb8dd",
+   "st": 200
+  },
+  "zh/contact/index.html": {
+   "url": "/zh/contact/",
+   "sha256": "3040a900b73c0d2651d4c652b646f1733e9271b1b04af6722c08beffc8c87bc7",
+   "st": 200
+  },
+  "faq/index.html": {
+   "url": "/faq/",
+   "sha256": "7463033dd29f4b0fcb819efe2689deb699e8e28fc0eb0647aae01ac8939dde07",
+   "st": 200
+  },
+  "ms/faq/index.html": {
+   "url": "/ms/faq/",
+   "sha256": "7452bc210fbb3dd1893bc563f1507ef7cc8b5c66500ccc99acca5e2d1bad0490",
+   "st": 200
+  },
+  "zh/faq/index.html": {
+   "url": "/zh/faq/",
+   "sha256": "2ae3c87773d2661683b122d7f4742811b9bbfbe79f191ff4e5e1801975d3e3ee",
+   "st": 200
+  },
+  "privacy/index.html": {
+   "url": "/privacy/",
+   "sha256": "f204131a8d212a5641e0fe00178f148ac8de6b68d4379295109e6e10115e539a",
+   "st": 200
+  },
+  "ms/privacy/index.html": {
+   "url": "/ms/privacy/",
+   "sha256": "5ffcb20a2bfbe93f76327e12c5c9c9b262dff742ba9d0ae6e2394fb6851f8963",
+   "st": 200
+  },
+  "zh/privacy/index.html": {
+   "url": "/zh/privacy/",
+   "sha256": "4a0c6d69561a9259e458407040e112c07fc9602f6bc24611261aa418802a4d78",
+   "st": 200
+  },
+  "search/index.html": {
+   "url": "/search/",
+   "sha256": "a46cc02cbfe70f1776be5c7beac1ef5b82a8adbeaca7bafe1964a888be1abd47",
+   "st": 200
+  },
+  "ms/search/index.html": {
+   "url": "/ms/search/",
+   "sha256": "cdd51109f6baef4d01b6e25bb3d9aebcf4713a5cef9b9505712cb8f1f6acc0e8",
+   "st": 200
+  },
+  "zh/search/index.html": {
+   "url": "/zh/search/",
+   "sha256": "53c2b37d3a00a79574585bda8a89c84660f9b5d0949d53380baea8df6a37ca80",
+   "st": 200
+  }
+ }
+}

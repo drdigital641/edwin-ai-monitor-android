@@ -1,0 +1,1460 @@
+{
+ "host": "digitallockspecialist.my",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "ae9081e0c505a490aa1715012200f5ad4ae249a1911745a16f8384cc1832e2c9",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "6a1764745505fee4895778de18ca31f02c200ef3a7c06657f6993d5bd6220372",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "041ccdcf4b71ab337e5519d8a0e06f86d13bb07af2ee7d47943559003cf2f134",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "73e8af62d1ed5ea7d47eeba6d4a8a380b894a6b6dbf67ea1ee09f7159979d728",
+   "st": 200
+  },
+  "ms/index.html": {
+   "url": "/ms/",
+   "sha256": "a8f86668828386714629b041f0f6298978da7eb45fa6d180db9d20ceb287007e",
+   "st": 200
+  },
+  "zh/index.html": {
+   "url": "/zh/",
+   "sha256": "4e522e1e59068c0fc9c58ed7c00d21e4a334d46e1474b87585829d0dac44d0ea",
+   "st": 200
+  },
+  "services/index.html": {
+   "url": "/services/",
+   "sha256": "2f989db4435533fa50a10ffc09846f0e315a5b252d97b7ff3f758538607f9141",
+   "st": 200
+  },
+  "ms/services/index.html": {
+   "url": "/ms/services/",
+   "sha256": "bf4fdc6f398a65caa6f911f772df845de9ee34a49744cec137bb5703e16a5fa6",
+   "st": 200
+  },
+  "zh/services/index.html": {
+   "url": "/zh/services/",
+   "sha256": "7636fa7a489b2e53bc033f69c7d080a0483c7e6f231e89ad02cbc9b461458d9a",
+   "st": 200
+  },
+  "services/digital-lock-installation/index.html": {
+   "url": "/services/digital-lock-installation/",
+   "sha256": "f3f3679fdafaa79674883bd85c2e46ec3bb3eb986bbd4df1af4f6496d7f7bbc5",
+   "st": 200
+  },
+  "ms/services/digital-lock-installation/index.html": {
+   "url": "/ms/services/digital-lock-installation/",
+   "sha256": "06734bef177dbf0c16584b296908d5d6d141c9e99b8428f01efb6ff179c3911e",
+   "st": 200
+  },
+  "zh/services/digital-lock-installation/index.html": {
+   "url": "/zh/services/digital-lock-installation/",
+   "sha256": "eb5098505077d20fe2019ff399c80fb1ee7a8976f8a7b291c9061b84e27854aa",
+   "st": 200
+  },
+  "services/lock-replacement/index.html": {
+   "url": "/services/lock-replacement/",
+   "sha256": "0f36235f69fd4cf920a54db8e4da9f162913f013b0298616fe4d56b41a6f99a1",
+   "st": 200
+  },
+  "ms/services/lock-replacement/index.html": {
+   "url": "/ms/services/lock-replacement/",
+   "sha256": "3f44a3ea3261a77f2617e661269c859931ba04dcad49ddbd98f89ddc1c02cf07",
+   "st": 200
+  },
+  "zh/services/lock-replacement/index.html": {
+   "url": "/zh/services/lock-replacement/",
+   "sha256": "d54817078ff3bfc010a7602e96bc9bd938a7a74f22caeeb85917cc8fe365997d",
+   "st": 200
+  },
+  "services/face-recognition-locks/index.html": {
+   "url": "/services/face-recognition-locks/",
+   "sha256": "6afb374951f8bed8263a924bde8094c8362ac654cda1d9d0422ec3c344244b19",
+   "st": 200
+  },
+  "ms/services/face-recognition-locks/index.html": {
+   "url": "/ms/services/face-recognition-locks/",
+   "sha256": "02b7926d11d3ae07eec90a67995b5685d1d992ef8d813b6669e2780d90055763",
+   "st": 200
+  },
+  "zh/services/face-recognition-locks/index.html": {
+   "url": "/zh/services/face-recognition-locks/",
+   "sha256": "3987ff8390a6e63b2f267c6448e097907657943d61bc43ccb721451e1eeb2705",
+   "st": 200
+  },
+  "services/app-wifi-smart-locks/index.html": {
+   "url": "/services/app-wifi-smart-locks/",
+   "sha256": "3f4a3ef57df7ea6b35a81b081a7047be9fd2caa5355c3706328491ee1acd0a9e",
+   "st": 200
+  },
+  "ms/services/app-wifi-smart-locks/index.html": {
+   "url": "/ms/services/app-wifi-smart-locks/",
+   "sha256": "5d334b4ee6caf0bf76dee8094d650cf6cd25aaf62cc251e2ce45be1870a0c585",
+   "st": 200
+  },
+  "zh/services/app-wifi-smart-locks/index.html": {
+   "url": "/zh/services/app-wifi-smart-locks/",
+   "sha256": "e7644bbd76338d8ed1d3889eb25b060df35cbc6d4fbf22856cd8118fb9c65356",
+   "st": 200
+  },
+  "services/room-door-digital-locks/index.html": {
+   "url": "/services/room-door-digital-locks/",
+   "sha256": "140c1c905dffde2febb9829b574821df4068601b28a2d571d7abd157eacb39ae",
+   "st": 200
+  },
+  "ms/services/room-door-digital-locks/index.html": {
+   "url": "/ms/services/room-door-digital-locks/",
+   "sha256": "27194b8aa0050bff10f9211efc1a8cbcadb5fb3a16a50ef199d99ee1a584d97c",
+   "st": 200
+  },
+  "zh/services/room-door-digital-locks/index.html": {
+   "url": "/zh/services/room-door-digital-locks/",
+   "sha256": "195b6fd0b5679b4c5b937edcd77d1e19fab385bb90a0ea36b4ff71ab5f8574d7",
+   "st": 200
+  },
+  "services/gate-and-grille-door-locks/index.html": {
+   "url": "/services/gate-and-grille-door-locks/",
+   "sha256": "2dacc4980adb60823c226c2abe511995b15a63ebf3b2534b62043f8c3390c452",
+   "st": 200
+  },
+  "ms/services/gate-and-grille-door-locks/index.html": {
+   "url": "/ms/services/gate-and-grille-door-locks/",
+   "sha256": "0becce8cc26cbf19b975db3c3aedf1dc3743d31db26bb9ad8591e26519a11eb4",
+   "st": 200
+  },
+  "zh/services/gate-and-grille-door-locks/index.html": {
+   "url": "/zh/services/gate-and-grille-door-locks/",
+   "sha256": "bf13b013169356f3c866b83439f48f1a6ce6f6ac64f6376567af7f9d3cf1b698",
+   "st": 200
+  },
+  "services/smart-autogate-control/index.html": {
+   "url": "/services/smart-autogate-control/",
+   "sha256": "f8e5864d41e2a1849b86f7789538e73b8e9d87d442cebce27b048d78098e87c8",
+   "st": 200
+  },
+  "ms/services/smart-autogate-control/index.html": {
+   "url": "/ms/services/smart-autogate-control/",
+   "sha256": "00180af44c43a05c4a2d14f93e172a9e4e0e06d3e1e0a1c89d937159299e62c1",
+   "st": 200
+  },
+  "zh/services/smart-autogate-control/index.html": {
+   "url": "/zh/services/smart-autogate-control/",
+   "sha256": "1fc5a8d0ecb0220e45806e8fa810efdcc5aac962763515746b878c09e24e83de",
+   "st": 200
+  },
+  "services/door-lock-repair/index.html": {
+   "url": "/services/door-lock-repair/",
+   "sha256": "dae8c35619d9df8f77ca72f453f011afac7945c9d625c669221ffc3f80f162e4",
+   "st": 200
+  },
+  "ms/services/door-lock-repair/index.html": {
+   "url": "/ms/services/door-lock-repair/",
+   "sha256": "5674ca2ad367c28fb3ce26fed6e2e1dddcfdb3b1052c842645a69e408c9eb601",
+   "st": 200
+  },
+  "zh/services/door-lock-repair/index.html": {
+   "url": "/zh/services/door-lock-repair/",
+   "sha256": "f6b8fce6beb3c7a2d23918d9c7fdd55a70fa158ef2c899ff6a3a02d0498b7da8",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "0534c3397138a292c36b927a390f647f42bec2cb59035727c37d839192c79ca9",
+   "st": 200
+  },
+  "ms/areas/index.html": {
+   "url": "/ms/areas/",
+   "sha256": "7420da41042cfb5367ccc4c2da29882d765ed2e5823cfa77429ba6c34cae24a9",
+   "st": 200
+  },
+  "zh/areas/index.html": {
+   "url": "/zh/areas/",
+   "sha256": "ee56fc39130a41d22dc985c87cae1514d1cfc822e107070bde44f419ea8ad6f1",
+   "st": 200
+  },
+  "areas/tun-zaidi/index.html": {
+   "url": "/areas/tun-zaidi/",
+   "sha256": "5507c031ce8207a241e26402965281e6bff9e5e16568ef829fc62ccf10ba93b7",
+   "st": 200
+  },
+  "ms/areas/tun-zaidi/index.html": {
+   "url": "/ms/areas/tun-zaidi/",
+   "sha256": "350a6d6177d68227c519e01905408ea9d78f1d770b2d5f4e14188f4ba01cfcc0",
+   "st": 200
+  },
+  "zh/areas/tun-zaidi/index.html": {
+   "url": "/zh/areas/tun-zaidi/",
+   "sha256": "01bd5c4875b6c00e5573c9d26712f237469aede57911b576fadb609846a371d6",
+   "st": 200
+  },
+  "areas/tun-zaidi/digital-lock/index.html": {
+   "url": "/areas/tun-zaidi/digital-lock/",
+   "sha256": "89511f1d437e7c15518142b304192b53fa20cb744ba8cb6d619fee0e85437cd5",
+   "st": 200
+  },
+  "ms/areas/tun-zaidi/digital-lock/index.html": {
+   "url": "/ms/areas/tun-zaidi/digital-lock/",
+   "sha256": "a6efc17b8565aa3c804328e01d869dd8f2ba386501b17f96a1b351956a2babac",
+   "st": 200
+  },
+  "zh/areas/tun-zaidi/digital-lock/index.html": {
+   "url": "/zh/areas/tun-zaidi/digital-lock/",
+   "sha256": "e104e30d8bd56d7488524a97657f40428bae88945a4682f2247154dd114c633b",
+   "st": 200
+  },
+  "areas/tun-zaidi/replace-door-lock/index.html": {
+   "url": "/areas/tun-zaidi/replace-door-lock/",
+   "sha256": "f13753fb9cb1851dbaf2d8b6ed540a3183dad15a5e9de19d42ae871541127806",
+   "st": 200
+  },
+  "ms/areas/tun-zaidi/replace-door-lock/index.html": {
+   "url": "/ms/areas/tun-zaidi/replace-door-lock/",
+   "sha256": "fae94a11bedee5d11fa67fe6c2eb9ad09abf9da0b98d3f4a8e1170a2c03b8631",
+   "st": 200
+  },
+  "zh/areas/tun-zaidi/replace-door-lock/index.html": {
+   "url": "/zh/areas/tun-zaidi/replace-door-lock/",
+   "sha256": "df52a7afbc2d5c0dd182953679343a03260a9c2ac7a991ec1fb7ff02a5ae6401",
+   "st": 200
+  },
+  "areas/tun-zaidi/face-recognition-lock/index.html": {
+   "url": "/areas/tun-zaidi/face-recognition-lock/",
+   "sha256": "6c15786a2a94590e025f1c4c3c543bd4cc34c58233e6d2e43be89f0fc1d7f895",
+   "st": 200
+  },
+  "ms/areas/tun-zaidi/face-recognition-lock/index.html": {
+   "url": "/ms/areas/tun-zaidi/face-recognition-lock/",
+   "sha256": "8fd2b70130286ede06c357c5e649def4d1fd591f094855071d2463893fac57e5",
+   "st": 200
+  },
+  "zh/areas/tun-zaidi/face-recognition-lock/index.html": {
+   "url": "/zh/areas/tun-zaidi/face-recognition-lock/",
+   "sha256": "2c0ee1095778ca56d5d2b5ef5ced5422dca2a6d8decada2b6a879a6bece193e8",
+   "st": 200
+  },
+  "areas/batu-lintang/index.html": {
+   "url": "/areas/batu-lintang/",
+   "sha256": "79b4cf4aca28cc9730a8dbb2a82f2bfb8f00a48abeba065d96c53018cdaaf5d6",
+   "st": 200
+  },
+  "ms/areas/batu-lintang/index.html": {
+   "url": "/ms/areas/batu-lintang/",
+   "sha256": "af1a0979ad4071f08d692b478ba21db7f1a660e688528f2e15975453ab2638b0",
+   "st": 200
+  },
+  "zh/areas/batu-lintang/index.html": {
+   "url": "/zh/areas/batu-lintang/",
+   "sha256": "27a295dcd9e33c28f3402e2aa628470db362c002ed3e401c698868aa7a38cd3a",
+   "st": 200
+  },
+  "areas/batu-lintang/digital-lock/index.html": {
+   "url": "/areas/batu-lintang/digital-lock/",
+   "sha256": "848f8537730671d4a9e05f0609bfa6fd9a3c07e8a237d67d6dc0a480bb416f05",
+   "st": 200
+  },
+  "ms/areas/batu-lintang/digital-lock/index.html": {
+   "url": "/ms/areas/batu-lintang/digital-lock/",
+   "sha256": "352e268f33a97b01ce66198756ba9db8ad06d75726a6a033f74d233c2f9dab61",
+   "st": 200
+  },
+  "zh/areas/batu-lintang/digital-lock/index.html": {
+   "url": "/zh/areas/batu-lintang/digital-lock/",
+   "sha256": "dbed378885778491c27ede5795291426277cfd29eff35c3860a770f99557bd05",
+   "st": 200
+  },
+  "areas/batu-lintang/replace-door-lock/index.html": {
+   "url": "/areas/batu-lintang/replace-door-lock/",
+   "sha256": "ca1c8a3215da2f3430e5c36d2d14ae32b083029ee291996a0e410fde71322d45",
+   "st": 200
+  },
+  "ms/areas/batu-lintang/replace-door-lock/index.html": {
+   "url": "/ms/areas/batu-lintang/replace-door-lock/",
+   "sha256": "c495fff9b7a88d8e7adafb5d313af92ca89d1c7ced53a0f075547789e08146df",
+   "st": 200
+  },
+  "zh/areas/batu-lintang/replace-door-lock/index.html": {
+   "url": "/zh/areas/batu-lintang/replace-door-lock/",
+   "sha256": "dd4af1ca42dad1c8fad2bfd1fb79467ad0b9d34f751e0a77bbe939175fd03a75",
+   "st": 200
+  },
+  "areas/batu-lintang/face-recognition-lock/index.html": {
+   "url": "/areas/batu-lintang/face-recognition-lock/",
+   "sha256": "da5708efd707c823aa3a2f52d11364671a3cd845330027f96acbeee26638f1c2",
+   "st": 200
+  },
+  "ms/areas/batu-lintang/face-recognition-lock/index.html": {
+   "url": "/ms/areas/batu-lintang/face-recognition-lock/",
+   "sha256": "f9d047bd1f1afc871148ebe8dc9a23056a92028f560218aff041f71efcdf5f07",
+   "st": 200
+  },
+  "zh/areas/batu-lintang/face-recognition-lock/index.html": {
+   "url": "/zh/areas/batu-lintang/face-recognition-lock/",
+   "sha256": "0affff0666678167cc6e2e630fed58ee8e674ed195ad779ce9bc24411e8001ae",
+   "st": 200
+  },
+  "areas/stapok/index.html": {
+   "url": "/areas/stapok/",
+   "sha256": "5ec0b2809ad33a177fa94586f58f3af7b0273831ad87afd63a8febf0f3bc928c",
+   "st": 200
+  },
+  "ms/areas/stapok/index.html": {
+   "url": "/ms/areas/stapok/",
+   "sha256": "3030680b647ee8aa816cfca3ec9a626e47e6c48f05267f342419a7ad253248ce",
+   "st": 200
+  },
+  "zh/areas/stapok/index.html": {
+   "url": "/zh/areas/stapok/",
+   "sha256": "6225533c299f263945cf53a2e60f44734af2fd4226e3e44fa147589d33f43606",
+   "st": 200
+  },
+  "areas/stapok/digital-lock/index.html": {
+   "url": "/areas/stapok/digital-lock/",
+   "sha256": "9d447cda07f4a785f1e301f80fe0a19f7631a550cf012bbc0b51411ee1964166",
+   "st": 200
+  },
+  "ms/areas/stapok/digital-lock/index.html": {
+   "url": "/ms/areas/stapok/digital-lock/",
+   "sha256": "c3e807be9f28e2e0c53956c5959e495904a454692a69fcbad4d02a76e7e5efac",
+   "st": 200
+  },
+  "zh/areas/stapok/digital-lock/index.html": {
+   "url": "/zh/areas/stapok/digital-lock/",
+   "sha256": "7c84ed1210f598122570a76d341135a66a7d573e108857cf24e70ff678b7ef50",
+   "st": 200
+  },
+  "areas/stapok/replace-door-lock/index.html": {
+   "url": "/areas/stapok/replace-door-lock/",
+   "sha256": "270061fd448b8a260f9cc1bcaea6e53bb78a6d3422100d01082020c59572c4ea",
+   "st": 200
+  },
+  "ms/areas/stapok/replace-door-lock/index.html": {
+   "url": "/ms/areas/stapok/replace-door-lock/",
+   "sha256": "677d1f514cc6d11f931dbce3f507cccac9c1940716c73223ec697e05a726dd18",
+   "st": 200
+  },
+  "zh/areas/stapok/replace-door-lock/index.html": {
+   "url": "/zh/areas/stapok/replace-door-lock/",
+   "sha256": "75ad7bd7f101d682bbf9fcf09d2544560db8e323ac3fa77755bf3ab711276311",
+   "st": 200
+  },
+  "areas/stapok/face-recognition-lock/index.html": {
+   "url": "/areas/stapok/face-recognition-lock/",
+   "sha256": "b5ae05f7ae597f08146010bd25c01af3b0fc7bdfbeff97a61f982caf88efb408",
+   "st": 200
+  },
+  "ms/areas/stapok/face-recognition-lock/index.html": {
+   "url": "/ms/areas/stapok/face-recognition-lock/",
+   "sha256": "39f8409ae0259c62cf7941edf4e83c4e1f8100b1ed1198c03ec4bd67a1746334",
+   "st": 200
+  },
+  "zh/areas/stapok/face-recognition-lock/index.html": {
+   "url": "/zh/areas/stapok/face-recognition-lock/",
+   "sha256": "240972cdeead8d3e4fd2567d435de2b8f49b244507f2ee4827d5495c7c205a5b",
+   "st": 200
+  },
+  "areas/satok/index.html": {
+   "url": "/areas/satok/",
+   "sha256": "c97688e52a6aad8fa08d81ba2f9d226260457fc1822eb0b7f0d8bdf937a8c4ce",
+   "st": 200
+  },
+  "ms/areas/satok/index.html": {
+   "url": "/ms/areas/satok/",
+   "sha256": "0f5db3b447a408f26f21da457399ce8d82a2dca54ba06cf9186f5f317285024e",
+   "st": 200
+  },
+  "zh/areas/satok/index.html": {
+   "url": "/zh/areas/satok/",
+   "sha256": "19491cfd39870ec6666838c859f19c85fd69ea86f4f9d8dc45d56179f1ca8a53",
+   "st": 200
+  },
+  "areas/satok/digital-lock/index.html": {
+   "url": "/areas/satok/digital-lock/",
+   "sha256": "7cacc119ded7454b8cb4fc5829ccc6e2c98a705f8a41649d3937c626f1129b70",
+   "st": 200
+  },
+  "ms/areas/satok/digital-lock/index.html": {
+   "url": "/ms/areas/satok/digital-lock/",
+   "sha256": "ad708c18561757b61a62ecdf9664a2d0c8af3d081eb403cf7c4cd230a5e61e27",
+   "st": 200
+  },
+  "zh/areas/satok/digital-lock/index.html": {
+   "url": "/zh/areas/satok/digital-lock/",
+   "sha256": "9fcc4efe50e0a9eefece62dcea89c1bc7cc468d9dafb2b41629082644dc77fbb",
+   "st": 200
+  },
+  "areas/satok/replace-door-lock/index.html": {
+   "url": "/areas/satok/replace-door-lock/",
+   "sha256": "cb627c0aa84179b51bc6a3a8adcbab4d59906a4c24424cdd1fc43306d4f26c30",
+   "st": 200
+  },
+  "ms/areas/satok/replace-door-lock/index.html": {
+   "url": "/ms/areas/satok/replace-door-lock/",
+   "sha256": "996d4188cd89cb1b9d9dc0bbaf0bc4ce2c0032562426ada4a7d1ead892896ac5",
+   "st": 200
+  },
+  "zh/areas/satok/replace-door-lock/index.html": {
+   "url": "/zh/areas/satok/replace-door-lock/",
+   "sha256": "e0eda43a3593c69cfd8ef39e8f1bbef5141dafc457914280cfe0954f533d910e",
+   "st": 200
+  },
+  "areas/satok/face-recognition-lock/index.html": {
+   "url": "/areas/satok/face-recognition-lock/",
+   "sha256": "7e6722ea7120a5740a188d0ed4c9d3ff767fb1691b3588f2a718cf1179a24223",
+   "st": 200
+  },
+  "ms/areas/satok/face-recognition-lock/index.html": {
+   "url": "/ms/areas/satok/face-recognition-lock/",
+   "sha256": "4ba2ac9d4cf497354aefbd6db4438d2659b22ffc7b1385208fce7f22834a3afa",
+   "st": 200
+  },
+  "zh/areas/satok/face-recognition-lock/index.html": {
+   "url": "/zh/areas/satok/face-recognition-lock/",
+   "sha256": "72e5476024a04dada3b60dfcd34008dbc6d6de3868b6615bc403cc63bb9f4a81",
+   "st": 200
+  },
+  "areas/kuching-city/index.html": {
+   "url": "/areas/kuching-city/",
+   "sha256": "1215464caa886214d675b2d1be8c6d367d50bc0baa7c8569580bd2e0a33815ea",
+   "st": 200
+  },
+  "ms/areas/kuching-city/index.html": {
+   "url": "/ms/areas/kuching-city/",
+   "sha256": "03f646962887ec68a76e8a75a91905550a0522ad08d0b9753cb95c0e1b31bc26",
+   "st": 200
+  },
+  "zh/areas/kuching-city/index.html": {
+   "url": "/zh/areas/kuching-city/",
+   "sha256": "7c6e27a1201c1e6ab00dd0214e7b81e3b4a20f0c282c6b9849c9dd40dec834a8",
+   "st": 200
+  },
+  "areas/kuching-city/digital-lock/index.html": {
+   "url": "/areas/kuching-city/digital-lock/",
+   "sha256": "d8177e4ed70764e39c3359228a3e790e996b91d312665938d12cc08c0d271557",
+   "st": 200
+  },
+  "ms/areas/kuching-city/digital-lock/index.html": {
+   "url": "/ms/areas/kuching-city/digital-lock/",
+   "sha256": "a36b401a18a21a5e08837b121d20734fcce2700ff349a7388cf967f0a15be321",
+   "st": 200
+  },
+  "zh/areas/kuching-city/digital-lock/index.html": {
+   "url": "/zh/areas/kuching-city/digital-lock/",
+   "sha256": "60a8b4861fb36317fcdca88de23bfaf08f141ad64ed77bc9c098b5476dc368da",
+   "st": 200
+  },
+  "areas/kuching-city/replace-door-lock/index.html": {
+   "url": "/areas/kuching-city/replace-door-lock/",
+   "sha256": "4f063fe987611a572b0025606ffd4156e70450ad436a043be23bb2943c436da8",
+   "st": 200
+  },
+  "ms/areas/kuching-city/replace-door-lock/index.html": {
+   "url": "/ms/areas/kuching-city/replace-door-lock/",
+   "sha256": "a99123d52ae1b20c6ea5d0c01b4f5de502cf616f51b1b8c2bd6c1715a99b5bc9",
+   "st": 200
+  },
+  "zh/areas/kuching-city/replace-door-lock/index.html": {
+   "url": "/zh/areas/kuching-city/replace-door-lock/",
+   "sha256": "27f51ae31a7f0fa12f6b50bdcb023c619def28bbf8c4469c36b55e046e80e700",
+   "st": 200
+  },
+  "areas/kuching-city/face-recognition-lock/index.html": {
+   "url": "/areas/kuching-city/face-recognition-lock/",
+   "sha256": "3c6ecd52ad02fc9d37575111f4809bc2fd124a489ea899a4616ef129bb76d92e",
+   "st": 200
+  },
+  "ms/areas/kuching-city/face-recognition-lock/index.html": {
+   "url": "/ms/areas/kuching-city/face-recognition-lock/",
+   "sha256": "2a147bba1f9de4305b9746c2d26682b8a85ec3fec460bdb92dd66c610b0c176f",
+   "st": 200
+  },
+  "zh/areas/kuching-city/face-recognition-lock/index.html": {
+   "url": "/zh/areas/kuching-city/face-recognition-lock/",
+   "sha256": "73abc810cae0636c3b091c78656ee53e425e1db57dae59257732a5a6621cd160",
+   "st": 200
+  },
+  "areas/padungan/index.html": {
+   "url": "/areas/padungan/",
+   "sha256": "16aa6aae24059803988cac3683393cc23224186e266af8b96874875564567534",
+   "st": 200
+  },
+  "ms/areas/padungan/index.html": {
+   "url": "/ms/areas/padungan/",
+   "sha256": "796b5d12ed78677a315f03dfb1931ead9c951e87df3a4422388b0f6972a830a6",
+   "st": 200
+  },
+  "zh/areas/padungan/index.html": {
+   "url": "/zh/areas/padungan/",
+   "sha256": "5d1f47630c9bebac9021a94fd6a6ee83bcfe6cb4b7b615a20ba0ac3c3bb56267",
+   "st": 200
+  },
+  "areas/padungan/digital-lock/index.html": {
+   "url": "/areas/padungan/digital-lock/",
+   "sha256": "7007e930f2336495e017395123d9368c05fa011f340635b622ca08cf07e31e8c",
+   "st": 200
+  },
+  "ms/areas/padungan/digital-lock/index.html": {
+   "url": "/ms/areas/padungan/digital-lock/",
+   "sha256": "6e0248e4ddc0e1f41192f8030fcd0feb764f11937ad854e4f28429c1808e16f5",
+   "st": 200
+  },
+  "zh/areas/padungan/digital-lock/index.html": {
+   "url": "/zh/areas/padungan/digital-lock/",
+   "sha256": "c5c673e2234ebd52a53f45e7637824a1f52e4be5df1db4cf487ef0dd9339fb65",
+   "st": 200
+  },
+  "areas/padungan/replace-door-lock/index.html": {
+   "url": "/areas/padungan/replace-door-lock/",
+   "sha256": "23bb7f822b50478bcf128c2b354ba14518c01b40d7fa07755e00591b3d496ebb",
+   "st": 200
+  },
+  "ms/areas/padungan/replace-door-lock/index.html": {
+   "url": "/ms/areas/padungan/replace-door-lock/",
+   "sha256": "8bcb2ab173dda0c94db89512508f6cf3f19572e6ee2b84b938f04c8357366e2c",
+   "st": 200
+  },
+  "zh/areas/padungan/replace-door-lock/index.html": {
+   "url": "/zh/areas/padungan/replace-door-lock/",
+   "sha256": "433f81f242b8c78356599747346c935e7b7d757e43e3a22979bd182a5363a367",
+   "st": 200
+  },
+  "areas/padungan/face-recognition-lock/index.html": {
+   "url": "/areas/padungan/face-recognition-lock/",
+   "sha256": "34d6dd87b000b908e8e64f4508c81d928835ce23f3d62f297614d6aaeec9ce45",
+   "st": 200
+  },
+  "ms/areas/padungan/face-recognition-lock/index.html": {
+   "url": "/ms/areas/padungan/face-recognition-lock/",
+   "sha256": "a1f797e4013e61e500ba8aedf5043e8fa02652f2b21b2fdebb3b00905fa953ab",
+   "st": 200
+  },
+  "zh/areas/padungan/face-recognition-lock/index.html": {
+   "url": "/zh/areas/padungan/face-recognition-lock/",
+   "sha256": "2bdafb003616659bfb5d2ac88b7e767f31977553a3644203f1bb21eeb0deb7ce",
+   "st": 200
+  },
+  "areas/sungai-maong/index.html": {
+   "url": "/areas/sungai-maong/",
+   "sha256": "b543f5267ecf2701bb768570eeb04e34c2a0afcd13b3e1755778285a80b50eea",
+   "st": 200
+  },
+  "ms/areas/sungai-maong/index.html": {
+   "url": "/ms/areas/sungai-maong/",
+   "sha256": "0ded1fd6247d4ea356c519b26b35bad7edf05c0e1ad8136d518a71bc3a0d55b2",
+   "st": 200
+  },
+  "zh/areas/sungai-maong/index.html": {
+   "url": "/zh/areas/sungai-maong/",
+   "sha256": "3041daf2b882ad78f17cd052128061ae82b2c2337fd5370afe58e9ec7543356a",
+   "st": 200
+  },
+  "areas/sungai-maong/digital-lock/index.html": {
+   "url": "/areas/sungai-maong/digital-lock/",
+   "sha256": "c1a222984d481ab6f475394982e335e52c0522918c967a13b2fff9335f0021fe",
+   "st": 200
+  },
+  "ms/areas/sungai-maong/digital-lock/index.html": {
+   "url": "/ms/areas/sungai-maong/digital-lock/",
+   "sha256": "b505d2574eb8122f2fd71a954e0e042066ae196e168a7dfe873ee7e00f2ea931",
+   "st": 200
+  },
+  "zh/areas/sungai-maong/digital-lock/index.html": {
+   "url": "/zh/areas/sungai-maong/digital-lock/",
+   "sha256": "6cfb3189011faa74982c856e2b5d5adfd3b16e5cfc4ec7525451956e39758841",
+   "st": 200
+  },
+  "areas/sungai-maong/replace-door-lock/index.html": {
+   "url": "/areas/sungai-maong/replace-door-lock/",
+   "sha256": "d983b9814cfc6c62e14e1e9d22a8b4825e756947f9e57eafbf3c9dff12972525",
+   "st": 200
+  },
+  "ms/areas/sungai-maong/replace-door-lock/index.html": {
+   "url": "/ms/areas/sungai-maong/replace-door-lock/",
+   "sha256": "028a43b099c09fa2cd82a607535625b2dbc5b77d261f0200b260fa51676857f4",
+   "st": 200
+  },
+  "zh/areas/sungai-maong/replace-door-lock/index.html": {
+   "url": "/zh/areas/sungai-maong/replace-door-lock/",
+   "sha256": "3e56effe43da6b61ee98748fcc793c655e0d5be1b3764d7b222b81926e8f6ac8",
+   "st": 200
+  },
+  "areas/sungai-maong/face-recognition-lock/index.html": {
+   "url": "/areas/sungai-maong/face-recognition-lock/",
+   "sha256": "78ece2f8cf0314b3ddbbd58504420f15de572b3bca93f6c188d7314c1be60d25",
+   "st": 200
+  },
+  "ms/areas/sungai-maong/face-recognition-lock/index.html": {
+   "url": "/ms/areas/sungai-maong/face-recognition-lock/",
+   "sha256": "4e887d3d5190363382dd6b2bbca3988bdf4a8738faff3f0e5409e953ce0a5f5a",
+   "st": 200
+  },
+  "zh/areas/sungai-maong/face-recognition-lock/index.html": {
+   "url": "/zh/areas/sungai-maong/face-recognition-lock/",
+   "sha256": "db68f5edcf19ee49ee2aa599f9ab540e4db54c48be07471da8909d69dd563da1",
+   "st": 200
+  },
+  "areas/simpang-tiga/index.html": {
+   "url": "/areas/simpang-tiga/",
+   "sha256": "01f6b634a3ff61978c28fe5c4b0827013d5fa7539845a6243f04c03295c1ebc4",
+   "st": 200
+  },
+  "ms/areas/simpang-tiga/index.html": {
+   "url": "/ms/areas/simpang-tiga/",
+   "sha256": "7f6010ff2f072ce97d073fd65d3a4b7eb6ed951d9fa0e90ccf67a5ba1d214ecc",
+   "st": 200
+  },
+  "zh/areas/simpang-tiga/index.html": {
+   "url": "/zh/areas/simpang-tiga/",
+   "sha256": "6cb7f41c034643bb21521995d417422be209dd77a66b8e6188f5b3937c5cb4fd",
+   "st": 200
+  },
+  "areas/simpang-tiga/digital-lock/index.html": {
+   "url": "/areas/simpang-tiga/digital-lock/",
+   "sha256": "f511ac50c28d4f90dee7072a32cad7eb6a3a2c66dcc9801db2d80aa3ee66d422",
+   "st": 200
+  },
+  "ms/areas/simpang-tiga/digital-lock/index.html": {
+   "url": "/ms/areas/simpang-tiga/digital-lock/",
+   "sha256": "4d03d86161494f1e88dd6a6dc7830cd0e3278b852007f5460a7812175641da82",
+   "st": 200
+  },
+  "zh/areas/simpang-tiga/digital-lock/index.html": {
+   "url": "/zh/areas/simpang-tiga/digital-lock/",
+   "sha256": "947604cf50598a52d9daaa45e4fa63b9f0e2bcccd0355c0e3560c42d1d56b1e7",
+   "st": 200
+  },
+  "areas/simpang-tiga/replace-door-lock/index.html": {
+   "url": "/areas/simpang-tiga/replace-door-lock/",
+   "sha256": "761786bf529ec6621ce9fb6b30add26008d223bbd69a821e3d267365c48576f3",
+   "st": 200
+  },
+  "ms/areas/simpang-tiga/replace-door-lock/index.html": {
+   "url": "/ms/areas/simpang-tiga/replace-door-lock/",
+   "sha256": "458f11206b8fdd87c2de1cac9871c53d29753e374cf5ae323b2a232a79617a0c",
+   "st": 200
+  },
+  "zh/areas/simpang-tiga/replace-door-lock/index.html": {
+   "url": "/zh/areas/simpang-tiga/replace-door-lock/",
+   "sha256": "22bc025bfcc3e854d8ae498ebba453cda31e9ad6f6200690c62f8924f411b511",
+   "st": 200
+  },
+  "areas/simpang-tiga/face-recognition-lock/index.html": {
+   "url": "/areas/simpang-tiga/face-recognition-lock/",
+   "sha256": "5cfb3aa16423071e3a5b061c10bbeb932b22bf9bad20e7c35fc6d880699ec366",
+   "st": 200
+  },
+  "ms/areas/simpang-tiga/face-recognition-lock/index.html": {
+   "url": "/ms/areas/simpang-tiga/face-recognition-lock/",
+   "sha256": "7375ce35d1ee14a729c241850dc22c8650d2d9515afabbd07f98dccbeef74169",
+   "st": 200
+  },
+  "zh/areas/simpang-tiga/face-recognition-lock/index.html": {
+   "url": "/zh/areas/simpang-tiga/face-recognition-lock/",
+   "sha256": "933d38d21d550222c0fb23743fec1d7895f18d49e382d9eeaeba7c0048a02c07",
+   "st": 200
+  },
+  "areas/kenyalang/index.html": {
+   "url": "/areas/kenyalang/",
+   "sha256": "2e9dbe7f52c3eefb0f575e71a8323682730ca6c7c0993ad16e376d2fa5cefd30",
+   "st": 200
+  },
+  "ms/areas/kenyalang/index.html": {
+   "url": "/ms/areas/kenyalang/",
+   "sha256": "3795b3d2f1a05b5cedcf4bcc7c44b2417b384dd9ce6fbc608833b0507ba75a23",
+   "st": 200
+  },
+  "zh/areas/kenyalang/index.html": {
+   "url": "/zh/areas/kenyalang/",
+   "sha256": "a60d53319ddc559fd3ec2188c4d3747d2d8821ceb56d6fba146c0a13204c3049",
+   "st": 200
+  },
+  "areas/kenyalang/digital-lock/index.html": {
+   "url": "/areas/kenyalang/digital-lock/",
+   "sha256": "149aa6b49cbb3ce2544a85b37690059ae58a91a78f00430342178db32c9ef653",
+   "st": 200
+  },
+  "ms/areas/kenyalang/digital-lock/index.html": {
+   "url": "/ms/areas/kenyalang/digital-lock/",
+   "sha256": "aeaa261929867f97e2ce6aded00dc1577a0b02168a5c953c2d2d3b759529ccec",
+   "st": 200
+  },
+  "zh/areas/kenyalang/digital-lock/index.html": {
+   "url": "/zh/areas/kenyalang/digital-lock/",
+   "sha256": "57e9546887b17cbd5d3b63a94160032b159d73c0340cf2f64e68a98082bce6d8",
+   "st": 200
+  },
+  "areas/kenyalang/replace-door-lock/index.html": {
+   "url": "/areas/kenyalang/replace-door-lock/",
+   "sha256": "b5171678789ee0efdc226e82c5059621255a0fab3f52645b543a32f2b2f039c9",
+   "st": 200
+  },
+  "ms/areas/kenyalang/replace-door-lock/index.html": {
+   "url": "/ms/areas/kenyalang/replace-door-lock/",
+   "sha256": "51a7629797eb0780d44d64f757e25347cb02c2bf55f180d46d27d3e9a367dfe3",
+   "st": 200
+  },
+  "zh/areas/kenyalang/replace-door-lock/index.html": {
+   "url": "/zh/areas/kenyalang/replace-door-lock/",
+   "sha256": "d658b253962dd11e71469e7de875b2eb124183da18b9504c3725dcd6945fc41f",
+   "st": 200
+  },
+  "areas/kenyalang/face-recognition-lock/index.html": {
+   "url": "/areas/kenyalang/face-recognition-lock/",
+   "sha256": "48770f99cb03086d6ae8772dd5e010b047738435bef6e6e70ae9b57ef83a9d0e",
+   "st": 200
+  },
+  "ms/areas/kenyalang/face-recognition-lock/index.html": {
+   "url": "/ms/areas/kenyalang/face-recognition-lock/",
+   "sha256": "7642ecbf92dcf2d69cb8014f50c564fc0f08d4fbcfea02b6464a1866038e68dd",
+   "st": 200
+  },
+  "zh/areas/kenyalang/face-recognition-lock/index.html": {
+   "url": "/zh/areas/kenyalang/face-recognition-lock/",
+   "sha256": "52bdea31196b90e3f27439b9233cdbc77b39ea44148b85fe3d7c307a5c1f64e3",
+   "st": 200
+  },
+  "areas/jalan-song/index.html": {
+   "url": "/areas/jalan-song/",
+   "sha256": "e280a20b36dcc6b1aa8a2adb37c854f690f73afe3e73101b6d25fed6758c0a03",
+   "st": 200
+  },
+  "ms/areas/jalan-song/index.html": {
+   "url": "/ms/areas/jalan-song/",
+   "sha256": "265a5ab2745459dc4ded7fa4e604ad184a1371d830cdf8ed73cc689e4def9866",
+   "st": 200
+  },
+  "zh/areas/jalan-song/index.html": {
+   "url": "/zh/areas/jalan-song/",
+   "sha256": "8ea2fdedec9e6f7c8f4d1766e225fba0496f3d66e0a93171fb58b4beb5451c61",
+   "st": 200
+  },
+  "areas/jalan-song/digital-lock/index.html": {
+   "url": "/areas/jalan-song/digital-lock/",
+   "sha256": "9de4b8dced129e9da441b0d4e3da3c3891e75d429092228c744bddd804111177",
+   "st": 200
+  },
+  "ms/areas/jalan-song/digital-lock/index.html": {
+   "url": "/ms/areas/jalan-song/digital-lock/",
+   "sha256": "9a737570270f459e0f654121ebefe5517062a5f4d23f87d01e6a5b10c98c1f66",
+   "st": 200
+  },
+  "zh/areas/jalan-song/digital-lock/index.html": {
+   "url": "/zh/areas/jalan-song/digital-lock/",
+   "sha256": "9d3d3f333ddaea2ccc368cbc0303b3f3419a99b8b4841e681b80c6a6e059dc5f",
+   "st": 200
+  },
+  "areas/jalan-song/replace-door-lock/index.html": {
+   "url": "/areas/jalan-song/replace-door-lock/",
+   "sha256": "fa1f4056d3cccdd417fb15a71baf5e34fd08f5c468eb5b82421d056d0bb80aca",
+   "st": 200
+  },
+  "ms/areas/jalan-song/replace-door-lock/index.html": {
+   "url": "/ms/areas/jalan-song/replace-door-lock/",
+   "sha256": "76eb3ae32e6a96f7a06a642e9b35071503e09c7b612636a32a2129a7bdcf7e4b",
+   "st": 200
+  },
+  "zh/areas/jalan-song/replace-door-lock/index.html": {
+   "url": "/zh/areas/jalan-song/replace-door-lock/",
+   "sha256": "b02b81d0911490fc8a9188347c1ac1e314d910fd776a767370c0f73939b8c49a",
+   "st": 200
+  },
+  "areas/jalan-song/face-recognition-lock/index.html": {
+   "url": "/areas/jalan-song/face-recognition-lock/",
+   "sha256": "c6a85ee1b134c4393c98eee13755fd0bb5b6f65e6eac5675340c0b24f5b2aeb7",
+   "st": 200
+  },
+  "ms/areas/jalan-song/face-recognition-lock/index.html": {
+   "url": "/ms/areas/jalan-song/face-recognition-lock/",
+   "sha256": "a6ec83ec1cf90dc95eb49c89af1875cd1b1a130d8a70f7a0793a0cc19a41bd26",
+   "st": 200
+  },
+  "zh/areas/jalan-song/face-recognition-lock/index.html": {
+   "url": "/zh/areas/jalan-song/face-recognition-lock/",
+   "sha256": "80ccb81990af8d986349da094a5c0afa4da4b8897b6aa434cf1ac4fd524379bd",
+   "st": 200
+  },
+  "areas/petra-jaya/index.html": {
+   "url": "/areas/petra-jaya/",
+   "sha256": "034cf04b5439e68edfd4e0f6d98ec8a3f3b62b5ae03a0c3382dda41b63ee1b17",
+   "st": 200
+  },
+  "ms/areas/petra-jaya/index.html": {
+   "url": "/ms/areas/petra-jaya/",
+   "sha256": "7ea10c68b29511c502cce58690221814b3df321cccf13cff66d46f92ee9e7f6a",
+   "st": 200
+  },
+  "zh/areas/petra-jaya/index.html": {
+   "url": "/zh/areas/petra-jaya/",
+   "sha256": "fe9f0264558d3a68a550f292433e88f3c57d065a468d1e6eaf805df27dae9a63",
+   "st": 200
+  },
+  "areas/petra-jaya/digital-lock/index.html": {
+   "url": "/areas/petra-jaya/digital-lock/",
+   "sha256": "d3dd73a400addd90663c66807ac3db6fecb5572bf343060c811a4b7c939a8cd6",
+   "st": 200
+  },
+  "ms/areas/petra-jaya/digital-lock/index.html": {
+   "url": "/ms/areas/petra-jaya/digital-lock/",
+   "sha256": "840717ce471745d2b8648dfa43ec40684ddac877fd708dd8c3e2b46f24e1bb25",
+   "st": 200
+  },
+  "zh/areas/petra-jaya/digital-lock/index.html": {
+   "url": "/zh/areas/petra-jaya/digital-lock/",
+   "sha256": "cb26df8237bafa702eef8da27236a31f31a44807f4583da86426f4f8338f3b99",
+   "st": 200
+  },
+  "areas/petra-jaya/replace-door-lock/index.html": {
+   "url": "/areas/petra-jaya/replace-door-lock/",
+   "sha256": "dd6514aa3d544c7f6134b387240129ba3552157f70c53a74d3972f1774ecc204",
+   "st": 200
+  },
+  "ms/areas/petra-jaya/replace-door-lock/index.html": {
+   "url": "/ms/areas/petra-jaya/replace-door-lock/",
+   "sha256": "9267d8b16d1c0c482d019244c595dc8e35a5f8f845841bf7a7ed91baa4ad881e",
+   "st": 200
+  },
+  "zh/areas/petra-jaya/replace-door-lock/index.html": {
+   "url": "/zh/areas/petra-jaya/replace-door-lock/",
+   "sha256": "b23a5db652699b270a877a7da65fdc7c0b41ae80c9a9578e36fda8843ea31071",
+   "st": 200
+  },
+  "areas/petra-jaya/face-recognition-lock/index.html": {
+   "url": "/areas/petra-jaya/face-recognition-lock/",
+   "sha256": "000d4d56d2821334351ffd4616ae48e4c283901265fd4e86eb3ffb8e358f107a",
+   "st": 200
+  },
+  "ms/areas/petra-jaya/face-recognition-lock/index.html": {
+   "url": "/ms/areas/petra-jaya/face-recognition-lock/",
+   "sha256": "9ce80bcd13f58f738a763d775a16bde4f4be97b2a3a486cddcfec3d8f939c644",
+   "st": 200
+  },
+  "zh/areas/petra-jaya/face-recognition-lock/index.html": {
+   "url": "/zh/areas/petra-jaya/face-recognition-lock/",
+   "sha256": "1fdd68ee865c34a49425b2819acfc63ab6c5fc66ee777fef69fa8982f79819eb",
+   "st": 200
+  },
+  "areas/tabuan-heights/index.html": {
+   "url": "/areas/tabuan-heights/",
+   "sha256": "3a5d3581bbf4510e05a308cf417ea58996e5dfcf1f1e073a161ab695f8dd65d9",
+   "st": 200
+  },
+  "ms/areas/tabuan-heights/index.html": {
+   "url": "/ms/areas/tabuan-heights/",
+   "sha256": "8731e554b5985443d46dfab77a3fb98ef77e238011b84028e6746c35e8e13439",
+   "st": 200
+  },
+  "zh/areas/tabuan-heights/index.html": {
+   "url": "/zh/areas/tabuan-heights/",
+   "sha256": "8cb658d9a3fa7a23b6d4be45885ea07946f1f14f7633ccac7cec0d6444c0ea62",
+   "st": 200
+  },
+  "areas/tabuan-heights/digital-lock/index.html": {
+   "url": "/areas/tabuan-heights/digital-lock/",
+   "sha256": "53fa208578c16bea1a9426680a4d83c32545cc36d95db9327d98f43eea5e3df9",
+   "st": 200
+  },
+  "ms/areas/tabuan-heights/digital-lock/index.html": {
+   "url": "/ms/areas/tabuan-heights/digital-lock/",
+   "sha256": "3558e47cd7e0e0292e63b96dc09cf41da478709c21d5bdb8482057a3ca1ff90d",
+   "st": 200
+  },
+  "zh/areas/tabuan-heights/digital-lock/index.html": {
+   "url": "/zh/areas/tabuan-heights/digital-lock/",
+   "sha256": "1f57b91a19bc79a0ad2ee85ef0bc082c8353086757a943c64efbc41e39a60011",
+   "st": 200
+  },
+  "areas/tabuan-heights/replace-door-lock/index.html": {
+   "url": "/areas/tabuan-heights/replace-door-lock/",
+   "sha256": "18313be662866390af80ef4e35332f6689410425b910ea02315e50599079edcc",
+   "st": 200
+  },
+  "ms/areas/tabuan-heights/replace-door-lock/index.html": {
+   "url": "/ms/areas/tabuan-heights/replace-door-lock/",
+   "sha256": "6e564bb962523b4598cb0e335f64d8af5e2de50448a70fa3ea997c90f2793efb",
+   "st": 200
+  },
+  "zh/areas/tabuan-heights/replace-door-lock/index.html": {
+   "url": "/zh/areas/tabuan-heights/replace-door-lock/",
+   "sha256": "37c38292d52f28a843300020d12ac32094b36e5e2dd63929df55bf9abfa894c0",
+   "st": 200
+  },
+  "areas/tabuan-heights/face-recognition-lock/index.html": {
+   "url": "/areas/tabuan-heights/face-recognition-lock/",
+   "sha256": "df89b0f708d7f6ffbbfd9744ffafac11017bac589f07ba53640f2c872be87d9c",
+   "st": 200
+  },
+  "ms/areas/tabuan-heights/face-recognition-lock/index.html": {
+   "url": "/ms/areas/tabuan-heights/face-recognition-lock/",
+   "sha256": "ffc0fec85535748e9cd19f51da93fa226b10a93388a86b7ae9c63765d09b4b19",
+   "st": 200
+  },
+  "zh/areas/tabuan-heights/face-recognition-lock/index.html": {
+   "url": "/zh/areas/tabuan-heights/face-recognition-lock/",
+   "sha256": "9de06b84db34be1bbbdf5b11fca2a3a1fc252967420fd35725e3e7489494a0fb",
+   "st": 200
+  },
+  "areas/bdc/index.html": {
+   "url": "/areas/bdc/",
+   "sha256": "13e4decec4c09b24c8d1abc970025eb74eb0fd9a9f6adcb5bc0adb3859342eed",
+   "st": 200
+  },
+  "ms/areas/bdc/index.html": {
+   "url": "/ms/areas/bdc/",
+   "sha256": "0150192ed0e950235d5a8dc4131e0857a1b1205a7a13a3051f925ee403ff8911",
+   "st": 200
+  },
+  "zh/areas/bdc/index.html": {
+   "url": "/zh/areas/bdc/",
+   "sha256": "f885a35d13ff32349314f07e48639dc73af02d6d10b4ba7608ef1b23ea13c110",
+   "st": 200
+  },
+  "areas/tabuan-jaya/index.html": {
+   "url": "/areas/tabuan-jaya/",
+   "sha256": "7cb8c8a009b84e333b56004d5c6f44b9c93e3edf82e666f82479626fd8b2f3d4",
+   "st": 200
+  },
+  "ms/areas/tabuan-jaya/index.html": {
+   "url": "/ms/areas/tabuan-jaya/",
+   "sha256": "3384bab77a0d87b4c39d8502bb2375d6ed61da6e5c7e09da17d03874348b1703",
+   "st": 200
+  },
+  "zh/areas/tabuan-jaya/index.html": {
+   "url": "/zh/areas/tabuan-jaya/",
+   "sha256": "c04e0d488141ca9346513526fc19834054163c6b79aa7813fde7cf17aa59b927",
+   "st": 200
+  },
+  "areas/semariang/index.html": {
+   "url": "/areas/semariang/",
+   "sha256": "f6fef56e99e21d299a392dd4f20ac14f6b37e6ccf76cdf12b3da460d8afcbea9",
+   "st": 200
+  },
+  "ms/areas/semariang/index.html": {
+   "url": "/ms/areas/semariang/",
+   "sha256": "7e5b9fdf4abd3ae0904f99410da42c206656c1da1b86f030c068d4a83ce31487",
+   "st": 200
+  },
+  "zh/areas/semariang/index.html": {
+   "url": "/zh/areas/semariang/",
+   "sha256": "51a4a9c1df99108181dcd9940b99c2f943d45b6c20f77bbf387af1bdb42f0bcc",
+   "st": 200
+  },
+  "areas/tabuan-laru/index.html": {
+   "url": "/areas/tabuan-laru/",
+   "sha256": "7945bee91b21611a2884edaa1f8e8a0ef34b623d0d1089c20149179809855280",
+   "st": 200
+  },
+  "ms/areas/tabuan-laru/index.html": {
+   "url": "/ms/areas/tabuan-laru/",
+   "sha256": "6352f1c01e5994460ac12c09e53a97676493916b8e2a42945b79a77386d3ea9e",
+   "st": 200
+  },
+  "zh/areas/tabuan-laru/index.html": {
+   "url": "/zh/areas/tabuan-laru/",
+   "sha256": "fb86186ff059d7e20a99c37e5c43e31193930a4d53ce91dcbd083a1117934fea",
+   "st": 200
+  },
+  "areas/tanah-puteh/index.html": {
+   "url": "/areas/tanah-puteh/",
+   "sha256": "e8e3628eae8b10a275f9404d95a0b3340badafb91295fabc5f2468c8874778f4",
+   "st": 200
+  },
+  "ms/areas/tanah-puteh/index.html": {
+   "url": "/ms/areas/tanah-puteh/",
+   "sha256": "62df66b58d90c1b2bf8285f0b62398fd5bfec0428c0803c6416934c6e3317545",
+   "st": 200
+  },
+  "zh/areas/tanah-puteh/index.html": {
+   "url": "/zh/areas/tanah-puteh/",
+   "sha256": "3ead734319a262a06c29b94b1d36db9c326f45dcfdb77fde383c2d4b2788bd44",
+   "st": 200
+  },
+  "areas/kuching-airport/index.html": {
+   "url": "/areas/kuching-airport/",
+   "sha256": "b7ef0dbf41a0026ba663d2d32f8ea976a8288148a849d1880086c4bc11eb3418",
+   "st": 200
+  },
+  "ms/areas/kuching-airport/index.html": {
+   "url": "/ms/areas/kuching-airport/",
+   "sha256": "03a78e4986312136175a7c9cd4cd1818419af8c6f8aba0daea3092f6298b466b",
+   "st": 200
+  },
+  "zh/areas/kuching-airport/index.html": {
+   "url": "/zh/areas/kuching-airport/",
+   "sha256": "2fa6ad2de49c31e3c5e4be40a62bb42d603d2fdad23b6e1c66cec77581708209",
+   "st": 200
+  },
+  "areas/stutong/index.html": {
+   "url": "/areas/stutong/",
+   "sha256": "bb901e00082e882c4568cf47da449ba92025a8acbf5e6da3369ddf74c979b7d6",
+   "st": 200
+  },
+  "ms/areas/stutong/index.html": {
+   "url": "/ms/areas/stutong/",
+   "sha256": "7701e4c7bcdbf55ec92654df7b876e9f9863eb11f83adc1c388048caf5fdc5e9",
+   "st": 200
+  },
+  "zh/areas/stutong/index.html": {
+   "url": "/zh/areas/stutong/",
+   "sha256": "d4e736d2137df9de5c0a18f4263c1ac3dcd71ef08c724d704e198445b0acdbd7",
+   "st": 200
+  },
+  "areas/pending/index.html": {
+   "url": "/areas/pending/",
+   "sha256": "1bcb2e53e07e963e3c65eacb38cab4b41e4157a9a402282a293b73126da32270",
+   "st": 200
+  },
+  "ms/areas/pending/index.html": {
+   "url": "/ms/areas/pending/",
+   "sha256": "5410a558f84a18334b4a429abb3842fb108138f24dc696a020ce6b2b7a714a35",
+   "st": 200
+  },
+  "zh/areas/pending/index.html": {
+   "url": "/zh/areas/pending/",
+   "sha256": "05fb12d6c1d05ecc404ac93e656c02c485414d75bed688f14edb8af2d719cd06",
+   "st": 200
+  },
+  "areas/muara-tabuan/index.html": {
+   "url": "/areas/muara-tabuan/",
+   "sha256": "fd5d38c881d3d0088c7cbb92f681c3a3336b875eb49caa20ef65cc5a27f0f54a",
+   "st": 200
+  },
+  "ms/areas/muara-tabuan/index.html": {
+   "url": "/ms/areas/muara-tabuan/",
+   "sha256": "c73ad1575b225dc91645d6ca3e959aa4d660d967b4e85179e995aa33e5f0f7ac",
+   "st": 200
+  },
+  "zh/areas/muara-tabuan/index.html": {
+   "url": "/zh/areas/muara-tabuan/",
+   "sha256": "fd1b5905de3a838e6ef42de3be1ce12fba43eac0a333e48d3ab34dca8fcd044f",
+   "st": 200
+  },
+  "areas/kota-sentosa/index.html": {
+   "url": "/areas/kota-sentosa/",
+   "sha256": "d10b8fef0bd4f4510beb9362394e95eab5412d5f500d0f293d1485cf81fd60c6",
+   "st": 200
+  },
+  "ms/areas/kota-sentosa/index.html": {
+   "url": "/ms/areas/kota-sentosa/",
+   "sha256": "a163d69f622f83f47bae0922d59768b744fe39c80a775b149e07cccfd91b0dcd",
+   "st": 200
+  },
+  "zh/areas/kota-sentosa/index.html": {
+   "url": "/zh/areas/kota-sentosa/",
+   "sha256": "20bab379fa75b9f08150a10e4a9500cb1a86df8a7fd7a72711f3e6144c6de12b",
+   "st": 200
+  },
+  "areas/batu-kawa/index.html": {
+   "url": "/areas/batu-kawa/",
+   "sha256": "ce005d9eeb81ddb76ca5640f806452caaf21276912592146191433ccf34c7a4c",
+   "st": 200
+  },
+  "ms/areas/batu-kawa/index.html": {
+   "url": "/ms/areas/batu-kawa/",
+   "sha256": "e88c9933da1694c79f82a0f60c78900df70f6eb3c3b9c40c5fd24fe5114b0b90",
+   "st": 200
+  },
+  "zh/areas/batu-kawa/index.html": {
+   "url": "/zh/areas/batu-kawa/",
+   "sha256": "1e7b4b45ff5338e2b97826ddf1cdcb37e1d74fe1cd153b67c810e9afd1757d11",
+   "st": 200
+  },
+  "areas/sungai-tapang/index.html": {
+   "url": "/areas/sungai-tapang/",
+   "sha256": "4c53423934671e80ecc87f86c36ad431ec5fae6c73b1a77415bf5dc219bbe288",
+   "st": 200
+  },
+  "ms/areas/sungai-tapang/index.html": {
+   "url": "/ms/areas/sungai-tapang/",
+   "sha256": "6652fc972c472b8ffc223f4d487893d2b237026c0f478fc8eb940da9ef00482f",
+   "st": 200
+  },
+  "zh/areas/sungai-tapang/index.html": {
+   "url": "/zh/areas/sungai-tapang/",
+   "sha256": "195f0649e0b361aa95e0d12d3545039c3099b79b78df67e9a1a8064c769e586f",
+   "st": 200
+  },
+  "areas/demak-laut/index.html": {
+   "url": "/areas/demak-laut/",
+   "sha256": "bd7838688c72278ca5de5b0bb5ab09217cd877931185d755bb00121973f33669",
+   "st": 200
+  },
+  "ms/areas/demak-laut/index.html": {
+   "url": "/ms/areas/demak-laut/",
+   "sha256": "340a8fc8c98d6a240870e055c483483cba9ef51d8793824e3129a8642544465b",
+   "st": 200
+  },
+  "zh/areas/demak-laut/index.html": {
+   "url": "/zh/areas/demak-laut/",
+   "sha256": "1f8135911a8794a4d276200a416067464b32a4b3783477555e79825f44d4fc31",
+   "st": 200
+  },
+  "areas/moyan/index.html": {
+   "url": "/areas/moyan/",
+   "sha256": "4b6a916561e30d51172739912aff2d08e8e2b4b23d82e678455686a3bf2c7202",
+   "st": 200
+  },
+  "ms/areas/moyan/index.html": {
+   "url": "/ms/areas/moyan/",
+   "sha256": "2a68721615d16b561ae32a593cfd9853b01572f1dca27a89c776d6cc072025ec",
+   "st": 200
+  },
+  "zh/areas/moyan/index.html": {
+   "url": "/zh/areas/moyan/",
+   "sha256": "38dda0933dfa7540612cbaba5481437060f23455bb2725e52ddb54d6c4625a72",
+   "st": 200
+  },
+  "areas/batu-kitang/index.html": {
+   "url": "/areas/batu-kitang/",
+   "sha256": "d990fb7b57d4be2e194ae85d160db1c173a69959d3c9d927cafed1956ff85b9f",
+   "st": 200
+  },
+  "ms/areas/batu-kitang/index.html": {
+   "url": "/ms/areas/batu-kitang/",
+   "sha256": "a215815dbea772d2d04978ce137518a3692418e159387c8836c508c58fd719f4",
+   "st": 200
+  },
+  "zh/areas/batu-kitang/index.html": {
+   "url": "/zh/areas/batu-kitang/",
+   "sha256": "a443c85002f76452d1f5f88e5123129ae2813c543ed17795c28772777c9047e7",
+   "st": 200
+  },
+  "areas/kota-padawan/index.html": {
+   "url": "/areas/kota-padawan/",
+   "sha256": "9002416d503b387542843b09c24db5b54e431f679a783f6d5a388670c19f008b",
+   "st": 200
+  },
+  "ms/areas/kota-padawan/index.html": {
+   "url": "/ms/areas/kota-padawan/",
+   "sha256": "e573f6d4a5dacb0cc07ea3496bb072e8bc6f2f3fe0ddba10c1419d1a911b16e4",
+   "st": 200
+  },
+  "zh/areas/kota-padawan/index.html": {
+   "url": "/zh/areas/kota-padawan/",
+   "sha256": "6e9695d523bbca55a9760884df4c03145f42502a319462066fdab9a230b7e1fe",
+   "st": 200
+  },
+  "areas/matang/index.html": {
+   "url": "/areas/matang/",
+   "sha256": "4ef0ca1d34a74eb1d6a7a9d0467c0b9af852e2b38bd575d6fbfc1dff5a4d739d",
+   "st": 200
+  },
+  "ms/areas/matang/index.html": {
+   "url": "/ms/areas/matang/",
+   "sha256": "64563585be80e3a3a455af4381d3e9e2589c575a404861962c520ebbfbfae2a0",
+   "st": 200
+  },
+  "zh/areas/matang/index.html": {
+   "url": "/zh/areas/matang/",
+   "sha256": "cdc43b1474dfd299fc9dda081a94d3638e22b2a18f20e1146e3acac49d4b98f3",
+   "st": 200
+  },
+  "areas/kota-samarahan/index.html": {
+   "url": "/areas/kota-samarahan/",
+   "sha256": "f0f4c51e7c9e04471211cf95cdf5f4a3ad19653628d5ed9583f0e0928801b987",
+   "st": 200
+  },
+  "ms/areas/kota-samarahan/index.html": {
+   "url": "/ms/areas/kota-samarahan/",
+   "sha256": "bcd4445a83894aa8df8a1d14903f39bbf76347728466934d5ee06c689b21e561",
+   "st": 200
+  },
+  "zh/areas/kota-samarahan/index.html": {
+   "url": "/zh/areas/kota-samarahan/",
+   "sha256": "6a208e68932b30b8e52b41686c92bb4b36fb4692bce84666f484e6d567065c94",
+   "st": 200
+  },
+  "areas/telaga-air/index.html": {
+   "url": "/areas/telaga-air/",
+   "sha256": "f55dd3a3f5069df8764cba947bb808f166a5da8e69d8cd0c385bfd053f8f8c16",
+   "st": 200
+  },
+  "ms/areas/telaga-air/index.html": {
+   "url": "/ms/areas/telaga-air/",
+   "sha256": "98214b32ea342e3f4a1c93bb6e9180fd7b50d213f20fb8b1acda0de3c304228b",
+   "st": 200
+  },
+  "zh/areas/telaga-air/index.html": {
+   "url": "/zh/areas/telaga-air/",
+   "sha256": "4fe714117982dc19cb67068dbed21d36326fcf78e61f93436a074b936bba85d2",
+   "st": 200
+  },
+  "jobs/index.html": {
+   "url": "/jobs/",
+   "sha256": "6cfc07f41d2089a59c5798f41e0bf57e72871c7db4e768bc52793a25cc31099f",
+   "st": 200
+  },
+  "ms/jobs/index.html": {
+   "url": "/ms/jobs/",
+   "sha256": "f1c67313535d32521536fdb5fdb1098b7a98427c9a21ce2561294d0f94c38ed8",
+   "st": 200
+  },
+  "zh/jobs/index.html": {
+   "url": "/zh/jobs/",
+   "sha256": "bc3c8da0d542686da47aef02cfe35911f81dd6da3d92c340b2f1e3b11265353a",
+   "st": 200
+  },
+  "jobs/renna-residence-main-and-room-locks/index.html": {
+   "url": "/jobs/renna-residence-main-and-room-locks/",
+   "sha256": "104c7eeb97b2171a8320b2dda972a6c9f772419f62052c9a0a25e1f256735aad",
+   "st": 200
+  },
+  "ms/jobs/renna-residence-main-and-room-locks/index.html": {
+   "url": "/ms/jobs/renna-residence-main-and-room-locks/",
+   "sha256": "5eb6e74be0963d64146c3c3f7ea75f3497c3f5b90e385ab0f24ec7e5a753ff0a",
+   "st": 200
+  },
+  "zh/jobs/renna-residence-main-and-room-locks/index.html": {
+   "url": "/zh/jobs/renna-residence-main-and-room-locks/",
+   "sha256": "3bc01a63c5af26a5fadb005df66abc8cca46a883b313df98af5b2e89f97b4d3f",
+   "st": 200
+  },
+  "jobs/doncaster-residence-digital-lock/index.html": {
+   "url": "/jobs/doncaster-residence-digital-lock/",
+   "sha256": "6953f01ed3d051f9f58503b8136f80b772467c6eb218ef2e0906f6c6cdebddac",
+   "st": 200
+  },
+  "ms/jobs/doncaster-residence-digital-lock/index.html": {
+   "url": "/ms/jobs/doncaster-residence-digital-lock/",
+   "sha256": "bb58af1759b5436fce1eb8ae09526146ce31355e28738d1fb1993dfcb6e96fe2",
+   "st": 200
+  },
+  "zh/jobs/doncaster-residence-digital-lock/index.html": {
+   "url": "/zh/jobs/doncaster-residence-digital-lock/",
+   "sha256": "1583b3496378a9805f308b9e4af35282ad9f0cbf1e77b3756253515aa69e2a9f",
+   "st": 200
+  },
+  "jobs/univision-apartment-auto-lock/index.html": {
+   "url": "/jobs/univision-apartment-auto-lock/",
+   "sha256": "8806871189bad5d9efc7458bfa1262fda6d76b912739b58628a449514757aeec",
+   "st": 200
+  },
+  "ms/jobs/univision-apartment-auto-lock/index.html": {
+   "url": "/ms/jobs/univision-apartment-auto-lock/",
+   "sha256": "393d69616e1d61cadc8fb8ba140bf48f41b0c5536aa13cc137ed9bd5a9deff61",
+   "st": 200
+  },
+  "zh/jobs/univision-apartment-auto-lock/index.html": {
+   "url": "/zh/jobs/univision-apartment-auto-lock/",
+   "sha256": "0cfa60ba98f497fee59ac66e9402ad00a503d9640a69419b6e483946bd799a94",
+   "st": 200
+  },
+  "jobs/sol-estate-face-recognition-lock/index.html": {
+   "url": "/jobs/sol-estate-face-recognition-lock/",
+   "sha256": "19e9b219c833a5606c2ff397b98a3894d36c86a289cc6ee4ed8585927ee0cce5",
+   "st": 200
+  },
+  "ms/jobs/sol-estate-face-recognition-lock/index.html": {
+   "url": "/ms/jobs/sol-estate-face-recognition-lock/",
+   "sha256": "9be6554aadc234a1c478ed9744056cbde98b3f4a0f5bb36e4c69fef9806feaa5",
+   "st": 200
+  },
+  "zh/jobs/sol-estate-face-recognition-lock/index.html": {
+   "url": "/zh/jobs/sol-estate-face-recognition-lock/",
+   "sha256": "7896c8a13db6d1970144f1efef4842c8ff42d5fc6590be225be0ac9b9cbf750a",
+   "st": 200
+  },
+  "jobs/main-door-side-door-and-autogate/index.html": {
+   "url": "/jobs/main-door-side-door-and-autogate/",
+   "sha256": "0219ff303db35cf6f0613004eec41e168478445dfb88e4b35a1cfb0ff36c1b61",
+   "st": 200
+  },
+  "ms/jobs/main-door-side-door-and-autogate/index.html": {
+   "url": "/ms/jobs/main-door-side-door-and-autogate/",
+   "sha256": "8214631b8a010f9c27ae0ec354cd1fd892b2773695e4e37c4c8f8bcc71cd440a",
+   "st": 200
+  },
+  "zh/jobs/main-door-side-door-and-autogate/index.html": {
+   "url": "/zh/jobs/main-door-side-door-and-autogate/",
+   "sha256": "b6e009a90af1a00a78d812838b002d057785713a6fd019baa70bece915ce2ec3",
+   "st": 200
+  },
+  "jobs/face-and-palm-lock-upgrade/index.html": {
+   "url": "/jobs/face-and-palm-lock-upgrade/",
+   "sha256": "9753709fb02a54c2ef88905cb6fbfe7f448630df1d8a3821b8cf8a4dc8ff52a0",
+   "st": 200
+  },
+  "ms/jobs/face-and-palm-lock-upgrade/index.html": {
+   "url": "/ms/jobs/face-and-palm-lock-upgrade/",
+   "sha256": "8fcc84d8865d588313788bfc9e0c074feb6ceb5c90bb4f067c7f8b49cfbf606f",
+   "st": 200
+  },
+  "zh/jobs/face-and-palm-lock-upgrade/index.html": {
+   "url": "/zh/jobs/face-and-palm-lock-upgrade/",
+   "sha256": "d7e40285aae3bf34d94deac2184b82ae0d98a38101fde38a0cd3ec12dbcf381a",
+   "st": 200
+  },
+  "jobs/digital-lock-replacement-oval-glass-door/index.html": {
+   "url": "/jobs/digital-lock-replacement-oval-glass-door/",
+   "sha256": "5c03bc2c4afadc5d08c592f8f2c268b62684ff4d8756a1ae36f649a1c0e8f271",
+   "st": 200
+  },
+  "ms/jobs/digital-lock-replacement-oval-glass-door/index.html": {
+   "url": "/ms/jobs/digital-lock-replacement-oval-glass-door/",
+   "sha256": "3b98286929a0c7af15356ea502ebf7b7bb04f1b954de60e2b5f6d7c22ca1a92e",
+   "st": 200
+  },
+  "zh/jobs/digital-lock-replacement-oval-glass-door/index.html": {
+   "url": "/zh/jobs/digital-lock-replacement-oval-glass-door/",
+   "sha256": "e4b6bdc6b4ed8ac8f3d23df284b61d1bdffe47d80d742f6e7351b8c82754a307",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles/",
+   "sha256": "e243c3d791183efe5ecf414f41aeccf4bfa62aeb7227c4881623792f7c263a24",
+   "st": 200
+  },
+  "ms/articles/index.html": {
+   "url": "/ms/articles/",
+   "sha256": "16b4cef1bd12295e236b809c7af4343be976607cbe9a70bb5d7efd91164cbf40",
+   "st": 200
+  },
+  "zh/articles/index.html": {
+   "url": "/zh/articles/",
+   "sha256": "590d7d8a9d764f1f56f37cdc7cd169039e36f3e1ec4c76f4e771e420350b6f17",
+   "st": 200
+  },
+  "articles/digital-lock-battery-flat/index.html": {
+   "url": "/articles/digital-lock-battery-flat/",
+   "sha256": "c9533a38e494a0a8893d6bd426be3e08c81c167069e9c488196080ec22db55ec",
+   "st": 200
+  },
+  "ms/articles/digital-lock-battery-flat/index.html": {
+   "url": "/ms/articles/digital-lock-battery-flat/",
+   "sha256": "bee6d480e460fe1d173f46b4087d71841539ffb36f336d7382da8cf974be91a2",
+   "st": 200
+  },
+  "zh/articles/digital-lock-battery-flat/index.html": {
+   "url": "/zh/articles/digital-lock-battery-flat/",
+   "sha256": "d9d0db7369c8e4d54b9af3e9ce6c573bb62603e687d14fd207273b8cad42a682",
+   "st": 200
+  },
+  "articles/face-vs-fingerprint-lock/index.html": {
+   "url": "/articles/face-vs-fingerprint-lock/",
+   "sha256": "5baa573dd1116c75d43df45b993d0254cb0e10192da6fb8abadaa79003be8bf0",
+   "st": 200
+  },
+  "ms/articles/face-vs-fingerprint-lock/index.html": {
+   "url": "/ms/articles/face-vs-fingerprint-lock/",
+   "sha256": "2f07c1f6623856b8a576e2c8d34b2a2ae2e67547546807cfd7e549d352cbc921",
+   "st": 200
+  },
+  "zh/articles/face-vs-fingerprint-lock/index.html": {
+   "url": "/zh/articles/face-vs-fingerprint-lock/",
+   "sha256": "1ab86dcd35d16af2226d7f0d1b040f9d85dd4411cd2f342bf00756106dbba5f4",
+   "st": 200
+  },
+  "articles/old-lock-to-digital-lock-checklist/index.html": {
+   "url": "/articles/old-lock-to-digital-lock-checklist/",
+   "sha256": "6a76754cd8fc69e135f8b6d86b245611ea81cf726f62c57b33d9385de60687a1",
+   "st": 200
+  },
+  "ms/articles/old-lock-to-digital-lock-checklist/index.html": {
+   "url": "/ms/articles/old-lock-to-digital-lock-checklist/",
+   "sha256": "4c2781949043f519d900468f8391938fbd05edb2959a338f2a0bc032a3fa2dee",
+   "st": 200
+  },
+  "zh/articles/old-lock-to-digital-lock-checklist/index.html": {
+   "url": "/zh/articles/old-lock-to-digital-lock-checklist/",
+   "sha256": "fbb014467c6027c08875ee36d3c6c12d7af06add1bcb38417c8a3528e0af4d2b",
+   "st": 200
+  },
+  "about/index.html": {
+   "url": "/about/",
+   "sha256": "c7d075f123737507e00813bf1ae34426b13c213c4a6c1e43fc572b570db9478b",
+   "st": 200
+  },
+  "ms/about/index.html": {
+   "url": "/ms/about/",
+   "sha256": "f30cd111fb6d41d19288ebfc8bca629eaee22d33a8f678e4b6a0b7a90c469a4b",
+   "st": 200
+  },
+  "zh/about/index.html": {
+   "url": "/zh/about/",
+   "sha256": "17546ac717aef6e81f59ee1b8217a8b1c7b27d9574bcd6893f67582d41dead3a",
+   "st": 200
+  },
+  "contact/index.html": {
+   "url": "/contact/",
+   "sha256": "2038097c0927ad1972ed6688560c8dbc7e7c7c8ea1ff4aee578964543b739907",
+   "st": 200
+  },
+  "ms/contact/index.html": {
+   "url": "/ms/contact/",
+   "sha256": "0292588cdc2cbda0bf379306a6f950fa7ac6ad7cb5fbcb0ac8a79bfa4fbbc50e",
+   "st": 200
+  },
+  "zh/contact/index.html": {
+   "url": "/zh/contact/",
+   "sha256": "a3633d7259a0aed713c335905ceed21cf1e47427b28e8bc0e1df9b8c2a7fef68",
+   "st": 200
+  },
+  "faq/index.html": {
+   "url": "/faq/",
+   "sha256": "ba8c728a11bc90724f715ae2998c462054e0d1e7869803bcb62349cab23f0b49",
+   "st": 200
+  },
+  "ms/faq/index.html": {
+   "url": "/ms/faq/",
+   "sha256": "e2a969c46ddba5c9c731d6e62b161e739cd955adc8789ea9e774316cd951fd1b",
+   "st": 200
+  },
+  "zh/faq/index.html": {
+   "url": "/zh/faq/",
+   "sha256": "7b5a19958b72a4cb189c3f021303a72a5ff58da7b0a3642b011361e8e4c74ee7",
+   "st": 200
+  },
+  "privacy/index.html": {
+   "url": "/privacy/",
+   "sha256": "3d85d74aa7443ce41a116230bd015d7b48f141851153318a54b2f53e2eb6326c",
+   "st": 200
+  },
+  "ms/privacy/index.html": {
+   "url": "/ms/privacy/",
+   "sha256": "083f1e088ae55e84e68010393cca1e8ed0ea2b590d0a285c333c0f5f9bd06ce4",
+   "st": 200
+  },
+  "zh/privacy/index.html": {
+   "url": "/zh/privacy/",
+   "sha256": "c4aff4441191f154029ea5655e24cf49fb3271730c84cc53274788859f9bfdba",
+   "st": 200
+  },
+  "search/index.html": {
+   "url": "/search/",
+   "sha256": "c922bdcf877e2b57cfe49d13376229888aa89db663ddf413fd134fd37b35560a",
+   "st": 200
+  },
+  "ms/search/index.html": {
+   "url": "/ms/search/",
+   "sha256": "3804296d19c95872b34dfd9eff4a1ad11593b7192746b387e277cc26a7eb0a4b",
+   "st": 200
+  },
+  "zh/search/index.html": {
+   "url": "/zh/search/",
+   "sha256": "1eaa3a2663853559b099b10bb59401fd3cfbc68653b4be2c93ab0525f163cf96",
+   "st": 200
+  },
+  "ms/warranty-service/index.html": {
+   "url": "/ms/warranty-service/",
+   "sha256": "1736a5b2a3ba37f6bb6d1c5756e7107225aa10d4b7b82984e63033497d8c23bf",
+   "st": 200
+  },
+  "warranty-service/index.html": {
+   "url": "/warranty-service/",
+   "sha256": "b7b54cde822022d9be22ce7294bc7b354d8dd2c9c70659944806c7aee3e6578c",
+   "st": 200
+  },
+  "zh/warranty-service/index.html": {
+   "url": "/zh/warranty-service/",
+   "sha256": "0dbd35f24b98eb4733ae3a79c84166e0f38106ca62921cb48161fbfcbd158404",
+   "st": 200
+  }
+ }
+}

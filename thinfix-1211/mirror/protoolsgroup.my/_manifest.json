@@ -1,0 +1,1325 @@
+{
+ "host": "protoolsgroup.my",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "f275ad91140812b1fe9aabdf5103558ec58b3bb07e075d871d1f72e5ae0910eb",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "9e21f9f2706ad2011aa80186e40e61ceca5b801c73bebb943361cb5064ce2c80",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "826e8c78439843a43952a57470f6655c50358643bf80d08044ef15ffcc825751",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "d2c6777d7c9475e1145c77abd0c983ceef79b151113cbaf759561cd2cab53584",
+   "st": 200
+  },
+  "ms/index.html": {
+   "url": "/ms/",
+   "sha256": "9a7de8ceabb90101fef7a7d39f05483d1c6f0d6697563ec37c8a7101a94e10e8",
+   "st": 200
+  },
+  "zh/index.html": {
+   "url": "/zh/",
+   "sha256": "8ecf8e1a05624d789acf9ce99605981c9d7fee9ead1d5520652fc74542316b66",
+   "st": 200
+  },
+  "services/index.html": {
+   "url": "/services/",
+   "sha256": "3e34e82449cbca701aa5ea130cd9ebc4f9383f2001bf0b47725c9161cff27aac",
+   "st": 200
+  },
+  "ms/services/index.html": {
+   "url": "/ms/services/",
+   "sha256": "f42df9b7a619c3c16721fd7ea6cc9ab77706e6b409400ac29c584310db16acf8",
+   "st": 200
+  },
+  "zh/services/index.html": {
+   "url": "/zh/services/",
+   "sha256": "588d0c5cc6922810a60f62977a092d60afccaacb4c1808c3b6e4b3a0ef0d2580",
+   "st": 200
+  },
+  "services/two-post-car-lifts/index.html": {
+   "url": "/services/two-post-car-lifts/",
+   "sha256": "ab71fd943c24000a955e0bed328c0241badde0036ae6032d517fa4e34ec59568",
+   "st": 200
+  },
+  "ms/services/two-post-car-lifts/index.html": {
+   "url": "/ms/services/two-post-car-lifts/",
+   "sha256": "46a4a397a530f8d79d5d0a97ff845e1989c587e6f776c72358cb5c10adb14beb",
+   "st": 200
+  },
+  "zh/services/two-post-car-lifts/index.html": {
+   "url": "/zh/services/two-post-car-lifts/",
+   "sha256": "48ee34f9f69dad081a07b1382746dca53e0c2f09c2cb6bcb351211a94b3abe46",
+   "st": 200
+  },
+  "services/scissor-lifts/index.html": {
+   "url": "/services/scissor-lifts/",
+   "sha256": "9767b7f4453ef9e06c7a0a48ba97d883351faf34dea313adce1a918858f32a7a",
+   "st": 200
+  },
+  "ms/services/scissor-lifts/index.html": {
+   "url": "/ms/services/scissor-lifts/",
+   "sha256": "2116235ff36976ccfc1629403aa618b6ae1505c09ed10cf2f64c5205fa11024e",
+   "st": 200
+  },
+  "zh/services/scissor-lifts/index.html": {
+   "url": "/zh/services/scissor-lifts/",
+   "sha256": "02db07a13c240c9c67347799542152313493e800c66f5252265dc25d2ed0f829",
+   "st": 200
+  },
+  "services/motorcycle-lifts/index.html": {
+   "url": "/services/motorcycle-lifts/",
+   "sha256": "1341e0ef02a8501f2b4c8dabf5133c14649dd7dd2a785720df8812f8d57f7cf6",
+   "st": 200
+  },
+  "ms/services/motorcycle-lifts/index.html": {
+   "url": "/ms/services/motorcycle-lifts/",
+   "sha256": "f850ebaa4268edc023394e530f65722834bc81c2eb74c97b7dc520dfae260b56",
+   "st": 200
+  },
+  "zh/services/motorcycle-lifts/index.html": {
+   "url": "/zh/services/motorcycle-lifts/",
+   "sha256": "a7e55cd18a9843c4395953be9f7afd88942f59b5c26c4bc79c61dc6096c23ce0",
+   "st": 200
+  },
+  "services/wheel-alignment-equipment/index.html": {
+   "url": "/services/wheel-alignment-equipment/",
+   "sha256": "067a19591ab4d7b4b14e110578f9b0d37e2e6bf292239d29bd573382cfb5cc8b",
+   "st": 200
+  },
+  "ms/services/wheel-alignment-equipment/index.html": {
+   "url": "/ms/services/wheel-alignment-equipment/",
+   "sha256": "81b311b12263aadd5dfda51f38ca7c8f047749fb9c35fac95869892cbf7a9095",
+   "st": 200
+  },
+  "zh/services/wheel-alignment-equipment/index.html": {
+   "url": "/zh/services/wheel-alignment-equipment/",
+   "sha256": "410d137df5317af783d33f21a80977bd334a36c1a311fbacca307c6bf3a52e97",
+   "st": 200
+  },
+  "services/tyre-changers-wheel-balancers/index.html": {
+   "url": "/services/tyre-changers-wheel-balancers/",
+   "sha256": "5ab6124e1930c9554a382d6c8c246cbacbb04cbebf631bd44d8c48cdc33a7bd8",
+   "st": 200
+  },
+  "ms/services/tyre-changers-wheel-balancers/index.html": {
+   "url": "/ms/services/tyre-changers-wheel-balancers/",
+   "sha256": "a2d6fe0606c77309dd5a61f6a46b79c9fe6e95c6dd3e3c56e7884c023fe82a15",
+   "st": 200
+  },
+  "zh/services/tyre-changers-wheel-balancers/index.html": {
+   "url": "/zh/services/tyre-changers-wheel-balancers/",
+   "sha256": "4ac6f03323b1ca8ab11f6fb64c2490e43b5054c52c18fe95ede3e8e2bbbb9644",
+   "st": 200
+  },
+  "services/fluid-flushing-machines/index.html": {
+   "url": "/services/fluid-flushing-machines/",
+   "sha256": "8429ac84e238c1512ba2e78da2089bb39203fb6ec009906963a9ab9661359dae",
+   "st": 200
+  },
+  "ms/services/fluid-flushing-machines/index.html": {
+   "url": "/ms/services/fluid-flushing-machines/",
+   "sha256": "af83e2b961bb1298decd8ddfc208bc150b1c2d4ffc90836007bc8f7609aafbd3",
+   "st": 200
+  },
+  "zh/services/fluid-flushing-machines/index.html": {
+   "url": "/zh/services/fluid-flushing-machines/",
+   "sha256": "b4ef4927aefe8fd3e6feeee9a7e6deba864adce34a7ab8c39da864c7e6c59701",
+   "st": 200
+  },
+  "services/waste-oil-drainers/index.html": {
+   "url": "/services/waste-oil-drainers/",
+   "sha256": "bdb5086b954c2a20b9ec7dd18339008312c0713e7c87a836538c0671ac04e893",
+   "st": 200
+  },
+  "ms/services/waste-oil-drainers/index.html": {
+   "url": "/ms/services/waste-oil-drainers/",
+   "sha256": "91d86447cf33933effb4b1ddbc91f430193e5a4e52b2e7fb2a6f71c11dd74d81",
+   "st": 200
+  },
+  "zh/services/waste-oil-drainers/index.html": {
+   "url": "/zh/services/waste-oil-drainers/",
+   "sha256": "6669d9d76c5e4a23af7f09d5c3eb1d6eb3fd3a0c4fc605b7235729368f27ebe5",
+   "st": 200
+  },
+  "services/tool-sets-trolleys/index.html": {
+   "url": "/services/tool-sets-trolleys/",
+   "sha256": "3f0204cbb3628fe1e25a1e47f00c86c7dddac826089c56dca892ee1929065e43",
+   "st": 200
+  },
+  "ms/services/tool-sets-trolleys/index.html": {
+   "url": "/ms/services/tool-sets-trolleys/",
+   "sha256": "d41a8dfff1b5cc9947e92b50bd8be5bd83c6208e3388df647c4310d053f49bcf",
+   "st": 200
+  },
+  "zh/services/tool-sets-trolleys/index.html": {
+   "url": "/zh/services/tool-sets-trolleys/",
+   "sha256": "11ec20af300a8cae3a5b5406502563e91e277eb35af86465827ebf9f75a3b671",
+   "st": 200
+  },
+  "services/garage-equipment/index.html": {
+   "url": "/services/garage-equipment/",
+   "sha256": "5d1c27d311dea9e434f737dfa961ade090175623c61ffa94b358e5b98d8ae92f",
+   "st": 200
+  },
+  "ms/services/garage-equipment/index.html": {
+   "url": "/ms/services/garage-equipment/",
+   "sha256": "27756172c8086c478842814171d0820069c41c5fafd312957eba21c031e3af7c",
+   "st": 200
+  },
+  "zh/services/garage-equipment/index.html": {
+   "url": "/zh/services/garage-equipment/",
+   "sha256": "bfe2a3dccb4a938530d5606c78c20cb62e81d668824c9ca9822d138ea9866a3a",
+   "st": 200
+  },
+  "services/air-compressor-troubleshooting/index.html": {
+   "url": "/services/air-compressor-troubleshooting/",
+   "sha256": "59a96a262d14e90f3b64c5f1338179c81da00c4ec462f82a9c52b82316753556",
+   "st": 200
+  },
+  "ms/services/air-compressor-troubleshooting/index.html": {
+   "url": "/ms/services/air-compressor-troubleshooting/",
+   "sha256": "c825871178859bd8b0b8625cac9d91ca54f48bcf5470060e7d241b80c91d2031",
+   "st": 200
+  },
+  "zh/services/air-compressor-troubleshooting/index.html": {
+   "url": "/zh/services/air-compressor-troubleshooting/",
+   "sha256": "1a833f44e486c97baa29a88fe51185801a64f43750f38406df2d5052cefd7791",
+   "st": 200
+  },
+  "services/workshop-equipment-setup/index.html": {
+   "url": "/services/workshop-equipment-setup/",
+   "sha256": "a5a08292710be82d0f5973cc69e18a78b04e07d34be7693c4d8a04017139414c",
+   "st": 200
+  },
+  "ms/services/workshop-equipment-setup/index.html": {
+   "url": "/ms/services/workshop-equipment-setup/",
+   "sha256": "09b6375b833a6d3dd2d20f591fa22b994a4050e123964d60c73a2c0d439e4f88",
+   "st": 200
+  },
+  "zh/services/workshop-equipment-setup/index.html": {
+   "url": "/zh/services/workshop-equipment-setup/",
+   "sha256": "84ab6013bd2b9d1cc98b9990d0f2ec91c27ffcd48ee533d959ecef2cc14371ea",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "cf3227685872718572e33087cbd7b2867c5ab8306d61ce90fa8d7ff1543b83e7",
+   "st": 200
+  },
+  "ms/areas/index.html": {
+   "url": "/ms/areas/",
+   "sha256": "1b242fd0b395b08f6dacf2c01c9049ed761dabe8b9f37b2194d5aaa91be1c239",
+   "st": 200
+  },
+  "zh/areas/index.html": {
+   "url": "/zh/areas/",
+   "sha256": "b1afc7ad3ee16f2c352af33838e6b5472e42fa636dde3d2c41b9b6e3dff615d0",
+   "st": 200
+  },
+  "areas/permatang-tinggi/index.html": {
+   "url": "/areas/permatang-tinggi/",
+   "sha256": "a007f187830cc8e0195980f7c859551e79346957ecdd7ad55b1c372a3c90f45f",
+   "st": 200
+  },
+  "ms/areas/permatang-tinggi/index.html": {
+   "url": "/ms/areas/permatang-tinggi/",
+   "sha256": "c9275e8d4018e5cc7fab1213f22cf7328793e6c9f1babeb22caaa9c2ae026851",
+   "st": 200
+  },
+  "zh/areas/permatang-tinggi/index.html": {
+   "url": "/zh/areas/permatang-tinggi/",
+   "sha256": "2737d00b5fc8fc2f7e96f44e85dc49e351fb55772d932aaf456e0dca7f79ba12",
+   "st": 200
+  },
+  "areas/permatang-tinggi/car-lift/index.html": {
+   "url": "/areas/permatang-tinggi/car-lift/",
+   "sha256": "d7d5826a3c3bf93a66d37b98b8661c2b3e93ccdb709485e9ce2604e53556e14f",
+   "st": 200
+  },
+  "ms/areas/permatang-tinggi/car-lift/index.html": {
+   "url": "/ms/areas/permatang-tinggi/car-lift/",
+   "sha256": "26f7d3cd9ec5eb311a18c5737a9806913ba471c29c41a1d9d434df3ceca0ff3a",
+   "st": 200
+  },
+  "zh/areas/permatang-tinggi/car-lift/index.html": {
+   "url": "/zh/areas/permatang-tinggi/car-lift/",
+   "sha256": "f59ad387477b3eea32d6914275d212eb3f85038e5c26ab085049848d132a7605",
+   "st": 200
+  },
+  "areas/permatang-tinggi/scissor-lift/index.html": {
+   "url": "/areas/permatang-tinggi/scissor-lift/",
+   "sha256": "517034bc1096a9439e9cbb5c5c0597b30a3d54256ff444908bae8c507c8e4ae1",
+   "st": 200
+  },
+  "ms/areas/permatang-tinggi/scissor-lift/index.html": {
+   "url": "/ms/areas/permatang-tinggi/scissor-lift/",
+   "sha256": "316752f9a71e430b787df62ec0d07b758cfad6cabea9e426d2e1c5b80779c757",
+   "st": 200
+  },
+  "zh/areas/permatang-tinggi/scissor-lift/index.html": {
+   "url": "/zh/areas/permatang-tinggi/scissor-lift/",
+   "sha256": "a2482a4646fd84e3635b5c8d4d65fa652b0f97e4a6b12232393e577c7f0d8f59",
+   "st": 200
+  },
+  "areas/permatang-tinggi/workshop-equipment/index.html": {
+   "url": "/areas/permatang-tinggi/workshop-equipment/",
+   "sha256": "8abac7cf3857c318c42f8548d63593dde6a9fd80ea3329a76d4e963ccd513d62",
+   "st": 200
+  },
+  "ms/areas/permatang-tinggi/workshop-equipment/index.html": {
+   "url": "/ms/areas/permatang-tinggi/workshop-equipment/",
+   "sha256": "3ad07fdf101080accaf21eda1e0cb78c7ac01fa7732c4aff4695f7db260fdecd",
+   "st": 200
+  },
+  "zh/areas/permatang-tinggi/workshop-equipment/index.html": {
+   "url": "/zh/areas/permatang-tinggi/workshop-equipment/",
+   "sha256": "fbb2c3496ff008a830181454b0c0c1bb7a49c19bbff3088fa0154e995f2a82a1",
+   "st": 200
+  },
+  "areas/simpang-ampat/index.html": {
+   "url": "/areas/simpang-ampat/",
+   "sha256": "1e2b0c819abb1cb2abb091ae4befe821771d0ed35b0c232c3af83721ac4d7dfd",
+   "st": 200
+  },
+  "ms/areas/simpang-ampat/index.html": {
+   "url": "/ms/areas/simpang-ampat/",
+   "sha256": "61a959a2a6d0aab6a48f322250b5fb9349c4cf69d9e942d7840daa8ee034a322",
+   "st": 200
+  },
+  "zh/areas/simpang-ampat/index.html": {
+   "url": "/zh/areas/simpang-ampat/",
+   "sha256": "739ce428d5402245d3414040b877a74879c2954050ce31c75f3ebc4c7c3e926b",
+   "st": 200
+  },
+  "areas/simpang-ampat/car-lift/index.html": {
+   "url": "/areas/simpang-ampat/car-lift/",
+   "sha256": "3b1ca6145cd1af4b875cda91c8088c0c6b71b5da1828b54ca3fdaf073e17eaa4",
+   "st": 200
+  },
+  "ms/areas/simpang-ampat/car-lift/index.html": {
+   "url": "/ms/areas/simpang-ampat/car-lift/",
+   "sha256": "7cc3cfb6ecd425259bda4eb89b6e0547b72c4ea39413d0ae5a2f6d329ad8b263",
+   "st": 200
+  },
+  "zh/areas/simpang-ampat/car-lift/index.html": {
+   "url": "/zh/areas/simpang-ampat/car-lift/",
+   "sha256": "71461f8aaafec11f038f1cbcf0aee8bac63cca562bad3e2cc99d4ddf5d3ada86",
+   "st": 200
+  },
+  "areas/simpang-ampat/scissor-lift/index.html": {
+   "url": "/areas/simpang-ampat/scissor-lift/",
+   "sha256": "a2cb288967f37ad6d9565f730a253a0561ae7f4c020544fa429cfc4a67655763",
+   "st": 200
+  },
+  "ms/areas/simpang-ampat/scissor-lift/index.html": {
+   "url": "/ms/areas/simpang-ampat/scissor-lift/",
+   "sha256": "8318ee1cef67d8fd6d4515a2d9cfe7d3a15a735a2ff15f8f5521ef23d90594be",
+   "st": 200
+  },
+  "zh/areas/simpang-ampat/scissor-lift/index.html": {
+   "url": "/zh/areas/simpang-ampat/scissor-lift/",
+   "sha256": "334c3ce8dc86f8280c8dc3f817ab287d4a007cfae7b0c3499b23b80b5ff7720d",
+   "st": 200
+  },
+  "areas/simpang-ampat/workshop-equipment/index.html": {
+   "url": "/areas/simpang-ampat/workshop-equipment/",
+   "sha256": "ccba088563fe22e2b9efaca3c9b52b75a4d4b7b2f8103ef7840b6cde6ee32bbf",
+   "st": 200
+  },
+  "ms/areas/simpang-ampat/workshop-equipment/index.html": {
+   "url": "/ms/areas/simpang-ampat/workshop-equipment/",
+   "sha256": "10c00b83aa7ccbfee8d9ceffbd1e28869c016d73a222e42448ccc30678fd25c0",
+   "st": 200
+  },
+  "zh/areas/simpang-ampat/workshop-equipment/index.html": {
+   "url": "/zh/areas/simpang-ampat/workshop-equipment/",
+   "sha256": "a8a7c13efbce41ba18f201e0f89f33b8a2c2cb7b5f6d08e7a061ed3b915960b4",
+   "st": 200
+  },
+  "areas/alma/index.html": {
+   "url": "/areas/alma/",
+   "sha256": "17dbba957c5c84767c37da96645afcf15fc5f52820eebaf3a65ca2e266ddb415",
+   "st": 200
+  },
+  "ms/areas/alma/index.html": {
+   "url": "/ms/areas/alma/",
+   "sha256": "81c11098a9004d7c0325d0c4629e1f7f9f6a61c6230741b0ebac18fce1b705c1",
+   "st": 200
+  },
+  "zh/areas/alma/index.html": {
+   "url": "/zh/areas/alma/",
+   "sha256": "78344e1b6765518d53ee44306cf2d0eba942f376935fcf538c74be62cf3969be",
+   "st": 200
+  },
+  "areas/alma/car-lift/index.html": {
+   "url": "/areas/alma/car-lift/",
+   "sha256": "67cd06d82c4f27617765462436d1e825d557c5767a3f1967f4a53080599613bc",
+   "st": 200
+  },
+  "ms/areas/alma/car-lift/index.html": {
+   "url": "/ms/areas/alma/car-lift/",
+   "sha256": "efd47ddf81f4b61b7961692ec832ee20c37105a1c523e179a6e08af0143918db",
+   "st": 200
+  },
+  "zh/areas/alma/car-lift/index.html": {
+   "url": "/zh/areas/alma/car-lift/",
+   "sha256": "858b01ec7349700b2cce90765ec336b5b18600b983d61a30310a92879a197921",
+   "st": 200
+  },
+  "areas/alma/scissor-lift/index.html": {
+   "url": "/areas/alma/scissor-lift/",
+   "sha256": "34b1bb3bcf179e930fd4f849d3457c34af5d10376b4b018c957fcc61d4710eed",
+   "st": 200
+  },
+  "ms/areas/alma/scissor-lift/index.html": {
+   "url": "/ms/areas/alma/scissor-lift/",
+   "sha256": "d32f8c63bb1e386303b906ac73044cc4b55f55847430abdb41ed86f1ab941492",
+   "st": 200
+  },
+  "zh/areas/alma/scissor-lift/index.html": {
+   "url": "/zh/areas/alma/scissor-lift/",
+   "sha256": "dd6e88ce2509075c1264210a8a5254c70abd12e99dace4712aa7da67ebff1f60",
+   "st": 200
+  },
+  "areas/alma/workshop-equipment/index.html": {
+   "url": "/areas/alma/workshop-equipment/",
+   "sha256": "0b2d7c901c60ca6159d77faf4ca1f4d6b4d00c46b995cde081e59f027c7a1dfe",
+   "st": 200
+  },
+  "ms/areas/alma/workshop-equipment/index.html": {
+   "url": "/ms/areas/alma/workshop-equipment/",
+   "sha256": "41a28d37910569dd88e0c83201e4c685cc436fb4ef7cb382da1060c48dc360c4",
+   "st": 200
+  },
+  "zh/areas/alma/workshop-equipment/index.html": {
+   "url": "/zh/areas/alma/workshop-equipment/",
+   "sha256": "dffef46024fdd43f529ad8d9b05b518ff8aab387fc8cd3acda98244410091bbc",
+   "st": 200
+  },
+  "areas/bukit-minyak/index.html": {
+   "url": "/areas/bukit-minyak/",
+   "sha256": "d0f3b837823bd13db6fb5eb87d2251b0ed6de46673da88dc77d549c7e1b1a820",
+   "st": 200
+  },
+  "ms/areas/bukit-minyak/index.html": {
+   "url": "/ms/areas/bukit-minyak/",
+   "sha256": "0a714051a281bfba82e314d55e3c10e8d67b64a3ded9f820dab36af354ca5bf6",
+   "st": 200
+  },
+  "zh/areas/bukit-minyak/index.html": {
+   "url": "/zh/areas/bukit-minyak/",
+   "sha256": "e544a052bd77c01f84674e73ebe0832ab242d76e8cc4b896c35154dcbc69bb7a",
+   "st": 200
+  },
+  "areas/bukit-minyak/car-lift/index.html": {
+   "url": "/areas/bukit-minyak/car-lift/",
+   "sha256": "b47e9454c069313c2101f3b4266e53b190451a477119dc8257ec8378412df128",
+   "st": 200
+  },
+  "ms/areas/bukit-minyak/car-lift/index.html": {
+   "url": "/ms/areas/bukit-minyak/car-lift/",
+   "sha256": "8e47d1a8c63abf3f5abb75727e495bb058728f42af1916953b209462a85beece",
+   "st": 200
+  },
+  "zh/areas/bukit-minyak/car-lift/index.html": {
+   "url": "/zh/areas/bukit-minyak/car-lift/",
+   "sha256": "ad954610697860a26e8d6f8b94ec1a84e74b7d3b36fdcd728b1423ec9f4801fd",
+   "st": 200
+  },
+  "areas/bukit-minyak/scissor-lift/index.html": {
+   "url": "/areas/bukit-minyak/scissor-lift/",
+   "sha256": "18b0011bf63e663d576fac58f1c614ead5968f8f461f7163a48a1201a4e74eea",
+   "st": 200
+  },
+  "ms/areas/bukit-minyak/scissor-lift/index.html": {
+   "url": "/ms/areas/bukit-minyak/scissor-lift/",
+   "sha256": "9c9bd44b59ce325c4af88ea5d82c6f6f044c601e6e33213c6fde4a442bdacb9f",
+   "st": 200
+  },
+  "zh/areas/bukit-minyak/scissor-lift/index.html": {
+   "url": "/zh/areas/bukit-minyak/scissor-lift/",
+   "sha256": "422d6d308c1b843030bacfaa11a2cbbeb663b11af1c83df4e4a169ecfadca16e",
+   "st": 200
+  },
+  "areas/bukit-minyak/workshop-equipment/index.html": {
+   "url": "/areas/bukit-minyak/workshop-equipment/",
+   "sha256": "a8f752d3b9f7992689106b80a09a6ec1dccb5371f5533da003a18a75207f8816",
+   "st": 200
+  },
+  "ms/areas/bukit-minyak/workshop-equipment/index.html": {
+   "url": "/ms/areas/bukit-minyak/workshop-equipment/",
+   "sha256": "9cca0f75d6f9653090a32d3e273d7be3d7999f2dbcec5b5bfa9e65df30b15397",
+   "st": 200
+  },
+  "zh/areas/bukit-minyak/workshop-equipment/index.html": {
+   "url": "/zh/areas/bukit-minyak/workshop-equipment/",
+   "sha256": "a7889f61a409d7a1f2f5dfc50428d2cd0eb7c0af3c4ee3c4f2427108a3102ef9",
+   "st": 200
+  },
+  "areas/machang-bubok/index.html": {
+   "url": "/areas/machang-bubok/",
+   "sha256": "e18ffe6da7ef33361e18566673bc16018d5ecb3e7e643301905cdf72cd622043",
+   "st": 200
+  },
+  "ms/areas/machang-bubok/index.html": {
+   "url": "/ms/areas/machang-bubok/",
+   "sha256": "ca3ba5d8ca94d17b7f14348daa507ca16cd5ac96d6c55f71665e70c3ab8a79ab",
+   "st": 200
+  },
+  "zh/areas/machang-bubok/index.html": {
+   "url": "/zh/areas/machang-bubok/",
+   "sha256": "c9c9c7242612da9738264079b39e71bb240b37b5e16b0f8e3f2bf8f02fe43976",
+   "st": 200
+  },
+  "areas/machang-bubok/car-lift/index.html": {
+   "url": "/areas/machang-bubok/car-lift/",
+   "sha256": "ddce4dc38542e13243bbf1a26f4233ffbc84a02658f35eab027e8f1c05325ff9",
+   "st": 200
+  },
+  "ms/areas/machang-bubok/car-lift/index.html": {
+   "url": "/ms/areas/machang-bubok/car-lift/",
+   "sha256": "224f8c0bc09bce37441e69e3fa9485ac725a052df4f619d84d660b7a1e64ec77",
+   "st": 200
+  },
+  "zh/areas/machang-bubok/car-lift/index.html": {
+   "url": "/zh/areas/machang-bubok/car-lift/",
+   "sha256": "1b48ffcf4549343f223f9973d9c64d3f2ee881c1711f435068013f6f0e6d757d",
+   "st": 200
+  },
+  "areas/machang-bubok/scissor-lift/index.html": {
+   "url": "/areas/machang-bubok/scissor-lift/",
+   "sha256": "6299534d8ef426d4c5a0a8000a4018cc3de837c7129c0df6e0d2909a82c321fa",
+   "st": 200
+  },
+  "ms/areas/machang-bubok/scissor-lift/index.html": {
+   "url": "/ms/areas/machang-bubok/scissor-lift/",
+   "sha256": "21bf75c4f8ae74f291f1a4e1273cf86e65138edc60783fbde664220aaaaf37dd",
+   "st": 200
+  },
+  "zh/areas/machang-bubok/scissor-lift/index.html": {
+   "url": "/zh/areas/machang-bubok/scissor-lift/",
+   "sha256": "607ea190769fa594a2d5268da6af647b04885d0dc25448b22f769982b928a3a5",
+   "st": 200
+  },
+  "areas/machang-bubok/workshop-equipment/index.html": {
+   "url": "/areas/machang-bubok/workshop-equipment/",
+   "sha256": "e0c1ff58528009a05582fccfd528ffb236e4c3eb6286db017e41d4759cc4f0ab",
+   "st": 200
+  },
+  "ms/areas/machang-bubok/workshop-equipment/index.html": {
+   "url": "/ms/areas/machang-bubok/workshop-equipment/",
+   "sha256": "d307d236e3940858440a233a987fd0164385d546a326bab11856cc6eff37d267",
+   "st": 200
+  },
+  "zh/areas/machang-bubok/workshop-equipment/index.html": {
+   "url": "/zh/areas/machang-bubok/workshop-equipment/",
+   "sha256": "d7cddc4a77916382cce7f87dde0fd12285db1bb2ccfbadb550517b489e3d471b",
+   "st": 200
+  },
+  "areas/juru/index.html": {
+   "url": "/areas/juru/",
+   "sha256": "ff3f66b3e157e5a6513ab6a33f905eb828ce41b9aec0a58bcc9c36f07ba01da8",
+   "st": 200
+  },
+  "ms/areas/juru/index.html": {
+   "url": "/ms/areas/juru/",
+   "sha256": "289fbbc4d56b61f2aa0d354da1cad73ded6cf332be7cfa5bfb15edad4eaa588f",
+   "st": 200
+  },
+  "zh/areas/juru/index.html": {
+   "url": "/zh/areas/juru/",
+   "sha256": "66e5be22b0493bdb3ba3ba863a39983b5d97c300ef73dff70144f94d325cf874",
+   "st": 200
+  },
+  "areas/juru/car-lift/index.html": {
+   "url": "/areas/juru/car-lift/",
+   "sha256": "b14a1f542153eb9475181447cd420d704c20b6b55524c2c85891106287512512",
+   "st": 200
+  },
+  "ms/areas/juru/car-lift/index.html": {
+   "url": "/ms/areas/juru/car-lift/",
+   "sha256": "a280d53f9820d03d4bb8a5ed5c92cf498d7d8cab0a6ffd0f7ce377fda675adf9",
+   "st": 200
+  },
+  "zh/areas/juru/car-lift/index.html": {
+   "url": "/zh/areas/juru/car-lift/",
+   "sha256": "a3358299801e6b7e64856fe820550c93f77edb082748ff90d229230df2714a29",
+   "st": 200
+  },
+  "areas/juru/scissor-lift/index.html": {
+   "url": "/areas/juru/scissor-lift/",
+   "sha256": "9f6d3871cc72a5523ea5c5c11869ded3faece1cc28257f26015f6c0d2637f313",
+   "st": 200
+  },
+  "ms/areas/juru/scissor-lift/index.html": {
+   "url": "/ms/areas/juru/scissor-lift/",
+   "sha256": "62ee758b8c8ef79c8dfc553c60b155dba59a9abdb429df914267d12623bbf129",
+   "st": 200
+  },
+  "zh/areas/juru/scissor-lift/index.html": {
+   "url": "/zh/areas/juru/scissor-lift/",
+   "sha256": "688a1cf30737813da17033524d4c82dad22d96b4a60192eb93a84d96c5fd5844",
+   "st": 200
+  },
+  "areas/juru/workshop-equipment/index.html": {
+   "url": "/areas/juru/workshop-equipment/",
+   "sha256": "6390ac62c5b670bc32154e0f6658e888b4902f1d8e508579605340a1f40683b7",
+   "st": 200
+  },
+  "ms/areas/juru/workshop-equipment/index.html": {
+   "url": "/ms/areas/juru/workshop-equipment/",
+   "sha256": "f72443c7e982dbd70bf148a4e98f374fbdde1918997c2cb4bef45fd6a59d6c7e",
+   "st": 200
+  },
+  "zh/areas/juru/workshop-equipment/index.html": {
+   "url": "/zh/areas/juru/workshop-equipment/",
+   "sha256": "003ba940c04159af549d2820b8410ee6ae6b3e8876fb4341aeebbc7f71b3e2fb",
+   "st": 200
+  },
+  "areas/bukit-mertajam/index.html": {
+   "url": "/areas/bukit-mertajam/",
+   "sha256": "7843ff29d1de5d8d0b623556b90d89dfe671188dd6ba339b758425ef295725f6",
+   "st": 200
+  },
+  "ms/areas/bukit-mertajam/index.html": {
+   "url": "/ms/areas/bukit-mertajam/",
+   "sha256": "69f7c19efaaee14d59bb514d6597fa2348ef0ca291a9ca374487e463282e471c",
+   "st": 200
+  },
+  "zh/areas/bukit-mertajam/index.html": {
+   "url": "/zh/areas/bukit-mertajam/",
+   "sha256": "a3bbb255cf48cf46a50dbdaed2f923298f3bf54f0ca8040bb988dd717b484abd",
+   "st": 200
+  },
+  "areas/bukit-mertajam/car-lift/index.html": {
+   "url": "/areas/bukit-mertajam/car-lift/",
+   "sha256": "1b437e81aa7e995a72380ebfff1dbd1a49142c391becca5363599701e6233653",
+   "st": 200
+  },
+  "ms/areas/bukit-mertajam/car-lift/index.html": {
+   "url": "/ms/areas/bukit-mertajam/car-lift/",
+   "sha256": "6fd75c710ecc978f895ff914a213bb77b3ed0e74234ddfa6afb47c810ead426e",
+   "st": 200
+  },
+  "zh/areas/bukit-mertajam/car-lift/index.html": {
+   "url": "/zh/areas/bukit-mertajam/car-lift/",
+   "sha256": "1bd8ddbe9aea76f989678b136af51c4b8c0761b0a11d6c148fb99d5cb3226529",
+   "st": 200
+  },
+  "areas/bukit-mertajam/scissor-lift/index.html": {
+   "url": "/areas/bukit-mertajam/scissor-lift/",
+   "sha256": "f4354b1e48631780c0c9dd5102b12520db9acf90f0f0c302e555a4bc8c12b999",
+   "st": 200
+  },
+  "ms/areas/bukit-mertajam/scissor-lift/index.html": {
+   "url": "/ms/areas/bukit-mertajam/scissor-lift/",
+   "sha256": "ddd07ae9c16b6140e521005138d0c35895e1497c9406ee8649502bd7f2deecc4",
+   "st": 200
+  },
+  "zh/areas/bukit-mertajam/scissor-lift/index.html": {
+   "url": "/zh/areas/bukit-mertajam/scissor-lift/",
+   "sha256": "28069dabf62fdd5e73723924761dae11aebfa994035a440c4b49675ee9987b95",
+   "st": 200
+  },
+  "areas/bukit-mertajam/workshop-equipment/index.html": {
+   "url": "/areas/bukit-mertajam/workshop-equipment/",
+   "sha256": "ae38ad8e3456a4da891487fd63f8044b3b93ef6742aaebaeadb2e476d3cdf16e",
+   "st": 200
+  },
+  "ms/areas/bukit-mertajam/workshop-equipment/index.html": {
+   "url": "/ms/areas/bukit-mertajam/workshop-equipment/",
+   "sha256": "d8d9724370afca0c79aeb36603844eb71d3666c94786afa91da8c3d5a7f5c63e",
+   "st": 200
+  },
+  "zh/areas/bukit-mertajam/workshop-equipment/index.html": {
+   "url": "/zh/areas/bukit-mertajam/workshop-equipment/",
+   "sha256": "d0566c0767c969b18a972b4511e55617855e889c4d5d1408a63cfbcc90e958a7",
+   "st": 200
+  },
+  "areas/batu-kawan/index.html": {
+   "url": "/areas/batu-kawan/",
+   "sha256": "df6e290522f73a86483c21e16f1e0fa7543e54d99f87223b400f55091a68609a",
+   "st": 200
+  },
+  "ms/areas/batu-kawan/index.html": {
+   "url": "/ms/areas/batu-kawan/",
+   "sha256": "9fc819f71066e2e763819d555f07146c7255e075a5cf31943895cb12a0ac58a6",
+   "st": 200
+  },
+  "zh/areas/batu-kawan/index.html": {
+   "url": "/zh/areas/batu-kawan/",
+   "sha256": "29f052b8b2e718bf3e14ab60c2ef44f5cf6c2fdc15838fd54e3c3077247613c9",
+   "st": 200
+  },
+  "areas/batu-kawan/car-lift/index.html": {
+   "url": "/areas/batu-kawan/car-lift/",
+   "sha256": "e3c419ef3570890485c7a8033283a9fe61bfd03e53b8ba270f9b1257171201bf",
+   "st": 200
+  },
+  "ms/areas/batu-kawan/car-lift/index.html": {
+   "url": "/ms/areas/batu-kawan/car-lift/",
+   "sha256": "fbc01df6b2d7c5f184162301547b7fbef56f14f4b1aeedaad9c9d2cae1c41e65",
+   "st": 200
+  },
+  "zh/areas/batu-kawan/car-lift/index.html": {
+   "url": "/zh/areas/batu-kawan/car-lift/",
+   "sha256": "90fae75d612a75ff2ac97125aff29b4d397495f6c674d18deb3e8305db870a9f",
+   "st": 200
+  },
+  "areas/batu-kawan/scissor-lift/index.html": {
+   "url": "/areas/batu-kawan/scissor-lift/",
+   "sha256": "65c083cd11a895341d8d70a61bac4aa3eb8af9a2599de3eedd87b06269c2a196",
+   "st": 200
+  },
+  "ms/areas/batu-kawan/scissor-lift/index.html": {
+   "url": "/ms/areas/batu-kawan/scissor-lift/",
+   "sha256": "34d09e68ca8ca6d91279b387b3121e2f8e7010b645dfc3dc5a9300c4cbf2f4d6",
+   "st": 200
+  },
+  "zh/areas/batu-kawan/scissor-lift/index.html": {
+   "url": "/zh/areas/batu-kawan/scissor-lift/",
+   "sha256": "ef807f61a29e4458b39a7d0d5b82f190bb23350da025b517d4f5bf057756b50e",
+   "st": 200
+  },
+  "areas/batu-kawan/workshop-equipment/index.html": {
+   "url": "/areas/batu-kawan/workshop-equipment/",
+   "sha256": "9587c929627c869be8c08a0118c87e84d3968fa20f0a1f455d2af857c78a50ef",
+   "st": 200
+  },
+  "ms/areas/batu-kawan/workshop-equipment/index.html": {
+   "url": "/ms/areas/batu-kawan/workshop-equipment/",
+   "sha256": "d0688767c12a00f8c3d2d2849f3d832da7536e7552a66782eab954e00b6b698d",
+   "st": 200
+  },
+  "zh/areas/batu-kawan/workshop-equipment/index.html": {
+   "url": "/zh/areas/batu-kawan/workshop-equipment/",
+   "sha256": "08d9328de71f63dc32df40ec101439b6f4f987d7c2087c3169797b55a4ea8299",
+   "st": 200
+  },
+  "areas/valdor/index.html": {
+   "url": "/areas/valdor/",
+   "sha256": "a8ab0c426abf086a7fb6ee62ac90eb0a0413aa61643bcbf884d157c8680e0359",
+   "st": 200
+  },
+  "ms/areas/valdor/index.html": {
+   "url": "/ms/areas/valdor/",
+   "sha256": "0061216aa06e009646604a9e44e05a2675b9a5966bd0c49c6fedffd219ec79e2",
+   "st": 200
+  },
+  "zh/areas/valdor/index.html": {
+   "url": "/zh/areas/valdor/",
+   "sha256": "b9c3866a8c1804fb3df8a5cced1d868ec0b2ca9a96762ea3f0b258fdc3ffa7c1",
+   "st": 200
+  },
+  "areas/valdor/car-lift/index.html": {
+   "url": "/areas/valdor/car-lift/",
+   "sha256": "8d0293ee47454b77411d491d38b2dcbb37ea453cdaf703b03b8793f52fd7664e",
+   "st": 200
+  },
+  "ms/areas/valdor/car-lift/index.html": {
+   "url": "/ms/areas/valdor/car-lift/",
+   "sha256": "58ca739d6c1c9c0c34f17495ec00b5567489844724f7ca86c0ceb78159aa1539",
+   "st": 200
+  },
+  "zh/areas/valdor/car-lift/index.html": {
+   "url": "/zh/areas/valdor/car-lift/",
+   "sha256": "bfb91960158b068a0656fac393894d978a41a0c3423f8624ea8d9382c61fa032",
+   "st": 200
+  },
+  "areas/valdor/scissor-lift/index.html": {
+   "url": "/areas/valdor/scissor-lift/",
+   "sha256": "c9b86d4080635841cb112821a8873eb750c3e6c8e77029ca8d82f1a9b58dfed3",
+   "st": 200
+  },
+  "ms/areas/valdor/scissor-lift/index.html": {
+   "url": "/ms/areas/valdor/scissor-lift/",
+   "sha256": "885f4ed9b8bcddf69e4bae23d9ba97338ce2f272cc981bf2597868013845b6a3",
+   "st": 200
+  },
+  "zh/areas/valdor/scissor-lift/index.html": {
+   "url": "/zh/areas/valdor/scissor-lift/",
+   "sha256": "e0e13ba25d3b62142ad6f7f3b15a3c5138f72feb213f016795de9a286d5c177e",
+   "st": 200
+  },
+  "areas/valdor/workshop-equipment/index.html": {
+   "url": "/areas/valdor/workshop-equipment/",
+   "sha256": "73cc2d940b9258f1e66d2afdb1623b8941652ed9eab3162ccd00bdc4e5c073c2",
+   "st": 200
+  },
+  "ms/areas/valdor/workshop-equipment/index.html": {
+   "url": "/ms/areas/valdor/workshop-equipment/",
+   "sha256": "e6ba322fa09094810b18abf826de8d7ae8767f6c1ac9324210a7ae299cd83555",
+   "st": 200
+  },
+  "zh/areas/valdor/workshop-equipment/index.html": {
+   "url": "/zh/areas/valdor/workshop-equipment/",
+   "sha256": "15bc97506a0239538d932a35a16b9db6fe0ae0d9bbf7bc3c1942d136edcf01e7",
+   "st": 200
+  },
+  "areas/bandar-cassia/index.html": {
+   "url": "/areas/bandar-cassia/",
+   "sha256": "40e15da4f748d2fb274d0bb1eb9fce42e1dff6f95fa820132d7ce931d674e797",
+   "st": 200
+  },
+  "ms/areas/bandar-cassia/index.html": {
+   "url": "/ms/areas/bandar-cassia/",
+   "sha256": "6ddab5db9b6e2a1b84f1569da3b712510154f1ce78b9a02bf80e100157d3883f",
+   "st": 200
+  },
+  "zh/areas/bandar-cassia/index.html": {
+   "url": "/zh/areas/bandar-cassia/",
+   "sha256": "9095ca077b033c02c7082c17ce5b988644d6f76e4c4367e2c084704142001bae",
+   "st": 200
+  },
+  "areas/bandar-cassia/car-lift/index.html": {
+   "url": "/areas/bandar-cassia/car-lift/",
+   "sha256": "553cea0273a63f5842e0e01606b9cc122b6a5d10631d79bc328f5a54ae392f73",
+   "st": 200
+  },
+  "ms/areas/bandar-cassia/car-lift/index.html": {
+   "url": "/ms/areas/bandar-cassia/car-lift/",
+   "sha256": "01f6821b7443ce4236c91fa0d3537c335a85a3d4072cc4c1ae609689e3e68a9a",
+   "st": 200
+  },
+  "zh/areas/bandar-cassia/car-lift/index.html": {
+   "url": "/zh/areas/bandar-cassia/car-lift/",
+   "sha256": "224c04a979b64cf392dbbef040c13d2b730c4112ff992f4018ade391e5e2fe33",
+   "st": 200
+  },
+  "areas/bandar-cassia/scissor-lift/index.html": {
+   "url": "/areas/bandar-cassia/scissor-lift/",
+   "sha256": "2c0a300f62561f85f4a035df6e65d5a5612aa403991e563ccf71f0bad48852cc",
+   "st": 200
+  },
+  "ms/areas/bandar-cassia/scissor-lift/index.html": {
+   "url": "/ms/areas/bandar-cassia/scissor-lift/",
+   "sha256": "7dc781ff4c070a2a5b9b4bda3e039491ff2e524f65008a5b16268834447d4db6",
+   "st": 200
+  },
+  "zh/areas/bandar-cassia/scissor-lift/index.html": {
+   "url": "/zh/areas/bandar-cassia/scissor-lift/",
+   "sha256": "d5c4bca200ed100ebaae247a2470b3374839ca82b71c53f724fdaad1e93671aa",
+   "st": 200
+  },
+  "areas/bandar-cassia/workshop-equipment/index.html": {
+   "url": "/areas/bandar-cassia/workshop-equipment/",
+   "sha256": "c99b0370a90f0e8ee9965cf17655afdad4dae84803cb3fdbcae77eb209b6f36b",
+   "st": 200
+  },
+  "ms/areas/bandar-cassia/workshop-equipment/index.html": {
+   "url": "/ms/areas/bandar-cassia/workshop-equipment/",
+   "sha256": "11662f6507a878327182e982168f4c5337bf0acdaf52652724144ea584b0eaea",
+   "st": 200
+  },
+  "zh/areas/bandar-cassia/workshop-equipment/index.html": {
+   "url": "/zh/areas/bandar-cassia/workshop-equipment/",
+   "sha256": "26197ea8332a9c7772e1f0c17e7f144b7e2a96a58984a9c63766ba694f3c1a24",
+   "st": 200
+  },
+  "areas/bandar-baru-perda/index.html": {
+   "url": "/areas/bandar-baru-perda/",
+   "sha256": "547286849ed26273ab18915d181f41164f4361a4a8c66f21135379d868b61c32",
+   "st": 200
+  },
+  "ms/areas/bandar-baru-perda/index.html": {
+   "url": "/ms/areas/bandar-baru-perda/",
+   "sha256": "0fb16560c0fa2c6401690c6f948991bea48971c36306ce4e310de3813f95a89e",
+   "st": 200
+  },
+  "zh/areas/bandar-baru-perda/index.html": {
+   "url": "/zh/areas/bandar-baru-perda/",
+   "sha256": "cf747e9159e1bf286cd711f53962162745d9766812232315a8b1bda4cf570ba4",
+   "st": 200
+  },
+  "areas/bandar-baru-perda/car-lift/index.html": {
+   "url": "/areas/bandar-baru-perda/car-lift/",
+   "sha256": "2b46e0358594042ad3e7c7ee87b501e384176288c35d9ea83912c787112c93d7",
+   "st": 200
+  },
+  "ms/areas/bandar-baru-perda/car-lift/index.html": {
+   "url": "/ms/areas/bandar-baru-perda/car-lift/",
+   "sha256": "d37503738bde3f159a87a00aa9c13c0978cdf272274e7f38b4c3d29e06f910e8",
+   "st": 200
+  },
+  "zh/areas/bandar-baru-perda/car-lift/index.html": {
+   "url": "/zh/areas/bandar-baru-perda/car-lift/",
+   "sha256": "9a98082e2238173fa553e093c6081068c49280f3169aad80b5697570a3fa94a3",
+   "st": 200
+  },
+  "areas/bandar-baru-perda/scissor-lift/index.html": {
+   "url": "/areas/bandar-baru-perda/scissor-lift/",
+   "sha256": "083275f8004ac859400837089c0a7267662069a60c569c313c51dc6e997cd28a",
+   "st": 200
+  },
+  "ms/areas/bandar-baru-perda/scissor-lift/index.html": {
+   "url": "/ms/areas/bandar-baru-perda/scissor-lift/",
+   "sha256": "5e521cee75813f97a1b7f3e9197ab65998387e391631ee78553b76353d3fb9f0",
+   "st": 200
+  },
+  "zh/areas/bandar-baru-perda/scissor-lift/index.html": {
+   "url": "/zh/areas/bandar-baru-perda/scissor-lift/",
+   "sha256": "4f52c7b3d9011f3a3216df98ee9e8c65bd6d79028f897c12ea5044c1b823e6ec",
+   "st": 200
+  },
+  "areas/bandar-baru-perda/workshop-equipment/index.html": {
+   "url": "/areas/bandar-baru-perda/workshop-equipment/",
+   "sha256": "b23fdd77b4c53ba6bd0c52bec665cf760a960878130c119065c2a644aa1b4a08",
+   "st": 200
+  },
+  "ms/areas/bandar-baru-perda/workshop-equipment/index.html": {
+   "url": "/ms/areas/bandar-baru-perda/workshop-equipment/",
+   "sha256": "22b7b3f94a5d16e324bed10d40c8ced44ce27ddb73ab33498e43010a0690a46d",
+   "st": 200
+  },
+  "zh/areas/bandar-baru-perda/workshop-equipment/index.html": {
+   "url": "/zh/areas/bandar-baru-perda/workshop-equipment/",
+   "sha256": "bd073eb0b32e2e320e456bda89b810b9dcf3342222e3bbf51d3b0aadabd003f8",
+   "st": 200
+  },
+  "areas/sungai-bakap/index.html": {
+   "url": "/areas/sungai-bakap/",
+   "sha256": "ee0383766ae9b7258b51d0e15071f3995f699193e393dd4874dfdc753229b8d9",
+   "st": 200
+  },
+  "ms/areas/sungai-bakap/index.html": {
+   "url": "/ms/areas/sungai-bakap/",
+   "sha256": "4a69664d6a9bf4c4c1bdf3a47547553f1b704f6a18c3732ee50f3044da90b663",
+   "st": 200
+  },
+  "zh/areas/sungai-bakap/index.html": {
+   "url": "/zh/areas/sungai-bakap/",
+   "sha256": "1c5ed0d71286b7f35ff1b7063b6da663daf2a7341a0b52fec68f5454bae91e4d",
+   "st": 200
+  },
+  "areas/sungai-bakap/car-lift/index.html": {
+   "url": "/areas/sungai-bakap/car-lift/",
+   "sha256": "ba7b3a2f356c22eafba9303ebccfca4b048fcb52ca577aee095623377e1d54df",
+   "st": 200
+  },
+  "ms/areas/sungai-bakap/car-lift/index.html": {
+   "url": "/ms/areas/sungai-bakap/car-lift/",
+   "sha256": "d3bbfbce83d556d6b1eafb5a343b2bca8bdad7e2ea687c5599da1b10f311434f",
+   "st": 200
+  },
+  "zh/areas/sungai-bakap/car-lift/index.html": {
+   "url": "/zh/areas/sungai-bakap/car-lift/",
+   "sha256": "8f374798d865218c83a7a8091d902bd74385f35d242338811986b2b5779be06a",
+   "st": 200
+  },
+  "areas/sungai-bakap/scissor-lift/index.html": {
+   "url": "/areas/sungai-bakap/scissor-lift/",
+   "sha256": "99ec8bf4fbe15cef752b1b81baa19d15c8c9cb3642e567da5dd215aff42324fd",
+   "st": 200
+  },
+  "ms/areas/sungai-bakap/scissor-lift/index.html": {
+   "url": "/ms/areas/sungai-bakap/scissor-lift/",
+   "sha256": "a0d8568e20c303d7f1e201e99c40557e81c11c4ad7ceed94b20248196c87dc70",
+   "st": 200
+  },
+  "zh/areas/sungai-bakap/scissor-lift/index.html": {
+   "url": "/zh/areas/sungai-bakap/scissor-lift/",
+   "sha256": "e79889c6841681303c570ce2da9e5756cc2b6043be2457102399d01dc58e1162",
+   "st": 200
+  },
+  "areas/sungai-bakap/workshop-equipment/index.html": {
+   "url": "/areas/sungai-bakap/workshop-equipment/",
+   "sha256": "2faba3a513b426ad1d5e2d51cc0ee31e8fc03d894159de93feb1d150904ad2a0",
+   "st": 200
+  },
+  "ms/areas/sungai-bakap/workshop-equipment/index.html": {
+   "url": "/ms/areas/sungai-bakap/workshop-equipment/",
+   "sha256": "0d999f4cc63aefc93d386870fbce6e58f2b8e32b0f38b46e110004d3a495d1d1",
+   "st": 200
+  },
+  "zh/areas/sungai-bakap/workshop-equipment/index.html": {
+   "url": "/zh/areas/sungai-bakap/workshop-equipment/",
+   "sha256": "6815188fd5c5dfa60e1f80df38a1b6f397dab53d4ddb750cf843ebe4dc425456",
+   "st": 200
+  },
+  "areas/penanti/index.html": {
+   "url": "/areas/penanti/",
+   "sha256": "fd8ef888c76ac94d69c1e9c3a9594c6eb6892eec394140c4385747cedf0242bd",
+   "st": 200
+  },
+  "ms/areas/penanti/index.html": {
+   "url": "/ms/areas/penanti/",
+   "sha256": "29d4e5b7d6286254fd1ab2bc0f67a723122703889f23290e5b30517d8548c0f0",
+   "st": 200
+  },
+  "zh/areas/penanti/index.html": {
+   "url": "/zh/areas/penanti/",
+   "sha256": "ff37f12668e0770d2760285a734ecb7a50932c746160a79052509de4b8f2f0f9",
+   "st": 200
+  },
+  "areas/sungai-jawi/index.html": {
+   "url": "/areas/sungai-jawi/",
+   "sha256": "5f2acdfcee0c5e42cc54d00f9b08a9bda033941b593f39fcc5b246ee6177af16",
+   "st": 200
+  },
+  "ms/areas/sungai-jawi/index.html": {
+   "url": "/ms/areas/sungai-jawi/",
+   "sha256": "70fa88e78fce01d03e7dc37674b2e1bfb49818adbfdce8f6300bdd9bf92e27d1",
+   "st": 200
+  },
+  "zh/areas/sungai-jawi/index.html": {
+   "url": "/zh/areas/sungai-jawi/",
+   "sha256": "ccdb903a15eb0a8b968738a74c45ae50e6f2b7bf069e352b8280cb9bb8120592",
+   "st": 200
+  },
+  "areas/seberang-jaya/index.html": {
+   "url": "/areas/seberang-jaya/",
+   "sha256": "b681e1203ed44dc0169ee24ddbda3c918d7349b26850c25086df6931932510c3",
+   "st": 200
+  },
+  "ms/areas/seberang-jaya/index.html": {
+   "url": "/ms/areas/seberang-jaya/",
+   "sha256": "8e35ea0486b51269c91a397b76bd4d1dd23329b2ed2cc6c989c8e76f6467018d",
+   "st": 200
+  },
+  "zh/areas/seberang-jaya/index.html": {
+   "url": "/zh/areas/seberang-jaya/",
+   "sha256": "54ae1b9cef2a261c0da07fd4d6701202b0cb039ec20339694d5a1b702ceeedb4",
+   "st": 200
+  },
+  "areas/perai/index.html": {
+   "url": "/areas/perai/",
+   "sha256": "3bd0a24ac4c2459d7011276545fb6de24c1bcff845ca04df1d813be58fc6dc27",
+   "st": 200
+  },
+  "ms/areas/perai/index.html": {
+   "url": "/ms/areas/perai/",
+   "sha256": "5e9d322e5a33e81a4ff8d3e4faa0289948af3c8af4c87c55a5033783904104f5",
+   "st": 200
+  },
+  "zh/areas/perai/index.html": {
+   "url": "/zh/areas/perai/",
+   "sha256": "7a5767abb23823b10c7efec76f41f1599b29246865a9c45fb48d544e8f359c06",
+   "st": 200
+  },
+  "areas/permatang-pauh/index.html": {
+   "url": "/areas/permatang-pauh/",
+   "sha256": "fe915a964fbad08b9b66ca4c4194095106cf5b6d8257350ed36450d8c11edc39",
+   "st": 200
+  },
+  "ms/areas/permatang-pauh/index.html": {
+   "url": "/ms/areas/permatang-pauh/",
+   "sha256": "536303fd2f6dbfca0a73adc48eeecb4a2d8d7c941f1bbac1bade8b90ed9a8e87",
+   "st": 200
+  },
+  "zh/areas/permatang-pauh/index.html": {
+   "url": "/zh/areas/permatang-pauh/",
+   "sha256": "48c2e6e3ea9a83e13b37a73ab997fbe9392e511e67429f7f1ec72ee14f6af29e",
+   "st": 200
+  },
+  "areas/nibong-tebal/index.html": {
+   "url": "/areas/nibong-tebal/",
+   "sha256": "7213e483b69b12545990095a9522a048040571c03c7194b24fb9b25fdca6ec5f",
+   "st": 200
+  },
+  "ms/areas/nibong-tebal/index.html": {
+   "url": "/ms/areas/nibong-tebal/",
+   "sha256": "1a128cfa3660d59085277be7d429790ebb55f51374e11b0a9ef0b7dbe438b577",
+   "st": 200
+  },
+  "zh/areas/nibong-tebal/index.html": {
+   "url": "/zh/areas/nibong-tebal/",
+   "sha256": "5e0bcc8a355840ed138bb2bfee1604b2a87f6575ed7312ec0497370aa73ed8cd",
+   "st": 200
+  },
+  "areas/butterworth/index.html": {
+   "url": "/areas/butterworth/",
+   "sha256": "5df98780ba5fd689ca79a4b7921a6dff956779bfcebf19fe8b96e386c6550a7e",
+   "st": 200
+  },
+  "ms/areas/butterworth/index.html": {
+   "url": "/ms/areas/butterworth/",
+   "sha256": "1bcc7140fb5bdb504260f8319c35df82f859a07fe0a19b3a5811a4abde3a8942",
+   "st": 200
+  },
+  "zh/areas/butterworth/index.html": {
+   "url": "/zh/areas/butterworth/",
+   "sha256": "9e35651c6aaf97645f54ce23f3cd01a12e61b20a2a1d80c42e88cc83051fbfb7",
+   "st": 200
+  },
+  "areas/kulim/index.html": {
+   "url": "/areas/kulim/",
+   "sha256": "36323d29629bc94be82d7c7a00b8dcc3fa369bb6a95a99f99b5cdb2064514d14",
+   "st": 200
+  },
+  "ms/areas/kulim/index.html": {
+   "url": "/ms/areas/kulim/",
+   "sha256": "6a1394ebdce886154c24e04cd032447dff5ac81b23c7cdf1e61b5efda96fd90e",
+   "st": 200
+  },
+  "zh/areas/kulim/index.html": {
+   "url": "/zh/areas/kulim/",
+   "sha256": "3e63ed2077c9821bda4def5fec6a1ec8615373e02f4fb9c8b5ec9b346fd579cc",
+   "st": 200
+  },
+  "areas/tasek-gelugor/index.html": {
+   "url": "/areas/tasek-gelugor/",
+   "sha256": "953b323771b64b78132eda071873e70ad37c8dcd68977c9d35f47745be5808b2",
+   "st": 200
+  },
+  "ms/areas/tasek-gelugor/index.html": {
+   "url": "/ms/areas/tasek-gelugor/",
+   "sha256": "f46ff5d53c2a4138e98b8aeb4c42e9734a5bf5aafc839caac8ca0ed66d35dbb2",
+   "st": 200
+  },
+  "zh/areas/tasek-gelugor/index.html": {
+   "url": "/zh/areas/tasek-gelugor/",
+   "sha256": "c1788d424fbd2f62d385cf3014ef6edaf06611c69828a5e08442c246f43cb68d",
+   "st": 200
+  },
+  "installs/index.html": {
+   "url": "/installs/",
+   "sha256": "f3d239b26175c7e242e5477bd0928330d0c416e18467d3e98041de7800dd9aa6",
+   "st": 200
+  },
+  "ms/installs/index.html": {
+   "url": "/ms/installs/",
+   "sha256": "d93aed63d40e47be4f3f39ca854fca76eedea357bfdac68efaff69bb761d759c",
+   "st": 200
+  },
+  "zh/installs/index.html": {
+   "url": "/zh/installs/",
+   "sha256": "e327478cfb65c46540a9fd44a2322eb6c5d1a218925c20f12a928daf8e394080",
+   "st": 200
+  },
+  "installs/clear-floor-two-post-lift/index.html": {
+   "url": "/installs/clear-floor-two-post-lift/",
+   "sha256": "5f422742313ae393fd2a18206934856f28565f54fc805dabbab165802c4609f5",
+   "st": 200
+  },
+  "ms/installs/clear-floor-two-post-lift/index.html": {
+   "url": "/ms/installs/clear-floor-two-post-lift/",
+   "sha256": "eed7a61ab7b7c65b168c3d753923f4cc7a2d1be777347e8d311c07612e41c5e7",
+   "st": 200
+  },
+  "zh/installs/clear-floor-two-post-lift/index.html": {
+   "url": "/zh/installs/clear-floor-two-post-lift/",
+   "sha256": "29c4faabaf5b02141157ce7642d6f1d25b211a6d1ce975276cdf1df5ba89811c",
+   "st": 200
+  },
+  "installs/two-post-lift-and-oil-drainer/index.html": {
+   "url": "/installs/two-post-lift-and-oil-drainer/",
+   "sha256": "93853e58dd2690d2e2330a664cee8f3ecc65c75832a069eeaa6b66a2ff7122fc",
+   "st": 200
+  },
+  "ms/installs/two-post-lift-and-oil-drainer/index.html": {
+   "url": "/ms/installs/two-post-lift-and-oil-drainer/",
+   "sha256": "331cbc9cab8fd3ef160ae6a92969434ff76310ef92c199f8d5dd85e6bdcd81a4",
+   "st": 200
+  },
+  "zh/installs/two-post-lift-and-oil-drainer/index.html": {
+   "url": "/zh/installs/two-post-lift-and-oil-drainer/",
+   "sha256": "3a805fca48f6cc2864bb9cc515a59f290c29252806f124a4a98e65802770154d",
+   "st": 200
+  },
+  "installs/mid-rise-scissor-lift-fluid-machines/index.html": {
+   "url": "/installs/mid-rise-scissor-lift-fluid-machines/",
+   "sha256": "ced69a100bac3bec2331ed14a0014d09f85cb83e06ce6138609bd49f35cc6a5a",
+   "st": 200
+  },
+  "ms/installs/mid-rise-scissor-lift-fluid-machines/index.html": {
+   "url": "/ms/installs/mid-rise-scissor-lift-fluid-machines/",
+   "sha256": "ce63bf1c2d843c151c973896cda101707945b0828eb01f8126fd32d06480c5bc",
+   "st": 200
+  },
+  "zh/installs/mid-rise-scissor-lift-fluid-machines/index.html": {
+   "url": "/zh/installs/mid-rise-scissor-lift-fluid-machines/",
+   "sha256": "532b2b40459ce27f165ebc62ac987479e407f3f5096fa92aa237594af1fc2201",
+   "st": 200
+  },
+  "installs/ultra-thin-scissor-lift/index.html": {
+   "url": "/installs/ultra-thin-scissor-lift/",
+   "sha256": "82611b46487a63edf06ff0f56c2232092db8ede61c608cb88df6227ad385e0d2",
+   "st": 200
+  },
+  "ms/installs/ultra-thin-scissor-lift/index.html": {
+   "url": "/ms/installs/ultra-thin-scissor-lift/",
+   "sha256": "1540db85c0ae0e883821975715cff73f2fd503a5290d9292cdf2b21b313e421a",
+   "st": 200
+  },
+  "zh/installs/ultra-thin-scissor-lift/index.html": {
+   "url": "/zh/installs/ultra-thin-scissor-lift/",
+   "sha256": "1e50cc30966de12072a074ece697016f5f3de1c7cb34a079d517673eea164f36",
+   "st": 200
+  },
+  "installs/alignment-bay-tyre-machines/index.html": {
+   "url": "/installs/alignment-bay-tyre-machines/",
+   "sha256": "2ecff3d5bf2d8ba438b2ced4d72898b28bf20b83e809ae48205349d65316f778",
+   "st": 200
+  },
+  "ms/installs/alignment-bay-tyre-machines/index.html": {
+   "url": "/ms/installs/alignment-bay-tyre-machines/",
+   "sha256": "70466aa6e27157bdcba13405766f605c664dc111a0e73d08c07ae8478034a095",
+   "st": 200
+  },
+  "zh/installs/alignment-bay-tyre-machines/index.html": {
+   "url": "/zh/installs/alignment-bay-tyre-machines/",
+   "sha256": "5b67efc8a00dcbd67d63f4bf3e18e52bf27328ab8192138b9d239fd0e569f29b",
+   "st": 200
+  },
+  "installs/two-post-lift-new-shed/index.html": {
+   "url": "/installs/two-post-lift-new-shed/",
+   "sha256": "8efa374a2cb7ab639b8ffae5ef1f1c1dba34614809a1d8d69b6db4bc67d24793",
+   "st": 200
+  },
+  "ms/installs/two-post-lift-new-shed/index.html": {
+   "url": "/ms/installs/two-post-lift-new-shed/",
+   "sha256": "3d12cd963d803790f17ed8d639323822db82c18718ffa37b05bded7fc8fe2f76",
+   "st": 200
+  },
+  "zh/installs/two-post-lift-new-shed/index.html": {
+   "url": "/zh/installs/two-post-lift-new-shed/",
+   "sha256": "b68ace15286474d3c0edc20728cecfbffce27c22723f18d8b42a2c62dfd12d06",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles/",
+   "sha256": "0455ae32cdfe43563012a05035af8e775df694511ae097181fe4adebb1107820",
+   "st": 200
+  },
+  "ms/articles/index.html": {
+   "url": "/ms/articles/",
+   "sha256": "9b249f994a3ca4c4fc22cb5a30e109ce7b49d80cf3b9926a9e24d6914f45e993",
+   "st": 200
+  },
+  "zh/articles/index.html": {
+   "url": "/zh/articles/",
+   "sha256": "0851526c89b1647402b3f7c0139db09561e926dc9a323fdce9e3255908b4e7a0",
+   "st": 200
+  },
+  "articles/base-plate-vs-clear-floor-two-post-lift/index.html": {
+   "url": "/articles/base-plate-vs-clear-floor-two-post-lift/",
+   "sha256": "211cfc5f04a304dbb8638abd9743a1be7f1dbeaea10d7f2c37f814d0988fc610",
+   "st": 200
+  },
+  "ms/articles/base-plate-vs-clear-floor-two-post-lift/index.html": {
+   "url": "/ms/articles/base-plate-vs-clear-floor-two-post-lift/",
+   "sha256": "1bfed2e0fb4326838841390dc6f94c17b027c86d46665ad18cf5b6e84ea023b4",
+   "st": 200
+  },
+  "zh/articles/base-plate-vs-clear-floor-two-post-lift/index.html": {
+   "url": "/zh/articles/base-plate-vs-clear-floor-two-post-lift/",
+   "sha256": "77c050c32b728b875e962e092252446daa815a967a9bf7b0df9cc05dadf833ed",
+   "st": 200
+  },
+  "articles/ultra-thin-vs-mid-rise-scissor-lift/index.html": {
+   "url": "/articles/ultra-thin-vs-mid-rise-scissor-lift/",
+   "sha256": "6931841b345a6cc10a8f28bc6e36823a19c0e66bbca0f6b764ba98d77d5d34df",
+   "st": 200
+  },
+  "ms/articles/ultra-thin-vs-mid-rise-scissor-lift/index.html": {
+   "url": "/ms/articles/ultra-thin-vs-mid-rise-scissor-lift/",
+   "sha256": "6e3830b6bddf7d1a116386b6c7ef3888624f6303ddb16fe4c9eb66aa6691217c",
+   "st": 200
+  },
+  "zh/articles/ultra-thin-vs-mid-rise-scissor-lift/index.html": {
+   "url": "/zh/articles/ultra-thin-vs-mid-rise-scissor-lift/",
+   "sha256": "e27c20182e4ba2a7874c0935dfac7363713577296acf757d2176b3089c705f71",
+   "st": 200
+  },
+  "articles/screw-air-compressor-alarm-first-checks/index.html": {
+   "url": "/articles/screw-air-compressor-alarm-first-checks/",
+   "sha256": "1e8c8be8d548717f1d9612daaa848d9c3cf4a146a75e26e6de105a3e2073cd26",
+   "st": 200
+  },
+  "ms/articles/screw-air-compressor-alarm-first-checks/index.html": {
+   "url": "/ms/articles/screw-air-compressor-alarm-first-checks/",
+   "sha256": "19964a5ac0cb010320b216225bfcc7b248d403ec13fea20d0cb1fb8446b4f4fc",
+   "st": 200
+  },
+  "zh/articles/screw-air-compressor-alarm-first-checks/index.html": {
+   "url": "/zh/articles/screw-air-compressor-alarm-first-checks/",
+   "sha256": "8a6d10ef9737b3259490d1c55ffc8148e62bf168c38950926742ec33f405c58f",
+   "st": 200
+  },
+  "about/index.html": {
+   "url": "/about/",
+   "sha256": "528fbd19667878e10a4ceda3afabc265a53e4987801eb3dcfe228f6d9b0b7db4",
+   "st": 200
+  },
+  "ms/about/index.html": {
+   "url": "/ms/about/",
+   "sha256": "610196c248c763f939d41b52e5a205129af83d37b13a15a254eea87212c148a3",
+   "st": 200
+  },
+  "zh/about/index.html": {
+   "url": "/zh/about/",
+   "sha256": "9ce3b16db044cc30f7e3371dfdbf3ead41e2d5fb03d224037221357871b0ab22",
+   "st": 200
+  },
+  "contact/index.html": {
+   "url": "/contact/",
+   "sha256": "dbb9a5a294e03493b6773639d0f648b0ae678c5141cfc37541140b208df28ab3",
+   "st": 200
+  },
+  "ms/contact/index.html": {
+   "url": "/ms/contact/",
+   "sha256": "90b47414bdc98437d638add410838cc15e62d321b12f425b9669caa226d8a1ec",
+   "st": 200
+  },
+  "zh/contact/index.html": {
+   "url": "/zh/contact/",
+   "sha256": "c06154857e20bf4fc1cb06e38b9fdd896be15e45a5a5a4c573aaad0c44837e2f",
+   "st": 200
+  },
+  "faq/index.html": {
+   "url": "/faq/",
+   "sha256": "7358e4cfafceb4516ff3d6cfbc63b58218c2864a9a6a5b9aa5dd111812338026",
+   "st": 200
+  },
+  "ms/faq/index.html": {
+   "url": "/ms/faq/",
+   "sha256": "8c94a0c26022e620c1b97058a8f06ed86e2cd5cc9dca8db087d5933dedd0ac16",
+   "st": 200
+  },
+  "zh/faq/index.html": {
+   "url": "/zh/faq/",
+   "sha256": "5563e6cd7ca8fb4b95ed0e63c96aaa3c8056bdd913242b1db4bbfc00f4da5301",
+   "st": 200
+  },
+  "privacy/index.html": {
+   "url": "/privacy/",
+   "sha256": "10da67b85136bbca7158f09ce1d2767ce724aeb43216410d99a5ccf089058577",
+   "st": 200
+  },
+  "ms/privacy/index.html": {
+   "url": "/ms/privacy/",
+   "sha256": "beb833b2311f9d49b8ef2cbff6dc6c05b050396d552c75536ac177ac583b93fc",
+   "st": 200
+  },
+  "zh/privacy/index.html": {
+   "url": "/zh/privacy/",
+   "sha256": "06027dd16fb4bdec8c7b9649abe29d8a1aab9b4513e88e5246decce0a79cbdc6",
+   "st": 200
+  },
+  "search/index.html": {
+   "url": "/search/",
+   "sha256": "d3cfdda86a8c980636a3ce07aa2801f9d391a006ee5a04e63612e903dd7cba2e",
+   "st": 200
+  },
+  "ms/search/index.html": {
+   "url": "/ms/search/",
+   "sha256": "7302afd18d3ff91a43e787a9bc4e132b0f2f6917848a824a739c36ffc16f0bc5",
+   "st": 200
+  },
+  "zh/search/index.html": {
+   "url": "/zh/search/",
+   "sha256": "ebfe7d266ebc5c7773bfcfedf1d36c9a8ffa80425039c0a1104bff510b721847",
+   "st": 200
+  }
+ }
+}
