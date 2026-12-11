@@ -1,0 +1,20 @@
+name: Site mirror 1211b (GET-only)
+on:
+  push:
+    branches: [claude/project-thread-n41rdp]
+    paths: ['mirror-1211b/mirror.py', 'mirror-1211b/hosts.txt']
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python3 mirror-1211b/mirror.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name 'github-actions'; git config user.email 'github-actions@users.noreply.github.com'
+          git add mirror-1211b/mirror; git commit -qm 'Site mirror 1211b [skip ci]' || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin HEAD:"${GITHUB_REF_NAME}" && break; sleep 5; done

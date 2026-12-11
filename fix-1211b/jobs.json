@@ -1,0 +1,478 @@
+[
+ {
+  "url": "https://spprecisionparts.my/",
+  "site": "autoseo",
+  "path": "preview/sp-precision-parts/index.html",
+  "sha256": "a4dc09fe39bda448607c59ace8d92a119dd17e87f901ad76095da43bbc4d6096",
+  "note": "sameAs+https://www.facebook.com/profile.php?id=61574165936301",
+  "edits": [
+   {
+    "old_text": "e\": \"S & P Precision Parts\", \"legalName\": \"S & P Precision P",
+    "new_text": "e\": \"S & P Precision Parts\", \"sameAs\": [\"https://www.facebook.com/profile.php?id=61574165936301\"], \"legalName\": \"S & P Precision P"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://spprecisionparts.my/ms/",
+  "site": "autoseo",
+  "path": "preview/sp-precision-parts/ms/index.html",
+  "sha256": "bdf093d5ce38dba1715f1dac74ca96f6e2e1a24e3ce814151d70a9f9bdc07858",
+  "note": "sameAs+https://www.facebook.com/profile.php?id=61574165936301",
+  "edits": [
+   {
+    "old_text": "e\": \"S & P Precision Parts\", \"legalName\": \"S & P Precision P",
+    "new_text": "e\": \"S & P Precision Parts\", \"sameAs\": [\"https://www.facebook.com/profile.php?id=61574165936301\"], \"legalName\": \"S & P Precision P"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://spprecisionparts.my/zh/",
+  "site": "autoseo",
+  "path": "preview/sp-precision-parts/zh/index.html",
+  "sha256": "cb901e59a5a6159ff4a9ea4510dae01c324e0cd5a0435deb63ed451a4559a260",
+  "note": "sameAs+https://www.facebook.com/profile.php?id=61574165936301",
+  "edits": [
+   {
+    "old_text": "e\": \"S & P Precision Parts\", \"legalName\": \"S & P Precision P",
+    "new_text": "e\": \"S & P Precision Parts\", \"sameAs\": [\"https://www.facebook.com/profile.php?id=61574165936301\"], \"legalName\": \"S & P Precision P"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://urbanecosolutions.com/zh/",
+  "site": "urbaneco",
+  "path": "zh/index.html",
+  "sha256": "04e6a68addedb0f47ebdfa5eea8789f94edcbb308322c5291c0bdfac2981339f",
+  "note": "sameAs+https://maps.google.com/maps?cid=0x31da176b3c4c436b:0x94f24c0e5b6ea6cb",
+  "edits": [
+   {
+    "old_text": "agram.com/urban.ecosolutions/\"], \"identifier\": {\"@type\": \"Pr",
+    "new_text": "agram.com/urban.ecosolutions/\", \"https://maps.google.com/maps?cid=0x31da176b3c4c436b:0x94f24c0e5b6ea6cb\"], \"identifier\": {\"@type\": \"Pr"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://ktech.my/ms/",
+  "site": "ktech",
+  "path": "ms/index.html",
+  "sha256": "194e44b19907c807d22eb221413f9e5999f27ba564fe62aef9c345098a043c75",
+  "note": "OfferCatalog Product->ListItem Thing (no offers, matches EN) urls lang=True",
+  "edits": [
+   {
+    "old_text": "itemListElement\": [{\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel Tablet diagnostik\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"Tablet diagnostik\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel Diagnostik EV & hibrid\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"Diagnostik EV & hibrid\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel Kalibrasi ADAS\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"Kalibrasi ADAS\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel Servis TPMS\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"Servis TPMS\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel Program kunci\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"Program kunci\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel Servis bateri\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"Servis bateri\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel A/C & terma\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"A/C & terma\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel Penjajaran roda\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"Penjajaran roda\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel Alat khas\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"Alat khas\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel Sensor radar\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"Sensor radar\"}}]}}</script><script ty",
+    "new_text": "itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel Tablet diagnostik\", \"url\": \"https://ktech.my/ms/autel-diagnostic-tools/#diag\"}}, {\"@type\": \"ListItem\", \"position\": 2, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel Diagnostik EV & hibrid\", \"url\": \"https://ktech.my/ms/autel-diagnostic-tools/#ev\"}}, {\"@type\": \"ListItem\", \"position\": 3, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel Kalibrasi ADAS\", \"url\": \"https://ktech.my/ms/autel-diagnostic-tools/#adas\"}}, {\"@type\": \"ListItem\", \"position\": 4, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel Servis TPMS\", \"url\": \"https://ktech.my/ms/autel-diagnostic-tools/#tpms\"}}, {\"@type\": \"ListItem\", \"position\": 5, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel Program kunci\", \"url\": \"https://ktech.my/ms/autel-diagnostic-tools/#key\"}}, {\"@type\": \"ListItem\", \"position\": 6, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel Servis bateri\", \"url\": \"https://ktech.my/ms/autel-diagnostic-tools/#battery\"}}, {\"@type\": \"ListItem\", \"position\": 7, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel A/C & terma\", \"url\": \"https://ktech.my/ms/autel-diagnostic-tools/#ac\"}}, {\"@type\": \"ListItem\", \"position\": 8, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel Penjajaran roda\", \"url\": \"https://ktech.my/ms/autel-diagnostic-tools/#align\"}}, {\"@type\": \"ListItem\", \"position\": 9, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel Alat khas\", \"url\": \"https://ktech.my/ms/autel-diagnostic-tools/#special\"}}, {\"@type\": \"ListItem\", \"position\": 10, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel Sensor radar\", \"url\": \"https://ktech.my/ms/autel-diagnostic-tools/#radar\"}}]}}</script><script ty"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://ktech.my/zh/",
+  "site": "ktech",
+  "path": "zh/index.html",
+  "sha256": "cf062b23f638cf0803dec3f0bcbf2a3bdbf735008aa984eea8dc630f724d1584",
+  "note": "OfferCatalog Product->ListItem Thing (no offers, matches EN) urls lang=True",
+  "edits": [
+   {
+    "old_text": "itemListElement\": [{\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel 诊断平板\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"诊断平板\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel 电动车与混动诊断\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"电动车与混动诊断\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel ADAS 校准\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"ADAS 校准\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel 胎压 TPMS 服务\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"胎压 TPMS 服务\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel 钥匙编程\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"钥匙编程\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel 电池检测\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"电池检测\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel 空调与热管理\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"空调与热管理\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel 四轮定位\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"四轮定位\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel 专用工具\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"专用工具\"}}, {\"@type\": \"Offer\", \"itemOffered\": {\"@type\": \"Product\", \"name\": \"Autel 雷达传感器\", \"brand\": {\"@type\": \"Brand\", \"name\": \"Autel\"}, \"category\": \"雷达传感器\"}}]}}</script><script type=\"a",
+    "new_text": "itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel 诊断平板\", \"url\": \"https://ktech.my/zh/autel-diagnostic-tools/#diag\"}}, {\"@type\": \"ListItem\", \"position\": 2, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel 电动车与混动诊断\", \"url\": \"https://ktech.my/zh/autel-diagnostic-tools/#ev\"}}, {\"@type\": \"ListItem\", \"position\": 3, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel ADAS 校准\", \"url\": \"https://ktech.my/zh/autel-diagnostic-tools/#adas\"}}, {\"@type\": \"ListItem\", \"position\": 4, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel 胎压 TPMS 服务\", \"url\": \"https://ktech.my/zh/autel-diagnostic-tools/#tpms\"}}, {\"@type\": \"ListItem\", \"position\": 5, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel 钥匙编程\", \"url\": \"https://ktech.my/zh/autel-diagnostic-tools/#key\"}}, {\"@type\": \"ListItem\", \"position\": 6, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel 电池检测\", \"url\": \"https://ktech.my/zh/autel-diagnostic-tools/#battery\"}}, {\"@type\": \"ListItem\", \"position\": 7, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel 空调与热管理\", \"url\": \"https://ktech.my/zh/autel-diagnostic-tools/#ac\"}}, {\"@type\": \"ListItem\", \"position\": 8, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel 四轮定位\", \"url\": \"https://ktech.my/zh/autel-diagnostic-tools/#align\"}}, {\"@type\": \"ListItem\", \"position\": 9, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel 专用工具\", \"url\": \"https://ktech.my/zh/autel-diagnostic-tools/#special\"}}, {\"@type\": \"ListItem\", \"position\": 10, \"item\": {\"@type\": \"Thing\", \"name\": \"Autel 雷达传感器\", \"url\": \"https://ktech.my/zh/autel-diagnostic-tools/#radar\"}}]}}</script><script type=\"a"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://christinaprudential.my/",
+  "site": "autoseo",
+  "path": "preview/christina-prudential/index.html",
+  "sha256": "4f916c23c914d347f964807be44738311981a0bb0d1efad8acbc2baa55fd987d",
+  "note": "shorter title",
+  "edits": [
+   {
+    "old_text": "hor Bahru: medical card, life &amp; savings | Christina Ang</title>\n<meta ",
+    "new_text": "hor Bahru: medical card, life | Christina Ang</title>\n<meta "
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://mrsmartkey.com/",
+  "site": "autoseo",
+  "path": "preview/mrsmartkey/index.html",
+  "sha256": "c4c68487342458cd166b968c1b85b4cd5926f2c1212e3fdb3cc26dec449a1da4",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "\"description\" content=\"Smart key duplication and programming, lost smart key and push-start keys in Skudai, Johor Bahru, plus immobilizer, unlock, ECU coding and doorstep service. WhatsApp +60 19-732 8000.\">\n<meta name=\"robots\" content=\"i",
+    "new_text": "\"description\" content=\"Smart key duplication and programming in Skudai, Johor Bahru: lost smart key, push-start keys, immobilizer, ECU coding. WhatsApp +60 19-732 8000.\">\n<meta name=\"robots\" content=\"i"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://studio87.com.my/",
+  "site": "autoseo",
+  "path": "preview/studio-87/index.html",
+  "sha256": "f8483668033b279e26b0e86c7d2a33a6686cae50645d16efc51f34f330193571",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "scription\" content=\"Studio 87 is a hair salon on Jalan Bukit Sekilau, Kuantan, since 2017: hair colour, highlights and balayage, perms, cuts, grey hair colour, treatments and men&#x27;s hair. WhatsApp 017-977 3168.\">\n<li",
+    "new_text": "scription\" content=\"Studio 87 hair salon on Jalan Bukit Sekilau, Kuantan: hair colour, highlights, balayage, perms, cuts and treatments. WhatsApp 017-977 3168.\">\n<li"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://mcsautospray.com.my/",
+  "site": "autoseo",
+  "path": "preview/mcs-auto-spray-painting/index.html",
+  "sha256": "5d0de5d2d25598059b79942bc67f5fa93353bd13857c82d585c5273e9096fb7f",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "ll and panel spray painting, custom candy and pearl colours, accident body repair and insurance claims. WhatsApp 016-556 2998.\">\n<li",
+    "new_text": "ll and panel spray painting, candy and pearl colours, body repair. WhatsApp 016-556 2998.\">\n<li"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://hxautoservice.com.my/",
+  "site": "autoseo",
+  "path": "preview/hx-auto/index.html",
+  "sha256": "bebbba12c85c2b429c3ef56f8e8b3e16bc333ecd4855fce51095bc2df09a404d",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "on\" content=\"HX Auto Service, a car workshop in Taman Bukit Indah, Iskandar Puteri, Johor Bahru. Computer diagnostics, service, aircond, brakes, suspension and towing. WhatsApp 011-6776 1138.\">\n\n<",
+    "new_text": "on\" content=\"HX Auto Service, car workshop in Taman Bukit Indah, Iskandar Puteri: computer diagnostics, service, aircond, brakes, suspension. WhatsApp 011-6776 1138.\">\n\n<"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://cchautomotive.my/",
+  "site": "cchauto",
+  "path": "index.html",
+  "sha256": "7b43aec4706b7ddd4f655c845c7f6c06947a7139e9acb3debc234cb6f7ab33cf",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "nam</title>\n<meta name=\"description\" content=\"CCH Automotive is a Continental car workshop in Inanam, Kota Kinabalu: Mercedes, BMW, Audi and VW troubleshooting, diagnostics, module coding, engine, gearbox and aircond.\">\n",
+    "new_text": "nam</title>\n<meta name=\"description\" content=\"CCH Automotive, Continental car workshop in Inanam, Kota Kinabalu: Mercedes, BMW, Audi and VW diagnostics, module coding, engine, gearbox and aircond.\">\n"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://apcar.com.my/",
+  "site": "apcar",
+  "path": "index.html",
+  "sha256": "1ea7d430361f444e7f09d17e52a7a0f2c60d6261e07a3d8858fe2c800249d706",
+  "note": "shorter title",
+  "edits": [
+   {
+    "old_text": "ort-fit=cover\">\n<title>Car Aircond Specialist Kuantan | ADAS, Hybrid &amp; EV | Ap Car Air-Cond Centre</title>\n<meta name=\"descr",
+    "new_text": "ort-fit=cover\">\n<title>Car Aircond Specialist Kuantan | ADAS &amp; EV | Ap Car Air-Cond Centre</title>\n<meta name=\"descr"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://sofacaresg.com/",
+  "site": "sofacare",
+  "path": "index.html",
+  "sha256": "0040e9207202981d9460c73ca4fad2058883f806334345d9793bdbab80916e2e",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "/7. Fabric and leather sofas, couches, mattresses and upholstery. WhatsApp a photo and your postal code for a quote.\"/><link rel=\"can",
+    "new_text": "/7. Fabric and leather sofas, mattresses, upholstery. WhatsApp a photo for a quote.\"/><link rel=\"can"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://newzenwerkz.com.sg/",
+  "site": "pageone",
+  "path": "preview/new-zen-werkz/index.html",
+  "sha256": "e0a8d838f27e69b18df8b269991e4ea22d479215f9575d954eeb75baea78853b",
+  "note": "shorter title + meta description",
+  "edits": [
+   {
+    "old_text": "idth,initial-scale=1\">\n<title>New Zen Werkz Pte Ltd | Car Repair &amp; Servicing Workshop, Kaki Bukit Singapore</title>\n<meta name=\"description\" content=\"New Zen Werkz: car servicing, engine and gearbox repair, brakes and diagnostics for continental and Japanese cars at Eunos Technolink, Kaki Bukit, near Eunos, Ubi, Bedok and Tampines. Call 6742 8117.\">\n<meta name",
+    "new_text": "idth,initial-scale=1\">\n<title>Car Repair &amp; Servicing Kaki Bukit Singapore | New Zen Werkz</title>\n<meta name=\"description\" content=\"New Zen Werkz: car servicing, engine and gearbox repair, brakes and diagnostics for continental and Japanese cars at Kaki Bukit, Singapore. Call 6742 8117.\">\n<meta name"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://maysincarauto.my/",
+  "site": "autoseo",
+  "path": "preview/maysincarauto/index.html",
+  "sha256": "f84f9684291766e915d2c3e4d1ba28a8ba7821e287a1fcd9ac07e37ab27a1c09",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": " content=\"Lorry rosak tepi jalan in JB? May Sin comes to your lorry: on-site small lorry breakdown repair for won&#x27;t start, overheating, brakes, clutch, tyres and electrical. WhatsApp now.\"><meta name=\"robots\" content=\"ind",
+    "new_text": " content=\"Lorry rosak tepi jalan in JB? May Sin comes to you: on-site small lorry breakdown repair for overheating, brakes, clutch, tyres, electrical. WhatsApp now.\"><meta name=\"robots\" content=\"ind"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://gprocarservice.my/",
+  "site": "autoseo",
+  "path": "preview/gprocarservice/index.html",
+  "sha256": "c1316e96cbcde89a705f39ea6946165407667765e41c86062c35038b896b3339",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "ngine light diagnosis, aircond, brakes, suspension, steering and engine repair for all petrol cars. By appointment. WhatsApp to book.\"><meta name=\"robots\" content=\"index, fol",
+    "new_text": "ngine light diagnosis, aircond, brakes, suspension, steering, engine repair. WhatsApp to book.\"><meta name=\"robots\" content=\"index, fol"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://gearboxmaster.my/",
+  "site": "autoseo",
+  "path": "preview/gearboxmaster/index.html",
+  "sha256": "c321cd7625e28eb0714fc1d7fcf41e591d8b1f77fb66db98dc76e140ff2cb3ff",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "verhaul, CVT repair, torque converter work, gearbox trade-in, oil service and parts. Open daily 9am to 6pm.\"><meta name=\"robots\" content=\"index",
+    "new_text": "verhaul, CVT repair, torque converter work, gearbox trade-in. Open daily 9am to 6pm.\"><meta name=\"robots\" content=\"index"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://mbddiagnosis.my/",
+  "site": "autoseo",
+  "path": "preview/mbddiagnosis/index.html",
+  "sha256": "2e6885974e8f64b3e68e622fbe66577f2949b46c30330c795d85072f2d9db299",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "erheating, aircond, electrical and pre-purchase inspection. Continental and Japanese premium cars too.\"><meta name=\"robots\" content",
+    "new_text": "erheating, aircond, electrical, pre-purchase inspection.\"><meta name=\"robots\" content"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://quickautorepair.my/",
+  "site": "autoseo",
+  "path": "preview/quickautorepair/index.html",
+  "sha256": "5dc5d5ba1039299bd52bff7e2adbdb2ffd58b01963c9750a0ca77eee794206e7",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "tu Kawa, Kuching: car servicing, absorber repair, suspension and steering, wheel alignment, tyres, brakes, aircond and computer diagnosis. Open daily 8:30 am to 6 pm.\"><meta name=\"robots\" content=\"",
+    "new_text": "tu Kawa, Kuching: car servicing, absorber repair, suspension, steering, alignment, tyres, brakes, aircond. Open daily 8:30 am to 6 pm.\"><meta name=\"robots\" content=\""
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://gphfood.my/ms/",
+  "site": "autoseo",
+  "path": "preview/gphfood/ms/index.html",
+  "sha256": "275f1c15116afa237cfd562e4971ab8a1f35966e23bf6c3c5e283c33d8011db3",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "cription\" content=\"Bak kut teh periuk tanah gaya Pontian di Taman Pulai Mutiara, Johor. Kumpulan, perjumpaan keluarga dan lawatan sehari dari Singapura: WhatsApp 019-556 6523 untuk atur meja anda.\">\n<link rel=\"c",
+    "new_text": "cription\" content=\"Bak kut teh periuk tanah gaya Pontian di Pulai Mutiara, Johor. Kumpulan, perjumpaan keluarga, lawatan sehari: WhatsApp 019-556 6523 untuk atur meja anda.\">\n<link rel=\"c"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://christinaprudential.my/ms/",
+  "site": "autoseo",
+  "path": "preview/christina-prudential/ms/index.html",
+  "sha256": "e1cfced148d910e0cb6b2426af67ed1e982ea1d21880bd5dbc3fd306d8616cc9",
+  "note": "shorter title",
+  "edits": [
+   {
+    "old_text": "r Bahru: kad perubatan, hayat &amp; simpanan | Christina Ang</title>\n<meta ",
+    "new_text": "r Bahru: kad perubatan, hayat | Christina Ang</title>\n<meta "
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://mrsmartkey.com/ms/",
+  "site": "autoseo",
+  "path": "preview/mrsmartkey/ms/index.html",
+  "sha256": "f450c8ef516feda2474791d2bd01892a8b56bcc0ed423f10c95657925b9918ad",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "description\" content=\"Duplikasi dan pengaturcaraan smart key, smart key hilang dan kunci push-start di Skudai, Johor Bahru, serta immobilizer, buka kunci, pengekodan ECU dan perkhidmatan di depan rumah. WhatsApp +60 19-732 8000.\">\n<meta name=\"robots\" content=\"i",
+    "new_text": "description\" content=\"Duplikasi dan pengaturcaraan smart key di Skudai, Johor Bahru: smart key hilang, kunci push-start, immobilizer, pengekodan ECU. WhatsApp +60 19-732 8000.\">\n<meta name=\"robots\" content=\"i"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://ltautomart.my/ms/",
+  "site": "autoseo",
+  "path": "preview/lt-automart/ms/index.html",
+  "sha256": "276c1c1ffe057ac83e28d4327061f8a59c764d46ad081defd3d46d14e3ab5f29",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "in Android, naik taraf Alphard dan Vellfire, body kit, lampu dan tinted kereta di Taman Century, JB. Dibuka setiap hari 10 pagi–8:30 malam.\">\n<link rel=\"canon",
+    "new_text": "in Android, naik taraf Alphard, Vellfire, body kit, lampu, tinted di Taman Century, JB. Dibuka setiap hari 10 pagi-8:30 malam.\">\n<link rel=\"canon"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://mcsautospray.com.my/ms/",
+  "site": "autoseo",
+  "path": "preview/mcs-auto-spray-painting/ms/index.html",
+  "sha256": "b7b64f7f0e7331d097e9e2865c00de4b004d77671a07624a37d683c950521aa7",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "n pearl, baiki body kemalangan dan tuntutan insurans. WhatsApp 016-556 2998.\">\n<li",
+    "new_text": "n pearl, baiki body kemalangan. WhatsApp 016-556 2998.\">\n<li"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://hxautoservice.com.my/ms/",
+  "site": "autoseo",
+  "path": "preview/hx-auto/ms/index.html",
+  "sha256": "4ab218ce5efbee264c3770a71032b3927511beec9c4f4d9548063434066f0a2c",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": ", Iskandar Puteri, Johor Bahru. Diagnostik komputer, servis, aircond, brek, suspensi dan tunda kereta. WhatsApp 011-6776 1138.\">\n\n<",
+    "new_text": ", Iskandar Puteri, Johor Bahru: diagnostik komputer, servis, aircond, brek. WhatsApp 011-6776 1138.\">\n\n<"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://apcar.com.my/ms/",
+  "site": "apcar",
+  "path": "ms/index.html",
+  "sha256": "afef89e26919ebb068b403af493e0bb5c7ac1919335feeb6ad2ef4cde044eb19",
+  "note": "shorter title",
+  "edits": [
+   {
+    "old_text": "wport-fit=cover\">\n<title>Pakar Aircond Kereta Kuantan | ADAS, Hybrid &amp; EV | Ap Car Air-Cond Centre</title>\n<meta name=\"descr",
+    "new_text": "wport-fit=cover\">\n<title>Pakar Aircond Kereta Kuantan | ADAS &amp; EV | Ap Car Air-Cond Centre</title>\n<meta name=\"descr"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://carzyworld.com.my/ms/",
+  "site": "carzy",
+  "path": "ms/index.html",
+  "sha256": "8b0c79f6495ffa8135ace63496f6e7664b6a6edf7c2ddcc04b8318ef7f0c541e",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "orld</title>\n  <meta name=\"description\" content=\"Carzy World Sdn Bhd ialah bengkel kereta di Air Hitam, Klang: servis kereta, tukar minyak hitam, enjin dan gearbox, aircond, brek, masalah pendawaian, repair kereta EV dan kereta klasik. Lihat ulasan 5 bintang kami di Google. WhatsApp +60 17-693 3936.\">\n  <meta name=\"robots\" content=",
+    "new_text": "orld</title>\n  <meta name=\"description\" content=\"Carzy World, bengkel kereta di Air Hitam, Klang: servis kereta, tukar minyak hitam, enjin, gearbox, aircond, brek, kereta EV. WhatsApp +60 17-693 3936.\">\n  <meta name=\"robots\" content="
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://maysincarauto.my/ms/",
+  "site": "autoseo",
+  "path": "preview/maysincarauto/ms/index.html",
+  "sha256": "10343da0afd127b18fa3e47b6859320cbcc76146481ad0fb821f087bc221ed85",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "an di JB? May Sin datang ke lori anda: pembaikan lori kecil rosak di tapak untuk masalah tak mahu hidup, panas melampau, brek, klac, tayar dan elektrik. WhatsApp sekarang.\"><meta name=\"robots\" content=\"index, fo",
+    "new_text": "an di JB? May Sin datang ke lori anda: pembaikan lori kecil di tapak untuk panas melampau, brek, klac, tayar. WhatsApp sekarang.\"><meta name=\"robots\" content=\"index, fo"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://gprocarservice.my/ms/",
+  "site": "autoseo",
+  "path": "preview/gprocarservice/ms/index.html",
+  "sha256": "d456bfbf6873f0a34553577879246f06fffc93959a2055e3f108914f573d15e9",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "agnosis lampu amaran enjin, aircond, brek, suspensi, stereng dan pembaikan enjin untuk semua kereta petrol. Mesti buat temujanji. WhatsApp untuk tempah.\"><meta name=\"robots\" content=\"index",
+    "new_text": "agnosis lampu amaran enjin, aircond, brek, suspensi, stereng, enjin. WhatsApp untuk tempah.\"><meta name=\"robots\" content=\"index"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://gearboxmaster.my/ms/",
+  "site": "autoseo",
+  "path": "preview/gearboxmaster/ms/index.html",
+  "sha256": "4c452b3df5641d904902ee9872a875a3711afb2de71f8898edf594b507301074",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "ption\" content=\"Gearbox Master di Batu Kawa, Kuching: baiki dan overhaul gearbox automatik, baiki CVT, kerja torque converter, tukar ganti gearbox, servis minyak dan alat ganti. Buka setiap hari 9 pagi hingga 6 petang.\"><meta name=\"robo",
+    "new_text": "ption\" content=\"Gearbox Master di Batu Kawa, Kuching: baiki gearbox automatik, CVT, torque converter, tukar ganti gearbox. Buka setiap hari 9 pagi hingga 6 petang.\"><meta name=\"robo"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://mbddiagnosis.my/ms/",
+  "site": "autoseo",
+  "path": "preview/mbddiagnosis/ms/index.html",
+  "sha256": "c6079b755a643bec89b2fadc4221b5f17f4656f96888515cc9cafc0b74866ed6",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": " dan pemeriksaan sebelum beli. Kereta premium continental dan Jepun juga.\"><meta name=\"robots\" content=",
+    "new_text": " dan pemeriksaan sebelum beli.\"><meta name=\"robots\" content="
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://digitallockspecialist.my/ms/",
+  "site": "autoseo",
+  "path": "preview/hrdigital/ms/index.html",
+  "sha256": "c2b9d8d2c7f3f60f5f65cbc9043e918c95e1aa8efbcd1c25535aebecd25bce9b",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": ", cap jari, aplikasi, PIN, kad dan kunci. Pintu utama, pintu sisi, bilik, pintu pagar dan kawalan autogate.\"><meta name=\"robots\" content",
+    "new_text": ", cap jari, aplikasi, PIN, kad. Pintu utama, bilik dan pintu pagar.\"><meta name=\"robots\" content"
+   }
+  ],
+  "overlap": false
+ },
+ {
+  "url": "https://quickautorepair.my/ms/",
+  "site": "autoseo",
+  "path": "preview/quickautorepair/ms/index.html",
+  "sha256": "deb2af599c2b7349b358f74090f661fa24e71b96f6c8118fca0ed9c3b27a4236",
+  "note": "shorter meta description",
+  "edits": [
+   {
+    "old_text": "<meta name=\"description\" content=\"Quick Auto Repair di Batu Kawa, Kuching: servis kereta, pembaikan absorber, suspensi dan stereng, penjajaran roda, tayar, brek, aircond dan diagnosis komputer. Dibuka setiap hari 8:30 pagi hingga 6 petang.\"><meta name=\"robots\" content=\"index, follo",
+    "new_text": "<meta name=\"description\" content=\"Quick Auto Repair di Batu Kawa, Kuching: servis kereta, absorber, suspensi, stereng, tayar, brek, aircond. Dibuka setiap hari 8:30 pagi hingga 6 petang.\"><meta name=\"robots\" content=\"index, follo"
+   }
+  ],
+  "overlap": false
+ }
+]
