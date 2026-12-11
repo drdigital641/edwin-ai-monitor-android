@@ -1,0 +1,18 @@
+[
+ {"host": "www.sggarage.com", "fixes": ["bubble"], "only": "^/articles/.+\\.html$"},
+ {"host": "gprocarservice.my", "fixes": ["upload", "faq"]},
+ {"host": "apcar.com.my", "fixes": ["faq"]},
+ {"host": "autoseo.my", "fixes": ["faq"], "only": "^/(ms|zh)/"},
+ {"host": "ktech.my", "fixes": ["faq"]},
+ {"host": "mykar.my", "fixes": ["faq"]},
+ {"host": "overseastyre.my", "fixes": ["faq"]},
+ {"host": "planwithben.sg", "fixes": ["faq"]},
+ {"host": "rasasayangautomotive.com", "fixes": ["faq"]},
+ {"host": "shenghengauto.my", "fixes": ["faq"]},
+ {"host": "spprecisionparts.my", "fixes": ["faq"]},
+ {"host": "mrsmartkey.com", "fixes": ["faq"]},
+ {"host": "jayvenang.sg", "fixes": ["faq"]},
+ {"host": "batteryrescue.sg", "fixes": ["faq"]},
+ {"host": "mbddiagnosis.my", "fixes": ["upload"]},
+ {"host": "starperformancemotor.com", "fixes": ["upload"]}
+]
