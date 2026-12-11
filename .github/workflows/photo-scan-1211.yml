@@ -1,0 +1,25 @@
+name: Live photo size scan 11 Dec (GET-only, report)
+on:
+  push:
+    branches: [claude/project-thread-bc1g51]
+    paths: ['photo-scan-2026-12-11/scan.py', 'photo-scan-2026-12-11/photo_gate.py', '.github/workflows/photo-scan-1211.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python photo-scan-2026-12-11/scan.py
+      - name: Commit results
+        run: |
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git add photo-scan-2026-12-11/out/
+          git commit -m 'Photo scan 11 Dec: results [skip ci]' || echo nothing
+          for i in 1 2 3; do git pull --rebase -q origin claude/project-thread-bc1g51 && git push origin HEAD:claude/project-thread-bc1g51 && break; sleep 10; done
