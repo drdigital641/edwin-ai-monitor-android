@@ -1,0 +1,20 @@
+name: Gate re-run 1211b (GET-only)
+on:
+  push:
+    branches: [claude/project-thread-n41rdp]
+    paths: ['gate-1211b/*.py', 'gate-1211b/run.txt']
+permissions:
+  contents: write
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 gate-1211b/weekly_gate.py
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name 'github-actions'; git config user.email 'github-actions@users.noreply.github.com'
+          git add gate-1211b/out; git commit -qm 'Gate 1211b: results [skip ci]' || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin HEAD:"${GITHUB_REF_NAME}" && break; sleep 5; done
