@@ -1,0 +1,35 @@
+{
+ "lede": "RZER is a car workshop at unit #03-50, Carros Centre, 60 Jalan Lam Huat, near Kranji.",
+ "chips": [
+  "Car repair",
+  "Servicing"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "themes": "Customers on Google Maps mention knowledgeable mechanics, prompt updates and long-term care of their cars, including a Mitsubishi Evo.",
+ "faqs": [
+  [
+   "What does RZER do?",
+   "Google Maps lists it as a car repair workshop; customers there describe servicing and maintenance."
+  ],
+  [
+   "Where is it?",
+   "Unit #03-50, Carros Centre, 60 Jalan Lam Huat."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Servicing",
+  "Mitsubishi"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing and what customers describe there. Ask the shop for its full list.",
+ "makes": [],
+ "makes_note": "Not listed. A customer on Google Maps mentions servicing a Mitsubishi Evo there; ask the shop about your car."
+}

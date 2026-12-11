@@ -220,5 +220,11 @@
   "details": 11,
   "sweep_calls": 20,
   "free_id_calls": 45
+ },
+ "2026-12-11": {
+  "text_search": 0,
+  "details": 15,
+  "sweep_calls": 28,
+  "free_id_calls": 33
  }
 }

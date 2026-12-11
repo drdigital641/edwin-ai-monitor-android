@@ -1,0 +1,26 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 3,
+ "userRatingCount": 2,
+ "websiteUri": "http://wtauto.sg/",
+ "paymentOptions": {
+  "acceptsCreditCards": true,
+  "acceptsDebitCards": true,
+  "acceptsNfc": true
+ },
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": null,
+ "review_count_seen": 2,
+ "review_themes": null,
+ "fetched_at": "2026-12-11",
+ "place_id": "ChIJX0p6BZwV2jERb6XM4dKaGFw",
+ "source": "google_places"
+}

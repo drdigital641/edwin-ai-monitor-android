@@ -1,0 +1,32 @@
+{
+ "lede": "Mobil Tampines Auto Services is a car servicing workshop at unit #01-36, Block 9002 Tampines Street 93, Tampines Industrial Park A.",
+ "chips": [
+  "Car repair",
+  "Oil change"
+ ],
+ "services": [
+  "Oil change and servicing"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Mobil Tampines Auto Services do?",
+   "Google Maps lists it as a car repair workshop, linked to the Mobil oil change service locator."
+  ],
+  [
+   "Where is it?",
+   "Unit #01-36, Block 9002 Tampines Street 93."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing. Ask the shop for its full list.",
+ "makes": [],
+ "makes_note": "Not listed on Google Maps; ask the shop about your car."
+}

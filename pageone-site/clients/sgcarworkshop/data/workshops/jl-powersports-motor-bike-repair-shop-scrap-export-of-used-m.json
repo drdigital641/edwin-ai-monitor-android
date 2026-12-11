@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "jl-powersports-motor-bike-repair-shop-scrap-export-of-used-m",
+ "place_id": "ChIJuUg59i0P2jERk5BZj9mDeQs",
+ "place_id_checked_at": "2026-12-11",
+ "name": "JL Powersports, Motor Bike Repair Shop. Scrap / Export of Used Motorcycles and Accident Claims",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-11",
+ "address": {
+  "block": "",
+  "street": "7 Soon Lee St, #01-30",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "627608",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-11",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6581633620",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-11"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-11"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-11",
+ "last_verified_at": "2026-12-11",
+ "collector_version": "agent-v5",
+ "hold": "Held: details in the private hold notes.",
+ "hold_code": "not_car_workshop",
+ "held_on": "2026-12-12",
+ "estate": "soon-lee-street-pioneer",
+ "region": "west",
+ "planning_area": "Pioneer"
+}

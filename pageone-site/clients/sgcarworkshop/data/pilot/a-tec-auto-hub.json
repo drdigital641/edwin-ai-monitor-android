@@ -1,0 +1,31 @@
+{
+ "lede": "A-TEC AUTO HUB is a car repair workshop at unit #02-20, Pioneer Junction, 3 Soon Lee Street.",
+ "chips": [
+  "Car repair"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "themes": "A customer on Google Maps mentions a courteous front desk that assigns a mechanic to each problem.",
+ "faqs": [
+  [
+   "What does A-TEC AUTO HUB do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "Where is it?",
+   "Unit #02-20, Pioneer Junction, 3 Soon Lee Street."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing. Ask the shop for its full list.",
+ "makes": [],
+ "makes_note": "Not listed on Google Maps; ask the shop about your car."
+}

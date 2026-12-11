@@ -1,0 +1,37 @@
+{
+ "lede": "NeoEnergyBatt is an EV and hybrid battery repair shop at unit #01-38, Block 9 Sin Ming Industrial Estate Sector C.",
+ "chips": [
+  "EV battery",
+  "Hybrid battery"
+ ],
+ "services": [
+  "EV and hybrid battery diagnostics and testing",
+  "Battery repair down to cell and BMS board level",
+  "Preventive and corrective battery maintenance"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does NeoEnergyBatt do?",
+   "Its website describes EV and hybrid battery diagnostics, testing, maintenance and component-level repair."
+  ],
+  [
+   "Where is it?",
+   "Unit #01-38, Block 9 Sin Ming Industrial Estate Sector C."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its own website and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Hybrid battery",
+  "EV battery"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website. Ask the shop whether it works on your car's battery pack.",
+ "makes": [],
+ "makes_note": "Its website does not list car makes; it works on EV and hybrid battery packs."
+}

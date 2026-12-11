@@ -1,0 +1,41 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "rest_stop",
+  "auto_parts_store",
+  "insurance_agency",
+  "sporting_goods_store",
+  "car_repair",
+  "wholesaler",
+  "store",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 4.7,
+ "userRatingCount": 88,
+ "websiteUri": null,
+ "paymentOptions": {
+  "acceptsDebitCards": true,
+  "acceptsCashOnly": false
+ },
+ "parkingOptions": {
+  "freeParkingLot": true
+ },
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 11:00 AM – 8:00 PM",
+  "Tuesday: 11:00 AM – 8:00 PM",
+  "Wednesday: 11:00 AM – 8:00 PM",
+  "Thursday: 11:00 AM – 8:00 PM",
+  "Friday: 11:00 AM – 8:00 PM",
+  "Saturday: 10:00 AM – 5:00 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 5,
+ "review_themes": null,
+ "fetched_at": "2026-12-11",
+ "place_id": "ChIJuUg59i0P2jERk5BZj9mDeQs",
+ "source": "google_places"
+}

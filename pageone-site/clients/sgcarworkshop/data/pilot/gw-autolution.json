@@ -1,0 +1,43 @@
+{
+ "lede": "GW AUTOLUTION is the car workshop of a car sales group at unit #05-59, Carros Centre, 60 Jalan Lam Huat, near Kranji.",
+ "chips": [
+  "Car repair",
+  "Servicing",
+  "Accident repair"
+ ],
+ "services": [
+  "General servicing and oil change",
+  "Brake and tyre work",
+  "Accident repair and panel beating",
+  "Engine and electrical diagnostics",
+  "Car aircon repair",
+  "Suspension and steering",
+  "Wheel alignment",
+  "Battery and starter"
+ ],
+ "themes": "Customers on Google Maps mention thorough checks, clear explanations of what needs changing, and friendly, prompt service.",
+ "faqs": [
+  [
+   "What does GW AUTOLUTION do?",
+   "Its website lists servicing, brakes and tyres, accident repair and panel beating, diagnostics, aircon, suspension, wheel alignment and battery work."
+  ],
+  [
+   "Where is it?",
+   "Unit #05-59, Carros Centre, 60 Jalan Lam Huat."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its own website and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Servicing",
+  "Brake pads"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website and its Google Maps listing. Ask the shop for prices.",
+ "makes": [],
+ "makes_note": "Its website does not list makes; ask the shop about your car."
+}

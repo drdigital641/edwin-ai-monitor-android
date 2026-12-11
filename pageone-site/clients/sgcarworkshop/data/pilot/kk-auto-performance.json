@@ -1,0 +1,48 @@
+{
+ "lede": "KK AUTO PERFORMANCE is a car workshop for JDM and continental cars at unit #03-59, Carros Centre, 60 Jalan Lam Huat, near Kranji MRT.",
+ "chips": [
+  "Car repair",
+  "Performance",
+  "JDM cars"
+ ],
+ "services": [
+  "General servicing and maintenance",
+  "Mechanical repairs",
+  "Computer diagnostics",
+  "Brake services",
+  "Performance upgrades and modifications",
+  "Car consignment and trade-in (sister showroom)"
+ ],
+ "themes": "Customers on Google Maps mention clear explanations at servicing, fair prices and help with selling a car on consignment.",
+ "faqs": [
+  [
+   "What does KK AUTO PERFORMANCE do?",
+   "Its website lists servicing, mechanical repairs, computer diagnostics, brakes and performance upgrades, with a sister showroom for car sales and consignment."
+  ],
+  [
+   "Which cars does it work on?",
+   "Its website says JDM and continental cars, and all makes and models are welcome."
+  ],
+  [
+   "Where is it?",
+   "Unit #03-59, Carros Centre, 60 Jalan Lam Huat."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its own website and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Servicing",
+  "Consignment"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website. Ask the shop for prices.",
+ "makes": [
+  "JDM cars",
+  "Continental cars"
+ ],
+ "makes_note": "Its website says JDM and continental cars, with all makes and models welcome."
+}

@@ -314,6 +314,7 @@ https://sgcarworkshop.sg/workshops/groomers-lab/
 https://sgcarworkshop.sg/workshops/gt-auto-garage/
 https://sgcarworkshop.sg/workshops/gt-auto-sg/
 https://sgcarworkshop.sg/workshops/gt-continental/
+https://sgcarworkshop.sg/workshops/gw-autolution/
 https://sgcarworkshop.sg/workshops/hahn-automotive/
 https://sgcarworkshop.sg/workshops/han-car-repairs/
 https://sgcarworkshop.sg/workshops/heng-huat-motor/
@@ -391,6 +392,7 @@ https://sgcarworkshop.sg/workshops/kim-wah-seng-auto-services/
 https://sgcarworkshop.sg/workshops/kiraly-automobile-premier/
 https://sgcarworkshop.sg/workshops/kiraly-motor-autobay/
 https://sgcarworkshop.sg/workshops/kk-auto-m-e/
+https://sgcarworkshop.sg/workshops/kk-auto-performance/
 https://sgcarworkshop.sg/workshops/kk-garage/
 https://sgcarworkshop.sg/workshops/klar-details/
 https://sgcarworkshop.sg/workshops/koi-motor-works/
@@ -467,6 +469,7 @@ https://sgcarworkshop.sg/workshops/my-car-garage/
 https://sgcarworkshop.sg/workshops/my-tyre-autoservice/
 https://sgcarworkshop.sg/workshops/nam-bee-trading/
 https://sgcarworkshop.sg/workshops/ncs-motorwerkz/
+https://sgcarworkshop.sg/workshops/neoenergybatt/
 https://sgcarworkshop.sg/workshops/neudinamix/
 https://sgcarworkshop.sg/workshops/new-age-polish/
 https://sgcarworkshop.sg/workshops/new-hock-teck-motor-workshop/
@@ -522,6 +525,7 @@ https://sgcarworkshop.sg/workshops/rk-one-stop-autohub/
 https://sgcarworkshop.sg/workshops/ruf-autowerkz/
 https://sgcarworkshop.sg/workshops/rui-chuan-car-repairing/
 https://sgcarworkshop.sg/workshops/rv-motorsports/
+https://sgcarworkshop.sg/workshops/rzer/
 https://sgcarworkshop.sg/workshops/s-e-automotive/
 https://sgcarworkshop.sg/workshops/s-m-performance/
 https://sgcarworkshop.sg/workshops/s-m-spray-painting/
