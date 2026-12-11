@@ -1,0 +1,1903 @@
+[
+ {
+  "host": "ktech.my",
+  "rel": "autel-diagnostic-tools/index.html",
+  "sha256": "5ac8e07da2f76525caa8693c8f21a3a5789634efbdc6214a288d6d97ef1c5132",
+  "fixed": [
+   "Autel MaxiSYS Ultra S2",
+   "Autel MaxiSYS MS919 S2",
+   "Autel MaxiSYS MS909 S2",
+   "Autel MaxiSYS MS909EV",
+   "Autel MaxiSYS EV Diagnostics Upgrade Kit",
+   "Autel MaxiSYS MS908S3 Kit",
+   "Autel MaxiSYS MS906Pro and MS906Pro-TS",
+   "Autel MaxiCheck MX900",
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/autel-diagnostic-tools/index.html",
+  "sha256": "284a611fd5bd0fb09d5982046e8662d46098b1a7ea87bd8ddee3f089efa9f468",
+  "fixed": [
+   "Autel MaxiSYS Ultra S2",
+   "Autel MaxiSYS MS919 S2",
+   "Autel MaxiSYS MS909 S2",
+   "Autel MaxiSYS MS909EV",
+   "Kit Naik Taraf Diagnostik EV Autel MaxiSYS",
+   "Autel MaxiSYS MS908S3 Kit",
+   "Autel MaxiSYS MS906Pro dan MS906Pro-TS",
+   "Autel MaxiCheck MX900",
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/autel-diagnostic-tools/index.html",
+  "sha256": "0519b7d70bd10c448cd5872efeb6e6f7d3322c49d4e72f6c110d36eca366d405",
+  "fixed": [
+   "Autel MaxiSYS Ultra S2",
+   "Autel MaxiSYS MS919 S2",
+   "Autel MaxiSYS MS909 S2",
+   "Autel MaxiSYS MS909EV",
+   "Autel MaxiSYS 电动车诊断升级套件",
+   "Autel MaxiSYS MS908S3 套装",
+   "Autel MaxiSYS MS906Pro 与 MS906Pro-TS",
+   "Autel MaxiCheck MX900",
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "services/index.html",
+  "sha256": "a00cd3831e79b2687be743750a8c29cdaa99d9168ebc1a24132b1ff7f7122304",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/services/index.html",
+  "sha256": "041628460ba73aa8a0653892e234b1cd24e5957fb460946610027cf63baf6ea5",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/services/index.html",
+  "sha256": "cc8255399bd3e4112a99384f01778cde4bbc132dfabf8f64ae8b019d668c59d9",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "about/index.html",
+  "sha256": "a7ab9a1b90785584aee3d60f861f7568018d4e87678a70c40c9731948cfe4e2e",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/about/index.html",
+  "sha256": "6e0d93e4cce146c97d4f6d9f76c7c07cbf19ee3d3f0684167bf55f1cb765e3c0",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/about/index.html",
+  "sha256": "418a8aae334c1e53a044a0e8069a7c4bef3c84e719aeb46bdb4133e3dd8fac67",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "contact/index.html",
+  "sha256": "61dee431300861da85fcf3bb01807cd1c89d78c6555dd66fc044e8ed3ffc1ef7",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/contact/index.html",
+  "sha256": "1547392c3bdaa1a9be514e971f6d6de41584052c3283543ccdc84f841522bf99",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/contact/index.html",
+  "sha256": "7539f839c18a39bcc1d9cf1def356783d3e835b6d9668191084119b27329f43c",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "articles/index.html",
+  "sha256": "9049ef56bc6a7ba3ad4bd5dd31ed23f20b2a2bf38e9027313384ba3c41baefa3",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/articles/index.html",
+  "sha256": "d02511298fd064e56163c00371c90fa6a86b3e49d42208142b5eab496a24d11e",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/articles/index.html",
+  "sha256": "c290840fcfff5f00e3104417cce0b3e9421a0cc14a0033eec994d06c6dee1d21",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "articles/adas-calibration-after-windscreen-or-bumper-work/index.html",
+  "sha256": "532f51a4a623d9aeef80305f95e6432ff5e9ca75487c0cd8edd1b886ebe8bf8a",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/articles/adas-calibration-after-windscreen-or-bumper-work/index.html",
+  "sha256": "cd4487826e8d9e8bd476037469d0437cf66f2d299a43fbd247eeb9101577471f",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/articles/adas-calibration-after-windscreen-or-bumper-work/index.html",
+  "sha256": "a0996bada9ed5a5ff5b32a9679129de80e19146c831d0f340c0db9ee95975713",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "articles/tpms-relearn-after-tyre-change/index.html",
+  "sha256": "cdf97c13cf118a7f3dd745e106897608ff09caabd1f3b6872e91e9d949d33438",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/articles/tpms-relearn-after-tyre-change/index.html",
+  "sha256": "013423aaaec737d178123e5154dba224e1e7170610411ca7eef8d2c6c74394a3",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/articles/tpms-relearn-after-tyre-change/index.html",
+  "sha256": "fc3c2df040d42d815d2a4ca208748d266a7168ed3466caad86d6e4cfccdc3144",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "autel-diagnostic-tools/maxisys-ultra-s2/index.html",
+  "sha256": "d92157760ef229c3e446ff65bd177503aa323240b986f807765e5f9c908d3fa7",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/autel-diagnostic-tools/maxisys-ultra-s2/index.html",
+  "sha256": "82999fc7177a2c932bdd1620251e211debeb73e9c5eb5e99fc18c0972ce1474f",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/autel-diagnostic-tools/maxisys-ultra-s2/index.html",
+  "sha256": "5deddeba4f8a7787f1f5a26ca34b7df037f12aba10befb43a1d6bd6da603bc07",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "autel-diagnostic-tools/maxisys-ms919-s2/index.html",
+  "sha256": "7b3f63ec4742b6c64aa656a810c2ea60715a54bb9f8b7df5ff55f13e2c26edff",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/autel-diagnostic-tools/maxisys-ms919-s2/index.html",
+  "sha256": "4ae81723783f08727c92672d19442edb35b51a11d63837fd018e5ddc76ab849f",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/autel-diagnostic-tools/maxisys-ms919-s2/index.html",
+  "sha256": "c8fae83cbcc49b6bc79c05a93ad475bf3ba89818fd9d1c8e76180589fc15b257",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "autel-diagnostic-tools/maxisys-ms909-s2/index.html",
+  "sha256": "05f62b970c68a28fcfd06070f5e9842bbb70009a479a28b1a13106949797b6df",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/autel-diagnostic-tools/maxisys-ms909-s2/index.html",
+  "sha256": "84f821342e20791175c6238bd0eaa4647ce8a0d267a5ce57005e98d63819f090",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/autel-diagnostic-tools/maxisys-ms909-s2/index.html",
+  "sha256": "5a22b2820a6f333a67f000e063fa80d30eb8ba46ea742b15fe49c83b765b0130",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "autel-diagnostic-tools/maxisys-ms909ev/index.html",
+  "sha256": "a886931ebd4773394feb9f2380a3ecc1f5b4e0a598e8276adc46697efb9e6580",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/autel-diagnostic-tools/maxisys-ms909ev/index.html",
+  "sha256": "f211fec63f16fd4062e525d8cca0e7020f92fcbc8bbb09125d6345fe27465721",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/autel-diagnostic-tools/maxisys-ms909ev/index.html",
+  "sha256": "71e3862532cb2455b9eb2a268cef90a6c12e60460efa7f30dfcdd809b8f6d88a",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "autel-diagnostic-tools/ev-diagnostics-upgrade-kit/index.html",
+  "sha256": "933ff0dae2640394b1d94f298d6a2de605203f45d1984447a286d0ee77fdef64",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/autel-diagnostic-tools/ev-diagnostics-upgrade-kit/index.html",
+  "sha256": "dd502ebd38b75bf2de6af03291e1d849732bd55eda2a9b657d64480373b59430",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/autel-diagnostic-tools/ev-diagnostics-upgrade-kit/index.html",
+  "sha256": "9c249e497e8edfc3302be821e5621b980ad26fc8ce590df73bc00e3b57a0d0ee",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "autel-diagnostic-tools/maxisys-ms908s3/index.html",
+  "sha256": "9fcd5986918a0567bb1fd857dc7b32dc413512671bb0ce888c53a51087dee64e",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/autel-diagnostic-tools/maxisys-ms908s3/index.html",
+  "sha256": "da95faf16eafc2432c997bed1945a3a1a70b3dd4ba12e691e4e360c0ac0d9707",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/autel-diagnostic-tools/maxisys-ms908s3/index.html",
+  "sha256": "163a656e0dfc06d2346fd76a247593d9d972405aea7fe2778f9b3a6136576a02",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "autel-diagnostic-tools/maxisys-ms906pro/index.html",
+  "sha256": "5ab8a73809f33817b653fbd8021020377c15e39681504d6b096cb6aa0077d7d8",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/autel-diagnostic-tools/maxisys-ms906pro/index.html",
+  "sha256": "d889e15bd9cacf9768f7f0c4ec3dc04d9f983664a811439a3159f6e47991133c",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/autel-diagnostic-tools/maxisys-ms906pro/index.html",
+  "sha256": "b5cd12d49f35593a8b8f172669bec61b74d342306ccd1ddb09372f4abcbdb81c",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "autel-diagnostic-tools/maxicheck-mx900/index.html",
+  "sha256": "6dca42aca66850ca2fba7fe6a3e2c0ee3e4307ac87457efe634b5296cc8037bd",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/autel-diagnostic-tools/maxicheck-mx900/index.html",
+  "sha256": "6877742cd9d85777dd9bc16345e7157245de6bef05a105fcd4def1d1a8d3d693",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/autel-diagnostic-tools/maxicheck-mx900/index.html",
+  "sha256": "52b9b91c276929ae460aa3a15e768620c283b8692a066bb38aefdaf690f6e194",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "privacy/index.html",
+  "sha256": "933d8a0fcdee44eb832f4d2d035a585db73f1687a9e4dc10fe1632c4cbbc42b2",
+  "fixed": [
+   "Autel Diagnostic tablets",
+   "Autel EV & hybrid diagnostics",
+   "Autel ADAS calibration",
+   "Autel TPMS service",
+   "Autel Key programming",
+   "Autel Battery service",
+   "Autel A/C & thermal",
+   "Autel Wheel alignment",
+   "Autel Specialty tools",
+   "Autel Radar sensors"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "ms/privacy/index.html",
+  "sha256": "c6dd9fde37ba38c67f05b6a61d515542658c1753e26afe1f54802bbecc5c02cb",
+  "fixed": [
+   "Autel Tablet diagnostik",
+   "Autel Diagnostik EV & hibrid",
+   "Autel Kalibrasi ADAS",
+   "Autel Servis TPMS",
+   "Autel Program kunci",
+   "Autel Servis bateri",
+   "Autel A/C & terma",
+   "Autel Penjajaran roda",
+   "Autel Alat khas",
+   "Autel Sensor radar"
+  ]
+ },
+ {
+  "host": "ktech.my",
+  "rel": "zh/privacy/index.html",
+  "sha256": "fd4adf14946438baccae1114be76511e5e5114bad794a47ee9e7171956af8efe",
+  "fixed": [
+   "Autel 诊断平板",
+   "Autel 电动车与混动诊断",
+   "Autel ADAS 校准",
+   "Autel 胎压 TPMS 服务",
+   "Autel 钥匙编程",
+   "Autel 电池检测",
+   "Autel 空调与热管理",
+   "Autel 四轮定位",
+   "Autel 专用工具",
+   "Autel 雷达传感器"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "smart-key/index.html",
+  "sha256": "29a0ea164001df872be9b1f5496aacc7ba647ff0d90342ac12b87f2a30c8c153",
+  "fixed": [
+   "Perodua Bezza Smart Key",
+   "BMW X5 FEM System Duplicate Smart Key",
+   "Bentley Duplicate Full Keyless Smart Key",
+   "Maserati Ghibli (M157) Duplicate Smart Key",
+   "Ford Focus Duplicate Smart Key",
+   "Mini Cooper Countryman Duplicate Smart Key",
+   "Jaguar XF Duplicate Smart Key",
+   "Hyundai i40 Duplicate Smart Key",
+   "Porsche Cayman Duplicate Smart Key",
+   "BMW F32 Duplicate Smart Key",
+   "Bentley Duplicate Smart Key",
+   "Mini Cooper Clubman Duplicate Smart Key",
+   "Porsche Macan Duplicate Smart Key",
+   "Lexus NX300 Local Spec Duplicate Smart Key",
+   "Mitsubishi Triton Duplicate Smart Key",
+   "Mercedes-Benz GLC200 Duplicate Smart Key",
+   "Ford Mustang Duplicate Smart Key",
+   "Range Rover Sport SVR Duplicate Smart Key",
+   "Suzuki Swift Sport Duplicate Smart Key",
+   "BMW CAS 2 Remote Key",
+   "Ford Ranger Raptor Duplicate Smart Key",
+   "Toyota CHR Duplicate Smart Key",
+   "Toyota Harrier (MXU80) Duplicate Smart Key",
+   "Volvo S60 Duplicate Smart Key",
+   "Mitsubishi Mirage Duplicate Smart Key",
+   "Rolls-Royce Phantom Duplicate Smart Key",
+   "Subaru Forester Duplicate Smart Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/smart-key/index.html",
+  "sha256": "0a66827fc46d2f14fca3cd92f5ec00cbc732f3ee1f2ec6eadf30547801e2a048",
+  "fixed": [
+   "Perodua Bezza Smart Key",
+   "BMW X5 FEM System Duplicate Smart Key",
+   "Bentley Duplicate Full Keyless Smart Key",
+   "Maserati Ghibli (M157) Duplicate Smart Key",
+   "Ford Focus Duplicate Smart Key",
+   "Mini Cooper Countryman Duplicate Smart Key",
+   "Jaguar XF Duplicate Smart Key",
+   "Hyundai i40 Duplicate Smart Key",
+   "Porsche Cayman Duplicate Smart Key",
+   "BMW F32 Duplicate Smart Key",
+   "Bentley Duplicate Smart Key",
+   "Mini Cooper Clubman Duplicate Smart Key",
+   "Porsche Macan Duplicate Smart Key",
+   "Lexus NX300 Local Spec Duplicate Smart Key",
+   "Mitsubishi Triton Duplicate Smart Key",
+   "Mercedes-Benz GLC200 Duplicate Smart Key",
+   "Ford Mustang Duplicate Smart Key",
+   "Range Rover Sport SVR Duplicate Smart Key",
+   "Suzuki Swift Sport Duplicate Smart Key",
+   "BMW CAS 2 Remote Key",
+   "Ford Ranger Raptor Duplicate Smart Key",
+   "Toyota CHR Duplicate Smart Key",
+   "Toyota Harrier (MXU80) Duplicate Smart Key",
+   "Volvo S60 Duplicate Smart Key",
+   "Mitsubishi Mirage Duplicate Smart Key",
+   "Rolls-Royce Phantom Duplicate Smart Key",
+   "Subaru Forester Duplicate Smart Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/smart-key/index.html",
+  "sha256": "dfee0ced59ded54b776b15e74dae1129b309092935c6c2748893008591bc016e",
+  "fixed": [
+   "Perodua Bezza Smart Key",
+   "BMW X5 FEM System Duplicate Smart Key",
+   "Bentley Duplicate Full Keyless Smart Key",
+   "Maserati Ghibli (M157) Duplicate Smart Key",
+   "Ford Focus Duplicate Smart Key",
+   "Mini Cooper Countryman Duplicate Smart Key",
+   "Jaguar XF Duplicate Smart Key",
+   "Hyundai i40 Duplicate Smart Key",
+   "Porsche Cayman Duplicate Smart Key",
+   "BMW F32 Duplicate Smart Key",
+   "Bentley Duplicate Smart Key",
+   "Mini Cooper Clubman Duplicate Smart Key",
+   "Porsche Macan Duplicate Smart Key",
+   "Lexus NX300 Local Spec Duplicate Smart Key",
+   "Mitsubishi Triton Duplicate Smart Key",
+   "Mercedes-Benz GLC200 Duplicate Smart Key",
+   "Ford Mustang Duplicate Smart Key",
+   "Range Rover Sport SVR Duplicate Smart Key",
+   "Suzuki Swift Sport Duplicate Smart Key",
+   "BMW CAS 2 Remote Key",
+   "Ford Ranger Raptor Duplicate Smart Key",
+   "Toyota CHR Duplicate Smart Key",
+   "Toyota Harrier (MXU80) Duplicate Smart Key",
+   "Volvo S60 Duplicate Smart Key",
+   "Mitsubishi Mirage Duplicate Smart Key",
+   "Rolls-Royce Phantom Duplicate Smart Key",
+   "Subaru Forester Duplicate Smart Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "remote-key/index.html",
+  "sha256": "1388b83cfd703f8519bd4d5e18eaf49a7c6bbe755e68b5f88c6dedc5719e3460",
+  "fixed": [
+   "Honda 2B / 3B Flip Key",
+   "Honda 2B / 3B Remote Key",
+   "Toyota Camry Remote Key",
+   "Perodua Axia BZ321 / BZ140 Remote Key",
+   "Porsche Remote Key",
+   "Toyota DL2B / DL3B Remote Key",
+   "Suzuki Remote Key",
+   "Toyota Alphard Remote Key",
+   "Toyota Wish Remote Key",
+   "Toyota TOY48 Remote Key",
+   "Toyota TOY43 Remote Key",
+   "Mini Cooper Remote Key",
+   "Mini Cooper EWS Remote Key",
+   "Ford Flip Key",
+   "Range Rover Sport Duplicate Remote Key",
+   "Volkswagen Golf (MK7) Duplicate Remote Key",
+   "Audi A3 Duplicate Remote Key",
+   "Mitsubishi Duplicate Remote Key",
+   "Perodua Myvi - Change to Flip Key",
+   "Proton Flip Key",
+   "Chevrolet 2B / 3B Flip Key",
+   "Chevrolet Remote Key",
+   "Hummer H2 Duplicate Remote Key",
+   "Chevrolet Duplicate Remote Key",
+   "Isuzu Duplicate Remote Key & Remote",
+   "Porsche Boxster 986 Duplicate Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/remote-key/index.html",
+  "sha256": "d337887fbabbce9402759b7e2d0b1cfc1ae4c21c0d0e3714d725e01a93f8148f",
+  "fixed": [
+   "Honda 2B / 3B Flip Key",
+   "Honda 2B / 3B Remote Key",
+   "Toyota Camry Remote Key",
+   "Perodua Axia BZ321 / BZ140 Remote Key",
+   "Porsche Remote Key",
+   "Toyota DL2B / DL3B Remote Key",
+   "Suzuki Remote Key",
+   "Toyota Alphard Remote Key",
+   "Toyota Wish Remote Key",
+   "Toyota TOY48 Remote Key",
+   "Toyota TOY43 Remote Key",
+   "Mini Cooper Remote Key",
+   "Mini Cooper EWS Remote Key",
+   "Ford Flip Key",
+   "Range Rover Sport Duplicate Remote Key",
+   "Volkswagen Golf (MK7) Duplicate Remote Key",
+   "Audi A3 Duplicate Remote Key",
+   "Mitsubishi Duplicate Remote Key",
+   "Perodua Myvi - Change to Flip Key",
+   "Proton Flip Key",
+   "Chevrolet 2B / 3B Flip Key",
+   "Chevrolet Remote Key",
+   "Hummer H2 Duplicate Remote Key",
+   "Chevrolet Duplicate Remote Key",
+   "Isuzu Duplicate Remote Key & Remote",
+   "Porsche Boxster 986 Duplicate Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/remote-key/index.html",
+  "sha256": "bc156457a4d88cecbd0746d72a83b7ed77513749edc126d893c69c9f480e4209",
+  "fixed": [
+   "Honda 2B / 3B Flip Key",
+   "Honda 2B / 3B Remote Key",
+   "Toyota Camry Remote Key",
+   "Perodua Axia BZ321 / BZ140 Remote Key",
+   "Porsche Remote Key",
+   "Toyota DL2B / DL3B Remote Key",
+   "Suzuki Remote Key",
+   "Toyota Alphard Remote Key",
+   "Toyota Wish Remote Key",
+   "Toyota TOY48 Remote Key",
+   "Toyota TOY43 Remote Key",
+   "Mini Cooper Remote Key",
+   "Mini Cooper EWS Remote Key",
+   "Ford Flip Key",
+   "Range Rover Sport Duplicate Remote Key",
+   "Volkswagen Golf (MK7) Duplicate Remote Key",
+   "Audi A3 Duplicate Remote Key",
+   "Mitsubishi Duplicate Remote Key",
+   "Perodua Myvi - Change to Flip Key",
+   "Proton Flip Key",
+   "Chevrolet 2B / 3B Flip Key",
+   "Chevrolet Remote Key",
+   "Hummer H2 Duplicate Remote Key",
+   "Chevrolet Duplicate Remote Key",
+   "Isuzu Duplicate Remote Key & Remote",
+   "Porsche Boxster 986 Duplicate Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "transponder-key/index.html",
+  "sha256": "e4a7152dad22ef78825a60bb76ba3d620afd963f9016bbe9ed49680bc3a62270",
+  "fixed": [
+   "Volkswagen Transponder Key",
+   "Audi Transponder Key",
+   "Peugeot Transponder Key",
+   "Nissan NSN14 Transponder Key",
+   "Mitsubishi Mit11 Transponder Key",
+   "Peugeot NE73 Transponder Key",
+   "Perodua Myvi A Transponder Key",
+   "Mazda Transponder Key",
+   "Lexus Transponder Key",
+   "Kia Transponder Key",
+   "Jaguar Transponder Key",
+   "Honda Transponder Key",
+   "Ford Transponder Key",
+   "Chevrolet Transponder Key",
+   "BMW Transponder Key",
+   "BMW Transponder Key",
+   "Volvo Truck Duplicate Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/transponder-key/index.html",
+  "sha256": "5a8685a51a0c346296f97d692368b5b24353da799ce07c92fde06d7581b7c179",
+  "fixed": [
+   "Volkswagen Transponder Key",
+   "Audi Transponder Key",
+   "Peugeot Transponder Key",
+   "Nissan NSN14 Transponder Key",
+   "Mitsubishi Mit11 Transponder Key",
+   "Peugeot NE73 Transponder Key",
+   "Perodua Myvi A Transponder Key",
+   "Mazda Transponder Key",
+   "Lexus Transponder Key",
+   "Kia Transponder Key",
+   "Jaguar Transponder Key",
+   "Honda Transponder Key",
+   "Ford Transponder Key",
+   "Chevrolet Transponder Key",
+   "BMW Transponder Key",
+   "BMW Transponder Key",
+   "Volvo Truck Duplicate Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/transponder-key/index.html",
+  "sha256": "c5c5e2d4602656e5bff15586e0361d4fcacaff5c85fc7f1435c69136f81a3f23",
+  "fixed": [
+   "Volkswagen Transponder Key",
+   "Audi Transponder Key",
+   "Peugeot Transponder Key",
+   "Nissan NSN14 Transponder Key",
+   "Mitsubishi Mit11 Transponder Key",
+   "Peugeot NE73 Transponder Key",
+   "Perodua Myvi A Transponder Key",
+   "Mazda Transponder Key",
+   "Lexus Transponder Key",
+   "Kia Transponder Key",
+   "Jaguar Transponder Key",
+   "Honda Transponder Key",
+   "Ford Transponder Key",
+   "Chevrolet Transponder Key",
+   "BMW Transponder Key",
+   "BMW Transponder Key",
+   "Volvo Truck Duplicate Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "remote-control/index.html",
+  "sha256": "3433787a3f0aed0b62804e357ea3abe6ad76913f5ef24466634c800a33660d94",
+  "fixed": [
+   "Perodua Myvi / Axia Remote Control",
+   "Cobra Touch Key Pen",
+   "Auto Gate Remote Control TY90 4B",
+   "DL Remote Control",
+   "Cobra Remote Control"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/remote-control/index.html",
+  "sha256": "c6dc69fce0424414c7477a359c9c70fa8573a2955d9e6ee0bbc8157dec95dc76",
+  "fixed": [
+   "Perodua Myvi / Axia Remote Control",
+   "Cobra Touch Key Pen",
+   "Auto Gate Remote Control TY90 4B",
+   "DL Remote Control",
+   "Cobra Remote Control"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/remote-control/index.html",
+  "sha256": "4634d59975d42c023e3d07a6631aa73e225566ba95d9e06cfc11c872fb9695d4",
+  "fixed": [
+   "Perodua Myvi / Axia Remote Control",
+   "Cobra Touch Key Pen",
+   "Auto Gate Remote Control TY90 4B",
+   "DL Remote Control",
+   "Cobra Remote Control"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/index.html",
+  "sha256": "2233e49257af67f0b9564807cbf66090b67e9cee48802ae32c5a2a00491b2f71",
+  "fixed": [
+   "Honda 2B / 3B Flip Key",
+   "Honda 2B / 3B Remote Key",
+   "Volkswagen Transponder Key",
+   "Toyota Camry Remote Key",
+   "Perodua Axia BZ321 / BZ140 Remote Key",
+   "Perodua Bezza Smart Key",
+   "Perodua Keyblank (Plastic)",
+   "Perodua Keyblank",
+   "Perodua Myvi / Axia Remote Control",
+   "BMW X5 FEM System Duplicate Smart Key",
+   "Audi Transponder Key",
+   "Porsche Remote Key",
+   "Cobra Touch Key Pen",
+   "Auto Gate Remote Control TY90 4B",
+   "DL Remote Control",
+   "Cobra Remote Control",
+   "Toyota DL2B / DL3B Remote Key",
+   "Suzuki Remote Key",
+   "Toyota Alphard Remote Key",
+   "Toyota Wish Remote Key",
+   "Toyota TOY48 Remote Key",
+   "Toyota TOY43 Remote Key",
+   "Peugeot Transponder Key",
+   "Nissan NSN14 Transponder Key",
+   "Mitsubishi Mit11 Transponder Key",
+   "Peugeot NE73 Transponder Key",
+   "Perodua Myvi A Transponder Key",
+   "Mazda Transponder Key",
+   "Lexus Transponder Key",
+   "Kia Transponder Key",
+   "Jaguar Transponder Key",
+   "Honda Transponder Key",
+   "Ford Transponder Key",
+   "Chevrolet Transponder Key",
+   "BMW Transponder Key",
+   "BMW Transponder Key",
+   "Volvo Truck Duplicate Transponder Key",
+   "Bentley Duplicate Full Keyless Smart Key",
+   "Maserati Ghibli (M157) Duplicate Smart Key",
+   "Ford Focus Duplicate Smart Key",
+   "Mini Cooper Countryman Duplicate Smart Key",
+   "Mini Cooper Remote Key",
+   "Mini Cooper EWS Remote Key",
+   "Ford Flip Key",
+   "Range Rover Sport Duplicate Remote Key",
+   "Volkswagen Golf (MK7) Duplicate Remote Key",
+   "Audi A3 Duplicate Remote Key",
+   "Mitsubishi Duplicate Remote Key",
+   "Perodua Myvi - Change to Flip Key",
+   "Jaguar XF Duplicate Smart Key",
+   "Hyundai i40 Duplicate Smart Key",
+   "Porsche Cayman Duplicate Smart Key",
+   "BMW F32 Duplicate Smart Key",
+   "Bentley Duplicate Smart Key",
+   "Mini Cooper Clubman Duplicate Smart Key",
+   "Porsche Macan Duplicate Smart Key",
+   "Lexus NX300 Local Spec Duplicate Smart Key",
+   "Mitsubishi Triton Duplicate Smart Key",
+   "Mercedes-Benz GLC200 Duplicate Smart Key",
+   "Ford Mustang Duplicate Smart Key",
+   "Range Rover Sport SVR Duplicate Smart Key",
+   "Suzuki Swift Sport Duplicate Smart Key",
+   "Proton Flip Key",
+   "Chevrolet 2B / 3B Flip Key",
+   "Chevrolet Remote Key",
+   "BMW CAS 2 Remote Key",
+   "Hummer H2 Duplicate Remote Key",
+   "Chevrolet Duplicate Remote Key",
+   "Isuzu Duplicate Remote Key & Remote",
+   "Porsche Boxster 986 Duplicate Remote Key",
+   "Ford Ranger Raptor Duplicate Smart Key",
+   "Toyota CHR Duplicate Smart Key",
+   "Toyota Harrier (MXU80) Duplicate Smart Key",
+   "Volvo S60 Duplicate Smart Key",
+   "Mitsubishi Mirage Duplicate Smart Key",
+   "Rolls-Royce Phantom Duplicate Smart Key",
+   "Subaru Forester Duplicate Smart Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/index.html",
+  "sha256": "f360c1544ada0d1aa39385c63e0000f05a209c2b6bf02925ce629591b54b9fa3",
+  "fixed": [
+   "Honda 2B / 3B Flip Key",
+   "Honda 2B / 3B Remote Key",
+   "Volkswagen Transponder Key",
+   "Toyota Camry Remote Key",
+   "Perodua Axia BZ321 / BZ140 Remote Key",
+   "Perodua Bezza Smart Key",
+   "Perodua Keyblank (Plastic)",
+   "Perodua Keyblank",
+   "Perodua Myvi / Axia Remote Control",
+   "BMW X5 FEM System Duplicate Smart Key",
+   "Audi Transponder Key",
+   "Porsche Remote Key",
+   "Cobra Touch Key Pen",
+   "Auto Gate Remote Control TY90 4B",
+   "DL Remote Control",
+   "Cobra Remote Control",
+   "Toyota DL2B / DL3B Remote Key",
+   "Suzuki Remote Key",
+   "Toyota Alphard Remote Key",
+   "Toyota Wish Remote Key",
+   "Toyota TOY48 Remote Key",
+   "Toyota TOY43 Remote Key",
+   "Peugeot Transponder Key",
+   "Nissan NSN14 Transponder Key",
+   "Mitsubishi Mit11 Transponder Key",
+   "Peugeot NE73 Transponder Key",
+   "Perodua Myvi A Transponder Key",
+   "Mazda Transponder Key",
+   "Lexus Transponder Key",
+   "Kia Transponder Key",
+   "Jaguar Transponder Key",
+   "Honda Transponder Key",
+   "Ford Transponder Key",
+   "Chevrolet Transponder Key",
+   "BMW Transponder Key",
+   "BMW Transponder Key",
+   "Volvo Truck Duplicate Transponder Key",
+   "Bentley Duplicate Full Keyless Smart Key",
+   "Maserati Ghibli (M157) Duplicate Smart Key",
+   "Ford Focus Duplicate Smart Key",
+   "Mini Cooper Countryman Duplicate Smart Key",
+   "Mini Cooper Remote Key",
+   "Mini Cooper EWS Remote Key",
+   "Ford Flip Key",
+   "Range Rover Sport Duplicate Remote Key",
+   "Volkswagen Golf (MK7) Duplicate Remote Key",
+   "Audi A3 Duplicate Remote Key",
+   "Mitsubishi Duplicate Remote Key",
+   "Perodua Myvi - Change to Flip Key",
+   "Jaguar XF Duplicate Smart Key",
+   "Hyundai i40 Duplicate Smart Key",
+   "Porsche Cayman Duplicate Smart Key",
+   "BMW F32 Duplicate Smart Key",
+   "Bentley Duplicate Smart Key",
+   "Mini Cooper Clubman Duplicate Smart Key",
+   "Porsche Macan Duplicate Smart Key",
+   "Lexus NX300 Local Spec Duplicate Smart Key",
+   "Mitsubishi Triton Duplicate Smart Key",
+   "Mercedes-Benz GLC200 Duplicate Smart Key",
+   "Ford Mustang Duplicate Smart Key",
+   "Range Rover Sport SVR Duplicate Smart Key",
+   "Suzuki Swift Sport Duplicate Smart Key",
+   "Proton Flip Key",
+   "Chevrolet 2B / 3B Flip Key",
+   "Chevrolet Remote Key",
+   "BMW CAS 2 Remote Key",
+   "Hummer H2 Duplicate Remote Key",
+   "Chevrolet Duplicate Remote Key",
+   "Isuzu Duplicate Remote Key & Remote",
+   "Porsche Boxster 986 Duplicate Remote Key",
+   "Ford Ranger Raptor Duplicate Smart Key",
+   "Toyota CHR Duplicate Smart Key",
+   "Toyota Harrier (MXU80) Duplicate Smart Key",
+   "Volvo S60 Duplicate Smart Key",
+   "Mitsubishi Mirage Duplicate Smart Key",
+   "Rolls-Royce Phantom Duplicate Smart Key",
+   "Subaru Forester Duplicate Smart Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/index.html",
+  "sha256": "d89a2a6b98a137cb4a15dbe52a57c4e4ca26f3b749c32850459a370d3f355e8f",
+  "fixed": [
+   "Honda 2B / 3B Flip Key",
+   "Honda 2B / 3B Remote Key",
+   "Volkswagen Transponder Key",
+   "Toyota Camry Remote Key",
+   "Perodua Axia BZ321 / BZ140 Remote Key",
+   "Perodua Bezza Smart Key",
+   "Perodua Keyblank (Plastic)",
+   "Perodua Keyblank",
+   "Perodua Myvi / Axia Remote Control",
+   "BMW X5 FEM System Duplicate Smart Key",
+   "Audi Transponder Key",
+   "Porsche Remote Key",
+   "Cobra Touch Key Pen",
+   "Auto Gate Remote Control TY90 4B",
+   "DL Remote Control",
+   "Cobra Remote Control",
+   "Toyota DL2B / DL3B Remote Key",
+   "Suzuki Remote Key",
+   "Toyota Alphard Remote Key",
+   "Toyota Wish Remote Key",
+   "Toyota TOY48 Remote Key",
+   "Toyota TOY43 Remote Key",
+   "Peugeot Transponder Key",
+   "Nissan NSN14 Transponder Key",
+   "Mitsubishi Mit11 Transponder Key",
+   "Peugeot NE73 Transponder Key",
+   "Perodua Myvi A Transponder Key",
+   "Mazda Transponder Key",
+   "Lexus Transponder Key",
+   "Kia Transponder Key",
+   "Jaguar Transponder Key",
+   "Honda Transponder Key",
+   "Ford Transponder Key",
+   "Chevrolet Transponder Key",
+   "BMW Transponder Key",
+   "BMW Transponder Key",
+   "Volvo Truck Duplicate Transponder Key",
+   "Bentley Duplicate Full Keyless Smart Key",
+   "Maserati Ghibli (M157) Duplicate Smart Key",
+   "Ford Focus Duplicate Smart Key",
+   "Mini Cooper Countryman Duplicate Smart Key",
+   "Mini Cooper Remote Key",
+   "Mini Cooper EWS Remote Key",
+   "Ford Flip Key",
+   "Range Rover Sport Duplicate Remote Key",
+   "Volkswagen Golf (MK7) Duplicate Remote Key",
+   "Audi A3 Duplicate Remote Key",
+   "Mitsubishi Duplicate Remote Key",
+   "Perodua Myvi - Change to Flip Key",
+   "Jaguar XF Duplicate Smart Key",
+   "Hyundai i40 Duplicate Smart Key",
+   "Porsche Cayman Duplicate Smart Key",
+   "BMW F32 Duplicate Smart Key",
+   "Bentley Duplicate Smart Key",
+   "Mini Cooper Clubman Duplicate Smart Key",
+   "Porsche Macan Duplicate Smart Key",
+   "Lexus NX300 Local Spec Duplicate Smart Key",
+   "Mitsubishi Triton Duplicate Smart Key",
+   "Mercedes-Benz GLC200 Duplicate Smart Key",
+   "Ford Mustang Duplicate Smart Key",
+   "Range Rover Sport SVR Duplicate Smart Key",
+   "Suzuki Swift Sport Duplicate Smart Key",
+   "Proton Flip Key",
+   "Chevrolet 2B / 3B Flip Key",
+   "Chevrolet Remote Key",
+   "BMW CAS 2 Remote Key",
+   "Hummer H2 Duplicate Remote Key",
+   "Chevrolet Duplicate Remote Key",
+   "Isuzu Duplicate Remote Key & Remote",
+   "Porsche Boxster 986 Duplicate Remote Key",
+   "Ford Ranger Raptor Duplicate Smart Key",
+   "Toyota CHR Duplicate Smart Key",
+   "Toyota Harrier (MXU80) Duplicate Smart Key",
+   "Volvo S60 Duplicate Smart Key",
+   "Mitsubishi Mirage Duplicate Smart Key",
+   "Rolls-Royce Phantom Duplicate Smart Key",
+   "Subaru Forester Duplicate Smart Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/mercedes-benz/index.html",
+  "sha256": "085468ceaaf6a0d316beea72899573a994b61195c89bbbe11f11422ffa595530",
+  "fixed": [
+   "Mercedes-Benz GLC200 Duplicate Smart Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/mercedes-benz/index.html",
+  "sha256": "5ece361e7a3e6cbc0a092530dd4a688edac829038d8885fb33ef80b3cf2b2f41",
+  "fixed": [
+   "Mercedes-Benz GLC200 Duplicate Smart Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/mercedes-benz/index.html",
+  "sha256": "b1505e122bae19646be36e5d3eae50cecd2a3ac8033796dfd6f38246114509de",
+  "fixed": [
+   "Mercedes-Benz GLC200 Duplicate Smart Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/bmw/index.html",
+  "sha256": "ca8326b412aab2620d7c3cf66a765ab3672827ba63150e884841af941fd8b421",
+  "fixed": [
+   "BMW X5 FEM System Duplicate Smart Key",
+   "BMW F32 Duplicate Smart Key",
+   "BMW CAS 2 Remote Key",
+   "BMW Transponder Key",
+   "BMW Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/bmw/index.html",
+  "sha256": "3bd0d2e0af4aae5c660ac18b275769d4bd3f4ec946040895bfbe69e26bec31dc",
+  "fixed": [
+   "BMW X5 FEM System Duplicate Smart Key",
+   "BMW F32 Duplicate Smart Key",
+   "BMW CAS 2 Remote Key",
+   "BMW Transponder Key",
+   "BMW Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/bmw/index.html",
+  "sha256": "4e74e713ff35974822d9995920a7871639b412e5323e9ad3f3a04d202128f1d2",
+  "fixed": [
+   "BMW X5 FEM System Duplicate Smart Key",
+   "BMW F32 Duplicate Smart Key",
+   "BMW CAS 2 Remote Key",
+   "BMW Transponder Key",
+   "BMW Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/toyota/index.html",
+  "sha256": "9d03ab6ba55af9e892d247644548e7f7bcd410609d681479fee1262d04236d8f",
+  "fixed": [
+   "Toyota CHR Duplicate Smart Key",
+   "Toyota Harrier (MXU80) Duplicate Smart Key",
+   "Toyota Camry Remote Key",
+   "Toyota DL2B / DL3B Remote Key",
+   "Toyota Alphard Remote Key",
+   "Toyota Wish Remote Key",
+   "Toyota TOY48 Remote Key",
+   "Toyota TOY43 Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/toyota/index.html",
+  "sha256": "f9894b1d5d976d5cf0265b37511a369248557cbdec3f2187cc47ceffa9a3c56f",
+  "fixed": [
+   "Toyota CHR Duplicate Smart Key",
+   "Toyota Harrier (MXU80) Duplicate Smart Key",
+   "Toyota Camry Remote Key",
+   "Toyota DL2B / DL3B Remote Key",
+   "Toyota Alphard Remote Key",
+   "Toyota Wish Remote Key",
+   "Toyota TOY48 Remote Key",
+   "Toyota TOY43 Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/toyota/index.html",
+  "sha256": "48136c3e73d4b5b3187b63f372cec7add3515e440b1afba559c33a99fb32c50e",
+  "fixed": [
+   "Toyota CHR Duplicate Smart Key",
+   "Toyota Harrier (MXU80) Duplicate Smart Key",
+   "Toyota Camry Remote Key",
+   "Toyota DL2B / DL3B Remote Key",
+   "Toyota Alphard Remote Key",
+   "Toyota Wish Remote Key",
+   "Toyota TOY48 Remote Key",
+   "Toyota TOY43 Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/porsche/index.html",
+  "sha256": "3057e4b4e7e5c71fc83a55364904f777e3ad967aa51ec5347920f40171697466",
+  "fixed": [
+   "Porsche Cayman Duplicate Smart Key",
+   "Porsche Macan Duplicate Smart Key",
+   "Porsche Remote Key",
+   "Porsche Boxster 986 Duplicate Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/porsche/index.html",
+  "sha256": "628c3a05674b2038caed7205fdd3c0f0a6fee93c8c35cd45dc124a8bcf68766d",
+  "fixed": [
+   "Porsche Cayman Duplicate Smart Key",
+   "Porsche Macan Duplicate Smart Key",
+   "Porsche Remote Key",
+   "Porsche Boxster 986 Duplicate Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/porsche/index.html",
+  "sha256": "166d0701cf761c1f11633105813465c04d6fa8d4483ef6d502bdfcc073b2ba59",
+  "fixed": [
+   "Porsche Cayman Duplicate Smart Key",
+   "Porsche Macan Duplicate Smart Key",
+   "Porsche Remote Key",
+   "Porsche Boxster 986 Duplicate Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/ford/index.html",
+  "sha256": "f1c33282ba1cda01d63140242b8ef611a57a24092fe16fec3e4b2caef038e638",
+  "fixed": [
+   "Ford Focus Duplicate Smart Key",
+   "Ford Mustang Duplicate Smart Key",
+   "Ford Ranger Raptor Duplicate Smart Key",
+   "Ford Flip Key",
+   "Ford Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/ford/index.html",
+  "sha256": "bff93fbe480b64ffc5b2b8b837ab1c6eba8578b6c101de4238f47803d647b85a",
+  "fixed": [
+   "Ford Focus Duplicate Smart Key",
+   "Ford Mustang Duplicate Smart Key",
+   "Ford Ranger Raptor Duplicate Smart Key",
+   "Ford Flip Key",
+   "Ford Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/ford/index.html",
+  "sha256": "e6fe312168fab9564ed15f0869c9602cefd66f03dfeb083f3d1d1443370e5c1d",
+  "fixed": [
+   "Ford Focus Duplicate Smart Key",
+   "Ford Mustang Duplicate Smart Key",
+   "Ford Ranger Raptor Duplicate Smart Key",
+   "Ford Flip Key",
+   "Ford Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/bentley/index.html",
+  "sha256": "9eefaa9ade08939dde2a9332fb1dc96d84d0afe9892f563a53e789a7379d7abb",
+  "fixed": [
+   "Bentley Duplicate Full Keyless Smart Key",
+   "Bentley Duplicate Smart Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/bentley/index.html",
+  "sha256": "290e0ccf9cd70a491b1a606d4f65c60c6f1ed7fc334b9bbc260ac0b9bd732666",
+  "fixed": [
+   "Bentley Duplicate Full Keyless Smart Key",
+   "Bentley Duplicate Smart Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/bentley/index.html",
+  "sha256": "55a23e77b63c6db29dec9b0785df6b4f868b7b940fbbb19775b679cab910789b",
+  "fixed": [
+   "Bentley Duplicate Full Keyless Smart Key",
+   "Bentley Duplicate Smart Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/perodua/index.html",
+  "sha256": "375161367bcbfc35acf06db7562155f84f9da6416084052a72baa055af4b114b",
+  "fixed": [
+   "Perodua Bezza Smart Key",
+   "Perodua Axia BZ321 / BZ140 Remote Key",
+   "Perodua Myvi - Change to Flip Key",
+   "Perodua Myvi A Transponder Key",
+   "Perodua Myvi / Axia Remote Control",
+   "Perodua Keyblank (Plastic)",
+   "Perodua Keyblank"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/perodua/index.html",
+  "sha256": "d67f9201973ddd77d40b06000003900df753e69fabe5b3a9fe121609c739db9e",
+  "fixed": [
+   "Perodua Bezza Smart Key",
+   "Perodua Axia BZ321 / BZ140 Remote Key",
+   "Perodua Myvi - Change to Flip Key",
+   "Perodua Myvi A Transponder Key",
+   "Perodua Myvi / Axia Remote Control",
+   "Perodua Keyblank (Plastic)",
+   "Perodua Keyblank"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/perodua/index.html",
+  "sha256": "05b82d929574eeb17a7b53ccfeba26bd93d545a5b722550c3aca8178a4dc37e0",
+  "fixed": [
+   "Perodua Bezza Smart Key",
+   "Perodua Axia BZ321 / BZ140 Remote Key",
+   "Perodua Myvi - Change to Flip Key",
+   "Perodua Myvi A Transponder Key",
+   "Perodua Myvi / Axia Remote Control",
+   "Perodua Keyblank (Plastic)",
+   "Perodua Keyblank"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/range-rover/index.html",
+  "sha256": "d3c7500c37be5e07b5703edb9fc8b09b7af43540bc58362e7c02ea00399b97eb",
+  "fixed": [
+   "Range Rover Sport SVR Duplicate Smart Key",
+   "Range Rover Sport Duplicate Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/range-rover/index.html",
+  "sha256": "b28c9f4850e5e285f7cb8c4c013918bcbc0e04cc1e8281e258bfbc2463c53659",
+  "fixed": [
+   "Range Rover Sport SVR Duplicate Smart Key",
+   "Range Rover Sport Duplicate Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/range-rover/index.html",
+  "sha256": "9717087806217fe58c916d0c1eee5c407c9bbe15b7c41cbbf6d54d9dac2ccafe",
+  "fixed": [
+   "Range Rover Sport SVR Duplicate Smart Key",
+   "Range Rover Sport Duplicate Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/mitsubishi/index.html",
+  "sha256": "c2e27a83b082584cbc6206519b079cf5bac80355141cd63d760e5ee79d6ef250",
+  "fixed": [
+   "Mitsubishi Triton Duplicate Smart Key",
+   "Mitsubishi Mirage Duplicate Smart Key",
+   "Mitsubishi Duplicate Remote Key",
+   "Mitsubishi Mit11 Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/mitsubishi/index.html",
+  "sha256": "610b6ddce20a0afcdcaa6833904d8e2ae2895265562081ecf4b0729d7f633456",
+  "fixed": [
+   "Mitsubishi Triton Duplicate Smart Key",
+   "Mitsubishi Mirage Duplicate Smart Key",
+   "Mitsubishi Duplicate Remote Key",
+   "Mitsubishi Mit11 Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/mitsubishi/index.html",
+  "sha256": "3fbfac52efbfd4797ea41591c917bba70dc929245b3e4631011bad8d595f8102",
+  "fixed": [
+   "Mitsubishi Triton Duplicate Smart Key",
+   "Mitsubishi Mirage Duplicate Smart Key",
+   "Mitsubishi Duplicate Remote Key",
+   "Mitsubishi Mit11 Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/chevrolet/index.html",
+  "sha256": "aac229928d07a50c832a8dc16174f3dd660f0950fef6a92dbb07fb7d5377226b",
+  "fixed": [
+   "Chevrolet 2B / 3B Flip Key",
+   "Chevrolet Remote Key",
+   "Chevrolet Duplicate Remote Key",
+   "Chevrolet Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/chevrolet/index.html",
+  "sha256": "01c183473ed2c34c527a1616315c79bcf86fa59d01a3917cde137d8745e86f1e",
+  "fixed": [
+   "Chevrolet 2B / 3B Flip Key",
+   "Chevrolet Remote Key",
+   "Chevrolet Duplicate Remote Key",
+   "Chevrolet Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/chevrolet/index.html",
+  "sha256": "7e9166124946167cb7bfc938f194795cbeb1b55e3ee45e0de1871dc3fbfaf739",
+  "fixed": [
+   "Chevrolet 2B / 3B Flip Key",
+   "Chevrolet Remote Key",
+   "Chevrolet Duplicate Remote Key",
+   "Chevrolet Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/honda/index.html",
+  "sha256": "a3696a89e9393077ccc5e310a743fb3a4a85d4b7fb0047459f67d41ad52b1f88",
+  "fixed": [
+   "Honda 2B / 3B Flip Key",
+   "Honda 2B / 3B Remote Key",
+   "Honda Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/honda/index.html",
+  "sha256": "251624423770cdbeae6ac3a128538ae8869420a40cee086ba30e1b48fd117247",
+  "fixed": [
+   "Honda 2B / 3B Flip Key",
+   "Honda 2B / 3B Remote Key",
+   "Honda Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/honda/index.html",
+  "sha256": "e42b0c57d1585f9d8632b3cd79e430401b6f965f4e05cb809a5ab3407d59682d",
+  "fixed": [
+   "Honda 2B / 3B Flip Key",
+   "Honda 2B / 3B Remote Key",
+   "Honda Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/mini-cooper/index.html",
+  "sha256": "983a5a4fd04eafbd1f9d5d9807115f6aa9ac2cdbb44f591092ac9221be7b982f",
+  "fixed": [
+   "Mini Cooper Countryman Duplicate Smart Key",
+   "Mini Cooper Clubman Duplicate Smart Key",
+   "Mini Cooper Remote Key",
+   "Mini Cooper EWS Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/mini-cooper/index.html",
+  "sha256": "f42293e625173415786ccd81ee1fdb1e460eae08ac26f30e4f37716e49ed3117",
+  "fixed": [
+   "Mini Cooper Countryman Duplicate Smart Key",
+   "Mini Cooper Clubman Duplicate Smart Key",
+   "Mini Cooper Remote Key",
+   "Mini Cooper EWS Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/mini-cooper/index.html",
+  "sha256": "b8a9b91af7a3fde98a27d17ea2a7bd60c7e8ddbf1a2ea0066621c0dd72f0997c",
+  "fixed": [
+   "Mini Cooper Countryman Duplicate Smart Key",
+   "Mini Cooper Clubman Duplicate Smart Key",
+   "Mini Cooper Remote Key",
+   "Mini Cooper EWS Remote Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-keys/volkswagen/index.html",
+  "sha256": "a5ed9ef8cb0d908755b66a60d51901c90e6f23640023914d3736357110ab54b4",
+  "fixed": [
+   "Volkswagen Golf (MK7) Duplicate Remote Key",
+   "Volkswagen Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-keys/volkswagen/index.html",
+  "sha256": "cb237a46567a343036c5c1bc7abf86b25b71d6b80d744cbffec4bc5f81268597",
+  "fixed": [
+   "Volkswagen Golf (MK7) Duplicate Remote Key",
+   "Volkswagen Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-keys/volkswagen/index.html",
+  "sha256": "1544f355752874957a770c67d3e80a198e7ed43100df8a448764aaa854f0680a",
+  "fixed": [
+   "Volkswagen Golf (MK7) Duplicate Remote Key",
+   "Volkswagen Transponder Key"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "car-key-duplication/index.html",
+  "sha256": "5b3e9d6c548bedc1d6eb3bc3257e4efa0873b1ee19a690fa0ed6d6b1f3cfe8a7",
+  "fixed": [
+   "Perodua Keyblank (Plastic)",
+   "Perodua Keyblank"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "zh/car-key-duplication/index.html",
+  "sha256": "db8e3173e9313c7edbeb7d330cccb59bc46e5fb1461c81515d98d8489508e35a",
+  "fixed": [
+   "Perodua Keyblank (Plastic)",
+   "Perodua Keyblank"
+  ]
+ },
+ {
+  "host": "mrsmartkey.com",
+  "rel": "ms/car-key-duplication/index.html",
+  "sha256": "93363897585609e71ab32f5a8e630169e0c6cd978741f575008c12d9ed91a0ba",
+  "fixed": [
+   "Perodua Keyblank (Plastic)",
+   "Perodua Keyblank"
+  ]
+ },
+ {
+  "host": "sgfinestgold.com",
+  "rel": "zodiac-gold-bars/index.html",
+  "sha256": "802653d24a5c812b681fde3e08ad9e3cda58ca23d30db342016258a0c0d5e1d6",
+  "fixed": [
+   "Twelve Zodiac Gold Bar (5 g)",
+   "Golden Rat Gold Bar (5 g)",
+   "Golden Ox Gold Bar (5 g)",
+   "Golden Tiger Gold Bar (5 g)",
+   "Golden Rabbit Gold Bar (5 g)"
+  ]
+ },
+ {
+  "host": "sgfinestgold.com",
+  "rel": "auspicious-gold-medallions/index.html",
+  "sha256": "2c442f25c37d60984f82df8557e6f929b4a7118884eeb1bec1298aa9423a11cb",
+  "fixed": [
+   "Nezha Gold Coin (5 g)",
+   "Abundance Fish Gold Medallion (5 g)",
+   "Grace and Harmony Gold Medallion (5 g)"
+  ]
+ },
+ {
+  "host": "sgfinestgold.com",
+  "rel": "festive-gold-bars-coins/index.html",
+  "sha256": "36b5003d10c8fb85a27fcc84a2e10af4bde747353d885b9fecf606d83fb58c10",
+  "fixed": [
+   "Mid-Autumn Festival Gold Coin (10 g)",
+   "Mid-Autumn Gold Bar (5 g)",
+   "Christmas Gold Bar (5 g)"
+  ]
+ },
+ {
+  "host": "xado-shop.sg",
+  "rel": "xado-products-guide.html",
+  "sha256": "c3ba868706c97bb105011148c857c7f582b0c873c45d46665aca3e8c5b03c862",
+  "fixed": [
+   "XADO Atomic Metal Conditioner 1 Stage Maximum ‘Twin Turbo’ $95",
+   "XADO Atomic Metal Conditioner 1 Stage Maximum $79",
+   "XADO Atomic Metal Conditioner 1 Stage ‘New Car’ $79",
+   "XADO LX AMC Black Edition 5W30 C23 / 5W40 C3 $138",
+   "XADO Luxury Drive & Atomic Oil range $108",
+   "XADO EX120 Revitalizant — Automatic Transmission $35",
+   "XADO EX120 Revitalizant — Power Steering $35",
+   "Atomex Total Flush $30"
+  ]
+ }
+]
