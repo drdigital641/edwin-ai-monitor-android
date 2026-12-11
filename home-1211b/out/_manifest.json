@@ -1,0 +1,970 @@
+{
+ "https://pageonesingapore.com/": {
+  "st": 200,
+  "file": "pageonesingapore.com.html",
+  "sha256": "e779fa738df2d31e12937a27e8d877cce2092f480159d4e572ef9dc3478becc8"
+ },
+ "https://www.sggarage.com/": {
+  "st": 200,
+  "file": "www.sggarage.com.html",
+  "sha256": "e609d4c550e59150e6060991b76ca5e960d63a234308b76e7980edf9d4c88ef4"
+ },
+ "https://aliciaongproperty.com/": {
+  "st": 200,
+  "file": "aliciaongproperty.com.html",
+  "sha256": "b302f2f12801588cc885bd07194413167f820da71861cd685e7b97c4aadf0c05"
+ },
+ "https://dannychuafinancial.com/": {
+  "st": 200,
+  "file": "dannychuafinancial.com.html",
+  "sha256": "086b915ac39604f955906a211a152ed0951260a5960b4ac2ae2a0636e2599388"
+ },
+ "https://superrichauto.my/": {
+  "st": 200,
+  "file": "superrichauto.my.html",
+  "sha256": "7579c2e28a5548b9f5a23408c0424e37b613d87fd613613566873d04165a8fcc"
+ },
+ "https://zxauto.my/": {
+  "st": 200,
+  "file": "zxauto.my.html",
+  "sha256": "b8361d069b0fe1cefcb08cb9fe1c61ab3b6b0b7344e237278a1d5dc2e4bd7915"
+ },
+ "https://tnnauto.my/": {
+  "st": 200,
+  "file": "tnnauto.my.html",
+  "sha256": "af4f3664f3d9f77a9f4342d7d4061b734c3b78034f76efc935f64f006e939eef"
+ },
+ "https://ieg-interior.com.sg/": {
+  "st": 200,
+  "file": "ieg-interior.com.sg.html",
+  "sha256": "cb0fc1db8cb5d315b2b141a4d1bf34a409e376f18896db5d6d50794c04ed0447"
+ },
+ "https://zats.my/": {
+  "st": 200,
+  "file": "zats.my.html",
+  "sha256": "7f59ddb3c0d3f2b64f4cdcea1297645e85b0d60531d9d7d359905e980c00fb51"
+ },
+ "https://gphfood.my/": {
+  "st": 200,
+  "file": "gphfood.my.html",
+  "sha256": "e1a344075e6bd799a516f2b463aaf056ae70c11c49084c1efdd6c7e86ed2615e"
+ },
+ "https://christinaprudential.my/": {
+  "st": 200,
+  "file": "christinaprudential.my.html",
+  "sha256": "4f916c23c914d347f964807be44738311981a0bb0d1efad8acbc2baa55fd987d"
+ },
+ "https://donutgrandhome.com/": {
+  "st": 200,
+  "file": "donutgrandhome.com.html",
+  "sha256": "0ef67abd224fa809653d963246d3856b58026b3d150b5e4349515a416f7fb705"
+ },
+ "https://newlaunches.ls2.com.sg/": {
+  "st": 200,
+  "file": "newlaunches.ls2.com.sg.html",
+  "sha256": "36ed063975e3765871c31ca2ba9874531ca9df1cc2d82cfbfd31b9416bba1e38"
+ },
+ "https://rockyfitnessgym.com/": {
+  "st": 200,
+  "file": "rockyfitnessgym.com.html",
+  "sha256": "964f20d6e849d3fbf2d94866cc4474754a589e7bcbcd414e690dfe9b7172aa61"
+ },
+ "https://eunicesimgifts.com/": {
+  "st": 200,
+  "file": "eunicesimgifts.com.html",
+  "sha256": "7af2dee8b591e7da95db1933deea7df298749ae1d75f3d3566c81f8c5e58de4b"
+ },
+ "https://www.biyhomestore.com/": {
+  "st": 200,
+  "file": "www.biyhomestore.com.html",
+  "sha256": "9ef584fd2e8279a49f969fdc3bbdb50b99cd2a66d7c89c2a833cad743c91cfba"
+ },
+ "https://shenghengauto.my/": {
+  "st": 200,
+  "file": "shenghengauto.my.html",
+  "sha256": "67ef249f67e9d6c83d0b29f47e7c7c84af39bfaf45c46d2024ac0654accc8a08"
+ },
+ "https://tkparts.my/": {
+  "st": 200,
+  "file": "tkparts.my.html",
+  "sha256": "f122c34f675fccdd5fcf90557716a64e7ca81a5528fc57932d5475a86a5109e0"
+ },
+ "https://khdieselfuelpump.my/": {
+  "st": 200,
+  "file": "khdieselfuelpump.my.html",
+  "sha256": "f4056444be635ef73ad4cd5761496e5cb92e2715b2235dd29779fcadb36c8e83"
+ },
+ "https://sgautobots.com/": {
+  "st": 200,
+  "file": "sgautobots.com.html",
+  "sha256": "2f540689350a45a7a647c565d308c1321d2545451eb18b189a6988cea57f03a9"
+ },
+ "https://mrsmartkey.com/": {
+  "st": 200,
+  "file": "mrsmartkey.com.html",
+  "sha256": "c4c68487342458cd166b968c1b85b4cd5926f2c1212e3fdb3cc26dec449a1da4"
+ },
+ "https://autoseo.sg/": {
+  "st": 200,
+  "file": "autoseo.sg.html",
+  "sha256": "b8502cb88da302d491c3acd411cddc47a8dbf7d9d70e13b85a32c81ea0d18105"
+ },
+ "https://spprecisionparts.my/": {
+  "st": 200,
+  "file": "spprecisionparts.my.html",
+  "sha256": "a4dc09fe39bda448607c59ace8d92a119dd17e87f901ad76095da43bbc4d6096"
+ },
+ "https://sgcarworkshop.sg/": {
+  "st": 200,
+  "file": "sgcarworkshop.sg.html",
+  "sha256": "f17c287bc139b9890af6c9bd5bdeb8dcdbcf6cf533bc62e5492fec9d8376cf9d"
+ },
+ "https://ltautomart.my/": {
+  "st": 200,
+  "file": "ltautomart.my.html",
+  "sha256": "1f104903f0eb7ae581074a876225daf680a675e25e07abb0093a1e52d57b805d"
+ },
+ "https://studio87.com.my/": {
+  "st": 200,
+  "file": "studio87.com.my.html",
+  "sha256": "f8483668033b279e26b0e86c7d2a33a6686cae50645d16efc51f34f330193571"
+ },
+ "https://mcsautospray.com.my/": {
+  "st": 200,
+  "file": "mcsautospray.com.my.html",
+  "sha256": "5d0de5d2d25598059b79942bc67f5fa93353bd13857c82d585c5273e9096fb7f"
+ },
+ "https://overseastyre.my/": {
+  "st": 200,
+  "file": "overseastyre.my.html",
+  "sha256": "2aa8f5f7fd8ed03fce86566a4081db4068c982afb5b8e849b6b10c17a944ff02"
+ },
+ "https://jktransmissionspecialist.com/": {
+  "st": 200,
+  "file": "jktransmissionspecialist.com.html",
+  "sha256": "231b94245e06c8bdc9e3c7bd1b2b3f1a9b4f590b13876ce3c1dc1da5344e393c"
+ },
+ "https://sgcaraccident.sg/": {
+  "st": 200,
+  "file": "sgcaraccident.sg.html",
+  "sha256": "a75e2c0b7d6812c93bc3179ba9f2ee7705bbcae6a1e6edc9f616ed171bcc495b"
+ },
+ "https://hxautoservice.com.my/": {
+  "st": 200,
+  "file": "hxautoservice.com.my.html",
+  "sha256": "bebbba12c85c2b429c3ef56f8e8b3e16bc333ecd4855fce51095bc2df09a404d"
+ },
+ "https://rasasayangautomotive.com/": {
+  "st": 200,
+  "file": "rasasayangautomotive.com.html",
+  "sha256": "362587bea21bb372045432f5cd46debb495de6c402d261b607c417155004ba26"
+ },
+ "https://cchautomotive.my/": {
+  "st": 200,
+  "file": "cchautomotive.my.html",
+  "sha256": "7b43aec4706b7ddd4f655c845c7f6c06947a7139e9acb3debc234cb6f7ab33cf"
+ },
+ "https://benzworld.my/": {
+  "st": 200,
+  "file": "benzworld.my.html",
+  "sha256": "1a7b742dc672a4ae6e0b20543db7996d08da4334fc3c320de8885447c847b27d"
+ },
+ "https://lilianproperties.com/": {
+  "st": 200,
+  "file": "lilianproperties.com.html",
+  "sha256": "f461678ee3d27e9807037235e91efdbc0bac2529a28787216bc49cf8757429c6"
+ },
+ "https://autoseo.my/": {
+  "st": 200,
+  "file": "autoseo.my.html",
+  "sha256": "4b14d0ca4eef46608b7718886f2ad6e0d3ed7f53f3859adea4664a381e6a7693"
+ },
+ "https://ktech.my/": {
+  "st": 200,
+  "file": "ktech.my.html",
+  "sha256": "5adbe84e9e3fd4a0c107883101ece723db7323248221797a3c75037e3945bf63"
+ },
+ "https://apcar.com.my/": {
+  "st": 200,
+  "file": "apcar.com.my.html",
+  "sha256": "1ea7d430361f444e7f09d17e52a7a0f2c60d6261e07a3d8858fe2c800249d706"
+ },
+ "https://urbanecosolutions.com/": {
+  "st": 200,
+  "file": "urbanecosolutions.com.html",
+  "sha256": "c42228ff2f59e53adc54ffd6f35b4350ac1ca2479dd72292de2722f7eca04c8f"
+ },
+ "https://jayvenang.sg/": {
+  "st": 200,
+  "file": "jayvenang.sg.html",
+  "sha256": "4046e89055ef2dffbfc2a87d6f91f0cf3a58d49c56d5a324a576dc79c489ed78"
+ },
+ "https://hybridworld.com.my/": {
+  "st": 200,
+  "file": "hybridworld.com.my.html",
+  "sha256": "a8f255ca17cbeb46e5856f6fb8533ea2de0cdfdaaa21d2cf1c6306214274cb0c"
+ },
+ "https://ecumats.my/": {
+  "st": 200,
+  "file": "ecumats.my.html",
+  "sha256": "19e58dd86d049105da854fd98669ccce3d276b060fcf7b67f30165133a4405ac"
+ },
+ "https://carzyworld.com.my/": {
+  "st": 200,
+  "file": "carzyworld.com.my.html",
+  "sha256": "6c55be0c0b790e9ece6b049dce29e103549c01b385b1696b87cb11105ca1d8b4"
+ },
+ "https://jbstaycations.com/": {
+  "st": 200,
+  "file": "jbstaycations.com.html",
+  "sha256": "2f962185426032a74a9faea14f1372da390b7fefe98d12c92a05673f03de684c"
+ },
+ "https://sofacaresg.com/": {
+  "st": 200,
+  "file": "sofacaresg.com.html",
+  "sha256": "0040e9207202981d9460c73ca4fad2058883f806334345d9793bdbab80916e2e"
+ },
+ "https://xado-shop.sg/": {
+  "st": 200,
+  "file": "xado-shop.sg.html",
+  "sha256": "e607c7964d06b640a28f6658e20b8f1f64e6cb87bc8244079e80955d2d0043c4"
+ },
+ "https://contiexpert.sg/": {
+  "st": 200,
+  "file": "contiexpert.sg.html",
+  "sha256": "287eb5eff5797bcd25a0d773f730fde85ca80486d55e2bed4413617ee45e3d56"
+ },
+ "https://maisoninteriordesign.sg/": {
+  "st": 200,
+  "file": "maisoninteriordesign.sg.html",
+  "sha256": "b89df7737ad1e61eb6744c5611618ca89398b9aa05f1c534ef18313d817b1876"
+ },
+ "https://klardetails.com.sg/": {
+  "st": 200,
+  "file": "klardetails.com.sg.html",
+  "sha256": "66639df947061f38753909ab7fd9c7d4eaa058c106f85361bf610483c9a2218b"
+ },
+ "https://evbodyparts.sg/": {
+  "st": 200,
+  "file": "evbodyparts.sg.html",
+  "sha256": "a3f0cb9aaccd89e200df7be82b19c66d2052678c9b15d1b74d42ac7c0aa2ce0c"
+ },
+ "https://batteryrescue.sg/": {
+  "st": 200,
+  "file": "batteryrescue.sg.html",
+  "sha256": "081cb71f035d98033239e8d45fee5b7187eb7a826f016090791593c44873c3d0"
+ },
+ "https://commercialfitout.sg/": {
+  "st": 200,
+  "file": "commercialfitout.sg.html",
+  "sha256": "aa58e5548844be660db186e46e71d0184566f8a1a753b1b4700649b13b1b77ff"
+ },
+ "https://cleanicdetailing.com/": {
+  "st": 200,
+  "file": "cleanicdetailing.com.html",
+  "sha256": "712cda9581f0e7813703d5691327e55853f7c28d97c2ae240a3e43d0e1953a7f"
+ },
+ "https://planwithben.sg/": {
+  "st": 200,
+  "file": "planwithben.sg.html",
+  "sha256": "0ff42ae3a2395d8c4fcc9f74c35382af7540fe7315ca014a5d87132edebc27f2"
+ },
+ "https://cskatrading.com/": {
+  "st": 200,
+  "file": "cskatrading.com.html",
+  "sha256": "8f4c2f4134d46044eb5f77e52541df6f7332c2f702828f97e7044c4333243d60"
+ },
+ "https://mykar.my/": {
+  "st": 200,
+  "file": "mykar.my.html",
+  "sha256": "4b028659ab2570a759908662d694563431cc1e9a08bf7995a4c1e0d1bdc2d0dd"
+ },
+ "https://wrapstarautostyle.com/": {
+  "st": 200,
+  "file": "wrapstarautostyle.com.html",
+  "sha256": "a3d2c75ecb9a10b396e04c50f344567b28571a13e0af0a32f9b5bd2bd3cfeec6"
+ },
+ "https://aivs.sg/": {
+  "st": 200,
+  "file": "aivs.sg.html",
+  "sha256": "fb124540a8d13dfda2ad9f63f2059c08b618a521751686bd54e4666e9ffcc031"
+ },
+ "https://starperformancemotor.com/": {
+  "st": 200,
+  "file": "starperformancemotor.com.html",
+  "sha256": "f2c44bbaf4f3466fea35471c7e52ebf93a997549fd4989d74e6e812d8a6522d7"
+ },
+ "https://newzenwerkz.com.sg/": {
+  "st": 200,
+  "file": "newzenwerkz.com.sg.html",
+  "sha256": "e0a8d838f27e69b18df8b269991e4ea22d479215f9575d954eeb75baea78853b"
+ },
+ "https://theecuclinicsg.com/": {
+  "st": 200,
+  "file": "theecuclinicsg.com.html",
+  "sha256": "20fe6867d098b34d813507a004bb6d1dc4a7b321c725a6c2d56370cad27c10b7"
+ },
+ "https://jackygearbox.com/": {
+  "st": 200,
+  "file": "jackygearbox.com.html",
+  "sha256": "17e94376d04477dbad53c50e807104bc1be2bfa9f3c0322828f1fa2b75608441"
+ },
+ "https://maysincarauto.my/": {
+  "st": 200,
+  "file": "maysincarauto.my.html",
+  "sha256": "f84f9684291766e915d2c3e4d1ba28a8ba7821e287a1fcd9ac07e37ab27a1c09"
+ },
+ "https://gprocarservice.my/": {
+  "st": 200,
+  "file": "gprocarservice.my.html",
+  "sha256": "c1316e96cbcde89a705f39ea6946165407667765e41c86062c35038b896b3339"
+ },
+ "https://carhubppf.my/": {
+  "st": 200,
+  "file": "carhubppf.my.html",
+  "sha256": "6e6dae3f580469b2c4d2a830aa0f53c764d50b9b68c47f4927f8e15df1f74fe4"
+ },
+ "https://gwmotornparts.my/": {
+  "st": 200,
+  "file": "gwmotornparts.my.html",
+  "sha256": "a19c3b9da47b70d9eea6ef433a0ce6f066eb4e1f7bc96ff1f5bebc4d59cf1bd0"
+ },
+ "https://89motorwerkz.com/": {
+  "st": 200,
+  "file": "89motorwerkz.com.html",
+  "sha256": "0050feefcdcd62ba3cc9cb5fbac1140d921c850e1f8e692f26c895504d64f699"
+ },
+ "https://sgfinestgold.com/": {
+  "st": 200,
+  "file": "sgfinestgold.com.html",
+  "sha256": "570b270ea6d444aef3b5629ea25875711352934036dfdc1095ac6c1c2bbd231b"
+ },
+ "https://gearboxmaster.my/": {
+  "st": 200,
+  "file": "gearboxmaster.my.html",
+  "sha256": "c321cd7625e28eb0714fc1d7fcf41e591d8b1f77fb66db98dc76e140ff2cb3ff"
+ },
+ "https://protoolsgroup.my/": {
+  "st": 200,
+  "file": "protoolsgroup.my.html",
+  "sha256": "d2c6777d7c9475e1145c77abd0c983ceef79b151113cbaf759561cd2cab53584"
+ },
+ "https://mbddiagnosis.my/": {
+  "st": 200,
+  "file": "mbddiagnosis.my.html",
+  "sha256": "2e6885974e8f64b3e68e622fbe66577f2949b46c30330c795d85072f2d9db299"
+ },
+ "https://digitallockspecialist.my/": {
+  "st": 200,
+  "file": "digitallockspecialist.my.html",
+  "sha256": "293eaef8af17374f74251a9aa8a88e0b58af90679df24c79e0e2d8c5418c7d6f"
+ },
+ "https://europerformance.my/": {
+  "st": 200,
+  "file": "europerformance.my.html",
+  "sha256": "d165232545b68c12236941bb238a2cfc30244c667428829d25405190a4de2f0e"
+ },
+ "https://quickautorepair.my/": {
+  "st": 200,
+  "file": "quickautorepair.my.html",
+  "sha256": "5dc5d5ba1039299bd52bff7e2adbdb2ffd58b01963c9750a0ca77eee794206e7"
+ },
+ "https://pageonesingapore.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://pageonesingapore.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://www.sggarage.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://www.sggarage.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://aliciaongproperty.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://aliciaongproperty.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://dannychuafinancial.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://dannychuafinancial.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://superrichauto.my/ms/": {
+  "st": 200,
+  "file": "superrichauto.my__ms.html",
+  "sha256": "70a266a6f066bed4dbc9c841ebbdeb9e785b6d723aab020656d1e0ac97e60ab7"
+ },
+ "https://superrichauto.my/zh/": {
+  "st": 200,
+  "file": "superrichauto.my__zh.html",
+  "sha256": "66686b6bd4375702dd45e368e1735bbf380e3b2d8a067711707eb4290f24cc2c"
+ },
+ "https://zxauto.my/ms/": {
+  "st": 200,
+  "file": "zxauto.my__ms.html",
+  "sha256": "98af42cfc3b4891c87da1752d657b1de6a0c6bbf2429ac4cc269eab0dc0aa4c3"
+ },
+ "https://zxauto.my/zh/": {
+  "st": 200,
+  "file": "zxauto.my__zh.html",
+  "sha256": "3d0623c30a5a70a1cf9f5cf5ae7ddf0edaf111eaf1fa561c417177005b6e8f1b"
+ },
+ "https://tnnauto.my/ms/": {
+  "st": 200,
+  "file": "tnnauto.my__ms.html",
+  "sha256": "a86b9eabf9f2631ce8a916d9b3653652c98bd18650ec962b3787a093d877c0cc"
+ },
+ "https://tnnauto.my/zh/": {
+  "st": 200,
+  "file": "tnnauto.my__zh.html",
+  "sha256": "c8e52122b7c6f5f513fd3bb899f35efc77ba49b54d95a70c5885e2e16e526822"
+ },
+ "https://ieg-interior.com.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://ieg-interior.com.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://zats.my/ms/": {
+  "st": 200,
+  "file": "zats.my__ms.html",
+  "sha256": "6c1086a5de05c2555eb5dca9728fc8fca9ffe068cc3b95ebd4cecc18cea2743d"
+ },
+ "https://zats.my/zh/": {
+  "st": 200,
+  "file": "zats.my__zh.html",
+  "sha256": "142270b28f71b5277a8e4717c6109ca17afe4a336cda42c7cb76ab410c1392cb"
+ },
+ "https://gphfood.my/ms/": {
+  "st": 200,
+  "file": "gphfood.my__ms.html",
+  "sha256": "275f1c15116afa237cfd562e4971ab8a1f35966e23bf6c3c5e283c33d8011db3"
+ },
+ "https://gphfood.my/zh/": {
+  "st": 200,
+  "file": "gphfood.my__zh.html",
+  "sha256": "2df299b0ace3b02674cb13250c2b0228e6f4d9ff5f94ace194fe7c852b3b0e98"
+ },
+ "https://christinaprudential.my/ms/": {
+  "st": 200,
+  "file": "christinaprudential.my__ms.html",
+  "sha256": "e1cfced148d910e0cb6b2426af67ed1e982ea1d21880bd5dbc3fd306d8616cc9"
+ },
+ "https://christinaprudential.my/zh/": {
+  "st": 200,
+  "file": "christinaprudential.my__zh.html",
+  "sha256": "60f417810c69814c951e88e420a329cbe424ebdf0b8fcb2c4a8c8a92a900276a"
+ },
+ "https://donutgrandhome.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://donutgrandhome.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://newlaunches.ls2.com.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://newlaunches.ls2.com.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://rockyfitnessgym.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://rockyfitnessgym.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://eunicesimgifts.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://eunicesimgifts.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://www.biyhomestore.com/ms/": {
+  "st": 200,
+  "file": "www.biyhomestore.com__ms.html",
+  "sha256": "0e212c2dff9e21365405bb17fc74501c5885eca8a5e57bf500dd5f367abe3540"
+ },
+ "https://www.biyhomestore.com/zh/": {
+  "st": 200,
+  "file": "www.biyhomestore.com__zh.html",
+  "sha256": "a7de31a08fc45ed3ae55768c2aa8e6b87a9ae3221ffc1478525588fc64128f78"
+ },
+ "https://shenghengauto.my/ms/": {
+  "st": 200,
+  "file": "shenghengauto.my__ms.html",
+  "sha256": "691e9b0eca9617da4e31f113772606cecedfef00c5de9283c65408ab6a487de4"
+ },
+ "https://shenghengauto.my/zh/": {
+  "st": 200,
+  "file": "shenghengauto.my__zh.html",
+  "sha256": "e3f297ed757d3d103b49f158f57d25c372be33b49c7444e0246c158fe9b59380"
+ },
+ "https://tkparts.my/ms/": {
+  "st": 200,
+  "file": "tkparts.my__ms.html",
+  "sha256": "1d3d4d5a3bed0dfe863801e9c500d997195a63f6f5ba34a6a86b89b9817981d8"
+ },
+ "https://tkparts.my/zh/": {
+  "st": 200,
+  "file": "tkparts.my__zh.html",
+  "sha256": "67a279a030e6b8373b7f2f4dc08757cc495927131e1906971d79cbd59efa67d6"
+ },
+ "https://khdieselfuelpump.my/ms/": {
+  "st": 200,
+  "file": "khdieselfuelpump.my__ms.html",
+  "sha256": "ed441bc11698684469e0546be48562373dab6608c1b1ab4156def2253d86a95a"
+ },
+ "https://khdieselfuelpump.my/zh/": {
+  "st": 200,
+  "file": "khdieselfuelpump.my__zh.html",
+  "sha256": "bf222d4250859137be47f4180adc1f89eee8637c5b6576b65f18a91bb7c6f97d"
+ },
+ "https://sgautobots.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://sgautobots.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://mrsmartkey.com/ms/": {
+  "st": 200,
+  "file": "mrsmartkey.com__ms.html",
+  "sha256": "f450c8ef516feda2474791d2bd01892a8b56bcc0ed423f10c95657925b9918ad"
+ },
+ "https://mrsmartkey.com/zh/": {
+  "st": 200,
+  "file": "mrsmartkey.com__zh.html",
+  "sha256": "6ae2492adc16fecc86283653e37ebf6aa52e28a53ae67be714d831dbd9d93175"
+ },
+ "https://autoseo.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://autoseo.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://spprecisionparts.my/ms/": {
+  "st": 200,
+  "file": "spprecisionparts.my__ms.html",
+  "sha256": "bdf093d5ce38dba1715f1dac74ca96f6e2e1a24e3ce814151d70a9f9bdc07858"
+ },
+ "https://spprecisionparts.my/zh/": {
+  "st": 200,
+  "file": "spprecisionparts.my__zh.html",
+  "sha256": "cb901e59a5a6159ff4a9ea4510dae01c324e0cd5a0435deb63ed451a4559a260"
+ },
+ "https://sgcarworkshop.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://sgcarworkshop.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://ltautomart.my/ms/": {
+  "st": 200,
+  "file": "ltautomart.my__ms.html",
+  "sha256": "276c1c1ffe057ac83e28d4327061f8a59c764d46ad081defd3d46d14e3ab5f29"
+ },
+ "https://ltautomart.my/zh/": {
+  "st": 200,
+  "file": "ltautomart.my__zh.html",
+  "sha256": "a66e75282e74bb1fb21edc82f22cdd85ca7fc2f47252c6073c5f51db68dde00c"
+ },
+ "https://studio87.com.my/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://studio87.com.my/zh/": {
+  "st": 200,
+  "file": "studio87.com.my__zh.html",
+  "sha256": "9bea3981884745393fe1fd2cdf3b51d35a070e8cd063abbd4d479da05e8eddae"
+ },
+ "https://mcsautospray.com.my/ms/": {
+  "st": 200,
+  "file": "mcsautospray.com.my__ms.html",
+  "sha256": "b7b64f7f0e7331d097e9e2865c00de4b004d77671a07624a37d683c950521aa7"
+ },
+ "https://mcsautospray.com.my/zh/": {
+  "st": 200,
+  "file": "mcsautospray.com.my__zh.html",
+  "sha256": "e9c3a1a7f902c85d3205080fef033fde2820e35de85d3acf7e42b91eede07acc"
+ },
+ "https://overseastyre.my/ms/": {
+  "st": 200,
+  "file": "overseastyre.my__ms.html",
+  "sha256": "f4b0f9bcc5d285894d8a5cd0d5f1cfc1440b015e8a4875f7530c0578c695f619"
+ },
+ "https://overseastyre.my/zh/": {
+  "st": 200,
+  "file": "overseastyre.my__zh.html",
+  "sha256": "e9327f370aad32fe965e4d2311e3a29216204c9d219fad298df8f8778fc432d5"
+ },
+ "https://jktransmissionspecialist.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://jktransmissionspecialist.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://sgcaraccident.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://sgcaraccident.sg/zh/": {
+  "st": 200,
+  "file": "sgcaraccident.sg__zh.html",
+  "sha256": "cff682089b4ab2f1449c6eff63cc03f79cfc1a75cd522a2e7e229505d766db74"
+ },
+ "https://hxautoservice.com.my/ms/": {
+  "st": 200,
+  "file": "hxautoservice.com.my__ms.html",
+  "sha256": "4ab218ce5efbee264c3770a71032b3927511beec9c4f4d9548063434066f0a2c"
+ },
+ "https://hxautoservice.com.my/zh/": {
+  "st": 200,
+  "file": "hxautoservice.com.my__zh.html",
+  "sha256": "8746c0bb2e9a1e62763ec0f732e20f8890e64a4e99617a7d4455513d2bca514a"
+ },
+ "https://rasasayangautomotive.com/ms/": {
+  "st": 200,
+  "file": "rasasayangautomotive.com__ms.html",
+  "sha256": "a5c0d0641814644194f32f5b3eebd1de8ba3bc2c029db2a27871de4886c45f3f"
+ },
+ "https://rasasayangautomotive.com/zh/": {
+  "st": 200,
+  "file": "rasasayangautomotive.com__zh.html",
+  "sha256": "d75c221aa2e7162085287ad148c24427bbb1b62b39168fe53cf5c9e40168d0b0"
+ },
+ "https://cchautomotive.my/ms/": {
+  "st": 200,
+  "file": "cchautomotive.my__ms.html",
+  "sha256": "e5d97e50e6430c9c1a1f3b36fb1643c658d0f39d10c34de6c942585a54a6f499"
+ },
+ "https://cchautomotive.my/zh/": {
+  "st": 200,
+  "file": "cchautomotive.my__zh.html",
+  "sha256": "c3a4f708c11af080e9795fc152bce19430d01bb56446d7baef6d96c4dbd4b0cb"
+ },
+ "https://benzworld.my/ms/": {
+  "st": 200,
+  "file": "benzworld.my__ms.html",
+  "sha256": "f35dc1b70622e4a516cf9db2f8ee900bde6691d375eae17a132273a483522893"
+ },
+ "https://benzworld.my/zh/": {
+  "st": 200,
+  "file": "benzworld.my__zh.html",
+  "sha256": "66111b9d7ac8341be188dc7cf4e8d09cd4be8223f9874f380a56ad755cbf9a02"
+ },
+ "https://lilianproperties.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://lilianproperties.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://autoseo.my/ms/": {
+  "st": 200,
+  "file": "autoseo.my__ms.html",
+  "sha256": "afe819f763477c32bfaafb068adf7d1d2aeee8b0f36af2965968b4c2a1860b48"
+ },
+ "https://autoseo.my/zh/": {
+  "st": 200,
+  "file": "autoseo.my__zh.html",
+  "sha256": "8d936585cbeaf65fb1b6164695d75e6f5bca4b46fdead91443e7a7b94593ab53"
+ },
+ "https://ktech.my/ms/": {
+  "st": 200,
+  "file": "ktech.my__ms.html",
+  "sha256": "194e44b19907c807d22eb221413f9e5999f27ba564fe62aef9c345098a043c75"
+ },
+ "https://ktech.my/zh/": {
+  "st": 200,
+  "file": "ktech.my__zh.html",
+  "sha256": "cf062b23f638cf0803dec3f0bcbf2a3bdbf735008aa984eea8dc630f724d1584"
+ },
+ "https://apcar.com.my/ms/": {
+  "st": 200,
+  "file": "apcar.com.my__ms.html",
+  "sha256": "afef89e26919ebb068b403af493e0bb5c7ac1919335feeb6ad2ef4cde044eb19"
+ },
+ "https://apcar.com.my/zh/": {
+  "st": 200,
+  "file": "apcar.com.my__zh.html",
+  "sha256": "b6f2d75b01568bc69c1504af0518b66165b0258806cc24a95bdad170214a0481"
+ },
+ "https://urbanecosolutions.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://urbanecosolutions.com/zh/": {
+  "st": 200,
+  "file": "urbanecosolutions.com__zh.html",
+  "sha256": "04e6a68addedb0f47ebdfa5eea8789f94edcbb308322c5291c0bdfac2981339f"
+ },
+ "https://jayvenang.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://jayvenang.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://hybridworld.com.my/ms/": {
+  "st": 200,
+  "file": "hybridworld.com.my__ms.html",
+  "sha256": "d71b11edda8f43c0b76f7e0ea56b549d08f61f14c3ba9e93fb492ff230ce29a1"
+ },
+ "https://hybridworld.com.my/zh/": {
+  "st": 200,
+  "file": "hybridworld.com.my__zh.html",
+  "sha256": "7201b0375222a898cb162c5b80123a817f0b0f3534d12497d6ee0cab80c8570f"
+ },
+ "https://ecumats.my/ms/": {
+  "st": 200,
+  "file": "ecumats.my__ms.html",
+  "sha256": "f9d3f6493b78573957052fd0d248ce58a5006f3c1a32cc9e1151556523ca9925"
+ },
+ "https://ecumats.my/zh/": {
+  "st": 200,
+  "file": "ecumats.my__zh.html",
+  "sha256": "7f09f645f5db3c34babaae7a8e7548de5b5dc3979b0b7ac4e1c024f1291ec4f9"
+ },
+ "https://carzyworld.com.my/ms/": {
+  "st": 200,
+  "file": "carzyworld.com.my__ms.html",
+  "sha256": "8b0c79f6495ffa8135ace63496f6e7664b6a6edf7c2ddcc04b8318ef7f0c541e"
+ },
+ "https://carzyworld.com.my/zh/": {
+  "st": 200,
+  "file": "carzyworld.com.my__zh.html",
+  "sha256": "1da5eb26d4955f6769c0a8419d82f15ce3afce5ce4b71c96d2efa61aa9be5869"
+ },
+ "https://jbstaycations.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://jbstaycations.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://sofacaresg.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://sofacaresg.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://xado-shop.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://xado-shop.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://contiexpert.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://contiexpert.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://maisoninteriordesign.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://maisoninteriordesign.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://klardetails.com.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://klardetails.com.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://evbodyparts.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://evbodyparts.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://batteryrescue.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://batteryrescue.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://commercialfitout.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://commercialfitout.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://cleanicdetailing.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://cleanicdetailing.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://planwithben.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://planwithben.sg/zh/": {
+  "st": 200,
+  "file": "planwithben.sg__zh.html",
+  "sha256": "e090b7fe8ce76d932db2b7fcec01bfefa26c76519aecfdf866dc4787dd48ddc9"
+ },
+ "https://cskatrading.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://cskatrading.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://mykar.my/ms/": {
+  "st": 200,
+  "file": "mykar.my__ms.html",
+  "sha256": "79828d0ffd4a9364e0c9621419556a047eff47fb8623745e6589c73fdd025c97"
+ },
+ "https://mykar.my/zh/": {
+  "st": 200,
+  "file": "mykar.my__zh.html",
+  "sha256": "05c2f84f0706fd6e82050308be57d4b89d6288f9287bdc3e1e7bcf37f1a17395"
+ },
+ "https://wrapstarautostyle.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://wrapstarautostyle.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://aivs.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://aivs.sg/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://starperformancemotor.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://starperformancemotor.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://newzenwerkz.com.sg/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://newzenwerkz.com.sg/zh/": {
+  "st": 200,
+  "file": "newzenwerkz.com.sg__zh.html",
+  "sha256": "305320b919d263b561de3d5bc4fc981bbd63169aeb66461a9b8e855b116bb335"
+ },
+ "https://theecuclinicsg.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://theecuclinicsg.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://jackygearbox.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://jackygearbox.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://maysincarauto.my/ms/": {
+  "st": 200,
+  "file": "maysincarauto.my__ms.html",
+  "sha256": "10343da0afd127b18fa3e47b6859320cbcc76146481ad0fb821f087bc221ed85"
+ },
+ "https://maysincarauto.my/zh/": {
+  "st": 200,
+  "file": "maysincarauto.my__zh.html",
+  "sha256": "d56f6bde0f4ce35aabb5c005d70755ac7726ea08e12b308f3ff392cd3d83ca42"
+ },
+ "https://gprocarservice.my/ms/": {
+  "st": 200,
+  "file": "gprocarservice.my__ms.html",
+  "sha256": "d456bfbf6873f0a34553577879246f06fffc93959a2055e3f108914f573d15e9"
+ },
+ "https://gprocarservice.my/zh/": {
+  "st": 200,
+  "file": "gprocarservice.my__zh.html",
+  "sha256": "d1bf4f3a9be78b873b92865583bc6e3f6a99792322ff82d0b5080fea903ad0da"
+ },
+ "https://carhubppf.my/ms/": {
+  "st": 200,
+  "file": "carhubppf.my__ms.html",
+  "sha256": "5af4ed35f522106a69a5344eb24dbfa069247704fb12302077aa31f3e4bfb04f"
+ },
+ "https://carhubppf.my/zh/": {
+  "st": 200,
+  "file": "carhubppf.my__zh.html",
+  "sha256": "df5cdcb6a48f49434464b9aded863c8acad6fb1ffadee26019b37d34d2794f0c"
+ },
+ "https://gwmotornparts.my/ms/": {
+  "st": 200,
+  "file": "gwmotornparts.my__ms.html",
+  "sha256": "04d52ed3a844b439f0a59a7450b51de8f6c5f6304cf2960eafcd2345d402c011"
+ },
+ "https://gwmotornparts.my/zh/": {
+  "st": 200,
+  "file": "gwmotornparts.my__zh.html",
+  "sha256": "57f7b62a83e83a4e7596a6a4b348625520752d4161ddd67d1af794d0265af0fb"
+ },
+ "https://89motorwerkz.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://89motorwerkz.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://sgfinestgold.com/ms/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://sgfinestgold.com/zh/": {
+  "st": "HTTP Error 404: Not Found"
+ },
+ "https://gearboxmaster.my/ms/": {
+  "st": 200,
+  "file": "gearboxmaster.my__ms.html",
+  "sha256": "4c452b3df5641d904902ee9872a875a3711afb2de71f8898edf594b507301074"
+ },
+ "https://gearboxmaster.my/zh/": {
+  "st": 200,
+  "file": "gearboxmaster.my__zh.html",
+  "sha256": "76e4f11130b081f6429cfe08ad6ec69f4c0f6f13ffba9227be8f8801edfbcd1a"
+ },
+ "https://protoolsgroup.my/ms/": {
+  "st": 200,
+  "file": "protoolsgroup.my__ms.html",
+  "sha256": "9a7de8ceabb90101fef7a7d39f05483d1c6f0d6697563ec37c8a7101a94e10e8"
+ },
+ "https://protoolsgroup.my/zh/": {
+  "st": 200,
+  "file": "protoolsgroup.my__zh.html",
+  "sha256": "8ecf8e1a05624d789acf9ce99605981c9d7fee9ead1d5520652fc74542316b66"
+ },
+ "https://mbddiagnosis.my/ms/": {
+  "st": 200,
+  "file": "mbddiagnosis.my__ms.html",
+  "sha256": "c6079b755a643bec89b2fadc4221b5f17f4656f96888515cc9cafc0b74866ed6"
+ },
+ "https://mbddiagnosis.my/zh/": {
+  "st": 200,
+  "file": "mbddiagnosis.my__zh.html",
+  "sha256": "8d5ea8b77cef93d9f2f7c450a0c657cbde16f54d1b51af3d3447fec294404a07"
+ },
+ "https://digitallockspecialist.my/ms/": {
+  "st": 200,
+  "file": "digitallockspecialist.my__ms.html",
+  "sha256": "c2b9d8d2c7f3f60f5f65cbc9043e918c95e1aa8efbcd1c25535aebecd25bce9b"
+ },
+ "https://digitallockspecialist.my/zh/": {
+  "st": 200,
+  "file": "digitallockspecialist.my__zh.html",
+  "sha256": "e7a071e2600686a24e5c7624b4dd81c39cacffddb3021be9b33dbf7202fcf2e3"
+ },
+ "https://europerformance.my/ms/": {
+  "st": 200,
+  "file": "europerformance.my__ms.html",
+  "sha256": "2a546df1da4c1db309a28317c9fa4aee92efdc6d316f5734bbfbcc351dbbb495"
+ },
+ "https://europerformance.my/zh/": {
+  "st": 200,
+  "file": "europerformance.my__zh.html",
+  "sha256": "ccc3ba167bcd486b0fbc4b68f5e8dd78e5477a9f346e073975b346b4fdb88404"
+ },
+ "https://quickautorepair.my/ms/": {
+  "st": 200,
+  "file": "quickautorepair.my__ms.html",
+  "sha256": "deb2af599c2b7349b358f74090f661fa24e71b96f6c8118fca0ed9c3b27a4236"
+ },
+ "https://quickautorepair.my/zh/": {
+  "st": 200,
+  "file": "quickautorepair.my__zh.html",
+  "sha256": "d37b3eb15a9f537f2efecc563990ece915834978cf329439689720f395405db1"
+ }
+}
