@@ -1,0 +1,29 @@
+name: Site audit 12 Dec (GET-only)
+on:
+  push:
+    branches: [claude/project-thread-54seu2]
+    paths: ['audit-2026-12-12/audit.py', '.github/workflows/site-audit-1211.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests==2.32.3
+      - run: python audit-2026-12-12/audit.py
+      - run: python audit-2026-12-12/diff.py audit-2026-12-12/prev-results-1211.json audit-2026-12-12/out/results.json audit-2026-12-12/out/diff.md
+        continue-on-error: true
+      - name: Commit results
+        run: |
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git add audit-2026-12-12/out
+          git commit -m 'Site audit 12 Dec: results [skip ci]' || echo nothing
+          git pull --rebase -q origin claude/project-thread-54seu2 || true
+          git push origin HEAD:claude/project-thread-54seu2
