@@ -1,0 +1,717 @@
+[
+{
+"url": "https://ktech.my/autel-diagnostic-tools/",
+"new": "7a3f6f17cc4d41139860d7b8d79a21020613db68b607d21962e6ab444705278b",
+"old": "5ac8e07da2f76525caa8693c8f21a3a5789634efbdc6214a288d6d97ef1c5132"
+},
+{
+"url": "https://ktech.my/ms/autel-diagnostic-tools/",
+"new": "32467b9e6486d163d83cf71b436b3c947ef290052c30770b0c1a3eddd0677e0f",
+"old": "284a611fd5bd0fb09d5982046e8662d46098b1a7ea87bd8ddee3f089efa9f468"
+},
+{
+"url": "https://ktech.my/zh/autel-diagnostic-tools/",
+"new": "75cc76f777e7ff467ec75bbc11e52233852dc05c094f5c84219eb3190a1d5c2f",
+"old": "0519b7d70bd10c448cd5872efeb6e6f7d3322c49d4e72f6c110d36eca366d405"
+},
+{
+"url": "https://ktech.my/services/",
+"new": "19cf6a944456198e8f8be85ac9858b6c7d74373b16e47f277cca533e33041efb",
+"old": "a00cd3831e79b2687be743750a8c29cdaa99d9168ebc1a24132b1ff7f7122304"
+},
+{
+"url": "https://ktech.my/ms/services/",
+"new": "f411ae33b1ee2a0e9591ee9a1f62df0033187835e9755985b62faab00c05abff",
+"old": "041628460ba73aa8a0653892e234b1cd24e5957fb460946610027cf63baf6ea5"
+},
+{
+"url": "https://ktech.my/zh/services/",
+"new": "8d9ad663955125a04a9b573b6edb0811aa70bef1d204833b3e9db6cda6ca7c17",
+"old": "cc8255399bd3e4112a99384f01778cde4bbc132dfabf8f64ae8b019d668c59d9"
+},
+{
+"url": "https://ktech.my/about/",
+"new": "a51eece62e10ff871ce1ac6f728e01b0441b6981e5642d9f9f2b8c82879ab0be",
+"old": "a7ab9a1b90785584aee3d60f861f7568018d4e87678a70c40c9731948cfe4e2e"
+},
+{
+"url": "https://ktech.my/ms/about/",
+"new": "8077dc02def5941f44e136604532b62476313c826ba87646d089ec45cfedef7f",
+"old": "6e0d93e4cce146c97d4f6d9f76c7c07cbf19ee3d3f0684167bf55f1cb765e3c0"
+},
+{
+"url": "https://ktech.my/zh/about/",
+"new": "a9300bdd091fe7d51265d665462ffa14312ca529eae391d3f25a1697ad94ad15",
+"old": "418a8aae334c1e53a044a0e8069a7c4bef3c84e719aeb46bdb4133e3dd8fac67"
+},
+{
+"url": "https://ktech.my/contact/",
+"new": "55ed15248e557452866ef1c4f610fffef283cdcad0df18db0a0ff96fdb56baf7",
+"old": "61dee431300861da85fcf3bb01807cd1c89d78c6555dd66fc044e8ed3ffc1ef7"
+},
+{
+"url": "https://ktech.my/ms/contact/",
+"new": "c3ed41207256100058f4875f7d4f3ecf9456a22eb4b238d2ab5ea6b2fadb39d6",
+"old": "1547392c3bdaa1a9be514e971f6d6de41584052c3283543ccdc84f841522bf99"
+},
+{
+"url": "https://ktech.my/zh/contact/",
+"new": "680005784e510d925a7c94f1fb84ab1292ebd59060af174a2d8f1ce20d8fb3f6",
+"old": "7539f839c18a39bcc1d9cf1def356783d3e835b6d9668191084119b27329f43c"
+},
+{
+"url": "https://ktech.my/articles/",
+"new": "c77d7971dad7fca85792748246fb5721f55b36936c2c597e6d399a70d7c06cdb",
+"old": "9049ef56bc6a7ba3ad4bd5dd31ed23f20b2a2bf38e9027313384ba3c41baefa3"
+},
+{
+"url": "https://ktech.my/ms/articles/",
+"new": "80abaeb563d393bdb7941a8bfc54619996816a0b4606a1e60eb72782c731577a",
+"old": "d02511298fd064e56163c00371c90fa6a86b3e49d42208142b5eab496a24d11e"
+},
+{
+"url": "https://ktech.my/zh/articles/",
+"new": "17c19bd1788aa173a3b9730fac4af4d7648f4179eaaf29a1c93a650ad0a7d11e",
+"old": "c290840fcfff5f00e3104417cce0b3e9421a0cc14a0033eec994d06c6dee1d21"
+},
+{
+"url": "https://ktech.my/articles/adas-calibration-after-windscreen-or-bumper-work/",
+"new": "2ca1068b59c20c6d9eba8f80291fbd16e7ad138a054c2c83afbe2de1dd4b96c5",
+"old": "532f51a4a623d9aeef80305f95e6432ff5e9ca75487c0cd8edd1b886ebe8bf8a"
+},
+{
+"url": "https://ktech.my/ms/articles/adas-calibration-after-windscreen-or-bumper-work/",
+"new": "14df6ce5bea16e347deea9fd202b55b391f98cc21499aff575e871cadc2a6361",
+"old": "cd4487826e8d9e8bd476037469d0437cf66f2d299a43fbd247eeb9101577471f"
+},
+{
+"url": "https://ktech.my/zh/articles/adas-calibration-after-windscreen-or-bumper-work/",
+"new": "00dd6e728a70640eb10f57fdfa55a605e680d274d75be8e096f204d93babd661",
+"old": "a0996bada9ed5a5ff5b32a9679129de80e19146c831d0f340c0db9ee95975713"
+},
+{
+"url": "https://ktech.my/articles/tpms-relearn-after-tyre-change/",
+"new": "e2efe44ffa1747343589e8b442e67f90f5bb66f88097af33e919baf70f59aaa9",
+"old": "cdf97c13cf118a7f3dd745e106897608ff09caabd1f3b6872e91e9d949d33438"
+},
+{
+"url": "https://ktech.my/ms/articles/tpms-relearn-after-tyre-change/",
+"new": "20707da095e80b832ac7b0f5c2c78953b0722311e307d643e3ccac4c387ee1e1",
+"old": "013423aaaec737d178123e5154dba224e1e7170610411ca7eef8d2c6c74394a3"
+},
+{
+"url": "https://ktech.my/zh/articles/tpms-relearn-after-tyre-change/",
+"new": "48ca122a793d2a53f5bad44b7f8e78822bda5174946c441d8f7e826e76a3c058",
+"old": "fc3c2df040d42d815d2a4ca208748d266a7168ed3466caad86d6e4cfccdc3144"
+},
+{
+"url": "https://ktech.my/autel-diagnostic-tools/maxisys-ultra-s2/",
+"new": "d1a5e25f9f797aaa8c7cf6598e84b90b833167f7a8bf633a939a9902fde25024",
+"old": "d92157760ef229c3e446ff65bd177503aa323240b986f807765e5f9c908d3fa7"
+},
+{
+"url": "https://ktech.my/ms/autel-diagnostic-tools/maxisys-ultra-s2/",
+"new": "a123c5c6fb2adea6c662a559d9e0a717fae7c9a50660476ded7fe30648f5e945",
+"old": "82999fc7177a2c932bdd1620251e211debeb73e9c5eb5e99fc18c0972ce1474f"
+},
+{
+"url": "https://ktech.my/zh/autel-diagnostic-tools/maxisys-ultra-s2/",
+"new": "b7c411c2f91f7f3f19a3b99cbdf280e08d85cee899d1b0b52a21c40c70bf71b6",
+"old": "5deddeba4f8a7787f1f5a26ca34b7df037f12aba10befb43a1d6bd6da603bc07"
+},
+{
+"url": "https://ktech.my/autel-diagnostic-tools/maxisys-ms919-s2/",
+"new": "6adcb943f4ade48f2a64cfa79915cfba01138d6aeac7e04eaa237c3940f74b82",
+"old": "7b3f63ec4742b6c64aa656a810c2ea60715a54bb9f8b7df5ff55f13e2c26edff"
+},
+{
+"url": "https://ktech.my/ms/autel-diagnostic-tools/maxisys-ms919-s2/",
+"new": "59917c6fccffb32d19b266d3763a71fb4f404402d9b18a20cc9212a6f6c51c93",
+"old": "4ae81723783f08727c92672d19442edb35b51a11d63837fd018e5ddc76ab849f"
+},
+{
+"url": "https://ktech.my/zh/autel-diagnostic-tools/maxisys-ms919-s2/",
+"new": "cc959f044cd0f6568850d807c04449bc473c3222e7cd9c0bf5c0f14c894b0148",
+"old": "c8fae83cbcc49b6bc79c05a93ad475bf3ba89818fd9d1c8e76180589fc15b257"
+},
+{
+"url": "https://ktech.my/autel-diagnostic-tools/maxisys-ms909-s2/",
+"new": "2996d5fad6938eab3c1534bac3fe192a1c98b32a923d5ec89083b4e684daa6aa",
+"old": "05f62b970c68a28fcfd06070f5e9842bbb70009a479a28b1a13106949797b6df"
+},
+{
+"url": "https://ktech.my/ms/autel-diagnostic-tools/maxisys-ms909-s2/",
+"new": "e97976d1500c8e96a224a147bffaa9e279a415b1a0bbeefd5c566c1c15391c20",
+"old": "84f821342e20791175c6238bd0eaa4647ce8a0d267a5ce57005e98d63819f090"
+},
+{
+"url": "https://ktech.my/zh/autel-diagnostic-tools/maxisys-ms909-s2/",
+"new": "7b86739459aee6fc9ba3c4e0f32837244aee47af64c25e586c00d353b60fc018",
+"old": "5a22b2820a6f333a67f000e063fa80d30eb8ba46ea742b15fe49c83b765b0130"
+},
+{
+"url": "https://ktech.my/autel-diagnostic-tools/maxisys-ms909ev/",
+"new": "a9a17412a9a98861b105fd349745ec9a5f3b64c6725989403164535b430ef4a6",
+"old": "a886931ebd4773394feb9f2380a3ecc1f5b4e0a598e8276adc46697efb9e6580"
+},
+{
+"url": "https://ktech.my/ms/autel-diagnostic-tools/maxisys-ms909ev/",
+"new": "3d32fc53d47a6e3215de7ded9ef580fa7e59f9981b0dce45ca5c125991adfc2d",
+"old": "f211fec63f16fd4062e525d8cca0e7020f92fcbc8bbb09125d6345fe27465721"
+},
+{
+"url": "https://ktech.my/zh/autel-diagnostic-tools/maxisys-ms909ev/",
+"new": "f8d7bdf29d8f34d04ed7541e431748c2d4f79c56a0c9996ce88861fd26afe5b6",
+"old": "71e3862532cb2455b9eb2a268cef90a6c12e60460efa7f30dfcdd809b8f6d88a"
+},
+{
+"url": "https://ktech.my/autel-diagnostic-tools/ev-diagnostics-upgrade-kit/",
+"new": "ed5ec2452fd1dbb8abfc84fd3488c7213bdd5341f0832a368c2eef6f92fbae79",
+"old": "933ff0dae2640394b1d94f298d6a2de605203f45d1984447a286d0ee77fdef64"
+},
+{
+"url": "https://ktech.my/ms/autel-diagnostic-tools/ev-diagnostics-upgrade-kit/",
+"new": "56d8ec9a13da29f763d304c509ef78fffd6cfada58e0f93f69da013e298fa73c",
+"old": "dd502ebd38b75bf2de6af03291e1d849732bd55eda2a9b657d64480373b59430"
+},
+{
+"url": "https://ktech.my/zh/autel-diagnostic-tools/ev-diagnostics-upgrade-kit/",
+"new": "40dd7bc690274bd281ebac58ddc03f5d1dc5001be34447b75f20544224d2c6eb",
+"old": "9c249e497e8edfc3302be821e5621b980ad26fc8ce590df73bc00e3b57a0d0ee"
+},
+{
+"url": "https://ktech.my/autel-diagnostic-tools/maxisys-ms908s3/",
+"new": "2b0662f937814ca2f7946f331c0854d3d3034640ed826c2ec93c85e77c11929b",
+"old": "9fcd5986918a0567bb1fd857dc7b32dc413512671bb0ce888c53a51087dee64e"
+},
+{
+"url": "https://ktech.my/ms/autel-diagnostic-tools/maxisys-ms908s3/",
+"new": "1cf075a1059a21576bf6e814f13021d29e91771fc8fb5ef09152ee95212c27a1",
+"old": "da95faf16eafc2432c997bed1945a3a1a70b3dd4ba12e691e4e360c0ac0d9707"
+},
+{
+"url": "https://ktech.my/zh/autel-diagnostic-tools/maxisys-ms908s3/",
+"new": "708c34758daf27da56cfaf09cc22bfe441266f9a53889fd6118e14efc9b4e79c",
+"old": "163a656e0dfc06d2346fd76a247593d9d972405aea7fe2778f9b3a6136576a02"
+},
+{
+"url": "https://ktech.my/autel-diagnostic-tools/maxisys-ms906pro/",
+"new": "4d83d90ecf42e71e9299eec64183ebdebf17d710ed8a8adbe5e2a8d27eac15aa",
+"old": "5ab8a73809f33817b653fbd8021020377c15e39681504d6b096cb6aa0077d7d8"
+},
+{
+"url": "https://ktech.my/ms/autel-diagnostic-tools/maxisys-ms906pro/",
+"new": "c74a44141fe35d38e7980bdbf6ffd2d39c282292b1a271472025c59d3b091ab6",
+"old": "d889e15bd9cacf9768f7f0c4ec3dc04d9f983664a811439a3159f6e47991133c"
+},
+{
+"url": "https://ktech.my/zh/autel-diagnostic-tools/maxisys-ms906pro/",
+"new": "85610b95c96cc8f455e5cb40576b0587154d013964f3cda4353d0135c417bdeb",
+"old": "b5cd12d49f35593a8b8f172669bec61b74d342306ccd1ddb09372f4abcbdb81c"
+},
+{
+"url": "https://ktech.my/autel-diagnostic-tools/maxicheck-mx900/",
+"new": "bf0a6f2cd2e5740381b814a63d90718cf71ccfa7f5bac2d4a9d9bff78c2428fa",
+"old": "6dca42aca66850ca2fba7fe6a3e2c0ee3e4307ac87457efe634b5296cc8037bd"
+},
+{
+"url": "https://ktech.my/ms/autel-diagnostic-tools/maxicheck-mx900/",
+"new": "a443bd5b1cf41179f0cf95893557d5ce15daa96f383ac5e5efc87a1dcb2794c8",
+"old": "6877742cd9d85777dd9bc16345e7157245de6bef05a105fcd4def1d1a8d3d693"
+},
+{
+"url": "https://ktech.my/zh/autel-diagnostic-tools/maxicheck-mx900/",
+"new": "967df254dcfa52d51d7909cfdb67269b54ff8a8711fd0e21012ef0c9b96effd3",
+"old": "52b9b91c276929ae460aa3a15e768620c283b8692a066bb38aefdaf690f6e194"
+},
+{
+"url": "https://ktech.my/privacy/",
+"new": "485a1742f30130bb094a6687c6b76fdc88d4ec79e989dbf611d471b4219b60d9",
+"old": "933d8a0fcdee44eb832f4d2d035a585db73f1687a9e4dc10fe1632c4cbbc42b2"
+},
+{
+"url": "https://ktech.my/ms/privacy/",
+"new": "e335e50484cefb546afcdda18d62b585d65ed76aef71e8aa8f98383a775d4b32",
+"old": "c6dd9fde37ba38c67f05b6a61d515542658c1753e26afe1f54802bbecc5c02cb"
+},
+{
+"url": "https://ktech.my/zh/privacy/",
+"new": "71f713d87e1197e5db34cd7224c3634202cb15683eed56282b9edb5d8f680614",
+"old": "fd4adf14946438baccae1114be76511e5e5114bad794a47ee9e7171956af8efe"
+},
+{
+"url": "https://mrsmartkey.com/smart-key/",
+"new": "b7eddeab3129fe1f3aad2700f2183606c09571be7ceeeaad850b4a7522f1d8dd",
+"old": "29a0ea164001df872be9b1f5496aacc7ba647ff0d90342ac12b87f2a30c8c153"
+},
+{
+"url": "https://mrsmartkey.com/zh/smart-key/",
+"new": "34fa8de6c4bdac2dadc7151e82001cad0ce98e50551f9653757c6cb5008049c1",
+"old": "0a66827fc46d2f14fca3cd92f5ec00cbc732f3ee1f2ec6eadf30547801e2a048"
+},
+{
+"url": "https://mrsmartkey.com/ms/smart-key/",
+"new": "1d02c30f582a49e678c2b145060f7e40a8a69b795fbb5e0cfbf2ac4cb6a0c26e",
+"old": "dfee0ced59ded54b776b15e74dae1129b309092935c6c2748893008591bc016e"
+},
+{
+"url": "https://mrsmartkey.com/remote-key/",
+"new": "d44ceaae71fbbb6aceed079d71170faa949429762edebf2079e981163af7b290",
+"old": "1388b83cfd703f8519bd4d5e18eaf49a7c6bbe755e68b5f88c6dedc5719e3460"
+},
+{
+"url": "https://mrsmartkey.com/zh/remote-key/",
+"new": "bc964d5318889f06cbac5e98147bbabed0d593661d0e3ad8a39da2f281bd3bcf",
+"old": "d337887fbabbce9402759b7e2d0b1cfc1ae4c21c0d0e3714d725e01a93f8148f"
+},
+{
+"url": "https://mrsmartkey.com/ms/remote-key/",
+"new": "2892823b0efefa98fa7b9132c07d8826fa216c75897ee6b632989010cd775e3b",
+"old": "bc156457a4d88cecbd0746d72a83b7ed77513749edc126d893c69c9f480e4209"
+},
+{
+"url": "https://mrsmartkey.com/transponder-key/",
+"new": "675782d801e1887d11dc77685afce279bcbcee8ba013696b08edf61b76e7dcdd",
+"old": "e4a7152dad22ef78825a60bb76ba3d620afd963f9016bbe9ed49680bc3a62270"
+},
+{
+"url": "https://mrsmartkey.com/zh/transponder-key/",
+"new": "bb9619a2c85667128561d7c4f5c4fc0f8363b72b94aa863a92e497e18e4bf8f9",
+"old": "5a8685a51a0c346296f97d692368b5b24353da799ce07c92fde06d7581b7c179"
+},
+{
+"url": "https://mrsmartkey.com/ms/transponder-key/",
+"new": "31aed6dd0acaef0e0dec61efea9f32491c393311074a1eb2e0f554b9ee56d0da",
+"old": "c5c5e2d4602656e5bff15586e0361d4fcacaff5c85fc7f1435c69136f81a3f23"
+},
+{
+"url": "https://mrsmartkey.com/remote-control/",
+"new": "2e84b3a368bbc049d30f8d10b801dc9bc77e6134c0db9782f0e9497bab1988af",
+"old": "3433787a3f0aed0b62804e357ea3abe6ad76913f5ef24466634c800a33660d94"
+},
+{
+"url": "https://mrsmartkey.com/zh/remote-control/",
+"new": "0fda74b3d092c267864fc13ffc8a64983af6d1608bd99dbedfe5c1d98e3782e6",
+"old": "c6dc69fce0424414c7477a359c9c70fa8573a2955d9e6ee0bbc8157dec95dc76"
+},
+{
+"url": "https://mrsmartkey.com/ms/remote-control/",
+"new": "f0490b3e7e327c02825fb926a4cb555a49cd617a93ccb081a60191891e6272d2",
+"old": "4634d59975d42c023e3d07a6631aa73e225566ba95d9e06cfc11c872fb9695d4"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/",
+"new": "76c458f35e4430312c04afd41aa4deeab59b9f02519071c54b3671799f3a64ec",
+"old": "2233e49257af67f0b9564807cbf66090b67e9cee48802ae32c5a2a00491b2f71"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/",
+"new": "841a8d6b19c7d99a5e27f49c5e941870df8280572e577a70ada82b4f703e8d63",
+"old": "f360c1544ada0d1aa39385c63e0000f05a209c2b6bf02925ce629591b54b9fa3"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/",
+"new": "30de597d419aeca7adafb432d85fcfb48e9fcf567962db6e4136d93b0c662218",
+"old": "d89a2a6b98a137cb4a15dbe52a57c4e4ca26f3b749c32850459a370d3f355e8f"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/mercedes-benz/",
+"new": "851a86e671db3206c18d2c9016ad6261094c4f9de59aa5c002b8cb06b43fdb1d",
+"old": "085468ceaaf6a0d316beea72899573a994b61195c89bbbe11f11422ffa595530"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/mercedes-benz/",
+"new": "b3fa1781f3bbf0cf7a69e18a106ba59481511ce79ad351dec3b6862e12f33608",
+"old": "5ece361e7a3e6cbc0a092530dd4a688edac829038d8885fb33ef80b3cf2b2f41"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/mercedes-benz/",
+"new": "8795844dcc69678b13f5a79efa58cad37dba4cb995031b383e366d1e9f703d36",
+"old": "b1505e122bae19646be36e5d3eae50cecd2a3ac8033796dfd6f38246114509de"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/bmw/",
+"new": "0a6fd80a82382fb5e83d8ecc784f31424a60525d5c8d346a4e4ced914ed952ee",
+"old": "ca8326b412aab2620d7c3cf66a765ab3672827ba63150e884841af941fd8b421"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/bmw/",
+"new": "233a29b4d218906d732f33385f5b729ff1334fb746dc284880020d271cdcf7b3",
+"old": "3bd0d2e0af4aae5c660ac18b275769d4bd3f4ec946040895bfbe69e26bec31dc"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/bmw/",
+"new": "4f7f67f47a53cf384fc55e771f3317f3bd82c176cf2545b81559542c111e6a8b",
+"old": "4e74e713ff35974822d9995920a7871639b412e5323e9ad3f3a04d202128f1d2"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/toyota/",
+"new": "7a18b9954d1b5aa176f95c8c8a602c0943e9e53d9b53e7c439bd6d1557b9d224",
+"old": "9d03ab6ba55af9e892d247644548e7f7bcd410609d681479fee1262d04236d8f"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/toyota/",
+"new": "4f1c1ae2824baeb92c82c8a74d1d81ca8058b08c0b932cb2258dff13548cbbfb",
+"old": "f9894b1d5d976d5cf0265b37511a369248557cbdec3f2187cc47ceffa9a3c56f"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/toyota/",
+"new": "879924db77bdae4b7c5bffc07b01abbafae42d483fedef7f36db43dbd8efa6f1",
+"old": "48136c3e73d4b5b3187b63f372cec7add3515e440b1afba559c33a99fb32c50e"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/porsche/",
+"new": "e61224c1c263ee96505459c7df1b5d9421c9c1b6d011ca4c2f488084c56fd6e2",
+"old": "3057e4b4e7e5c71fc83a55364904f777e3ad967aa51ec5347920f40171697466"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/porsche/",
+"new": "90eb71afc88bd09f3c25ef08e68d178bd3426583bb0534d0e98d070ac4a7d991",
+"old": "628c3a05674b2038caed7205fdd3c0f0a6fee93c8c35cd45dc124a8bcf68766d"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/porsche/",
+"new": "a71181a3727ae4181d5d5a88b5c32d1aafbfe4eac6486add2be065217887ebf1",
+"old": "166d0701cf761c1f11633105813465c04d6fa8d4483ef6d502bdfcc073b2ba59"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/ford/",
+"new": "a25568a8ebd4f8e1fb3d1e3ff37849180d4f57674aaf363805ff1227c340c14b",
+"old": "f1c33282ba1cda01d63140242b8ef611a57a24092fe16fec3e4b2caef038e638"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/ford/",
+"new": "2ddef6c9d46e5d7330b3ced9f92a45b4a2fae08afd035dfcdfbc8f6e83c537b5",
+"old": "bff93fbe480b64ffc5b2b8b837ab1c6eba8578b6c101de4238f47803d647b85a"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/ford/",
+"new": "95d65062fec8be01643963623053618d72394221e4a6cc71c3e8f583462407ce",
+"old": "e6fe312168fab9564ed15f0869c9602cefd66f03dfeb083f3d1d1443370e5c1d"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/bentley/",
+"new": "b3fd0d120d780e0b86972d9d93b39391a77b6f4917c637cbd4a48f4917e00185",
+"old": "9eefaa9ade08939dde2a9332fb1dc96d84d0afe9892f563a53e789a7379d7abb"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/bentley/",
+"new": "9a376fb346f26a6754937d9f8ddec8877bfbafae615c1fb4a9e3a312436c5f5e",
+"old": "290e0ccf9cd70a491b1a606d4f65c60c6f1ed7fc334b9bbc260ac0b9bd732666"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/bentley/",
+"new": "e70a839819b7def7f630275bdd98168539ce23c50c59ece107314af9206b0d35",
+"old": "55a23e77b63c6db29dec9b0785df6b4f868b7b940fbbb19775b679cab910789b"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/perodua/",
+"new": "ee18e9ad887bedff4f003ea47bc429d7f2a6250d57f46c480cf03c4095914830",
+"old": "375161367bcbfc35acf06db7562155f84f9da6416084052a72baa055af4b114b"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/perodua/",
+"new": "f70af69d8bd897bf677b1d124c04db4c64d9166caa2c1cf147bf5ed41960b0a3",
+"old": "d67f9201973ddd77d40b06000003900df753e69fabe5b3a9fe121609c739db9e"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/perodua/",
+"new": "44f5d3dba53854845dd47c089d3a93e719def468bfda05c8a7f0a2f45785f27c",
+"old": "05b82d929574eeb17a7b53ccfeba26bd93d545a5b722550c3aca8178a4dc37e0"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/range-rover/",
+"new": "442a5047d11842283f6dab060519f81926def32455fb4c79a2ff1b480facab12",
+"old": "d3c7500c37be5e07b5703edb9fc8b09b7af43540bc58362e7c02ea00399b97eb"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/range-rover/",
+"new": "d8544d53adb3e8af614e7a108f5756346d1c8b19b7c9524f203243cf35464db6",
+"old": "b28c9f4850e5e285f7cb8c4c013918bcbc0e04cc1e8281e258bfbc2463c53659"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/range-rover/",
+"new": "46aba4e363e27bf03700549f32a7979bac9fcb4c9e992ba18a6968c6dff18fa8",
+"old": "9717087806217fe58c916d0c1eee5c407c9bbe15b7c41cbbf6d54d9dac2ccafe"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/mitsubishi/",
+"new": "bcf3c75827e77f44a57a357056bae8b16b96b597be55e3c00fc874e66f703cf0",
+"old": "c2e27a83b082584cbc6206519b079cf5bac80355141cd63d760e5ee79d6ef250"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/mitsubishi/",
+"new": "14845b96356b34eed5d81d32c195dd7914cda98a28aa125be27c755c89718935",
+"old": "610b6ddce20a0afcdcaa6833904d8e2ae2895265562081ecf4b0729d7f633456"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/mitsubishi/",
+"new": "3671b84181b2123f08a554215bf5b053e132b2c77340161cc9a7ccea5839e6d6",
+"old": "3fbfac52efbfd4797ea41591c917bba70dc929245b3e4631011bad8d595f8102"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/chevrolet/",
+"new": "a9813e6fb24501c421f690fb5da265cc94e5532c255ba154cfa577418298faab",
+"old": "aac229928d07a50c832a8dc16174f3dd660f0950fef6a92dbb07fb7d5377226b"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/chevrolet/",
+"new": "9cf5b7bc318ff790397b3cc02e8b940150ad0d3a2f9b14ee4373fad6b444e702",
+"old": "01c183473ed2c34c527a1616315c79bcf86fa59d01a3917cde137d8745e86f1e"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/chevrolet/",
+"new": "f23a02b8ad2cc8bd91fc9b1e9c30fc07995e7dccf9c1e6978ffd8ada458c7fb6",
+"old": "7e9166124946167cb7bfc938f194795cbeb1b55e3ee45e0de1871dc3fbfaf739"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/honda/",
+"new": "8b09444b6e75cab8b8ecc20a3d0801ef2e154a1125a7b3406470ba5a65a5f802",
+"old": "a3696a89e9393077ccc5e310a743fb3a4a85d4b7fb0047459f67d41ad52b1f88"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/honda/",
+"new": "4ab7fc99ba7f7498e1949210cc3ec8b9edb0d9e261bf1e6996540528b3312aff",
+"old": "251624423770cdbeae6ac3a128538ae8869420a40cee086ba30e1b48fd117247"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/honda/",
+"new": "d914b748102e2ed42cdd16b93e444cf7ca4e40173fa8f05f6af115a7e8ca07d0",
+"old": "e42b0c57d1585f9d8632b3cd79e430401b6f965f4e05cb809a5ab3407d59682d"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/mini-cooper/",
+"new": "d057125e777ba4cecb60bd52d297a2c4d1346b9a1d3e1f84df5771040a2d04cf",
+"old": "983a5a4fd04eafbd1f9d5d9807115f6aa9ac2cdbb44f591092ac9221be7b982f"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/mini-cooper/",
+"new": "629db3a59a5b9d4873d90815fe237b5bb5d8b8a7090a73ca0dd05adb8d3cd81e",
+"old": "f42293e625173415786ccd81ee1fdb1e460eae08ac26f30e4f37716e49ed3117"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/mini-cooper/",
+"new": "fe062abc34c2c8a46c59b9560b6318099fbcae035615749672b449c62be50a6f",
+"old": "b8a9b91af7a3fde98a27d17ea2a7bd60c7e8ddbf1a2ea0066621c0dd72f0997c"
+},
+{
+"url": "https://mrsmartkey.com/car-keys/volkswagen/",
+"new": "2280cac657da76a5d1ee98d2464c7ea3509eecf46ca8c374b21a52f53b7db007",
+"old": "a5ed9ef8cb0d908755b66a60d51901c90e6f23640023914d3736357110ab54b4"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-keys/volkswagen/",
+"new": "4ed5de30066be9dbb7196c5cb230353bff5bd88d246724b9be0e1097c4b59511",
+"old": "cb237a46567a343036c5c1bc7abf86b25b71d6b80d744cbffec4bc5f81268597"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-keys/volkswagen/",
+"new": "e7e5a7463e69265d4fc8f4f3954fcc3bbbfa351bcf7b5f3feb23c9b0565be884",
+"old": "1544f355752874957a770c67d3e80a198e7ed43100df8a448764aaa854f0680a"
+},
+{
+"url": "https://mrsmartkey.com/car-key-duplication/",
+"new": "c8f2f8719c7c1cbfd86e3c31bcc86d6492076043a6fc6dc13806638423210d21",
+"old": "5b3e9d6c548bedc1d6eb3bc3257e4efa0873b1ee19a690fa0ed6d6b1f3cfe8a7"
+},
+{
+"url": "https://mrsmartkey.com/zh/car-key-duplication/",
+"new": "7dde6cd0f9693a99e1468d71a7375defbdd66ce4b0e5e12e8b733182fb516c66",
+"old": "db8e3173e9313c7edbeb7d330cccb59bc46e5fb1461c81515d98d8489508e35a"
+},
+{
+"url": "https://mrsmartkey.com/ms/car-key-duplication/",
+"new": "d71db39606926998ae9ea42f74efc381c5ff40d0d3ae875b9352b81ebbd0f0e6",
+"old": "93363897585609e71ab32f5a8e630169e0c6cd978741f575008c12d9ed91a0ba"
+},
+{
+"url": "https://sgfinestgold.com/zodiac-gold-bars/",
+"new": "9310b88e85a5eab0aad9a06cafdfea05ca1d4152e1229576cfa77be1d3ad4ab9",
+"old": "802653d24a5c812b681fde3e08ad9e3cda58ca23d30db342016258a0c0d5e1d6"
+},
+{
+"url": "https://sgfinestgold.com/auspicious-gold-medallions/",
+"new": "e0b5a5fe54db99ddd5443dca75f39c4066c857b3cbb42f76e0a4126b505cc4a6",
+"old": "2c442f25c37d60984f82df8557e6f929b4a7118884eeb1bec1298aa9423a11cb"
+},
+{
+"url": "https://sgfinestgold.com/festive-gold-bars-coins/",
+"new": "daf7614f6faca9919a1caef2f5337be932fc28ab6ee91cc2d3c0e3306a6d9cf3",
+"old": "36b5003d10c8fb85a27fcc84a2e10af4bde747353d885b9fecf606d83fb58c10"
+},
+{
+"url": "https://xado-shop.sg/xado-products-guide.html",
+"new": "a60eb83e93267b47c971108172454be52b615cf2f4ffd3b668d0f435b362f8bf",
+"old": "c3ba868706c97bb105011148c857c7f582b0c873c45d46665aca3e8c5b03c862"
+},
+{
+"url": "https://spprecisionparts.my/",
+"new": "da1c2a688647714ba8b4494f3df6c1afafff60faff919e503fe6529f74f77090",
+"old": "a4dc09fe39bda448607c59ace8d92a119dd17e87f901ad76095da43bbc4d6096"
+},
+{
+"url": "https://spprecisionparts.my/ms/",
+"new": "dcf97febf9f5a20c69650ecb0d0beea00108eb2dde6fec1d1c31c9910339f9f5",
+"old": "bdf093d5ce38dba1715f1dac74ca96f6e2e1a24e3ce814151d70a9f9bdc07858"
+},
+{
+"url": "https://spprecisionparts.my/zh/",
+"new": "12dbb8c82f204112199018960d575f2312afa19e3b222c938f5bad86d783481b",
+"old": "cb901e59a5a6159ff4a9ea4510dae01c324e0cd5a0435deb63ed451a4559a260"
+},
+{
+"url": "https://urbanecosolutions.com/zh/",
+"new": "da97869e1dcaf23b7512b6e43000fd266ecce2ac8cc6ddda77abbd23cc01c4c8",
+"old": "04e6a68addedb0f47ebdfa5eea8789f94edcbb308322c5291c0bdfac2981339f"
+},
+{
+"url": "https://ktech.my/ms/",
+"new": "97708b3464e7cfd12da9f02f9a60a6c5f02586a02723443bd2a24b79b481f799",
+"old": "194e44b19907c807d22eb221413f9e5999f27ba564fe62aef9c345098a043c75"
+},
+{
+"url": "https://ktech.my/zh/",
+"new": "87926b78020fb50e08dc763ae26614e8bf82809f9cc45faf2a7d1faba73b80d2",
+"old": "cf062b23f638cf0803dec3f0bcbf2a3bdbf735008aa984eea8dc630f724d1584"
+},
+{
+"url": "https://christinaprudential.my/",
+"new": "41da0f325c3dde739b4463caf0d7d08be7810b9366c06f6a74c1913db78a23d3",
+"old": "4f916c23c914d347f964807be44738311981a0bb0d1efad8acbc2baa55fd987d"
+},
+{
+"url": "https://mrsmartkey.com/",
+"new": "0643179de7ceefc57a8c5b3bb4ec8b3a3c784cd7d0b67007a71e80dd9936c4c0",
+"old": "c4c68487342458cd166b968c1b85b4cd5926f2c1212e3fdb3cc26dec449a1da4"
+},
+{
+"url": "https://studio87.com.my/",
+"new": "54d421278874ea85c899758ee51aaf7a998805135e7d254b4c4a4eb2f49449eb",
+"old": "f8483668033b279e26b0e86c7d2a33a6686cae50645d16efc51f34f330193571"
+},
+{
+"url": "https://mcsautospray.com.my/",
+"new": "748b2ec731eb3745098ffdfe85a76c9e0e5a2dd49cde940b5caf05afd67b44b0",
+"old": "5d0de5d2d25598059b79942bc67f5fa93353bd13857c82d585c5273e9096fb7f"
+},
+{
+"url": "https://hxautoservice.com.my/",
+"new": "1f9524575b0c5f55cdb6dfbe4fb9771cd6391e13a44f37e3fed92e75b3256cfc",
+"old": "bebbba12c85c2b429c3ef56f8e8b3e16bc333ecd4855fce51095bc2df09a404d"
+},
+{
+"url": "https://cchautomotive.my/",
+"new": "be4137a15fb9c53b583afd96f0ce781a393e9e07b4a4d0c2e2ba53f921e4f61c",
+"old": "7b43aec4706b7ddd4f655c845c7f6c06947a7139e9acb3debc234cb6f7ab33cf"
+},
+{
+"url": "https://apcar.com.my/",
+"new": "6ad870c37347624528aafc1624cde813b7facb4333afa8a6fb7ba5334d8dccaf",
+"old": "1ea7d430361f444e7f09d17e52a7a0f2c60d6261e07a3d8858fe2c800249d706"
+},
+{
+"url": "https://sofacaresg.com/",
+"new": "dfd31e6f0a34c6dcd28476c8d30777e3281d094e138d95cf822419c24eb54104",
+"old": "0040e9207202981d9460c73ca4fad2058883f806334345d9793bdbab80916e2e"
+},
+{
+"url": "https://newzenwerkz.com.sg/",
+"new": "b135ed4584be781eedd1d57c6b0e43fd1dbcdba586e925eca84f01e9f1925192",
+"old": "e0a8d838f27e69b18df8b269991e4ea22d479215f9575d954eeb75baea78853b"
+},
+{
+"url": "https://maysincarauto.my/",
+"new": "73760f69a616f6e162c1dcd0dfd42769a56708b77b18a1c692000ce66ae520ed",
+"old": "f84f9684291766e915d2c3e4d1ba28a8ba7821e287a1fcd9ac07e37ab27a1c09"
+},
+{
+"url": "https://gprocarservice.my/",
+"new": "1449cabdfba5b0212ba370edee597f2b52ba2892ee30c8292442b358400ad411",
+"old": "c1316e96cbcde89a705f39ea6946165407667765e41c86062c35038b896b3339"
+},
+{
+"url": "https://gearboxmaster.my/",
+"new": "02c253d0178f29acfff1e1b7bb953a5b85e5837619e6f0ab40aed757c8f1eb53",
+"old": "c321cd7625e28eb0714fc1d7fcf41e591d8b1f77fb66db98dc76e140ff2cb3ff"
+},
+{
+"url": "https://mbddiagnosis.my/",
+"new": "ea4476fdc084f2913ef710e36e60807af477d28a9788e2dd5f4bc939849e0899",
+"old": "2e6885974e8f64b3e68e622fbe66577f2949b46c30330c795d85072f2d9db299"
+},
+{
+"url": "https://quickautorepair.my/",
+"new": "3739ec1295ca8570b6420c32e63008dc0ca982eff72fd397e120bbb18baf72af",
+"old": "5dc5d5ba1039299bd52bff7e2adbdb2ffd58b01963c9750a0ca77eee794206e7"
+},
+{
+"url": "https://gphfood.my/ms/",
+"new": "8934a1dc3adbe7a35e03f15092f69e1a2840a7e2c3a29a2806301589e417b6fb",
+"old": "275f1c15116afa237cfd562e4971ab8a1f35966e23bf6c3c5e283c33d8011db3"
+},
+{
+"url": "https://christinaprudential.my/ms/",
+"new": "c01bddca5e75db1ad5fcc1e2166c97efea9f77ab98af7fb55ea089912c824e9d",
+"old": "e1cfced148d910e0cb6b2426af67ed1e982ea1d21880bd5dbc3fd306d8616cc9"
+},
+{
+"url": "https://mrsmartkey.com/ms/",
+"new": "5e25d6842789873feceafb9c7687e05912f480441c2021565738189be789fa59",
+"old": "f450c8ef516feda2474791d2bd01892a8b56bcc0ed423f10c95657925b9918ad"
+},
+{
+"url": "https://ltautomart.my/ms/",
+"new": "29833ecc8a53c07f023207655f037191eae8d74ade43aacd6fa6dd43ad9a68e2",
+"old": "276c1c1ffe057ac83e28d4327061f8a59c764d46ad081defd3d46d14e3ab5f29"
+},
+{
+"url": "https://mcsautospray.com.my/ms/",
+"new": "509778a83a4a105db22d59b81d40ee3878b1f5633309658671bcc8d27e4c0216",
+"old": "b7b64f7f0e7331d097e9e2865c00de4b004d77671a07624a37d683c950521aa7"
+},
+{
+"url": "https://hxautoservice.com.my/ms/",
+"new": "6a6124a1ab8846c09df88f02e4b41b6a63bfde52f9b4f4b45fce107534604ab2",
+"old": "4ab218ce5efbee264c3770a71032b3927511beec9c4f4d9548063434066f0a2c"
+},
+{
+"url": "https://apcar.com.my/ms/",
+"new": "986d4522de89fe045101965fab2eca838e47a5aabdddedb63f51d40f4f50bd8f",
+"old": "afef89e26919ebb068b403af493e0bb5c7ac1919335feeb6ad2ef4cde044eb19"
+},
+{
+"url": "https://carzyworld.com.my/ms/",
+"new": "6ed73925d88543873571ece70522f046864e8b84a0157f7da4ef547a00c1d254",
+"old": "8b0c79f6495ffa8135ace63496f6e7664b6a6edf7c2ddcc04b8318ef7f0c541e"
+},
+{
+"url": "https://maysincarauto.my/ms/",
+"new": "3e907e181b6a853b8b010e46774b425bed85470ce314b7121489d5b8476dbf33",
+"old": "10343da0afd127b18fa3e47b6859320cbcc76146481ad0fb821f087bc221ed85"
+},
+{
+"url": "https://gprocarservice.my/ms/",
+"new": "f7c04eabb4b21fb4c4aff9997bc569d246d7befbbaca4a40868ec886935d4625",
+"old": "d456bfbf6873f0a34553577879246f06fffc93959a2055e3f108914f573d15e9"
+},
+{
+"url": "https://gearboxmaster.my/ms/",
+"new": "03a6d5337382fbdd08328e58b7d311f8a04b753313f8c45643ca827073e7bf1d",
+"old": "4c452b3df5641d904902ee9872a875a3711afb2de71f8898edf594b507301074"
+},
+{
+"url": "https://mbddiagnosis.my/ms/",
+"new": "1c72cdcd1d2bc90515dd6f2e4d7e8ca3b7ffdfe022d6598adb1f4531ab800bd6",
+"old": "c6079b755a643bec89b2fadc4221b5f17f4656f96888515cc9cafc0b74866ed6"
+},
+{
+"url": "https://digitallockspecialist.my/ms/",
+"new": "d4204ddd3dc3e0025729d9ce69ac8f1ac570ca46d8ad5922223730acb53aa574",
+"old": "c2b9d8d2c7f3f60f5f65cbc9043e918c95e1aa8efbcd1c25535aebecd25bce9b"
+},
+{
+"url": "https://quickautorepair.my/ms/",
+"new": "6566aa01ef0ac328b3a02213f4cd2bb7384ee76fc5e9ec5e7e1d96bcc604a326",
+"old": "deb2af599c2b7349b358f74090f661fa24e71b96f6c8118fca0ed9c3b27a4236"
+}
+]
