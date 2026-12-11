@@ -1,0 +1,29 @@
+name: Site audit 11 Dec (GET-only)
+on:
+  push:
+    branches: [claude/project-thread-whgk3v]
+    paths: ['audit-2026-12-11/*.py', 'audit-2026-12-11/sites.json', '.github/workflows/site-audit-1211.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests==2.32.3 playwright==1.48.0 && python -m playwright install --with-deps chromium
+      - run: python audit-2026-12-11/audit.py
+      - run: python audit-2026-12-11/mobile.py
+        continue-on-error: true
+      - name: Commit results
+        run: |
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git add audit-2026-12-11/out
+          git commit -m 'Site audit 11 Dec: results [skip ci]' || echo nothing
+          git pull --rebase -q origin claude/project-thread-whgk3v || true
+          git push origin HEAD:claude/project-thread-whgk3v
