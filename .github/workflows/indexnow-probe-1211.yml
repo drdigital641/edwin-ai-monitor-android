@@ -1,0 +1,11 @@
+name: IndexNow probe 11 Dec
+on:
+  push:
+    branches: [claude/project-thread-39axzb]
+    paths: ['indexnow-daily/probe.py']
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 indexnow-daily/probe.py
