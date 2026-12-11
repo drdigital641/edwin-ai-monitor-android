@@ -1,0 +1,20 @@
+name: Home mirror 1211b (GET-only)
+on:
+  push:
+    branches: [claude/project-thread-n41rdp]
+    paths: ['home-1211b/mirror.py', 'home-1211b/extra.txt']
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 home-1211b/mirror.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name 'github-actions'; git config user.email 'github-actions@users.noreply.github.com'
+          git add home-1211b/out; git commit -qm 'Home mirror 1211b [skip ci]' || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin HEAD:"${GITHUB_REF_NAME}" && break; sleep 5; done
