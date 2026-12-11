@@ -390,7 +390,17 @@ def cta_band(path, topic):
 PAGES_OUT = []  # (path, lastmod)
 
 
+# RULE NO. 1 (Edwin 11 Dec 2026, no thin pages): each dated concept-of-the-day page is a short image note, so it is
+# noindex, follow and stays out of sitemap.xml/llms.txt. The gallery /design-concepts/concept-of-the-day/ (all concepts,
+# prose, schema) is the indexable round-up. Never index the day pages again without Edwin.
+NOINDEX_RE = re.compile(r'^/design-concepts/concept-of-the-day/\d{4}-\d{2}-\d{2}/$')
+ROBOTS_INDEX = '<meta name="robots" content="index, follow, max-image-preview:large">'
+ROBOTS_NOINDEX = '<meta name="robots" content="noindex, follow, max-image-preview:large">'
+
+
 def write(path, doc, lastmod=TODAY):
+    if NOINDEX_RE.match(path):
+        doc = doc.replace(ROBOTS_INDEX, ROBOTS_NOINDEX, 1)
     d = os.path.join(OUT, path.strip('/'))
     os.makedirs(d, exist_ok=True)
     with open(os.path.join(d, 'index.html'), 'w', encoding='utf-8') as f:
@@ -922,7 +932,7 @@ def build_404():
 
 # ---------- machine files ----------
 def build_machine():
-    urls = ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>' % (E(abs_url(p)), LASTMOD_OVERRIDE.get(p, m)) for p, m in sorted(PAGES_OUT))
+    urls = ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>' % (E(abs_url(p)), LASTMOD_OVERRIDE.get(p, m)) for p, m in sorted(PAGES_OUT) if not NOINDEX_RE.match(p))
     with open(os.path.join(OUT, 'sitemap.xml'), 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>\n' % urls)
     bots = ['Googlebot', 'Googlebot-Image', 'Bingbot', 'OAI-SearchBot', 'GPTBot', 'ChatGPT-User', 'PerplexityBot', 'ClaudeBot',
