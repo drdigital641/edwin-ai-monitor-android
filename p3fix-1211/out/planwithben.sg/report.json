@@ -1,0 +1,41 @@
+{
+ "urls": 136,
+ "changed": 5,
+ "report": [
+  {
+   "path": "/guides/cremation-or-burial-how-families-decide-singapore/",
+   "did": [
+    "faq+4"
+   ],
+   "bytes": 20944
+  },
+  {
+   "path": "/guides/indoor-or-outdoor-columbarium-niche-which-to-choose/",
+   "did": [
+    "faq+4"
+   ],
+   "bytes": 20666
+  },
+  {
+   "path": "/guides/questions-to-ask-before-engaging-funeral-service-provider/",
+   "did": [
+    "faq+4"
+   ],
+   "bytes": 21065
+  },
+  {
+   "path": "/guides/talking-to-elderly-parents-about-funeral-and-will-planning/",
+   "did": [
+    "faq+4"
+   ],
+   "bytes": 19742
+  },
+  {
+   "path": "/guides/writing-down-your-funeral-wishes-for-your-family/",
+   "did": [
+    "faq+5"
+   ],
+   "bytes": 21440
+  }
+ ]
+}

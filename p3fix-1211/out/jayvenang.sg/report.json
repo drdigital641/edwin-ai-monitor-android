@@ -1,0 +1,41 @@
+{
+ "urls": 66,
+ "changed": 5,
+ "report": [
+  {
+   "path": "/articles/agent-new-launch-page-vs-developer-official-site/",
+   "did": [
+    "faq+4"
+   ],
+   "bytes": 13256
+  },
+  {
+   "path": "/articles/central-new-launches-novena-thomson-bishan-compare/",
+   "did": [
+    "faq+5"
+   ],
+   "bytes": 13740
+  },
+  {
+   "path": "/articles/choosing-a-district-for-new-launch-singapore/",
+   "did": [
+    "faq+5"
+   ],
+   "bytes": 13625
+  },
+  {
+   "path": "/articles/how-new-launch-whatsapp-updates-work/",
+   "did": [
+    "faq+4"
+   ],
+   "bytes": 12435
+  },
+  {
+   "path": "/articles/large-vs-small-new-launch-development-unit-count/",
+   "did": [
+    "faq+4"
+   ],
+   "bytes": 13375
+  }
+ ]
+}
