@@ -16,7 +16,7 @@ def visible_qa(page):
     for i, m in enumerate(heads):
         q = text(m.group(2))
         if not q.endswith('?') and not q.endswith('？'): continue
-        if re.match(r'(?i)^(got|have|any) (a |more )?questions?|need help|ready to', q): continue
+        if re.match(r'(?i)^((got|have|any) (a |more )?questions?|need help|ready to|need (a|an|your|help)\b|perlukan|ada soalan|mahu|需要|准备|有问题)', q): continue
         end = heads[i + 1].start() if i + 1 < len(heads) else len(body)
         seg = body[m.end():end]
         paras = [text(p) for p in re.findall(r'<(?:p|li|dd)\b[^>]*>(.*?)</(?:p|li|dd)>', seg, re.S | re.I)]

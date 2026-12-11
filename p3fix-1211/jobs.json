@@ -28,13 +28,5 @@
   "fixes": [
    "faq"
   ]
- },
- {
-  "host": "benzworld.my",
-  "fixes": [
-   "hreflang",
-   "faq"
-  ],
-  "only": "^/articles/"
  }
 ]
