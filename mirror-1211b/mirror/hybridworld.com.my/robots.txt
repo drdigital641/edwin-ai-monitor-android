@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /chat/api.php
+
+Sitemap: https://hybridworld.com.my/sitemap.xml

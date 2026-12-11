@@ -1,0 +1,690 @@
+{
+ "host": "ktech.my",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "3e79f5b6abc539b886fa34eeef6d58bbff22737904e74dddeb5b0e380c0f02d0",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "d460cac27040025448c05b085ab9e834cd63b9878d57ee7a23128bdb92a21f93",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "e5163f9c8c1d7ae56c5bfc05e3da57e2faf23250715dfb45fb0adf4dda8e717c",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "5adbe84e9e3fd4a0c107883101ece723db7323248221797a3c75037e3945bf63",
+   "st": 200
+  },
+  "ms/index.html": {
+   "url": "/ms/",
+   "sha256": "97708b3464e7cfd12da9f02f9a60a6c5f02586a02723443bd2a24b79b481f799",
+   "st": 200
+  },
+  "zh/index.html": {
+   "url": "/zh/",
+   "sha256": "87926b78020fb50e08dc763ae26614e8bf82809f9cc45faf2a7d1faba73b80d2",
+   "st": 200
+  },
+  "autel-diagnostic-tools/index.html": {
+   "url": "/autel-diagnostic-tools/",
+   "sha256": "5ac8e07da2f76525caa8693c8f21a3a5789634efbdc6214a288d6d97ef1c5132",
+   "st": 200
+  },
+  "ms/autel-diagnostic-tools/index.html": {
+   "url": "/ms/autel-diagnostic-tools/",
+   "sha256": "284a611fd5bd0fb09d5982046e8662d46098b1a7ea87bd8ddee3f089efa9f468",
+   "st": 200
+  },
+  "zh/autel-diagnostic-tools/index.html": {
+   "url": "/zh/autel-diagnostic-tools/",
+   "sha256": "0519b7d70bd10c448cd5872efeb6e6f7d3322c49d4e72f6c110d36eca366d405",
+   "st": 200
+  },
+  "services/index.html": {
+   "url": "/services/",
+   "sha256": "a00cd3831e79b2687be743750a8c29cdaa99d9168ebc1a24132b1ff7f7122304",
+   "st": 200
+  },
+  "ms/services/index.html": {
+   "url": "/ms/services/",
+   "sha256": "041628460ba73aa8a0653892e234b1cd24e5957fb460946610027cf63baf6ea5",
+   "st": 200
+  },
+  "zh/services/index.html": {
+   "url": "/zh/services/",
+   "sha256": "cc8255399bd3e4112a99384f01778cde4bbc132dfabf8f64ae8b019d668c59d9",
+   "st": 200
+  },
+  "about/index.html": {
+   "url": "/about/",
+   "sha256": "a7ab9a1b90785584aee3d60f861f7568018d4e87678a70c40c9731948cfe4e2e",
+   "st": 200
+  },
+  "ms/about/index.html": {
+   "url": "/ms/about/",
+   "sha256": "6e0d93e4cce146c97d4f6d9f76c7c07cbf19ee3d3f0684167bf55f1cb765e3c0",
+   "st": 200
+  },
+  "zh/about/index.html": {
+   "url": "/zh/about/",
+   "sha256": "418a8aae334c1e53a044a0e8069a7c4bef3c84e719aeb46bdb4133e3dd8fac67",
+   "st": 200
+  },
+  "contact/index.html": {
+   "url": "/contact/",
+   "sha256": "61dee431300861da85fcf3bb01807cd1c89d78c6555dd66fc044e8ed3ffc1ef7",
+   "st": 200
+  },
+  "ms/contact/index.html": {
+   "url": "/ms/contact/",
+   "sha256": "1547392c3bdaa1a9be514e971f6d6de41584052c3283543ccdc84f841522bf99",
+   "st": 200
+  },
+  "zh/contact/index.html": {
+   "url": "/zh/contact/",
+   "sha256": "7539f839c18a39bcc1d9cf1def356783d3e835b6d9668191084119b27329f43c",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles/",
+   "sha256": "9049ef56bc6a7ba3ad4bd5dd31ed23f20b2a2bf38e9027313384ba3c41baefa3",
+   "st": 200
+  },
+  "ms/articles/index.html": {
+   "url": "/ms/articles/",
+   "sha256": "d02511298fd064e56163c00371c90fa6a86b3e49d42208142b5eab496a24d11e",
+   "st": 200
+  },
+  "zh/articles/index.html": {
+   "url": "/zh/articles/",
+   "sha256": "c290840fcfff5f00e3104417cce0b3e9421a0cc14a0033eec994d06c6dee1d21",
+   "st": 200
+  },
+  "articles/adas-calibration-after-windscreen-or-bumper-work/index.html": {
+   "url": "/articles/adas-calibration-after-windscreen-or-bumper-work/",
+   "sha256": "532f51a4a623d9aeef80305f95e6432ff5e9ca75487c0cd8edd1b886ebe8bf8a",
+   "st": 200
+  },
+  "ms/articles/adas-calibration-after-windscreen-or-bumper-work/index.html": {
+   "url": "/ms/articles/adas-calibration-after-windscreen-or-bumper-work/",
+   "sha256": "cd4487826e8d9e8bd476037469d0437cf66f2d299a43fbd247eeb9101577471f",
+   "st": 200
+  },
+  "zh/articles/adas-calibration-after-windscreen-or-bumper-work/index.html": {
+   "url": "/zh/articles/adas-calibration-after-windscreen-or-bumper-work/",
+   "sha256": "a0996bada9ed5a5ff5b32a9679129de80e19146c831d0f340c0db9ee95975713",
+   "st": 200
+  },
+  "articles/tpms-relearn-after-tyre-change/index.html": {
+   "url": "/articles/tpms-relearn-after-tyre-change/",
+   "sha256": "cdf97c13cf118a7f3dd745e106897608ff09caabd1f3b6872e91e9d949d33438",
+   "st": 200
+  },
+  "ms/articles/tpms-relearn-after-tyre-change/index.html": {
+   "url": "/ms/articles/tpms-relearn-after-tyre-change/",
+   "sha256": "013423aaaec737d178123e5154dba224e1e7170610411ca7eef8d2c6c74394a3",
+   "st": 200
+  },
+  "zh/articles/tpms-relearn-after-tyre-change/index.html": {
+   "url": "/zh/articles/tpms-relearn-after-tyre-change/",
+   "sha256": "fc3c2df040d42d815d2a4ca208748d266a7168ed3466caad86d6e4cfccdc3144",
+   "st": 200
+  },
+  "autel-diagnostic-tools/maxisys-ultra-s2/index.html": {
+   "url": "/autel-diagnostic-tools/maxisys-ultra-s2/",
+   "sha256": "d92157760ef229c3e446ff65bd177503aa323240b986f807765e5f9c908d3fa7",
+   "st": 200
+  },
+  "ms/autel-diagnostic-tools/maxisys-ultra-s2/index.html": {
+   "url": "/ms/autel-diagnostic-tools/maxisys-ultra-s2/",
+   "sha256": "82999fc7177a2c932bdd1620251e211debeb73e9c5eb5e99fc18c0972ce1474f",
+   "st": 200
+  },
+  "zh/autel-diagnostic-tools/maxisys-ultra-s2/index.html": {
+   "url": "/zh/autel-diagnostic-tools/maxisys-ultra-s2/",
+   "sha256": "5deddeba4f8a7787f1f5a26ca34b7df037f12aba10befb43a1d6bd6da603bc07",
+   "st": 200
+  },
+  "autel-diagnostic-tools/maxisys-ms919-s2/index.html": {
+   "url": "/autel-diagnostic-tools/maxisys-ms919-s2/",
+   "sha256": "7b3f63ec4742b6c64aa656a810c2ea60715a54bb9f8b7df5ff55f13e2c26edff",
+   "st": 200
+  },
+  "ms/autel-diagnostic-tools/maxisys-ms919-s2/index.html": {
+   "url": "/ms/autel-diagnostic-tools/maxisys-ms919-s2/",
+   "sha256": "4ae81723783f08727c92672d19442edb35b51a11d63837fd018e5ddc76ab849f",
+   "st": 200
+  },
+  "zh/autel-diagnostic-tools/maxisys-ms919-s2/index.html": {
+   "url": "/zh/autel-diagnostic-tools/maxisys-ms919-s2/",
+   "sha256": "c8fae83cbcc49b6bc79c05a93ad475bf3ba89818fd9d1c8e76180589fc15b257",
+   "st": 200
+  },
+  "autel-diagnostic-tools/maxisys-ms909-s2/index.html": {
+   "url": "/autel-diagnostic-tools/maxisys-ms909-s2/",
+   "sha256": "05f62b970c68a28fcfd06070f5e9842bbb70009a479a28b1a13106949797b6df",
+   "st": 200
+  },
+  "ms/autel-diagnostic-tools/maxisys-ms909-s2/index.html": {
+   "url": "/ms/autel-diagnostic-tools/maxisys-ms909-s2/",
+   "sha256": "84f821342e20791175c6238bd0eaa4647ce8a0d267a5ce57005e98d63819f090",
+   "st": 200
+  },
+  "zh/autel-diagnostic-tools/maxisys-ms909-s2/index.html": {
+   "url": "/zh/autel-diagnostic-tools/maxisys-ms909-s2/",
+   "sha256": "5a22b2820a6f333a67f000e063fa80d30eb8ba46ea742b15fe49c83b765b0130",
+   "st": 200
+  },
+  "autel-diagnostic-tools/maxisys-ms909ev/index.html": {
+   "url": "/autel-diagnostic-tools/maxisys-ms909ev/",
+   "sha256": "a886931ebd4773394feb9f2380a3ecc1f5b4e0a598e8276adc46697efb9e6580",
+   "st": 200
+  },
+  "ms/autel-diagnostic-tools/maxisys-ms909ev/index.html": {
+   "url": "/ms/autel-diagnostic-tools/maxisys-ms909ev/",
+   "sha256": "f211fec63f16fd4062e525d8cca0e7020f92fcbc8bbb09125d6345fe27465721",
+   "st": 200
+  },
+  "zh/autel-diagnostic-tools/maxisys-ms909ev/index.html": {
+   "url": "/zh/autel-diagnostic-tools/maxisys-ms909ev/",
+   "sha256": "71e3862532cb2455b9eb2a268cef90a6c12e60460efa7f30dfcdd809b8f6d88a",
+   "st": 200
+  },
+  "autel-diagnostic-tools/ev-diagnostics-upgrade-kit/index.html": {
+   "url": "/autel-diagnostic-tools/ev-diagnostics-upgrade-kit/",
+   "sha256": "933ff0dae2640394b1d94f298d6a2de605203f45d1984447a286d0ee77fdef64",
+   "st": 200
+  },
+  "ms/autel-diagnostic-tools/ev-diagnostics-upgrade-kit/index.html": {
+   "url": "/ms/autel-diagnostic-tools/ev-diagnostics-upgrade-kit/",
+   "sha256": "dd502ebd38b75bf2de6af03291e1d849732bd55eda2a9b657d64480373b59430",
+   "st": 200
+  },
+  "zh/autel-diagnostic-tools/ev-diagnostics-upgrade-kit/index.html": {
+   "url": "/zh/autel-diagnostic-tools/ev-diagnostics-upgrade-kit/",
+   "sha256": "9c249e497e8edfc3302be821e5621b980ad26fc8ce590df73bc00e3b57a0d0ee",
+   "st": 200
+  },
+  "autel-diagnostic-tools/maxisys-ms908s3/index.html": {
+   "url": "/autel-diagnostic-tools/maxisys-ms908s3/",
+   "sha256": "9fcd5986918a0567bb1fd857dc7b32dc413512671bb0ce888c53a51087dee64e",
+   "st": 200
+  },
+  "ms/autel-diagnostic-tools/maxisys-ms908s3/index.html": {
+   "url": "/ms/autel-diagnostic-tools/maxisys-ms908s3/",
+   "sha256": "da95faf16eafc2432c997bed1945a3a1a70b3dd4ba12e691e4e360c0ac0d9707",
+   "st": 200
+  },
+  "zh/autel-diagnostic-tools/maxisys-ms908s3/index.html": {
+   "url": "/zh/autel-diagnostic-tools/maxisys-ms908s3/",
+   "sha256": "163a656e0dfc06d2346fd76a247593d9d972405aea7fe2778f9b3a6136576a02",
+   "st": 200
+  },
+  "autel-diagnostic-tools/maxisys-ms906pro/index.html": {
+   "url": "/autel-diagnostic-tools/maxisys-ms906pro/",
+   "sha256": "5ab8a73809f33817b653fbd8021020377c15e39681504d6b096cb6aa0077d7d8",
+   "st": 200
+  },
+  "ms/autel-diagnostic-tools/maxisys-ms906pro/index.html": {
+   "url": "/ms/autel-diagnostic-tools/maxisys-ms906pro/",
+   "sha256": "d889e15bd9cacf9768f7f0c4ec3dc04d9f983664a811439a3159f6e47991133c",
+   "st": 200
+  },
+  "zh/autel-diagnostic-tools/maxisys-ms906pro/index.html": {
+   "url": "/zh/autel-diagnostic-tools/maxisys-ms906pro/",
+   "sha256": "b5cd12d49f35593a8b8f172669bec61b74d342306ccd1ddb09372f4abcbdb81c",
+   "st": 200
+  },
+  "autel-diagnostic-tools/maxicheck-mx900/index.html": {
+   "url": "/autel-diagnostic-tools/maxicheck-mx900/",
+   "sha256": "6dca42aca66850ca2fba7fe6a3e2c0ee3e4307ac87457efe634b5296cc8037bd",
+   "st": 200
+  },
+  "ms/autel-diagnostic-tools/maxicheck-mx900/index.html": {
+   "url": "/ms/autel-diagnostic-tools/maxicheck-mx900/",
+   "sha256": "6877742cd9d85777dd9bc16345e7157245de6bef05a105fcd4def1d1a8d3d693",
+   "st": 200
+  },
+  "zh/autel-diagnostic-tools/maxicheck-mx900/index.html": {
+   "url": "/zh/autel-diagnostic-tools/maxicheck-mx900/",
+   "sha256": "52b9b91c276929ae460aa3a15e768620c283b8692a066bb38aefdaf690f6e194",
+   "st": 200
+  },
+  "privacy/index.html": {
+   "url": "/privacy/",
+   "sha256": "933d8a0fcdee44eb832f4d2d035a585db73f1687a9e4dc10fe1632c4cbbc42b2",
+   "st": 200
+  },
+  "ms/privacy/index.html": {
+   "url": "/ms/privacy/",
+   "sha256": "c6dd9fde37ba38c67f05b6a61d515542658c1753e26afe1f54802bbecc5c02cb",
+   "st": 200
+  },
+  "zh/privacy/index.html": {
+   "url": "/zh/privacy/",
+   "sha256": "fd4adf14946438baccae1114be76511e5e5114bad794a47ee9e7171956af8efe",
+   "st": 200
+  },
+  "articles/full-system-scan-before-and-after-repair/index.html": {
+   "url": "/articles/full-system-scan-before-and-after-repair/",
+   "sha256": "54307b69eb6965311571c5fc34e88dbf8c8c5f4c9fe030d953fc5b8cbc179697",
+   "st": 200
+  },
+  "ms/articles/full-system-scan-before-and-after-repair/index.html": {
+   "url": "/ms/articles/full-system-scan-before-and-after-repair/",
+   "sha256": "0148b80c57be55ef4bc643a3e8ca4d3700e9b92684980eef800928cfbe5e5009",
+   "st": 200
+  },
+  "zh/articles/full-system-scan-before-and-after-repair/index.html": {
+   "url": "/zh/articles/full-system-scan-before-and-after-repair/",
+   "sha256": "2a27bf227699da25c8ff347c40a607767142ad6dc0882f13c8206f21ee65f9bf",
+   "st": 200
+  },
+  "articles/key-programming-all-keys-lost-vs-spare-key/index.html": {
+   "url": "/articles/key-programming-all-keys-lost-vs-spare-key/",
+   "sha256": "f53d7e13255947d52799599fe5c35b39683b4181f790acd0a0e562a59cea1459",
+   "st": 200
+  },
+  "ms/articles/key-programming-all-keys-lost-vs-spare-key/index.html": {
+   "url": "/ms/articles/key-programming-all-keys-lost-vs-spare-key/",
+   "sha256": "b8dca10944efa6cb4e7ff3b92c7660c27e7433d170f02b1c3bc9e8d75d2e9eff",
+   "st": 200
+  },
+  "zh/articles/key-programming-all-keys-lost-vs-spare-key/index.html": {
+   "url": "/zh/articles/key-programming-all-keys-lost-vs-spare-key/",
+   "sha256": "ddcf7e6b94e2e4ba076cbc0806137db90d99ecfb3a2bdd2c3bb8d4abdb059dfa",
+   "st": 200
+  },
+  "mbmaster/index.html": {
+   "url": "/mbmaster/",
+   "sha256": "c2b0f8d8d8698cd23cc96993a2d1beddef92bd198a655d6032e4dfbf3f8956bd",
+   "st": 200
+  },
+  "ms/mbmaster/index.html": {
+   "url": "/ms/mbmaster/",
+   "sha256": "ecaaef3f36ff1896d03cd6e76d41d32315390c1ee2dc8ce2fccf9007e5f6e994",
+   "st": 200
+  },
+  "zh/mbmaster/index.html": {
+   "url": "/zh/mbmaster/",
+   "sha256": "53d60e3a83b580a0895bc77f338b0aef857e59910fac31e7757095ee0a899b84",
+   "st": 200
+  },
+  "articles/choose-autel-scan-tool-for-your-workshop/index.html": {
+   "url": "/articles/choose-autel-scan-tool-for-your-workshop/",
+   "sha256": "2d2023ad6f34b37ed3fed3799d89c2668d4f3f46083137157afa56aa24f0f07a",
+   "st": 200
+  },
+  "autel-dealer-johor/index.html": {
+   "url": "/autel-dealer-johor/",
+   "sha256": "7349d829cbc79110b858067c025ec8ff9874cf9424e387f645954add3ea59dc2",
+   "st": 200
+  },
+  "autel-ms906-max-promo/index.html": {
+   "url": "/autel-ms906-max-promo/",
+   "sha256": "10e461c89bcf214ab0375e23091c6feb382bdaf8efeb1b7f5f5932a16db8d8f7",
+   "st": 200
+  },
+  "ms/autel-ms906-max-promo/index.html": {
+   "url": "/ms/autel-ms906-max-promo/",
+   "sha256": "99bd2addd7b739ae63f56e983b5958480743b9e4c42ec67a0662a784e55dbb86",
+   "st": 200
+  },
+  "zh/autel-ms906-max-promo/index.html": {
+   "url": "/zh/autel-ms906-max-promo/",
+   "sha256": "3181582e62ac9de67b77113f3f20152d53773a5cfbaadc3f1c783d329c148a81",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "f1146cc83973507b03bdbb0ff45270390fcc779e2c9e623dfed4cec4759eb45c",
+   "st": 200
+  },
+  "autel-scanner-austin-heights-mount-austin/index.html": {
+   "url": "/autel-scanner-austin-heights-mount-austin/",
+   "sha256": "3d3f03713b8db62bbebb24eaa81535e446cad5d267a324335e05f76571872fad",
+   "st": 200
+  },
+  "autel-scanner-bandar-dato-onn/index.html": {
+   "url": "/autel-scanner-bandar-dato-onn/",
+   "sha256": "2478c6239f54b938dec6a74d9aebce17a8f4b9ad850a99a35eb322be4d2295eb",
+   "st": 200
+  },
+  "autel-scanner-johor-jaya/index.html": {
+   "url": "/autel-scanner-johor-jaya/",
+   "sha256": "bd6dde6596300fcd33b957b7764be29e8a8e1a66d259800a6dd373114392fda6",
+   "st": 200
+  },
+  "autel-scanner-kempas/index.html": {
+   "url": "/autel-scanner-kempas/",
+   "sha256": "c4873977edf0e49f7b63f00555bea1def0c9a42fcfbcfef36f2050f9c05fc3a2",
+   "st": 200
+  },
+  "autel-scanner-larkin/index.html": {
+   "url": "/autel-scanner-larkin/",
+   "sha256": "483dccfa833168372a9164c23e40292f6122776da23817dc53ada87abb1f0a5e",
+   "st": 200
+  },
+  "autel-scanner-mutiara-rini/index.html": {
+   "url": "/autel-scanner-mutiara-rini/",
+   "sha256": "e5824772d90293f0deba8571903d9198c31e852119098d440c8ba874fdcede88",
+   "st": 200
+  },
+  "autel-scanner-plentong/index.html": {
+   "url": "/autel-scanner-plentong/",
+   "sha256": "cbac68721354c9e41f194ab8adec6d84594b0bab3d5236b2fe6cf11ba69d19ea",
+   "st": 200
+  },
+  "autel-scanner-senai/index.html": {
+   "url": "/autel-scanner-senai/",
+   "sha256": "757a8e95f93f9dea4912a0d42f68ea9ed995f099813763a659d1228bd2c60a16",
+   "st": 200
+  },
+  "autel-scanner-setia-indah/index.html": {
+   "url": "/autel-scanner-setia-indah/",
+   "sha256": "d07a82ac60c8e31675eb61fd7b92a2587b5eeb5ec964ba0fad480c520fcd1e85",
+   "st": 200
+  },
+  "autel-scanner-skudai/index.html": {
+   "url": "/autel-scanner-skudai/",
+   "sha256": "58526f8ecfdc4bfef578bfea070a285e7552692959cc12f66a9e7f09ecb56d4d",
+   "st": 200
+  },
+  "autel-scanner-taman-daya/index.html": {
+   "url": "/autel-scanner-taman-daya/",
+   "sha256": "e5259f2f23a2be9258d0ed0252cd707d6ee0be2f31a702b9e3823a4ddd009137",
+   "st": 200
+  },
+  "autel-scanner-taman-molek/index.html": {
+   "url": "/autel-scanner-taman-molek/",
+   "sha256": "3f0e063db3349c99e109c666d467fb8c7dcf96634888c6f16de3a72653034f87",
+   "st": 200
+  },
+  "autel-scanner-taman-sutera-utama/index.html": {
+   "url": "/autel-scanner-taman-sutera-utama/",
+   "sha256": "cdefd9257f742cf5907d0f13132fe8e60ec3f52d0afe405f63e07f81a6b25b9d",
+   "st": 200
+  },
+  "autel-scanner-tampoi/index.html": {
+   "url": "/autel-scanner-tampoi/",
+   "sha256": "9760876ad06807a2fc3b95c01d89e62b51d28186badf5aa0f47d68ec875d9dad",
+   "st": 200
+  },
+  "autel-scanner-tebrau/index.html": {
+   "url": "/autel-scanner-tebrau/",
+   "sha256": "eebad69df285000113dd917211810888b4698e2e2be9c717641a236aed7c2a17",
+   "st": 200
+  },
+  "ms/areas/index.html": {
+   "url": "/ms/areas/",
+   "sha256": "0dcaae6efb984f5a809d4786203c96dfe30b3d6ceb6afa810a4172b26a38ccb3",
+   "st": 200
+  },
+  "ms/articles/choose-autel-scan-tool-for-your-workshop/index.html": {
+   "url": "/ms/articles/choose-autel-scan-tool-for-your-workshop/",
+   "sha256": "633c968a48819b8a259cd0f2410970dedc89aa80d867ede6a9a80a81fbd426ca",
+   "st": 200
+  },
+  "ms/autel-dealer-johor/index.html": {
+   "url": "/ms/autel-dealer-johor/",
+   "sha256": "f854a40deddd377336a032dd427d81b2e4ca8a673b9337614e78ba81f9429820",
+   "st": 200
+  },
+  "ms/autel-scanner-austin-heights-mount-austin/index.html": {
+   "url": "/ms/autel-scanner-austin-heights-mount-austin/",
+   "sha256": "61b5574e7bd34394dda819c1141b8f557d284d1d5f38a6f2d24bcd84602e0e5d",
+   "st": 200
+  },
+  "ms/autel-scanner-bandar-dato-onn/index.html": {
+   "url": "/ms/autel-scanner-bandar-dato-onn/",
+   "sha256": "f0aa1682bcc1ccd461ce4c0c609272f274840ca78351e7a6fa9086fab0dfb260",
+   "st": 200
+  },
+  "ms/autel-scanner-johor-jaya/index.html": {
+   "url": "/ms/autel-scanner-johor-jaya/",
+   "sha256": "7e92acd5c4a88935496d2eb48ce3ba953f7d5c1024af0abdb06845f56f332f9a",
+   "st": 200
+  },
+  "ms/autel-scanner-kempas/index.html": {
+   "url": "/ms/autel-scanner-kempas/",
+   "sha256": "27dd48af2311a4f1f3a905eb9acee20573c7ac210c78fcaaecc202787ef711c2",
+   "st": 200
+  },
+  "ms/autel-scanner-larkin/index.html": {
+   "url": "/ms/autel-scanner-larkin/",
+   "sha256": "fb7b454afe33b175d1e4075d0b8cd4efe5969a6b3f3eb2379af25ec023985065",
+   "st": 200
+  },
+  "ms/autel-scanner-mutiara-rini/index.html": {
+   "url": "/ms/autel-scanner-mutiara-rini/",
+   "sha256": "26801fbe8fe3dd2df175a351ed18343c482dcf03d032283c61200f060d3e7362",
+   "st": 200
+  },
+  "ms/autel-scanner-plentong/index.html": {
+   "url": "/ms/autel-scanner-plentong/",
+   "sha256": "9f3011a6a2150f0a9aee31e0257f5ba22793effccf42293df1373cb3c2e9c1fd",
+   "st": 200
+  },
+  "ms/autel-scanner-senai/index.html": {
+   "url": "/ms/autel-scanner-senai/",
+   "sha256": "4c900432fb77d4fd3049c836d8dacf9404e113a16712277a8cd50bc674484f2e",
+   "st": 200
+  },
+  "ms/autel-scanner-setia-indah/index.html": {
+   "url": "/ms/autel-scanner-setia-indah/",
+   "sha256": "e0fdbd02a17b55d0262d1141a54383513b60548b336729822f71ae0e46d59237",
+   "st": 200
+  },
+  "ms/autel-scanner-skudai/index.html": {
+   "url": "/ms/autel-scanner-skudai/",
+   "sha256": "c3c28a5ce05f6c8750a968d1ab0d8b9c8a7da00bf2d39a335d47979aa87bbf80",
+   "st": 200
+  },
+  "ms/autel-scanner-taman-daya/index.html": {
+   "url": "/ms/autel-scanner-taman-daya/",
+   "sha256": "13e9b9cae00e57caf995eef6afd3c26a26758560e0caf401d18c10377fb83b4d",
+   "st": 200
+  },
+  "ms/autel-scanner-taman-molek/index.html": {
+   "url": "/ms/autel-scanner-taman-molek/",
+   "sha256": "e38d537c56925cdd3b25609f05b38c3824e4e646a180cf7e9ea669aef88bb71e",
+   "st": 200
+  },
+  "ms/autel-scanner-taman-sutera-utama/index.html": {
+   "url": "/ms/autel-scanner-taman-sutera-utama/",
+   "sha256": "f6d5babff001340cc24accbf90943c0586fefa55de22f7e8c1461610242c421b",
+   "st": 200
+  },
+  "ms/autel-scanner-tampoi/index.html": {
+   "url": "/ms/autel-scanner-tampoi/",
+   "sha256": "b966f10aa1b7cb47468e3dfb93a5d3794f27203266519ce18cb4728872612ded",
+   "st": 200
+  },
+  "ms/autel-scanner-tebrau/index.html": {
+   "url": "/ms/autel-scanner-tebrau/",
+   "sha256": "6d894760005ca66f15913f4cc68506175d30e493d0f8922623f1dd56b6c7b399",
+   "st": 200
+  },
+  "zh/areas/index.html": {
+   "url": "/zh/areas/",
+   "sha256": "435aa34297b24b5decfd69e88151d8bc11fd99f873b4da618f7d8a2a74d28d10",
+   "st": 200
+  },
+  "zh/articles/choose-autel-scan-tool-for-your-workshop/index.html": {
+   "url": "/zh/articles/choose-autel-scan-tool-for-your-workshop/",
+   "sha256": "3eb3e092ed7ab1fe455efd94db9c5516ac54f00f6a253b892429833e7e096028",
+   "st": 200
+  },
+  "zh/autel-dealer-johor/index.html": {
+   "url": "/zh/autel-dealer-johor/",
+   "sha256": "9d930454514b363f64c7201f636a04e7fe4b99f6e5044ff5eff6b87429e7d066",
+   "st": 200
+  },
+  "zh/autel-scanner-austin-heights-mount-austin/index.html": {
+   "url": "/zh/autel-scanner-austin-heights-mount-austin/",
+   "sha256": "ba09e980579cb322130019e4affce43a71493bc22d7cb0d6abf9a6eccc101900",
+   "st": 200
+  },
+  "zh/autel-scanner-bandar-dato-onn/index.html": {
+   "url": "/zh/autel-scanner-bandar-dato-onn/",
+   "sha256": "abb12aa342ea6ef896ce79f87218af1347b09e5c1f593e42aeb20647c216eb4c",
+   "st": 200
+  },
+  "zh/autel-scanner-johor-jaya/index.html": {
+   "url": "/zh/autel-scanner-johor-jaya/",
+   "sha256": "384d8cd4d0ad056254c2bf4683a87713ee83ade79fcd867d7aca7be5c7247bd8",
+   "st": 200
+  },
+  "zh/autel-scanner-kempas/index.html": {
+   "url": "/zh/autel-scanner-kempas/",
+   "sha256": "99a4f1a849009fe79acd94f40b2c935c1f4a5dea7a8b42d43235a3afe087027b",
+   "st": 200
+  },
+  "zh/autel-scanner-larkin/index.html": {
+   "url": "/zh/autel-scanner-larkin/",
+   "sha256": "acb1bc871ee93d44d612260c7dfb3f72f9345f01433888db6ec6c27f26d9a111",
+   "st": 200
+  },
+  "zh/autel-scanner-mutiara-rini/index.html": {
+   "url": "/zh/autel-scanner-mutiara-rini/",
+   "sha256": "0edb17590e9a39c681aaa77792033d694cd5a05e68420224b4a82af5985c7cdb",
+   "st": 200
+  },
+  "zh/autel-scanner-plentong/index.html": {
+   "url": "/zh/autel-scanner-plentong/",
+   "sha256": "8852c0929a18b0860e80ec5f99b56977fe41259436a211ea5dfaf49b3d1e8f77",
+   "st": 200
+  },
+  "zh/autel-scanner-senai/index.html": {
+   "url": "/zh/autel-scanner-senai/",
+   "sha256": "d4ab34bab9510a35c2f07db7960e748de65c9f81962971521fdfd1edcb660270",
+   "st": 200
+  },
+  "zh/autel-scanner-setia-indah/index.html": {
+   "url": "/zh/autel-scanner-setia-indah/",
+   "sha256": "d0fbecf15e5e95bffd07c32d409d10faa350b159cd6e8f8e3134a4818fbf0ac4",
+   "st": 200
+  },
+  "zh/autel-scanner-skudai/index.html": {
+   "url": "/zh/autel-scanner-skudai/",
+   "sha256": "d7fa3084307aee50a1b98e7797553d28f4fb65a9ae40cbb7a592efcfffb60935",
+   "st": 200
+  },
+  "zh/autel-scanner-taman-daya/index.html": {
+   "url": "/zh/autel-scanner-taman-daya/",
+   "sha256": "1eaa718fac37a56e794ac8c5e2b7e701c7ec3d7258ac737e0487c119dd4c6d5c",
+   "st": 200
+  },
+  "zh/autel-scanner-taman-molek/index.html": {
+   "url": "/zh/autel-scanner-taman-molek/",
+   "sha256": "68fd62fcbd2b1a847fd79f499d09db958542d36c5fcd7df3dc618ad09446edb8",
+   "st": 200
+  },
+  "zh/autel-scanner-taman-sutera-utama/index.html": {
+   "url": "/zh/autel-scanner-taman-sutera-utama/",
+   "sha256": "da4f9b2e5c4c6ce1b0f15284b83054c0fd842ee15a0a2b1be4d9205606cd44ef",
+   "st": 200
+  },
+  "zh/autel-scanner-tampoi/index.html": {
+   "url": "/zh/autel-scanner-tampoi/",
+   "sha256": "69b60f988e84abbe178368f64bd7b0a7d4307d346bd352202697f1cde75cf649",
+   "st": 200
+  },
+  "zh/autel-scanner-tebrau/index.html": {
+   "url": "/zh/autel-scanner-tebrau/",
+   "sha256": "16dc237db99d8085ad9c54d1c24f33db64d3ec82cd0ca261fca35772f1f967af",
+   "st": 200
+  },
+  "articles/ev-diagnostics-for-workshops-getting-started/index.html": {
+   "url": "/articles/ev-diagnostics-for-workshops-getting-started/",
+   "sha256": "245671abb3aa18bb9463bf0fff8ee680fe06bed0d3fc6373b09fae4b5d6f37c9",
+   "st": 200
+  },
+  "articles/buying-autel-tools-from-listed-dealer-malaysia/index.html": {
+   "url": "/articles/buying-autel-tools-from-listed-dealer-malaysia/",
+   "sha256": "c905a85e56d0b1c0b38cd60e41b4fb7c2d24ff5db2d5e45334e2f0feadb6abed",
+   "st": 200
+  },
+  "articles/maxisys-ms906pro-for-small-workshops/index.html": {
+   "url": "/articles/maxisys-ms906pro-for-small-workshops/",
+   "sha256": "57993d5ba941a56f914c33b6787eaba953dce207ed06e67780c0ff208764e664",
+   "st": 200
+  },
+  "ms/articles/maxisys-ms906pro-for-small-workshops/index.html": {
+   "url": "/ms/articles/maxisys-ms906pro-for-small-workshops/",
+   "sha256": "6fdca4be267381111d49294b59ffd3636efea65dfc6ad24e1e4f000f139f2eda",
+   "st": 200
+  },
+  "zh/articles/maxisys-ms906pro-for-small-workshops/index.html": {
+   "url": "/zh/articles/maxisys-ms906pro-for-small-workshops/",
+   "sha256": "51704fea4bec92d39b31ab5a37848a6e358bbfb0d5853189eed33105fed637b1",
+   "st": 200
+  },
+  "ms/articles/buying-autel-tools-from-listed-dealer-malaysia/index.html": {
+   "url": "/ms/articles/buying-autel-tools-from-listed-dealer-malaysia/",
+   "sha256": "9afbda9c59aaf87d64a9802aaa95151cfe5668bfc7af7d614a72eaa301ff5867",
+   "st": 200
+  },
+  "zh/articles/buying-autel-tools-from-listed-dealer-malaysia/index.html": {
+   "url": "/zh/articles/buying-autel-tools-from-listed-dealer-malaysia/",
+   "sha256": "551654ad72740fa47ab3860e896143b1c6ea443ac0b19b7aac6eb400481fb19d",
+   "st": 200
+  },
+  "ms/articles/ev-diagnostics-for-workshops-getting-started/index.html": {
+   "url": "/ms/articles/ev-diagnostics-for-workshops-getting-started/",
+   "sha256": "8f6ea5ff56d11fde8273da5988a15f979aa03d9a303b3ee43ad4739ef12ea899",
+   "st": 200
+  },
+  "zh/articles/ev-diagnostics-for-workshops-getting-started/index.html": {
+   "url": "/zh/articles/ev-diagnostics-for-workshops-getting-started/",
+   "sha256": "5c2956ebd163dcd90fd41e35c678576d261325616882db0d104276c4b09c6c29",
+   "st": 200
+  },
+  "articles/maxisys-ms908s3-kit-what-it-covers/index.html": {
+   "url": "/articles/maxisys-ms908s3-kit-what-it-covers/",
+   "sha256": "1f1037f68cb37064befbfce6a5061d834fc37df73adf9e4e274cdb0008d03fee",
+   "st": 200
+  },
+  "articles/ecu-repair-for-workshops-what-to-send-and-tell-us/index.html": {
+   "url": "/articles/ecu-repair-for-workshops-what-to-send-and-tell-us/",
+   "sha256": "497ee725daa3baecfabedfd3751189d4c482ac2bd84a5c73e525b383d73c2eac",
+   "st": 200
+  },
+  "articles/how-a-workshop-website-brings-more-whatsapp-enquiries/index.html": {
+   "url": "/articles/how-a-workshop-website-brings-more-whatsapp-enquiries/",
+   "sha256": "d4b8f1b45ef132a73a55e88f2eedc5f392f185839b213bf7aecd3fadb21b2aac",
+   "st": 200
+  },
+  "articles/maxisys-ms906pro-small-workshop-johor-bahru/index.html": {
+   "url": "/articles/maxisys-ms906pro-small-workshop-johor-bahru/",
+   "sha256": "f17f64282b771619641fb5bb6d46837e03508f61adc29cbca30f2ce5da0bbf5a",
+   "st": 200
+  },
+  "autel-ms908s3-ev-promo/index.html": {
+   "url": "/autel-ms908s3-ev-promo/",
+   "sha256": "520fe3e0e3681a05c01ec576775caf368406cf3cf6765d4029508137e56da0ca",
+   "st": 200
+  },
+  "ms/autel-ms908s3-ev-promo/index.html": {
+   "url": "/ms/autel-ms908s3-ev-promo/",
+   "sha256": "412e016a85627c1ea5fe01eea0fb352f06fe34035a816fac94793974449f321c",
+   "st": 200
+  },
+  "zh/autel-ms908s3-ev-promo/index.html": {
+   "url": "/zh/autel-ms908s3-ev-promo/",
+   "sha256": "700279eafe26814466586c5c8ea399cf1f55bc5239982f53652f9afa031955bd",
+   "st": 200
+  },
+  "articles/ms908s3-key-programming-johor-workshops/index.html": {
+   "url": "/articles/ms908s3-key-programming-johor-workshops/",
+   "sha256": "7c3cad8f06172d9e0a3c889a8e531150f272d2b658d4d0d0887980804dd510c2",
+   "st": 200
+  }
+ }
+}

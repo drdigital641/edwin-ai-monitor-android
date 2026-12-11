@@ -1,0 +1,475 @@
+{
+ "host": "newzenwerkz.com.sg",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "95f10b542639942cb09ae0810240ff2b69e20dd0e9531ac7a100c3bf476ced5b",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "40274f9072a09b8d33db1732e456c6e27b0c30111133fcec35d68b430ff69f1b",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "07c7acd0cf56a096424eebfd1bb5ef22b8245c94a0aa1e34fd90e215b5e1088a",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "b135ed4584be781eedd1d57c6b0e43fd1dbcdba586e925eca84f01e9f1925192",
+   "st": 200
+  },
+  "services/index.html": {
+   "url": "/services/",
+   "sha256": "332d23cce5420089fe29a5f7ef4e07ea3f21760d2ac4d6dc0ec01b8b284a793a",
+   "st": 200
+  },
+  "services/car-servicing/index.html": {
+   "url": "/services/car-servicing/",
+   "sha256": "f5311f997d1393022bb121323c1e6b8935ff9cfa10aeeadeadc5c2e35590f3c6",
+   "st": 200
+  },
+  "services/engine-repair/index.html": {
+   "url": "/services/engine-repair/",
+   "sha256": "c3ceae989045fb3044f09df9b66cc4e4e2301ab7d6d84c3fcfffe965c4e6d463",
+   "st": 200
+  },
+  "services/gearbox-repair/index.html": {
+   "url": "/services/gearbox-repair/",
+   "sha256": "6d8a48df69d42339a8c3cf848e5d789d798e533f398c66ef1390733376e2b477",
+   "st": 200
+  },
+  "services/brake-repair/index.html": {
+   "url": "/services/brake-repair/",
+   "sha256": "420b604a5975d7b09aba9e561170da1501f5b9da33ae18dedf5dd919c058d56c",
+   "st": 200
+  },
+  "services/car-diagnostics/index.html": {
+   "url": "/services/car-diagnostics/",
+   "sha256": "60a63e2759a71664b1b1266dfaae6f55dfe1a5d8aa0129910fba183de628d05d",
+   "st": 200
+  },
+  "services/car-battery-replacement/index.html": {
+   "url": "/services/car-battery-replacement/",
+   "sha256": "4fc3c873a1710eef301043628aaa443937e3bf5f60ac903cce3cb1cb364930b7",
+   "st": 200
+  },
+  "services/continental-car-repair/index.html": {
+   "url": "/services/continental-car-repair/",
+   "sha256": "126b9efee2fed9682c95a92f933e23bf476574ff6916a1c04a7715d4b0ae6f29",
+   "st": 200
+  },
+  "services/aircon-repair/index.html": {
+   "url": "/services/aircon-repair/",
+   "sha256": "585056297b57c6eabc3a124648277f1f3eb518cb6ed433eb054e7281016187c2",
+   "st": 200
+  },
+  "services/steering-suspension-repair/index.html": {
+   "url": "/services/steering-suspension-repair/",
+   "sha256": "71b42e7aeb1ed007de73c8a7d6a511518407b6c0a4480da40c89ba960f4b960c",
+   "st": 200
+  },
+  "services/tyre-replacement/index.html": {
+   "url": "/services/tyre-replacement/",
+   "sha256": "d29855e0c04331390fb2524cd674cd3f75e2a5d868a449234fc87c4918c48d93",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "e6c8a0f54f78103ce53969958ec3a8d10305edfb6de858a50981c76fb71f6e94",
+   "st": 200
+  },
+  "areas/eunos-kaki-bukit/index.html": {
+   "url": "/areas/eunos-kaki-bukit/",
+   "sha256": "f22f75a0b1a4b1deac056804a2d34957b9bd97efe900d1a0436460a684692c8d",
+   "st": 200
+  },
+  "areas/ubi/index.html": {
+   "url": "/areas/ubi/",
+   "sha256": "5d545f4d3223006a80033f7a66801425df062749809df1cf4a41f0a1b18baae1",
+   "st": 200
+  },
+  "areas/bedok/index.html": {
+   "url": "/areas/bedok/",
+   "sha256": "1bc7f0637194764cf64febf21c517f52209774eb168d8023073f51ce8b94180d",
+   "st": 200
+  },
+  "areas/tampines/index.html": {
+   "url": "/areas/tampines/",
+   "sha256": "def4438ff96fdce0b78c07ce3cb2e03c1153a4e4d24b10287b7979f6cd0658df",
+   "st": 200
+  },
+  "areas/paya-lebar-macpherson/index.html": {
+   "url": "/areas/paya-lebar-macpherson/",
+   "sha256": "21f98cd6fa6b370d787eb5a3a6f41202ea326d13289f8f00ef5a9f69981243da",
+   "st": 200
+  },
+  "areas/geylang-aljunied/index.html": {
+   "url": "/areas/geylang-aljunied/",
+   "sha256": "e188ebf0d5e4946fd64a263699cee6da73f528e878fc30aad7b27e78dcdcb287",
+   "st": 200
+  },
+  "areas/hougang-kovan/index.html": {
+   "url": "/areas/hougang-kovan/",
+   "sha256": "9819303cfeba2ea88ca088ff369bd2fd36047807eb1bd50372a96f2886d96098",
+   "st": 200
+  },
+  "areas/marine-parade-katong/index.html": {
+   "url": "/areas/marine-parade-katong/",
+   "sha256": "a758091b950df51f711d67c8ce6f366be484b2b82f3e6c8aad0f9d73c1f432b4",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles/",
+   "sha256": "f3aaaa83579ebe60e01be58e2e4689b7d2e09ba09dd870700ffcb74772401357",
+   "st": 200
+  },
+  "articles/car-overheating-what-to-do-singapore/index.html": {
+   "url": "/articles/car-overheating-what-to-do-singapore/",
+   "sha256": "051474f9612403f10ddc9582ddf53bf941d28a53c591d99f46309d467f256807",
+   "st": 200
+  },
+  "articles/tyre-sidewall-bulge-or-cut-is-it-safe-to-drive/index.html": {
+   "url": "/articles/tyre-sidewall-bulge-or-cut-is-it-safe-to-drive/",
+   "sha256": "05031276412df66e9ec33b87a34786d9a1ee8361213bc051b7921611583f26c9",
+   "st": 200
+  },
+  "articles/car-pulling-to-one-side-steering-wheel-shaking/index.html": {
+   "url": "/articles/car-pulling-to-one-side-steering-wheel-shaking/",
+   "sha256": "ed5875fd8535dc39c5963a7fc72b370d8eaf740719ed350b33711d8d0250ab66",
+   "st": 200
+  },
+  "articles/car-aircon-not-cold-singapore/index.html": {
+   "url": "/articles/car-aircon-not-cold-singapore/",
+   "sha256": "cbb45d60ae4d64872fafb8798b7b8218e2316627924f0754e52260f5476750ff",
+   "st": 200
+  },
+  "articles/signs-your-automatic-gearbox-is-failing/index.html": {
+   "url": "/articles/signs-your-automatic-gearbox-is-failing/",
+   "sha256": "f3c03d7d52e8182a0ece4f6b86712f1e7f144500d57f2c28a9abd9ee61490a69",
+   "st": 200
+  },
+  "articles/check-engine-light-what-to-do/index.html": {
+   "url": "/articles/check-engine-light-what-to-do/",
+   "sha256": "c2d2b9bf95787839b4713afa073da2487c09cd8db2299841d01538a9a75e3efc",
+   "st": 200
+  },
+  "articles/how-often-to-service-your-car-in-singapore/index.html": {
+   "url": "/articles/how-often-to-service-your-car-in-singapore/",
+   "sha256": "e2d42987837b210497944e02720019db895ec7522c925615ba2b6983cde096c3",
+   "st": 200
+  },
+  "articles/brake-warning-signs/index.html": {
+   "url": "/articles/brake-warning-signs/",
+   "sha256": "4316cfbf984eaaff823bccaa89f25682c50d434f16d2aca7963d57690684fb3b",
+   "st": 200
+  },
+  "articles/engine-overhaul-explained/index.html": {
+   "url": "/articles/engine-overhaul-explained/",
+   "sha256": "421d845eceacbc88f0fd7b39fa03fbcdbd0ea336b258b0642374e1876641da2f",
+   "st": 200
+  },
+  "articles/car-battery-signs-singapore/index.html": {
+   "url": "/articles/car-battery-signs-singapore/",
+   "sha256": "b08cd29dc98852793be4b504ddef95b774ca5afd0abc652bf0377311d7c7d11e",
+   "st": 200
+  },
+  "about/index.html": {
+   "url": "/about/",
+   "sha256": "df3967eccd6658b9ded4b2edb54f2e38ad41a45ec2460e198c662e0ab145b2e6",
+   "st": 200
+  },
+  "contact/index.html": {
+   "url": "/contact/",
+   "sha256": "ea767e4690e34e080821b5d6c8c3bec91884507b4d13822106225351e3b5b61a",
+   "st": 200
+  },
+  "zh/index.html": {
+   "url": "/zh/",
+   "sha256": "305320b919d263b561de3d5bc4fc981bbd63169aeb66461a9b8e855b116bb335",
+   "st": 200
+  },
+  "zh/services/index.html": {
+   "url": "/zh/services/",
+   "sha256": "3cde0203a312b27850eb4b14145a3e81ba9708fa558d42553517bafd17cd511d",
+   "st": 200
+  },
+  "zh/services/car-servicing/index.html": {
+   "url": "/zh/services/car-servicing/",
+   "sha256": "d70c2e46a74aa1f60ee8a343178ae8aeec180bd88f9b96020f59256f49355d7a",
+   "st": 200
+  },
+  "zh/services/engine-repair/index.html": {
+   "url": "/zh/services/engine-repair/",
+   "sha256": "b4cbdd2c1dca04a5fb6edc6e18993d5a7f224c2ecadbc56facc17737fe0b0f0c",
+   "st": 200
+  },
+  "zh/services/gearbox-repair/index.html": {
+   "url": "/zh/services/gearbox-repair/",
+   "sha256": "58825da032dee6746540303c912d6fbc367556341fc27da7469a2aa89454370a",
+   "st": 200
+  },
+  "zh/services/brake-repair/index.html": {
+   "url": "/zh/services/brake-repair/",
+   "sha256": "881896af196fbfb2257e2072ac0de7f79fe8f8117fb29fe1e3597e329768b374",
+   "st": 200
+  },
+  "zh/services/car-diagnostics/index.html": {
+   "url": "/zh/services/car-diagnostics/",
+   "sha256": "dbc042bf7f16286a4c57e3429c95f65baa48a1f37f2b6b8715eaf47d6b6848b0",
+   "st": 200
+  },
+  "zh/services/car-battery-replacement/index.html": {
+   "url": "/zh/services/car-battery-replacement/",
+   "sha256": "273ff7ee042606565fe8b6c63ad0bf65181d3a7733b446eecd035451367467e0",
+   "st": 200
+  },
+  "zh/services/continental-car-repair/index.html": {
+   "url": "/zh/services/continental-car-repair/",
+   "sha256": "37c1a04ae18b4a070300c3cc493bb4841bf20801c44275894a2023370821655b",
+   "st": 200
+  },
+  "zh/services/aircon-repair/index.html": {
+   "url": "/zh/services/aircon-repair/",
+   "sha256": "5cf793c4582d6a774e88bc73aa2ad826d1b9ec5aec0949f2a2fd2bed59c858fb",
+   "st": 200
+  },
+  "zh/services/steering-suspension-repair/index.html": {
+   "url": "/zh/services/steering-suspension-repair/",
+   "sha256": "5fbc3a0c3f89ef82c8d553c03ff622fc3c57e02e839b87244b933578db7131a7",
+   "st": 200
+  },
+  "zh/services/tyre-replacement/index.html": {
+   "url": "/zh/services/tyre-replacement/",
+   "sha256": "d098663d94cbf3739d075c117bf3e645628dfc9efed794ed425d01b0355da579",
+   "st": 200
+  },
+  "zh/areas/index.html": {
+   "url": "/zh/areas/",
+   "sha256": "0d4a90950135c49a3e39ce2291cdbfd436df2e5a99b1ba04e0e94135dd311001",
+   "st": 200
+  },
+  "zh/articles/index.html": {
+   "url": "/zh/articles/",
+   "sha256": "c450f5e59a3860e27090965b1ec77af82ba4ade93be9877e04de49c08b83b4d2",
+   "st": 200
+  },
+  "zh/articles/car-overheating-what-to-do-singapore/index.html": {
+   "url": "/zh/articles/car-overheating-what-to-do-singapore/",
+   "sha256": "6f6f9138de612329bf88d01a874e1aa6d144b766a16e386771f61d13319121c5",
+   "st": 200
+  },
+  "zh/articles/tyre-sidewall-bulge-or-cut-is-it-safe-to-drive/index.html": {
+   "url": "/zh/articles/tyre-sidewall-bulge-or-cut-is-it-safe-to-drive/",
+   "sha256": "765c4e4a2a29af382806bad01e8b4e7856c69322895f5f0d5a79826133474413",
+   "st": 200
+  },
+  "zh/articles/car-pulling-to-one-side-steering-wheel-shaking/index.html": {
+   "url": "/zh/articles/car-pulling-to-one-side-steering-wheel-shaking/",
+   "sha256": "2d1586b596bd0fa73e77c1a09b9deee30a8ba144d0c41cb57e8646bf2c41fbb4",
+   "st": 200
+  },
+  "zh/articles/car-aircon-not-cold-singapore/index.html": {
+   "url": "/zh/articles/car-aircon-not-cold-singapore/",
+   "sha256": "15b0b31b844d9805da3e8f46fa12546658395c3a8e9ebb8b1b7f71a65b7a718a",
+   "st": 200
+  },
+  "zh/articles/signs-your-automatic-gearbox-is-failing/index.html": {
+   "url": "/zh/articles/signs-your-automatic-gearbox-is-failing/",
+   "sha256": "a27cbe31e57ebd246971f5ed3b9a15f1e0f767534d4d0ee20d1da4f769e2c290",
+   "st": 200
+  },
+  "zh/articles/check-engine-light-what-to-do/index.html": {
+   "url": "/zh/articles/check-engine-light-what-to-do/",
+   "sha256": "98c3744af5d5467921ea934ef68c8898425cf70de7269e8b0e7c617ed5bca4f1",
+   "st": 200
+  },
+  "zh/articles/how-often-to-service-your-car-in-singapore/index.html": {
+   "url": "/zh/articles/how-often-to-service-your-car-in-singapore/",
+   "sha256": "87b6538eb26dcc7143ae7457b9b2d45bb45efe2397cf1008d715d132edef6e7e",
+   "st": 200
+  },
+  "zh/articles/brake-warning-signs/index.html": {
+   "url": "/zh/articles/brake-warning-signs/",
+   "sha256": "da6b66c7191bdec799d606c7159f52965284d7e47008485c79a2ba57cc00c826",
+   "st": 200
+  },
+  "zh/articles/engine-overhaul-explained/index.html": {
+   "url": "/zh/articles/engine-overhaul-explained/",
+   "sha256": "4b6c1251010debc686d1232722da1b65638fca89f018db9cdaedef0fd1bac968",
+   "st": 200
+  },
+  "zh/articles/car-battery-signs-singapore/index.html": {
+   "url": "/zh/articles/car-battery-signs-singapore/",
+   "sha256": "8e5194faf91b84017bfa82273beb15abbbf028817fc1285ee4bb6ef5ef8b0232",
+   "st": 200
+  },
+  "zh/about/index.html": {
+   "url": "/zh/about/",
+   "sha256": "560be4724a868692b8b06f1047e2bdba381c8ea0e92f76930c8ccb777905f3fc",
+   "st": 200
+  },
+  "zh/contact/index.html": {
+   "url": "/zh/contact/",
+   "sha256": "bfac8c9794e74a63cd1a8fde2dc375cca5b5b2fffe41ce2f345684533c359002",
+   "st": 200
+  },
+  "articles/exhaust-smoke-white-blue-black-what-it-means/index.html": {
+   "url": "/articles/exhaust-smoke-white-blue-black-what-it-means/",
+   "sha256": "53ff1b29f63bdce4b3421a7eb99ea87c17a34ec2eea24ae04fa5f5e22b1f4ddc",
+   "st": 200
+  },
+  "zh/articles/exhaust-smoke-white-blue-black-what-it-means/index.html": {
+   "url": "/zh/articles/exhaust-smoke-white-blue-black-what-it-means/",
+   "sha256": "b1bd919b155c9f9f889ec95f2e67124ece5eee7198d21baf21e818c55b4d08e3",
+   "st": 200
+  },
+  "articles/does-an-automatic-gearbox-need-an-oil-change/index.html": {
+   "url": "/articles/does-an-automatic-gearbox-need-an-oil-change/",
+   "sha256": "9789887c15cd7e4f0198e1a39e644be06301e16a91d528c66790afcdc10c74b5",
+   "st": 200
+  },
+  "zh/articles/does-an-automatic-gearbox-need-an-oil-change/index.html": {
+   "url": "/zh/articles/does-an-automatic-gearbox-need-an-oil-change/",
+   "sha256": "ac9d0e18d10970af97772d6e202af73b4c4b4d46c57f828503528a0e8c5eb4c9",
+   "st": 200
+  },
+  "articles/engine-misfire-symptoms-causes/index.html": {
+   "url": "/articles/engine-misfire-symptoms-causes/",
+   "sha256": "f0d1757f18bc4d734f3aeefa2b8ec9b3d8e6f716f4b1d6b48aa7857f6ecca272",
+   "st": 200
+  },
+  "articles/how-long-does-a-car-battery-last-singapore/index.html": {
+   "url": "/articles/how-long-does-a-car-battery-last-singapore/",
+   "sha256": "3ea0d18d297dbd4258d28278c91ec9f50ff80e8ed765aede529e5b752b3ce0e4",
+   "st": 200
+  },
+  "privacy/index.html": {
+   "url": "/privacy/",
+   "sha256": "3dd3702f6dd0c1b6d8d0ca9135ed04d033070a50ba08e5ee8fb553819d202c37",
+   "st": 200
+  },
+  "zh/privacy/index.html": {
+   "url": "/zh/privacy/",
+   "sha256": "676b197de4112c06cc6bbeb90b63deebb4a0a112227214cf40e5198bde998563",
+   "st": 200
+  },
+  "areas/ang-mo-kio/index.html": {
+   "url": "/areas/ang-mo-kio/",
+   "sha256": "baa4e3e87fb44b05d35133cca73d3c7720207d4a7030f53839292118c652b2da",
+   "st": 200
+  },
+  "areas/balestier/index.html": {
+   "url": "/areas/balestier/",
+   "sha256": "841f7efb21b43ccc388bac1a3491f9bd140e80390ccc7cd32bde5ba5cdb59a84",
+   "st": 200
+  },
+  "areas/bishan/index.html": {
+   "url": "/areas/bishan/",
+   "sha256": "64c6201e3810f06d8933cf3c9249640c68b8db67a48b5bf93623e6d30e18314a",
+   "st": 200
+  },
+  "areas/fernvale/index.html": {
+   "url": "/areas/fernvale/",
+   "sha256": "be05799ea1c9e1c2db7b8d0b2d93d51a88f8ab4033f35410229e7db8d9318cd7",
+   "st": 200
+  },
+  "areas/kallang/index.html": {
+   "url": "/areas/kallang/",
+   "sha256": "1ab7656e86f45b233914dd21bb00c56c8bdf8931527e6e2c08dc392de7ea3ed0",
+   "st": 200
+  },
+  "areas/newton/index.html": {
+   "url": "/areas/newton/",
+   "sha256": "8b4f276f7a5dfce54ea3de898c5ad149215e732418b42cf407edec92da2008d6",
+   "st": 200
+  },
+  "areas/novena/index.html": {
+   "url": "/areas/novena/",
+   "sha256": "4298f4f16ca2d33461502021642227676067420ed3f733d85253cd2983e0dbef",
+   "st": 200
+  },
+  "areas/pasir-ris/index.html": {
+   "url": "/areas/pasir-ris/",
+   "sha256": "c89681c89c2aca3536f95eb2d59cb27a4f9a89d1cce7cf9c1cca6ac131d04227",
+   "st": 200
+  },
+  "areas/potong-pasir/index.html": {
+   "url": "/areas/potong-pasir/",
+   "sha256": "cec7155ffb9b90a81a5c15955d22d79d5a4902cca290822aeab49d7c892d0534",
+   "st": 200
+  },
+  "areas/punggol/index.html": {
+   "url": "/areas/punggol/",
+   "sha256": "978ebfd1f34782b5248c3956983a1bb8b1c9e3079f48d7274abc62e7fc74a1f0",
+   "st": 200
+  },
+  "areas/sengkang/index.html": {
+   "url": "/areas/sengkang/",
+   "sha256": "23a521692f612b9a17d320a57b442a20f933021a5da16a06001a03e3f733c34f",
+   "st": 200
+  },
+  "areas/serangoon/index.html": {
+   "url": "/areas/serangoon/",
+   "sha256": "54e4975f3b3c7b52122e523d4e9b78ff5039e76a0e9a0a282407bde914b1a9c0",
+   "st": 200
+  },
+  "areas/simei/index.html": {
+   "url": "/areas/simei/",
+   "sha256": "59c880bbb17b1e90ed7a7bc741cbbd79c51d665b0c5218e9ac19e741a872737e",
+   "st": 200
+  },
+  "areas/tanah-merah/index.html": {
+   "url": "/areas/tanah-merah/",
+   "sha256": "018d8dc7b6cea8cffa25ea7bc2ed36ec4a65fb50539d919455304d828fe3c967",
+   "st": 200
+  },
+  "areas/toa-payoh/index.html": {
+   "url": "/areas/toa-payoh/",
+   "sha256": "b97c7866d48092fd08e11c07f41a70f24065eb05abc1df3bc391d52a42ad876a",
+   "st": 200
+  },
+  "articles/car-vibrating-at-high-speed-causes/index.html": {
+   "url": "/articles/car-vibrating-at-high-speed-causes/",
+   "sha256": "e55bd2f7ce35df089a1bd7a89ec01cc7640cd6e07f7724498819361687ca9fb0",
+   "st": 200
+  },
+  "articles/when-to-replace-car-tyres-singapore/index.html": {
+   "url": "/articles/when-to-replace-car-tyres-singapore/",
+   "sha256": "288f5e8ced53e0bb00e04598129c5f779f521a6cc792e9e88e8643b34c81f14c",
+   "st": 200
+  },
+  "articles/car-aircon-bad-smell-causes/index.html": {
+   "url": "/articles/car-aircon-bad-smell-causes/",
+   "sha256": "2dc1b4290d14b515ce95fd6e5bb8d47e91102440aeaa40b1e09b3abd52479ffd",
+   "st": 200
+  },
+  "articles/car-clunking-noise-over-bumps-suspension/index.html": {
+   "url": "/articles/car-clunking-noise-over-bumps-suspension/",
+   "sha256": "d7821d436176c36cda6d305881a25f01b9547237bdb2b75ad210b3ca8c5906f7",
+   "st": 200
+  },
+  "articles/how-to-choose-the-right-engine-oil-for-your-car/index.html": {
+   "url": "/articles/how-to-choose-the-right-engine-oil-for-your-car/",
+   "sha256": "2aa6599ee79287605d93ce1906e78a49d48aec6a4d18c9c93e448bff6558c98e",
+   "st": 200
+  },
+  "articles/what-does-a-routine-car-service-include/index.html": {
+   "url": "/articles/what-does-a-routine-car-service-include/",
+   "sha256": "dfbd8bbd22db9e94b2819ffc257ab0ae7bc725763fb0c13ab3493ed65bf6a832",
+   "st": 200
+  },
+  "articles/european-car-service-indicator-explained/index.html": {
+   "url": "/articles/european-car-service-indicator-explained/",
+   "sha256": "c01d49a02b5192286cd53c2fd89f3ea1dd15e7c8e851e487d63236328a809b09",
+   "st": 200
+  },
+  "articles/why-does-my-car-battery-keep-going-flat/index.html": {
+   "url": "/articles/why-does-my-car-battery-keep-going-flat/",
+   "sha256": "4191fc6ce2e2df00d92a1bc408c387549e4256189af0c939e06c4e19d1d605d2",
+   "st": 200
+  }
+ }
+}

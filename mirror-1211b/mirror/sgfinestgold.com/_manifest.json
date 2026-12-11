@@ -1,0 +1,170 @@
+{
+ "host": "sgfinestgold.com",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "6d4055fb9a15e4871dfa09f9b8e8106ff1f6ff9fcd02e9670dfe8acdaf9de6e2",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "1e0172d9d7b9214c3f7f8eeedbd70db12cbd0cf1f67dc2819d334ce5937865a3",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "6a39c82ef517381e89d259b411475ae8a571b9962b2261fdaaede40762295953",
+   "st": 200
+  },
+  "custom-gold-coins-medallions/index.html": {
+   "url": "/custom-gold-coins-medallions/",
+   "sha256": "a48a29e694e950b3b826d1a2b0689469695c7b3ff3ca732bc41ff932c3bebf8f",
+   "st": 200
+  },
+  "gold-long-service-awards/index.html": {
+   "url": "/gold-long-service-awards/",
+   "sha256": "5ecfede16d0cbbf8aec2da88b0ead6060d80225de677b6fcfa0d2527014da045",
+   "st": 200
+  },
+  "custom-gold-bars/index.html": {
+   "url": "/custom-gold-bars/",
+   "sha256": "6dc722223e749a0564ad41a155b986dffd4949fb63b39147b78d2f7ead17dcb9",
+   "st": 200
+  },
+  "presentation-packaging/index.html": {
+   "url": "/presentation-packaging/",
+   "sha256": "901c4c61ff7acacc19b84a2a2be48742b8714ed439747bb531cb106c9c290258",
+   "st": 200
+  },
+  "religious-cultural-gold-pendants/index.html": {
+   "url": "/religious-cultural-gold-pendants/",
+   "sha256": "79bc8672f4937c8460035dfb2dcf8a8a246ea2f5c0198c4707cca26d9ff72f4f",
+   "st": 200
+  },
+  "singapore-heritage-landmark-gold/index.html": {
+   "url": "/singapore-heritage-landmark-gold/",
+   "sha256": "514f8305316934484d5224efbcb5f9eebecb691a5aa6997a2ae4d635220f2de0",
+   "st": 200
+  },
+  "remake-existing-gold/index.html": {
+   "url": "/remake-existing-gold/",
+   "sha256": "7f7ecb79d28361d7222dab6e754e399bb3b14cb1e674684731d5aee7fc4fdacd",
+   "st": 200
+  },
+  "zodiac-gold-bars/index.html": {
+   "url": "/zodiac-gold-bars/",
+   "sha256": "802653d24a5c812b681fde3e08ad9e3cda58ca23d30db342016258a0c0d5e1d6",
+   "st": 200
+  },
+  "auspicious-gold-medallions/index.html": {
+   "url": "/auspicious-gold-medallions/",
+   "sha256": "2c442f25c37d60984f82df8557e6f929b4a7118884eeb1bec1298aa9423a11cb",
+   "st": 200
+  },
+  "festive-gold-bars-coins/index.html": {
+   "url": "/festive-gold-bars-coins/",
+   "sha256": "36b5003d10c8fb85a27fcc84a2e10af4bde747353d885b9fecf606d83fb58c10",
+   "st": 200
+  },
+  "corporate-gold-gifts/index.html": {
+   "url": "/corporate-gold-gifts/",
+   "sha256": "00df6a07352f9f470ba24f827bbb089f8895e9d1afb834682b8a7105f7bfeb2a",
+   "st": 200
+  },
+  "temple-gold-medallions/index.html": {
+   "url": "/temple-gold-medallions/",
+   "sha256": "9595c1316bd00b607dced52ee7f3f3f7e3cc36dd59d4ae5e5f2aba725d11555b",
+   "st": 200
+  },
+  "church-gold-gifts/index.html": {
+   "url": "/church-gold-gifts/",
+   "sha256": "5020fbed2a850d29441ff031b95e96b486600227a738aa4fac688274cb7220bb",
+   "st": 200
+  },
+  "society-association-gold-awards/index.html": {
+   "url": "/society-association-gold-awards/",
+   "sha256": "8946398b3202679221b73d685369edd7cd3c5d630aa7ba2aa45c4003c1581768",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "570b270ea6d444aef3b5629ea25875711352934036dfdc1095ac6c1c2bbd231b",
+   "st": 200
+  },
+  "areas/ang-mo-kio/index.html": {
+   "url": "/areas/ang-mo-kio/",
+   "sha256": "753404afa51e0a10b228b60eb189c9208118e8b4d2ea3172dd1ca03ab874c6bb",
+   "st": 200
+  },
+  "areas/bishan-toa-payoh/index.html": {
+   "url": "/areas/bishan-toa-payoh/",
+   "sha256": "eb3f3589bbe02d6a96a0bc682c8fb8af7e874894726f8a9a9daa7eae3cf06490",
+   "st": 200
+  },
+  "areas/serangoon-hougang/index.html": {
+   "url": "/areas/serangoon-hougang/",
+   "sha256": "01ee8350b39f800a704f61c3077b1f8cd28aa5215131854505df835d23ca702b",
+   "st": 200
+  },
+  "areas/novena-balestier/index.html": {
+   "url": "/areas/novena-balestier/",
+   "sha256": "f562b5e71a5b3426608b68c06e9dc59a14be18d7df649abfbe5b4cb8716fc9f8",
+   "st": 200
+  },
+  "areas/paya-lebar-ubi/index.html": {
+   "url": "/areas/paya-lebar-ubi/",
+   "sha256": "74938b1f31d030f767f881d13d8df5fc9064ac9b0583514ed8d85941d574e3ca",
+   "st": 200
+  },
+  "areas/raffles-place-cbd/index.html": {
+   "url": "/areas/raffles-place-cbd/",
+   "sha256": "98168936f98b6cacc5fa72b30574f2648ae9dfb4ddb230fc7804ad04bae1ba02",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "84d457b0b1fb166018afee2f6e09a084ecad22b26e586820b88b567085e2e984",
+   "st": 200
+  },
+  "catalogue/index.html": {
+   "url": "/catalogue/",
+   "sha256": "7050ab254564db30f7cff8e369789e3cac697770f54627fd2fb8a3e4df8ca7c9",
+   "st": 200
+  },
+  "contact/index.html": {
+   "url": "/contact/",
+   "sha256": "f84904cc46fba931ae522301ceaa6306145292185bfa9e3eb127ec98f5d54e88",
+   "st": 200
+  },
+  "faq/index.html": {
+   "url": "/faq/",
+   "sha256": "8b8df74ab54c9b7c4c0c106d9ab0d47fef74af3a55fc9d792e1cbba3279f0322",
+   "st": 200
+  },
+  "about/index.html": {
+   "url": "/about/",
+   "sha256": "1c496fd29defdefc1fb92fa6e242ef28e35c870647ac9c9b56780f57880238d5",
+   "st": 200
+  },
+  "privacy/index.html": {
+   "url": "/privacy/",
+   "sha256": "abb4750bb1a8ac6c1c3d91af5f56b0a32addbe4b2a242f30ea5434402c0529f2",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles/",
+   "sha256": "7fb64281994ecfa1763f7e443231dc11eba8afc8b76010810f8f3dbceb69f226",
+   "st": 200
+  },
+  "articles/custom-gold-medallion-singapore-guide/index.html": {
+   "url": "/articles/custom-gold-medallion-singapore-guide/",
+   "sha256": "94bff29e15de5fc664f275e390109a4b718e9261bf951bde0884917d8c2a97c8",
+   "st": 200
+  },
+  "articles/gold-long-service-award-ideas-singapore/index.html": {
+   "url": "/articles/gold-long-service-award-ideas-singapore/",
+   "sha256": "8c6f278501b9b8cf7c5913ec5f9776586714bc5506b3453e8dbb35950001266a",
+   "st": 200
+  }
+ }
+}

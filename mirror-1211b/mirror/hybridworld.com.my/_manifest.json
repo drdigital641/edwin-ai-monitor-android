@@ -1,0 +1,605 @@
+{
+ "host": "hybridworld.com.my",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "46ac9cdf9348bf7bc46ce1d317aa5d422336c031345cae4193d691680b083b51",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "411239fa5cc7c821dbbf18f54aeba9d76a0d1d17c50ac6532b87ad904cfbfa4b",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "c53c08b36c6707de9b84d7caad94bfa83a664a5dab688c64ce04709024f05446",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "a8f255ca17cbeb46e5856f6fb8533ea2de0cdfdaaa21d2cf1c6306214274cb0c",
+   "st": 200
+  },
+  "hybrid-battery-replacement/index.html": {
+   "url": "/hybrid-battery-replacement/",
+   "sha256": "9ff7c9abce592680fc95b82ea02a86f989b184191cd95b33cf70078723ea860c",
+   "st": 200
+  },
+  "hybrid-battery-reconditioning/index.html": {
+   "url": "/hybrid-battery-reconditioning/",
+   "sha256": "935e8daba11ef8684c8648c3cf956c4410439d4c441ea3fe05f2a6d5e7f3aba6",
+   "st": 200
+  },
+  "hybrid-system-inverter-repair/index.html": {
+   "url": "/hybrid-system-inverter-repair/",
+   "sha256": "2ad0aab36056e8db78a2a88844fe63e80f84f5ad191478601da3054fc84cce8f",
+   "st": 200
+  },
+  "toyota-lexus-hybrid-service/index.html": {
+   "url": "/toyota-lexus-hybrid-service/",
+   "sha256": "b65ff1c59627ba40bd72c10bfe552271b768af0d2afe8745704bf15dfbca2625",
+   "st": 200
+  },
+  "honda-hybrid-service/index.html": {
+   "url": "/honda-hybrid-service/",
+   "sha256": "55518bdf76ccd60cb32cb22564e96bd70eb53e7c800949815a74919e33d79dd5",
+   "st": 200
+  },
+  "aircon-service/index.html": {
+   "url": "/aircon-service/",
+   "sha256": "f4b360442c429bc69738a0a959152b60820c70442c0c7e7a2af440fb30266d40",
+   "st": 200
+  },
+  "transmission-repair/index.html": {
+   "url": "/transmission-repair/",
+   "sha256": "f8cb34d806f7a51537c517f0e5f91db8faec6ca1b3ee8c55e515bc69f8b3d812",
+   "st": 200
+  },
+  "engine-rebuild/index.html": {
+   "url": "/engine-rebuild/",
+   "sha256": "61cbfac8761a2508b1122b9700955eac3fdcee286d15750d22f6017b5db85af7",
+   "st": 200
+  },
+  "about/index.html": {
+   "url": "/about/",
+   "sha256": "4b3a325a6bf910c20e780b3e187909be99489e15ee4eac0de9d95ababa843f97",
+   "st": 200
+  },
+  "contact/index.html": {
+   "url": "/contact/",
+   "sha256": "892fbac463c788bf20809d1ef110dd7cd39abb872fba0d6a2048c9ddf257b9d9",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles/",
+   "sha256": "a326975deb4ff277a8521a3bece11f6e9a57f38e8e2e80b75eba55da21e94c03",
+   "st": 200
+  },
+  "articles/recondition-or-replace-hybrid-battery/index.html": {
+   "url": "/articles/recondition-or-replace-hybrid-battery/",
+   "sha256": "ce6115814d7973d62ef9e8083d86e07298651519a8db2b8d15736f88b5ea6d50",
+   "st": 200
+  },
+  "ms/index.html": {
+   "url": "/ms/",
+   "sha256": "d71b11edda8f43c0b76f7e0ea56b549d08f61f14c3ba9e93fb492ff230ce29a1",
+   "st": 200
+  },
+  "ms/hybrid-battery-replacement/index.html": {
+   "url": "/ms/hybrid-battery-replacement/",
+   "sha256": "479e82ae93449929cf23e2dce71bc7e993fc07c1995fed78efdd7df26648e24d",
+   "st": 200
+  },
+  "ms/hybrid-battery-reconditioning/index.html": {
+   "url": "/ms/hybrid-battery-reconditioning/",
+   "sha256": "f27440172c0e25e6f9a709ed54dd7fb1963f0bc02458c25d1f707f1ce53da434",
+   "st": 200
+  },
+  "ms/hybrid-system-inverter-repair/index.html": {
+   "url": "/ms/hybrid-system-inverter-repair/",
+   "sha256": "c7a05097afa1e245863826fa99e1eea8fbc529dd3ccde919c564fa64498e2e20",
+   "st": 200
+  },
+  "ms/toyota-lexus-hybrid-service/index.html": {
+   "url": "/ms/toyota-lexus-hybrid-service/",
+   "sha256": "6b03eb1a77dee0709daae6828bdb680d099705ca0dac4151e06412945e6b4c01",
+   "st": 200
+  },
+  "ms/honda-hybrid-service/index.html": {
+   "url": "/ms/honda-hybrid-service/",
+   "sha256": "1d9ae1a1cab1d190db287647b9922619298cfa9fd9c0e9aa70fea054ee868dcf",
+   "st": 200
+  },
+  "ms/aircon-service/index.html": {
+   "url": "/ms/aircon-service/",
+   "sha256": "0c0dda61ec2b03eb6485d9cac93561a0b5f01c200a365baacc0da875bdaf79fb",
+   "st": 200
+  },
+  "ms/transmission-repair/index.html": {
+   "url": "/ms/transmission-repair/",
+   "sha256": "dfff21feb938b7fb37bb4959e086385f7b64c0f63645616fefcc7f84462489ed",
+   "st": 200
+  },
+  "ms/engine-rebuild/index.html": {
+   "url": "/ms/engine-rebuild/",
+   "sha256": "542ad99b1473000a442732bdbbda63213f0bcac8d2f08acb114f295c5bb63971",
+   "st": 200
+  },
+  "ms/about/index.html": {
+   "url": "/ms/about/",
+   "sha256": "0d03192578277ee6ff2155d4d7ceca28b92c9f39d9d1dbbfa5d3dfc2b51bdd1b",
+   "st": 200
+  },
+  "ms/contact/index.html": {
+   "url": "/ms/contact/",
+   "sha256": "8954abed9e086a1b8dcd1038ba2cc00786b514a468ed4ce3b7f8018776d5ba57",
+   "st": 200
+  },
+  "ms/articles/index.html": {
+   "url": "/ms/articles/",
+   "sha256": "e227032469610bc4dd70ec932bdec87a86009812080596a204c36a6fd9176ce2",
+   "st": 200
+  },
+  "ms/articles/recondition-or-replace-hybrid-battery/index.html": {
+   "url": "/ms/articles/recondition-or-replace-hybrid-battery/",
+   "sha256": "9233cad88f79637b7846aa6259c286e24f17999f3016c6bd2f89c42ea30d26de",
+   "st": 200
+  },
+  "zh/index.html": {
+   "url": "/zh/",
+   "sha256": "7201b0375222a898cb162c5b80123a817f0b0f3534d12497d6ee0cab80c8570f",
+   "st": 200
+  },
+  "zh/hybrid-battery-replacement/index.html": {
+   "url": "/zh/hybrid-battery-replacement/",
+   "sha256": "cdbfceba98d5a99173df1bb25858977a04f73e6fc6bc8a9d9f93ab2eecf9d09e",
+   "st": 200
+  },
+  "zh/hybrid-battery-reconditioning/index.html": {
+   "url": "/zh/hybrid-battery-reconditioning/",
+   "sha256": "8541363e9f3f39da5f5d2969e94ab49906493d663dee9fc7cee27bebf3df3641",
+   "st": 200
+  },
+  "zh/hybrid-system-inverter-repair/index.html": {
+   "url": "/zh/hybrid-system-inverter-repair/",
+   "sha256": "47a09a265c2d433b47ae023a344684fa1f7ffad2f52e70d8fbaefe481ce95946",
+   "st": 200
+  },
+  "zh/toyota-lexus-hybrid-service/index.html": {
+   "url": "/zh/toyota-lexus-hybrid-service/",
+   "sha256": "0e3239807d177bc0968a5cdfa3b96c61262ccd50f73d7c661a874bc5a652c0c9",
+   "st": 200
+  },
+  "zh/honda-hybrid-service/index.html": {
+   "url": "/zh/honda-hybrid-service/",
+   "sha256": "2e3599dc954268d3c2b955b9a137fefb3a99e841d381776e6e3fb5c66edfe32a",
+   "st": 200
+  },
+  "zh/aircon-service/index.html": {
+   "url": "/zh/aircon-service/",
+   "sha256": "d4801ecd902b3d84df6a23d38f8be835d87e46937250dbd7bb621d0631d8677e",
+   "st": 200
+  },
+  "zh/transmission-repair/index.html": {
+   "url": "/zh/transmission-repair/",
+   "sha256": "311a5c088e82e7650fdbb1d34a5988726559cc607df3cd8773ef95c81aee8b40",
+   "st": 200
+  },
+  "zh/engine-rebuild/index.html": {
+   "url": "/zh/engine-rebuild/",
+   "sha256": "3f0a99278374370f25dd911c04f8501d7655167d180cff45d2b2fdc383404dce",
+   "st": 200
+  },
+  "zh/about/index.html": {
+   "url": "/zh/about/",
+   "sha256": "6c571dc9adb6d6de08b59efadf4c3ac61674eabada6b5b1e67c7fe613aade83b",
+   "st": 200
+  },
+  "zh/contact/index.html": {
+   "url": "/zh/contact/",
+   "sha256": "6548629724bf280c37322b6daaa79cac2be1784f23c048e3e603c6caed4d4135",
+   "st": 200
+  },
+  "zh/articles/index.html": {
+   "url": "/zh/articles/",
+   "sha256": "cd0fd6c096e1e7df1192be7b443deb62409098146a5565d6fa5a67b96b27ace8",
+   "st": 200
+  },
+  "zh/articles/recondition-or-replace-hybrid-battery/index.html": {
+   "url": "/zh/articles/recondition-or-replace-hybrid-battery/",
+   "sha256": "75f1db1cb3962e90bc8411f5f4a70ffa27357d98a44c0143ace0455703597926",
+   "st": 200
+  },
+  "articles/hybrid-system-warning-light-on/index.html": {
+   "url": "/articles/hybrid-system-warning-light-on/",
+   "sha256": "a750d3a70619959898aafa43f716f855d92a6f539891d4d2e6497f988ee7428f",
+   "st": 200
+  },
+  "ms/articles/hybrid-system-warning-light-on/index.html": {
+   "url": "/ms/articles/hybrid-system-warning-light-on/",
+   "sha256": "1e036832155b669c31891e60d7fccbb2f4593616685d695004166329d8bf5552",
+   "st": 200
+  },
+  "zh/articles/hybrid-system-warning-light-on/index.html": {
+   "url": "/zh/articles/hybrid-system-warning-light-on/",
+   "sha256": "048642519589350244eed169089fb748576f3152afdaf1a53d1eacec7e2b739b",
+   "st": 200
+  },
+  "articles/hybrid-engine-running-more-than-before/index.html": {
+   "url": "/articles/hybrid-engine-running-more-than-before/",
+   "sha256": "51b72f12bb48fd40db67146283722fc202e3b2487292eaebdee5c299ed68ee32",
+   "st": 200
+  },
+  "ms/articles/hybrid-engine-running-more-than-before/index.html": {
+   "url": "/ms/articles/hybrid-engine-running-more-than-before/",
+   "sha256": "f0dfccd94cafa84d9748b4930e09927c848216b42354f49c28dfb83152796dcf",
+   "st": 200
+  },
+  "zh/articles/hybrid-engine-running-more-than-before/index.html": {
+   "url": "/zh/articles/hybrid-engine-running-more-than-before/",
+   "sha256": "a62e0d530dd0a3957fff50e7556e61ec66598576f0120063433aa0d037821c92",
+   "st": 200
+  },
+  "articles/signs-of-failing-hybrid-battery/index.html": {
+   "url": "/articles/signs-of-failing-hybrid-battery/",
+   "sha256": "897c1d928f16af55a2a3f9fc7c6e604d5da5500b48690724e9febab5611aa88b",
+   "st": 200
+  },
+  "hybrid-car-repair-bukit-indah/index.html": {
+   "url": "/hybrid-car-repair-bukit-indah/",
+   "sha256": "09c8c92e8958a380dc201a7c9675bb6c00eb69ffa2177b32809c731ec1a28474",
+   "st": 200
+  },
+  "articles/hybrid-inverter-problem-symptoms/index.html": {
+   "url": "/articles/hybrid-inverter-problem-symptoms/",
+   "sha256": "c58ae3c1f32ad4b0df7e323e5f10d3d339b347479ab92cb1ca706e2b283873b6",
+   "st": 200
+  },
+  "privacy/index.html": {
+   "url": "/privacy/",
+   "sha256": "f728ea6649181d8a0933bfb72c0e9160e0f94aef19b7a88bd9bb6287acd8bf40",
+   "st": 200
+  },
+  "ms/privacy/index.html": {
+   "url": "/ms/privacy/",
+   "sha256": "8fc36130ba8d483e655cc8f46acf11c9c80aa5cdffb921dfc608079a7a0512ef",
+   "st": 200
+  },
+  "zh/privacy/index.html": {
+   "url": "/zh/privacy/",
+   "sha256": "fc39225918f7dbcdf196fa27d9126bbda0dd4a0adbdce16866b1b64a15397ead",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "b9483007d60a0df1cad360b0458bc0a32f2d41b4285d1d1dc9a1b935e411e3ee",
+   "st": 200
+  },
+  "hybrid-car-repair-danga-bay/index.html": {
+   "url": "/hybrid-car-repair-danga-bay/",
+   "sha256": "68a847332a050163189095e363d8d287fe7ebbb51894de3905e35197c2ebeb73",
+   "st": 200
+  },
+  "hybrid-car-repair-gelang-patah/index.html": {
+   "url": "/hybrid-car-repair-gelang-patah/",
+   "sha256": "16607760595ed06e513545e71bc97926c16fb4a775e8f4a2b0fe07221b7557e4",
+   "st": 200
+  },
+  "hybrid-car-repair-horizon-hills/index.html": {
+   "url": "/hybrid-car-repair-horizon-hills/",
+   "sha256": "c08cef954bdea9e7adfefd880d06e4db12b305e6e82201e9229745925a51f353",
+   "st": 200
+  },
+  "hybrid-car-repair-johor-bahru-city-centre/index.html": {
+   "url": "/hybrid-car-repair-johor-bahru-city-centre/",
+   "sha256": "7512512c747e9fc20ae7db401a81d319146a4111dd0879787d0afc5c0382581a",
+   "st": 200
+  },
+  "hybrid-car-repair-kempas/index.html": {
+   "url": "/hybrid-car-repair-kempas/",
+   "sha256": "bf68d0a17d4ae19eb9a3532bc5e1c807b051d569572155a291cc698682c9fafb",
+   "st": 200
+  },
+  "hybrid-car-repair-larkin/index.html": {
+   "url": "/hybrid-car-repair-larkin/",
+   "sha256": "e83f8fe420f3f45de743fc44e057cd0674139043efc802370e99ac5f2dfe9cb7",
+   "st": 200
+  },
+  "hybrid-car-repair-mutiara-rini/index.html": {
+   "url": "/hybrid-car-repair-mutiara-rini/",
+   "sha256": "7b04b0eaf90eb6eb9b3da7cbd9e9936a5fd1d4f54a32866e2cbc198735d7bbfc",
+   "st": 200
+  },
+  "hybrid-car-repair-nusajaya-iskandar-puteri/index.html": {
+   "url": "/hybrid-car-repair-nusajaya-iskandar-puteri/",
+   "sha256": "b3d9022e488f3be9535c2c67ec25bcccf786ed8c6b283500245f2064b773acae",
+   "st": 200
+  },
+  "hybrid-car-repair-pontian-side-pulai/index.html": {
+   "url": "/hybrid-car-repair-pontian-side-pulai/",
+   "sha256": "0fba8ecefc72d847133564e403ec14b0bbe7594d205011ee75f9d1d4f9a844e1",
+   "st": 200
+  },
+  "hybrid-car-repair-skudai/index.html": {
+   "url": "/hybrid-car-repair-skudai/",
+   "sha256": "7fc2d7fceef35a6c3b790acf958e0a797af3d962bc0e1d0b0d9908c5c825b581",
+   "st": 200
+  },
+  "hybrid-car-repair-stulang-bukit-chagar/index.html": {
+   "url": "/hybrid-car-repair-stulang-bukit-chagar/",
+   "sha256": "cde17412e20d99a5ff5a580367432076dbff69ab76a70580507047704f988dcf",
+   "st": 200
+  },
+  "hybrid-car-repair-taman-perling/index.html": {
+   "url": "/hybrid-car-repair-taman-perling/",
+   "sha256": "43ac761e7df3f3ad9241752b3a18bf43ed805697eedcc1432dfed4db044fba51",
+   "st": 200
+  },
+  "hybrid-car-repair-taman-sutera-utama/index.html": {
+   "url": "/hybrid-car-repair-taman-sutera-utama/",
+   "sha256": "dcfd98bf0d35b72b7dfbd0b463983387510dbdb5562054a95ebd4fbe4545f550",
+   "st": 200
+  },
+  "hybrid-car-repair-taman-universiti/index.html": {
+   "url": "/hybrid-car-repair-taman-universiti/",
+   "sha256": "a8612f133b3b94b41bd262a6e0d132a80254f4ab0e196dbf99a6d85d360bd968",
+   "st": 200
+  },
+  "hybrid-car-repair-tampoi/index.html": {
+   "url": "/hybrid-car-repair-tampoi/",
+   "sha256": "86aa770ef368cbbcced18c7f16b320541b0c1e9982c2dce6f81e70ebcffba77c",
+   "st": 200
+  },
+  "ms/areas/index.html": {
+   "url": "/ms/areas/",
+   "sha256": "5cc2c62fe160a43b3edc3a78f42640be829504e6ee940592522dbf920bb8eb9c",
+   "st": 200
+  },
+  "ms/articles/hybrid-inverter-problem-symptoms/index.html": {
+   "url": "/ms/articles/hybrid-inverter-problem-symptoms/",
+   "sha256": "11fc039d128ebe527c98f2021889f24cfed6674582a05ffd89292f679d141066",
+   "st": 200
+  },
+  "ms/articles/signs-of-failing-hybrid-battery/index.html": {
+   "url": "/ms/articles/signs-of-failing-hybrid-battery/",
+   "sha256": "3eef68cc2a7d9bad321c561c8258292189016848fffbeec925703596643d2dbc",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-bukit-indah/index.html": {
+   "url": "/ms/hybrid-car-repair-bukit-indah/",
+   "sha256": "5ef222e14d6311be2be9587a6b50d892be9bd00d4ea5b83b86c84c8411296e03",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-danga-bay/index.html": {
+   "url": "/ms/hybrid-car-repair-danga-bay/",
+   "sha256": "655666d670b774b71001fda283bd9413d805602d1720d3ca768147cc7340f63f",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-gelang-patah/index.html": {
+   "url": "/ms/hybrid-car-repair-gelang-patah/",
+   "sha256": "40addb1c5643e193505df376b9d7556c7483f45ca61ee168268ea13f96fa3c07",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-horizon-hills/index.html": {
+   "url": "/ms/hybrid-car-repair-horizon-hills/",
+   "sha256": "a9c0d2e8f11d3321be67746259f8f52dfad169e712c5cd309a354ba82d5ad449",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-johor-bahru-city-centre/index.html": {
+   "url": "/ms/hybrid-car-repair-johor-bahru-city-centre/",
+   "sha256": "02b599832b772f2659c9ecdbe5fdcd55469ade14462be1a94937e7aa0665c1bc",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-kempas/index.html": {
+   "url": "/ms/hybrid-car-repair-kempas/",
+   "sha256": "a1f847e6b812266b683827b2c2211e53de0237c3cc0e4b6b3dd9dfd93b888c93",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-larkin/index.html": {
+   "url": "/ms/hybrid-car-repair-larkin/",
+   "sha256": "3fd64d02cd9fe9e62a7cd95731b9551ca6d8351ea1cbd78fa37a37ced8ad1352",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-mutiara-rini/index.html": {
+   "url": "/ms/hybrid-car-repair-mutiara-rini/",
+   "sha256": "e7982f5de45fcffec47fceafbf6729c30cd2ba8074dd52f59991ef4c62887aeb",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-nusajaya-iskandar-puteri/index.html": {
+   "url": "/ms/hybrid-car-repair-nusajaya-iskandar-puteri/",
+   "sha256": "d502e7d47892b6e76e5ee181695274b9f470d1e604d93a48002b15f4edc4469b",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-pontian-side-pulai/index.html": {
+   "url": "/ms/hybrid-car-repair-pontian-side-pulai/",
+   "sha256": "7cac862a0314239419a8a1732d6a950bbaa1d7f999c2f694c1e459691bd221ec",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-skudai/index.html": {
+   "url": "/ms/hybrid-car-repair-skudai/",
+   "sha256": "58a688d85d3abe5da23cec6718397422ef9dce7f4f31e17251249244631c471e",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-stulang-bukit-chagar/index.html": {
+   "url": "/ms/hybrid-car-repair-stulang-bukit-chagar/",
+   "sha256": "e3b3550bc31e5c61d866f984f7213ac3de78ed55723646e0b26e1816e447b549",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-taman-perling/index.html": {
+   "url": "/ms/hybrid-car-repair-taman-perling/",
+   "sha256": "9e35490b96b302edf12cf04b224ad7857f599cdbb52ee4d60d4a5dcd8cf4d7a3",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-taman-sutera-utama/index.html": {
+   "url": "/ms/hybrid-car-repair-taman-sutera-utama/",
+   "sha256": "22ff7bf699b2a7c27b6ccda33aceb2af51df6b47591315914692d9d6f4623e3d",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-taman-universiti/index.html": {
+   "url": "/ms/hybrid-car-repair-taman-universiti/",
+   "sha256": "930c0385c5e2abb6793e96dbe352eb4381c607fd78b78c3711f416fdff083dae",
+   "st": 200
+  },
+  "ms/hybrid-car-repair-tampoi/index.html": {
+   "url": "/ms/hybrid-car-repair-tampoi/",
+   "sha256": "f37f690eeed6aa27fb87edd6231c223e7311d521520dd771d2cd9e199e54979f",
+   "st": 200
+  },
+  "zh/areas/index.html": {
+   "url": "/zh/areas/",
+   "sha256": "3ed3f8da1514da4cb9dd60ecb16d96b86296e54ee9efe273956e73430ca7f5fd",
+   "st": 200
+  },
+  "zh/articles/hybrid-inverter-problem-symptoms/index.html": {
+   "url": "/zh/articles/hybrid-inverter-problem-symptoms/",
+   "sha256": "1393b6dade0b687fca6dd8d34bc89a3a3a1255923d5ce5e84d3bcb31df79adb3",
+   "st": 200
+  },
+  "zh/articles/signs-of-failing-hybrid-battery/index.html": {
+   "url": "/zh/articles/signs-of-failing-hybrid-battery/",
+   "sha256": "d9db294520980a752b8460707d54a36817e1a0bed2732a07a0d32f7d3c8e0d47",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-bukit-indah/index.html": {
+   "url": "/zh/hybrid-car-repair-bukit-indah/",
+   "sha256": "2d0d4629d7e848359d72abb22587e94e3cbe79f6a4d0f8745e31d550a1af4160",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-danga-bay/index.html": {
+   "url": "/zh/hybrid-car-repair-danga-bay/",
+   "sha256": "15a4c1182c2c9ac09ed49244025d4192c4efcb59e663e8295e166c0d25f98c19",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-gelang-patah/index.html": {
+   "url": "/zh/hybrid-car-repair-gelang-patah/",
+   "sha256": "40bcadc3274714725427bc6f3a01448db626c03b04435c3c052ced729bfac480",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-horizon-hills/index.html": {
+   "url": "/zh/hybrid-car-repair-horizon-hills/",
+   "sha256": "d0227bdcdfc413c880f29523f7090f1679a25de73b3248090c5c0b6c83d57fdb",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-johor-bahru-city-centre/index.html": {
+   "url": "/zh/hybrid-car-repair-johor-bahru-city-centre/",
+   "sha256": "67ee874ed625f6b7ec730c3cc94aa5197522ac1acaa024bd93e5681f34bdaad9",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-kempas/index.html": {
+   "url": "/zh/hybrid-car-repair-kempas/",
+   "sha256": "c271ffe3649d3c400384daf4e81a289f45da93dc6ec3ff967891ac3c5349528b",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-larkin/index.html": {
+   "url": "/zh/hybrid-car-repair-larkin/",
+   "sha256": "c0ca6765fd0e629a048fa51c6a10c527e95a304d996531baf78bca4a811ca3e3",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-mutiara-rini/index.html": {
+   "url": "/zh/hybrid-car-repair-mutiara-rini/",
+   "sha256": "163653206d4c7a61fef03953e580d4641cab180d1539bd3701f2c09ffde12f5b",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-nusajaya-iskandar-puteri/index.html": {
+   "url": "/zh/hybrid-car-repair-nusajaya-iskandar-puteri/",
+   "sha256": "6b0757cbf1d870ad37c308289481f72c5c11372e551bf8544ce5cc95e94ae797",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-pontian-side-pulai/index.html": {
+   "url": "/zh/hybrid-car-repair-pontian-side-pulai/",
+   "sha256": "b6b0c748faa6a10ba4fc0818700b0c99153777c4f7e44f748f45f1af4507be9a",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-skudai/index.html": {
+   "url": "/zh/hybrid-car-repair-skudai/",
+   "sha256": "e58db1614257ff3701a3ee0f4d8252d0308d461a4ac01e5402c55fb94a9dbc06",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-stulang-bukit-chagar/index.html": {
+   "url": "/zh/hybrid-car-repair-stulang-bukit-chagar/",
+   "sha256": "a3e14d43ab00fa709177f922c5491fb60012f1bf638e947ad1882bc0d6c5a9c4",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-taman-perling/index.html": {
+   "url": "/zh/hybrid-car-repair-taman-perling/",
+   "sha256": "490e08e4c4f62ba3290bc89543489c8f08d1ff5a5203bc4277141145fedd5701",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-taman-sutera-utama/index.html": {
+   "url": "/zh/hybrid-car-repair-taman-sutera-utama/",
+   "sha256": "48be5a16dfaf9867f99031f043b7e3a1b489a0d66e66a888e85c59eb3778d72c",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-taman-universiti/index.html": {
+   "url": "/zh/hybrid-car-repair-taman-universiti/",
+   "sha256": "508eb773ff724260341988274f4c11758a70d9dccfd32080e65f96c22e18647b",
+   "st": 200
+  },
+  "zh/hybrid-car-repair-tampoi/index.html": {
+   "url": "/zh/hybrid-car-repair-tampoi/",
+   "sha256": "5f4678de88e419c39d867bd4186e8785402ae4e87eba673ca534ac1a256fb999",
+   "st": 200
+  },
+  "articles/hybrid-transmission-problem-signs/index.html": {
+   "url": "/articles/hybrid-transmission-problem-signs/",
+   "sha256": "b78d068174eb9310b023d6a869409c3a24c2e4b4e3f7741cd2477f6354fca240",
+   "st": 200
+  },
+  "articles/why-hybrid-diagnosis-before-quotation/index.html": {
+   "url": "/articles/why-hybrid-diagnosis-before-quotation/",
+   "sha256": "62a3a5f817d26894cce40c6bb4b77fea28b5da9fa0cd479d636426be194a399e",
+   "st": 200
+  },
+  "articles/hybrid-battery-complete-set-vs-single-cells/index.html": {
+   "url": "/articles/hybrid-battery-complete-set-vs-single-cells/",
+   "sha256": "e46377c88c099746b030e778f48c7dc4d69cee8f0af8bbba9bf98e9697f0e02e",
+   "st": 200
+  },
+  "ms/articles/hybrid-transmission-problem-signs/index.html": {
+   "url": "/ms/articles/hybrid-transmission-problem-signs/",
+   "sha256": "c626d29b2ccb4184a696182755542fa82190d707300470a97e1f38407b16fcfb",
+   "st": 200
+  },
+  "zh/articles/hybrid-transmission-problem-signs/index.html": {
+   "url": "/zh/articles/hybrid-transmission-problem-signs/",
+   "sha256": "f124e9939211784604a5d9044d1c6b7b3d772c829aa884ec85e98e07642edd97",
+   "st": 200
+  },
+  "ms/articles/why-hybrid-diagnosis-before-quotation/index.html": {
+   "url": "/ms/articles/why-hybrid-diagnosis-before-quotation/",
+   "sha256": "61de24252504227a6d528dbe263f14bbe183c5769caeb00d221bceaca0de0cd8",
+   "st": 200
+  },
+  "zh/articles/why-hybrid-diagnosis-before-quotation/index.html": {
+   "url": "/zh/articles/why-hybrid-diagnosis-before-quotation/",
+   "sha256": "78fecc8599467fd474740d2425a90c6a9de3091662133ff4a945d809eb2b605e",
+   "st": 200
+  },
+  "articles/estima-alphard-voxy-hybrid-battery-options/index.html": {
+   "url": "/articles/estima-alphard-voxy-hybrid-battery-options/",
+   "sha256": "4129c3c5bee07f2578a7e11b6692c6ce0c4e276cda2f065643a3f4afa7fc2e9c",
+   "st": 200
+  },
+  "articles/prius-and-prius-c-hybrid-battery-questions/index.html": {
+   "url": "/articles/prius-and-prius-c-hybrid-battery-questions/",
+   "sha256": "51763ec478a2c0ed052ddb992811044e7aa94bc430c4d0fc0d247f303e10c014",
+   "st": 200
+  },
+  "articles/lexus-hybrid-repair-ct200h-es-nx-workshop-guide/index.html": {
+   "url": "/articles/lexus-hybrid-repair-ct200h-es-nx-workshop-guide/",
+   "sha256": "9de16f96099d29aee87324e0c32c45002bca27524ea5a1d7f031db0c03bc57e5",
+   "st": 200
+  },
+  "articles/c-hr-corolla-cross-hybrid-service-what-to-ask/index.html": {
+   "url": "/articles/c-hr-corolla-cross-hybrid-service-what-to-ask/",
+   "sha256": "6f2b5a7bfc97ead417d639c84360eea8646a4a6c64825f1435b97d6fb6b79be6",
+   "st": 200
+  },
+  "articles/can-every-hybrid-battery-be-reconditioned/index.html": {
+   "url": "/articles/can-every-hybrid-battery-be-reconditioned/",
+   "sha256": "ebb596711c69e81d2fe6a34201982049e45aa21e6c5f1214db9e3648760a13fb",
+   "st": 200
+  }
+ }
+}

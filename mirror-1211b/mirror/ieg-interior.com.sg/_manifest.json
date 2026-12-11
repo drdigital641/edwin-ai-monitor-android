@@ -1,0 +1,625 @@
+{
+ "host": "ieg-interior.com.sg",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "36d2c8d96e1e066084830b8c55901052d3057cfb599f98c61ed72311f689554f",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "70b91e274cacd88939f9485c81116a427839e677808a37a6afa9ee052e8b4135",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "f14a81f2061d925842103dab63deee79f4e3404faa96b71f5becaee61146240a",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "cb0fc1db8cb5d315b2b141a4d1bf34a409e376f18896db5d6d50794c04ed0447",
+   "st": 200
+  },
+  "about/index.html": {
+   "url": "/about/",
+   "sha256": "04846c4d27d8840f11650bd7e8ac7ef5296799cf27c81a4bd3c7578a1db62d04",
+   "st": 200
+  },
+  "services/index.html": {
+   "url": "/services/",
+   "sha256": "797733c0bc15009df958ba2df63e9f43978cf01a45780a6a14c887d6143a0e6b",
+   "st": 200
+  },
+  "interior-design/index.html": {
+   "url": "/interior-design/",
+   "sha256": "57288b5ff3ed0aa1606a3e99c097cdefa9ec5ef17572c2c392af457370d9c165",
+   "st": 200
+  },
+  "condo-interior-design/index.html": {
+   "url": "/condo-interior-design/",
+   "sha256": "d2a6ddb1e5f9adb983c0e6b86a5534e44bcf2e9b887348ccfa6ea74015ca13c9",
+   "st": 200
+  },
+  "landed-interior-design/index.html": {
+   "url": "/landed-interior-design/",
+   "sha256": "01582d480910b441cbbd0b4339d09d0056c215253069791e43f973f72cb68389",
+   "st": 200
+  },
+  "commercial-interior-design/index.html": {
+   "url": "/commercial-interior-design/",
+   "sha256": "bfdab621e2e99b3a68b34ae0b4df4e02f0d211e0e52da13ae98d7a9ae6edae1c",
+   "st": 200
+  },
+  "demolition-services/index.html": {
+   "url": "/demolition-services/",
+   "sha256": "8b3ef0edce0d8d17d6ea9ee4c5cdcf7c6e775d0d991296dc206c84822cdb84ed",
+   "st": 200
+  },
+  "portfolio/index.html": {
+   "url": "/portfolio/",
+   "sha256": "6b034f882c1cf2e43c0d22d8368c5002eb6e95d11ecf46202015c3071aebc9ef",
+   "st": 200
+  },
+  "portfolio/keong-saik-road/index.html": {
+   "url": "/portfolio/keong-saik-road/",
+   "sha256": "3a41c4e26943c1aefd77c1f6c7cabce59450be83b6b6bb5975cdaf7ac7edd98b",
+   "st": 200
+  },
+  "portfolio/sengkang-west-avenue/index.html": {
+   "url": "/portfolio/sengkang-west-avenue/",
+   "sha256": "66560b1d4f4c35c6ea74de0cf814e90e80c85e40cd7bb191255d7648c0d044a3",
+   "st": 200
+  },
+  "portfolio/the-bayshore/index.html": {
+   "url": "/portfolio/the-bayshore/",
+   "sha256": "2c2d2ca189ed1fdd1e88bf51acf131e73da6fcfc4fcfaa3fc3677e368ba8ce15",
+   "st": 200
+  },
+  "portfolio/18a-circular/index.html": {
+   "url": "/portfolio/18a-circular/",
+   "sha256": "660899b91b210c84512dacccc4e894d0ebc07011731eeb9db77ccb5158c08cbe",
+   "st": 200
+  },
+  "portfolio/plantation-crescent/index.html": {
+   "url": "/portfolio/plantation-crescent/",
+   "sha256": "06196cd691acf6225f550925dad1fb7fb90274eec3cb793e903731ebabcdadca",
+   "st": 200
+  },
+  "portfolio/yishun-avenue-11/index.html": {
+   "url": "/portfolio/yishun-avenue-11/",
+   "sha256": "3a11866bd47ff8932c5269270a6a56200d3dc8f5916d6ae4d2e2fe04f0510b1a",
+   "st": 200
+  },
+  "portfolio/balam-road/index.html": {
+   "url": "/portfolio/balam-road/",
+   "sha256": "11a5682d4d011407f8bef57139454b59bfa9d4c489d1ca67c52e8aca4c8d7220",
+   "st": 200
+  },
+  "portfolio/soft-elegant-arches/index.html": {
+   "url": "/portfolio/soft-elegant-arches/",
+   "sha256": "3d46629a2e0cd509eb244d0227347ffd66012a9f4c88329cb821eddbf7114e71",
+   "st": 200
+  },
+  "portfolio/simplicity-meets-sophistication/index.html": {
+   "url": "/portfolio/simplicity-meets-sophistication/",
+   "sha256": "a9423de2f57384fd2bb2a5ba23b60d1553082d505a6e7b91a63fdd2c97e61679",
+   "st": 200
+  },
+  "portfolio/modern-elegance/index.html": {
+   "url": "/portfolio/modern-elegance/",
+   "sha256": "78d6a64da57d4294ddcee9c475a70ab24e9d88620e024f8466a44787abff2ac0",
+   "st": 200
+  },
+  "portfolio/compassvale-green/index.html": {
+   "url": "/portfolio/compassvale-green/",
+   "sha256": "b85df0ad7dab93b7f341d64e041a98a515058562a20c804af917c0a971fab1a8",
+   "st": 200
+  },
+  "portfolio/whampoa-road/index.html": {
+   "url": "/portfolio/whampoa-road/",
+   "sha256": "95e49a3bed5a68fd6c423f544b6abd4e00c11c64b04dea9dd9b1182aa0977dbc",
+   "st": 200
+  },
+  "portfolio/tampines-street-61/index.html": {
+   "url": "/portfolio/tampines-street-61/",
+   "sha256": "dbb1cefb2b2b927737c695cdb7e00d6ccf118587891188f30e5f7d599ed4b1f7",
+   "st": 200
+  },
+  "portfolio/woodlands-avenue-1/index.html": {
+   "url": "/portfolio/woodlands-avenue-1/",
+   "sha256": "6d806c390347db71f0be6e5ef24170c1b0aa613043899b827122b056d32f299f",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "4b5073be4bf56e9dd7062c3f1e8c39d936919b32d8cf63514aaabbbc2d039cef",
+   "st": 200
+  },
+  "interior-design-macpherson/index.html": {
+   "url": "/interior-design-macpherson/",
+   "sha256": "148263d2520551074848a0d5f33b753917f37459e9c958320f783a14c3b9c06a",
+   "st": 200
+  },
+  "interior-design-geylang/index.html": {
+   "url": "/interior-design-geylang/",
+   "sha256": "e3991f7c77377a71f54dc00cbf83dc01815867c7e341fbfa9a3e2e87e6185e6a",
+   "st": 200
+  },
+  "interior-design-bedok/index.html": {
+   "url": "/interior-design-bedok/",
+   "sha256": "9dc31e7bda5b45f5abcbff3c1d87b354098d9be1355fb30a652f685c1ee0db61",
+   "st": 200
+  },
+  "interior-design-whampoa/index.html": {
+   "url": "/interior-design-whampoa/",
+   "sha256": "256193c33b0811ae0d41fd3f8c119a0f269a733a3d294d72cd14a0a67485104f",
+   "st": 200
+  },
+  "interior-design-bugis/index.html": {
+   "url": "/interior-design-bugis/",
+   "sha256": "cc8da03c9d15e9a57747c071a2ca184b7d90a36c1d52cac5aaf9d61673632bbd",
+   "st": 200
+  },
+  "interior-design-kampong-glam/index.html": {
+   "url": "/interior-design-kampong-glam/",
+   "sha256": "b36ea66f6253a130f8d99331ef4ddcbcf0fdcfa9f5c177c19bf499c01dc89452",
+   "st": 200
+  },
+  "interior-design-east-coast/index.html": {
+   "url": "/interior-design-east-coast/",
+   "sha256": "a5a0c673b3f5b25f301afecedbf55bf43784e68e9720d11ad2546ad6cc5abed4",
+   "st": 200
+  },
+  "interior-design-chinatown/index.html": {
+   "url": "/interior-design-chinatown/",
+   "sha256": "dc6480caecfe2e3f348a138364eeb76ec7880ae243d4878ad392abeb2ec528bc",
+   "st": 200
+  },
+  "interior-design-tanjong-pagar/index.html": {
+   "url": "/interior-design-tanjong-pagar/",
+   "sha256": "51baa13d2ccfc5fcd9e053ba5ab43660aa64394f34ec6622dc91f948d93b9af4",
+   "st": 200
+  },
+  "interior-design-sengkang/index.html": {
+   "url": "/interior-design-sengkang/",
+   "sha256": "73a8d4baeb080cd6bc8b19f96faccbf80c31ea73d1aeb5433bc04b65f70a8f67",
+   "st": 200
+  },
+  "interior-design-tampines/index.html": {
+   "url": "/interior-design-tampines/",
+   "sha256": "a80057e95c92386638ca352c8491128c1f5db26c7c83aa94a380a0989bce987b",
+   "st": 200
+  },
+  "interior-design-beach-road/index.html": {
+   "url": "/interior-design-beach-road/",
+   "sha256": "83b2681c900c2d71389127addd21da6f44d2af8a370bd7ee000a4390fd39c3a9",
+   "st": 200
+  },
+  "interior-design-outram/index.html": {
+   "url": "/interior-design-outram/",
+   "sha256": "43edee793df61cd296de39771df4bf72b6480d653a2bbf8546b6a8410d2e6e39",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles/",
+   "sha256": "a5c09066e6acca62d9219c55aad4441567566cb829a3809a34c10ca31d220a69",
+   "st": 200
+  },
+  "articles/renovation-process/index.html": {
+   "url": "/articles/renovation-process/",
+   "sha256": "83e432e8089a81cf64cbfd6ca80420a03ce9c36c2a11fc06238a8078c39a051c",
+   "st": 200
+  },
+  "faq/index.html": {
+   "url": "/faq/",
+   "sha256": "e314db303e6986a40e2a49135a1d28c5c11ea1e20b2f6f1da9fd8594b70ce26b",
+   "st": 200
+  },
+  "contact/index.html": {
+   "url": "/contact/",
+   "sha256": "3d9a564ea5b75c31241c2c34f4b9d5810b1dbec47b905b789002e135971ea190",
+   "st": 200
+  },
+  "privacy/index.html": {
+   "url": "/privacy/",
+   "sha256": "2abd24939b6bed1a00c14277fd69f5a10fe5c4a80ddd922852846c7c04639b3a",
+   "st": 200
+  },
+  "hdb-interior-design/index.html": {
+   "url": "/hdb-interior-design/",
+   "sha256": "a7cc89453e69d8c799e70f4d909bee9955c4034e90004785afefe7013ee8aa50",
+   "st": 200
+  },
+  "bto-renovation/index.html": {
+   "url": "/bto-renovation/",
+   "sha256": "a04d7ec056ef58c2dc600008d1500a324646c0dafe5c569f7f1eb3fcfeb7cf7c",
+   "st": 200
+  },
+  "hdb-resale-renovation/index.html": {
+   "url": "/hdb-resale-renovation/",
+   "sha256": "94530e64c4aff7f346fadaba23bc112c37162c3b1f0ea729623da0628415a49a",
+   "st": 200
+  },
+  "mop-renovation/index.html": {
+   "url": "/mop-renovation/",
+   "sha256": "fe64afb1ecb025e1720b85b261d695f1c84fab0a97af966e7edfa0f1a4e74a28",
+   "st": 200
+  },
+  "mop-renovation/2025/index.html": {
+   "url": "/mop-renovation/2025/",
+   "sha256": "f59fbefe6ea0a1157dbb33f4a27fd197ccd6e45f5cdbbc4a9dffb8c5fa52adfb",
+   "st": 200
+  },
+  "mop-renovation/2026/index.html": {
+   "url": "/mop-renovation/2026/",
+   "sha256": "dc5f0a6e0d3799eafebb174952aaa4e3efeecebc9daecc7d3acfb682c635b590",
+   "st": 200
+  },
+  "mop-renovation/2027/index.html": {
+   "url": "/mop-renovation/2027/",
+   "sha256": "fd549a476a4b84d731b9fc773f9ce71b9d87c7676845da3234d564de16fd1712",
+   "st": 200
+  },
+  "mop-renovation/2028/index.html": {
+   "url": "/mop-renovation/2028/",
+   "sha256": "ab4278ad1065b299714fa64f1db35f6f4c61195ce369f25523f5a81f076f7027",
+   "st": 200
+  },
+  "3-room-hdb-renovation/index.html": {
+   "url": "/3-room-hdb-renovation/",
+   "sha256": "2480c4ddcc1a4db0708f96ef22b5e464e2e5a36e6e327a041192abe95fde9cb8",
+   "st": 200
+  },
+  "4-room-hdb-renovation/index.html": {
+   "url": "/4-room-hdb-renovation/",
+   "sha256": "db0f9f8da729acde1f57392a9dd7d389a130df3c87d95134b60a04e3958d64cd",
+   "st": 200
+  },
+  "4-room-bto-renovation/index.html": {
+   "url": "/4-room-bto-renovation/",
+   "sha256": "2a480821071efaaa6c3d22e98dd66e5bb916acb18f38d00c38c7df5a6807e0d3",
+   "st": 200
+  },
+  "5-room-hdb-renovation/index.html": {
+   "url": "/5-room-hdb-renovation/",
+   "sha256": "488bc4bc2a28e5b7663b8fc20a4ad78cdcccd18080d07fa0e941546bd7f81efb",
+   "st": 200
+  },
+  "executive-hdb-renovation/index.html": {
+   "url": "/executive-hdb-renovation/",
+   "sha256": "92486043cf1591a20f7d3c121fac506ada31a5e937115a3c236dec14e3b6e182",
+   "st": 200
+  },
+  "hdb-kitchen-renovation/index.html": {
+   "url": "/hdb-kitchen-renovation/",
+   "sha256": "990b1c6ebd94fe00de8a681ba01822e027d9c809f5b7270e27281847c474f781",
+   "st": 200
+  },
+  "hdb-toilet-renovation/index.html": {
+   "url": "/hdb-toilet-renovation/",
+   "sha256": "9b0a3c4676835c271fe2b11c097456e65e926cb856479f3496f8b90ef8cb3378",
+   "st": 200
+  },
+  "hdb-renovation-permit/index.html": {
+   "url": "/hdb-renovation-permit/",
+   "sha256": "776c9e0998395592aa909347dd8022199916e76343255633340e2dad24714b91",
+   "st": 200
+  },
+  "bto-projects/index.html": {
+   "url": "/bto-projects/",
+   "sha256": "065c22b0129728de6b482000d653a45e8d55ada7c10992356ecc9db0cf36cdd2",
+   "st": 200
+  },
+  "bto-projects/ping-yi-court/index.html": {
+   "url": "/bto-projects/ping-yi-court/",
+   "sha256": "c8eca2b6e06e5d12831aeb08c50ba06f63de32e479a7c83d00afc46471a8a7c3",
+   "st": 200
+  },
+  "bto-projects/teban-heights/index.html": {
+   "url": "/bto-projects/teban-heights/",
+   "sha256": "ba88cbfce8354c42ed5d43ae3acbd358f0765c7a47f2da9bda31f3c46aced73b",
+   "st": 200
+  },
+  "bto-projects/fernvale-plains/index.html": {
+   "url": "/bto-projects/fernvale-plains/",
+   "sha256": "0ea9e8f55ac9e9caf7103842d751f6dd715e98409748cc7af4acb365eb004352",
+   "st": 200
+  },
+  "bto-projects/yishun-glade/index.html": {
+   "url": "/bto-projects/yishun-glade/",
+   "sha256": "d42a8f22689378e888ff96bf4f344a535d2088b0e9f0710627f52aae578a69cf",
+   "st": 200
+  },
+  "bto-projects/chencharu-grove/index.html": {
+   "url": "/bto-projects/chencharu-grove/",
+   "sha256": "21abc1391f3d5959e806b0bd52b6c055e5ef8fd7343106bac34d2008942b712f",
+   "st": 200
+  },
+  "bto-projects/oak-ville-amk/index.html": {
+   "url": "/bto-projects/oak-ville-amk/",
+   "sha256": "104b0b8b8826e856677e30e3a583326fe8f32fce1a85cc00993e29fe595d8837",
+   "st": 200
+  },
+  "bto-projects/bishan-terraces/index.html": {
+   "url": "/bto-projects/bishan-terraces/",
+   "sha256": "66537e371c391377464a8f77be4803dfbd57fd25649d5c3ad65c444e2ec866b2",
+   "st": 200
+  },
+  "bto-projects/redhill-peaks/index.html": {
+   "url": "/bto-projects/redhill-peaks/",
+   "sha256": "09a906ad794f69ee533d2752fc9bdb4a6414de878a4221066d8ba5fdda9f7ba2",
+   "st": 200
+  },
+  "bto-projects/berlayar-residences/index.html": {
+   "url": "/bto-projects/berlayar-residences/",
+   "sha256": "5797e80ef641866d9be951793965f3a04f7ae83dbcecb8b67524ae3ee38fe914",
+   "st": 200
+  },
+  "bto-projects/mount-pleasant-crest/index.html": {
+   "url": "/bto-projects/mount-pleasant-crest/",
+   "sha256": "0986aaca6a6e6ef084ec4e70711ffb7b1fd29ef7bd62d3958cfd6848ab58f08e",
+   "st": 200
+  },
+  "bto-projects/sembawang-voyage/index.html": {
+   "url": "/bto-projects/sembawang-voyage/",
+   "sha256": "aa1c3de65c4af873f3b43881e2c66a991a92af8634d14e6c47a07db5d61a4757",
+   "st": 200
+  },
+  "bto-projects/sembawang-deck/index.html": {
+   "url": "/bto-projects/sembawang-deck/",
+   "sha256": "e76844d89113daba09980690a5c0a43dde5915c95b883ac62aecf51f687314aa",
+   "st": 200
+  },
+  "bto-projects/tampines-bliss/index.html": {
+   "url": "/bto-projects/tampines-bliss/",
+   "sha256": "f2789ef9fb686c94655ecd50dfce5062fe533282c0c28a768c6abeb9ad568bcb",
+   "st": 200
+  },
+  "bto-projects/tampines-nova/index.html": {
+   "url": "/bto-projects/tampines-nova/",
+   "sha256": "15968714ec994c2d2ac6d03b831513ea6de0942d9683564fee59313f5b8a3b6c",
+   "st": 200
+  },
+  "bto-projects/kim-keat-crest/index.html": {
+   "url": "/bto-projects/kim-keat-crest/",
+   "sha256": "a9def9f6eb90871a4e9fa2d84b071576f878f56d73c934b7f9577327a7ad690b",
+   "st": 200
+  },
+  "bto-interior-design/index.html": {
+   "url": "/bto-interior-design/",
+   "sha256": "f5152a37a44c191e72761251d682d807a571fac25071433c02ca43ae298bf0c3",
+   "st": 200
+  },
+  "bto-interior-design/tengah/index.html": {
+   "url": "/bto-interior-design/tengah/",
+   "sha256": "f4395c06781e0270f5223731baf18a2967fafd90bdb92932410dc1fd1caa69cd",
+   "st": 200
+  },
+  "bto-interior-design/sengkang/index.html": {
+   "url": "/bto-interior-design/sengkang/",
+   "sha256": "ba5efe3e986ce968aa613612ac109876fba3a4137e7de4bc8e5f00b16f591731",
+   "st": 200
+  },
+  "bto-interior-design/tampines/index.html": {
+   "url": "/bto-interior-design/tampines/",
+   "sha256": "f82598ed6ea4e98dff5676940339f89870f154515c02636406ecbe1646e0a4b4",
+   "st": 200
+  },
+  "bto-interior-design/yishun/index.html": {
+   "url": "/bto-interior-design/yishun/",
+   "sha256": "2d789c779ad9534dca7a2016a0c08320e5838d7839a0a32b5896ed8009db6c1d",
+   "st": 200
+  },
+  "bto-interior-design/woodlands/index.html": {
+   "url": "/bto-interior-design/woodlands/",
+   "sha256": "918c3fe4566d69b7680cda477c9090419566fa8314777a135c075ef69c8e3847",
+   "st": 200
+  },
+  "bto-interior-design/whampoa/index.html": {
+   "url": "/bto-interior-design/whampoa/",
+   "sha256": "2dd46987925caf0c13d57cb7a19c1be59297b688e890125d1bbf1bb563446d43",
+   "st": 200
+  },
+  "bto-key-collection-2026/index.html": {
+   "url": "/bto-key-collection-2026/",
+   "sha256": "f624d35d920e21be2d1f199851498e94b2f5d253d32f2def7d79615ce6572134",
+   "st": 200
+  },
+  "bto-key-collection-2027/index.html": {
+   "url": "/bto-key-collection-2027/",
+   "sha256": "105c98447c77f1f9ca0ddcc759a6c6419ba17ad92389763b67fbb577857a801e",
+   "st": 200
+  },
+  "tengah-bto-key-collection-2027/index.html": {
+   "url": "/tengah-bto-key-collection-2027/",
+   "sha256": "ab23baa2c691cb10216a1a2bc04141ea28cd396dd8b4c883acaca553d7064abe",
+   "st": 200
+  },
+  "bto-key-collection-2028/index.html": {
+   "url": "/bto-key-collection-2028/",
+   "sha256": "734f5361f27e56e6e5bcf362a10302a6a8fce2c252a86c1a78c53b806c5439c6",
+   "st": 200
+  },
+  "rivervale-shores-renovation/index.html": {
+   "url": "/rivervale-shores-renovation/",
+   "sha256": "6c70e287bcdec9fb0fd4ec30acd0271ec4210ea21db824a767b803ff9cc23a3b",
+   "st": 200
+  },
+  "keat-hong-verge-renovation/index.html": {
+   "url": "/keat-hong-verge-renovation/",
+   "sha256": "e8b8f1bee38bdb64b09ce68f6af2e24a89f19344780626d0628843dadcd20c66",
+   "st": 200
+  },
+  "marsiling-grove-renovation/index.html": {
+   "url": "/marsiling-grove-renovation/",
+   "sha256": "85502bc5e907692466171a4f4741e6f94f7da6b5ab7d9c1130668ba1bb17c87a",
+   "st": 200
+  },
+  "west-coast-parkview-renovation/index.html": {
+   "url": "/west-coast-parkview-renovation/",
+   "sha256": "fe0b9b9b064ac63b548321472d5d397496bbd5ca4250d957498d655090fb2f62",
+   "st": 200
+  },
+  "waterway-sunrise-ii-renovation/index.html": {
+   "url": "/waterway-sunrise-ii-renovation/",
+   "sha256": "e0a4f6171b398f3159f7f16fe2b9708ba0fa52ed603c9b5872951f8767e340c5",
+   "st": 200
+  },
+  "anchorvale-village-renovation/index.html": {
+   "url": "/anchorvale-village-renovation/",
+   "sha256": "1e6e503e6cd6df64e104891e021cdbc5070546de35e9776d834ee4976418b2b1",
+   "st": 200
+  },
+  "plantation-acres-renovation/index.html": {
+   "url": "/plantation-acres-renovation/",
+   "sha256": "4cae56318f49c91ec84bdd9013ac5216ed9e12c5899f373074ea33116966d549",
+   "st": 200
+  },
+  "plantation-grange-renovation/index.html": {
+   "url": "/plantation-grange-renovation/",
+   "sha256": "5c35b66c703bd6aad08b42ca4ca7e54279075018ca90c2fda443f182d51acd5d",
+   "st": 200
+  },
+  "senja-ridges-renovation/index.html": {
+   "url": "/senja-ridges-renovation/",
+   "sha256": "35e8198449fca53f045c7d30a66bec041c1a247909d3894c540870e2c988505a",
+   "st": 200
+  },
+  "senja-heights-renovation/index.html": {
+   "url": "/senja-heights-renovation/",
+   "sha256": "5e5a4da6dd1bef174568a24bda055494b25fab19f6d0b5351117bf62e513fa59",
+   "st": 200
+  },
+  "lentor-mansion-renovation/index.html": {
+   "url": "/lentor-mansion-renovation/",
+   "sha256": "95bc46cc6d4471492218a919601425cea75b0d0703e69e5599b55555a5f8e713",
+   "st": 200
+  },
+  "sin-ming-residences-renovation/index.html": {
+   "url": "/sin-ming-residences-renovation/",
+   "sha256": "dfffad3b246db5cc11e43800f31b43efba7492d23376751eeea2a4e141cdc60f",
+   "st": 200
+  },
+  "parc-meadow-tengah-renovation/index.html": {
+   "url": "/parc-meadow-tengah-renovation/",
+   "sha256": "e53f7ddf271b2ed2f463da68443aca113ef8690007e433b2ab28731553040d3a",
+   "st": 200
+  },
+  "interior-style/index.html": {
+   "url": "/interior-style/",
+   "sha256": "48f48d7b80974860bfec091899969238a3d59f52128545825125ccd4f1831622",
+   "st": 200
+  },
+  "interior-style/wabi-sabi/index.html": {
+   "url": "/interior-style/wabi-sabi/",
+   "sha256": "32b52f7f383b8d6b91d628acf5fac20a46edc1fffdea50269388f96e050e2b89",
+   "st": 200
+  },
+  "interior-style/minimalist/index.html": {
+   "url": "/interior-style/minimalist/",
+   "sha256": "32138515e459b78bf846f854371e32e6536d05f888cbe5a0c5d538d8ef5fe232",
+   "st": 200
+  },
+  "interior-style/modern-minimalist/index.html": {
+   "url": "/interior-style/modern-minimalist/",
+   "sha256": "5cd06554306f862c7de6c938ac33ca4b0f929d0756e8c907eaf3e6df81d2098a",
+   "st": 200
+  },
+  "interior-style/modern-luxury/index.html": {
+   "url": "/interior-style/modern-luxury/",
+   "sha256": "bf2a0d0d1b8e7835da88e5d6fe5e9d96fcba562bb2f0c27e4763e693fa93b0b9",
+   "st": 200
+  },
+  "interior-style/japandi/index.html": {
+   "url": "/interior-style/japandi/",
+   "sha256": "c064c53b7797724f1342bf393dfcbb455c0a4164d2905403a0af99aa1d600634",
+   "st": 200
+  },
+  "upcoming-renovations/index.html": {
+   "url": "/upcoming-renovations/",
+   "sha256": "457ce5dfef0df88590691dbd34fe866c88c5b5624fd3b688edf7fa4c98fd5806",
+   "st": 200
+  },
+  "articles/plan-4-room-bto-renovation-before-key-collection/index.html": {
+   "url": "/articles/plan-4-room-bto-renovation-before-key-collection/",
+   "sha256": "45f0e7d0f80e0f96bdaf2e77b40fe0e263b59fbc36a03ca874a63aa135cd5095",
+   "st": 200
+  },
+  "articles/hdb-resale-renovation-after-mop/index.html": {
+   "url": "/articles/hdb-resale-renovation-after-mop/",
+   "sha256": "909ef8c95f82a52160d3dee4fb4c6c5fc818c893c3b2f6893235c3c0e465f5da",
+   "st": 200
+  },
+  "bto-projects/sembawang-anchor/index.html": {
+   "url": "/bto-projects/sembawang-anchor/",
+   "sha256": "daf0e6f3ad88b6bb3643d0958cb6c7fa4d95889a2896ac1b8b4ffb96d618cc04",
+   "st": 200
+  },
+  "bto-projects/bayshore-oasis/index.html": {
+   "url": "/bto-projects/bayshore-oasis/",
+   "sha256": "f69110dc787ee5607f8ba2faefb66ba2c83396a70e80973c97121a3947e33749",
+   "st": 200
+  },
+  "bto-projects/chencharu-acres/index.html": {
+   "url": "/bto-projects/chencharu-acres/",
+   "sha256": "ecb3aaba2ffc282e3ce7b774053cdb2bdee05646c17014aad0f41922085155e6",
+   "st": 200
+  },
+  "bto-projects/toa-payoh-hillside/index.html": {
+   "url": "/bto-projects/toa-payoh-hillside/",
+   "sha256": "1b7b77b7c7d8297c277df46a0a70fe194a8cc3dce3d9e7b830282096a1dbd7a5",
+   "st": 200
+  },
+  "bto-projects/plantation-dew/index.html": {
+   "url": "/bto-projects/plantation-dew/",
+   "sha256": "e674aa1a38ac9b005869785328c6e6ad4595aa49b73a5dccc239f10565ee60da",
+   "st": 200
+  },
+  "bto-projects/merpati-meadow/index.html": {
+   "url": "/bto-projects/merpati-meadow/",
+   "sha256": "9a5c8c91fcdc230c7e0256d38a00ae6d11c2f9a6eb33e3e8cae8be5fc95b16e6",
+   "st": 200
+  },
+  "bto-projects/bayshore-sails/index.html": {
+   "url": "/bto-projects/bayshore-sails/",
+   "sha256": "9ab2555695d4890a5001292f9e67184546a643f63118a7f4747232425585b041",
+   "st": 200
+  },
+  "ec-renovation/index.html": {
+   "url": "/ec-renovation/",
+   "sha256": "c16c14a871af62ebd6f67189c3903926b74b800347aad9591f5ddc6d5760bae5",
+   "st": 200
+  },
+  "ec-renovation/tenet/index.html": {
+   "url": "/ec-renovation/tenet/",
+   "sha256": "f230a533a6ed8ff0e29ad9810de0360fcb9d103e728a1e8c81b20d514f18f0f9",
+   "st": 200
+  },
+  "ec-renovation/novo-place/index.html": {
+   "url": "/ec-renovation/novo-place/",
+   "sha256": "228d6299821ab0efa5804db77639f5526cb0bf9dd4c1f84570225134430e2b44",
+   "st": 200
+  },
+  "ec-renovation/otto-place/index.html": {
+   "url": "/ec-renovation/otto-place/",
+   "sha256": "4dd72518788d6dc4cf64d7cab438641fc1aaeac868225b8e9667763fb5427312",
+   "st": 200
+  },
+  "articles/hdb-kitchen-renovation-rules-singapore/index.html": {
+   "url": "/articles/hdb-kitchen-renovation-rules-singapore/",
+   "sha256": "9eb95c4a5b84e4d3de57cb1a6a33df5eae9ec566caf25c1e215c8e049aa870de",
+   "st": 200
+  },
+  "articles/new-bto-toilet-renovation-first-three-years/index.html": {
+   "url": "/articles/new-bto-toilet-renovation-first-three-years/",
+   "sha256": "4ff02bc84aeb53bc22f406e344300136f826f0cdb4c3639abf8dd27990f801d3",
+   "st": 200
+  },
+  "renovation-rules/index.html": {
+   "url": "/renovation-rules/",
+   "sha256": "e5f637278a90952b0f2942e8642a2e6ff949739d4341a702f9322669531622f7",
+   "st": 200
+  }
+ }
+}

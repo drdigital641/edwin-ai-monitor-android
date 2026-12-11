@@ -1,0 +1,470 @@
+{
+ "host": "protoolsgroup.my",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "8c90d2c613a334a292e153d9b48cca64dc4eb252fddee048cba009fe9c6de343",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "e682ec39028c02b3ab54ee2951431d151b734363b76744cf3cca719ea507cd01",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "826e8c78439843a43952a57470f6655c50358643bf80d08044ef15ffcc825751",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "d2c6777d7c9475e1145c77abd0c983ceef79b151113cbaf759561cd2cab53584",
+   "st": 200
+  },
+  "ms/index.html": {
+   "url": "/ms/",
+   "sha256": "9a7de8ceabb90101fef7a7d39f05483d1c6f0d6697563ec37c8a7101a94e10e8",
+   "st": 200
+  },
+  "zh/index.html": {
+   "url": "/zh/",
+   "sha256": "8ecf8e1a05624d789acf9ce99605981c9d7fee9ead1d5520652fc74542316b66",
+   "st": 200
+  },
+  "services/index.html": {
+   "url": "/services/",
+   "sha256": "3e34e82449cbca701aa5ea130cd9ebc4f9383f2001bf0b47725c9161cff27aac",
+   "st": 200
+  },
+  "ms/services/index.html": {
+   "url": "/ms/services/",
+   "sha256": "f42df9b7a619c3c16721fd7ea6cc9ab77706e6b409400ac29c584310db16acf8",
+   "st": 200
+  },
+  "zh/services/index.html": {
+   "url": "/zh/services/",
+   "sha256": "588d0c5cc6922810a60f62977a092d60afccaacb4c1808c3b6e4b3a0ef0d2580",
+   "st": 200
+  },
+  "services/two-post-car-lifts/index.html": {
+   "url": "/services/two-post-car-lifts/",
+   "sha256": "ab71fd943c24000a955e0bed328c0241badde0036ae6032d517fa4e34ec59568",
+   "st": 200
+  },
+  "ms/services/two-post-car-lifts/index.html": {
+   "url": "/ms/services/two-post-car-lifts/",
+   "sha256": "46a4a397a530f8d79d5d0a97ff845e1989c587e6f776c72358cb5c10adb14beb",
+   "st": 200
+  },
+  "zh/services/two-post-car-lifts/index.html": {
+   "url": "/zh/services/two-post-car-lifts/",
+   "sha256": "48ee34f9f69dad081a07b1382746dca53e0c2f09c2cb6bcb351211a94b3abe46",
+   "st": 200
+  },
+  "services/scissor-lifts/index.html": {
+   "url": "/services/scissor-lifts/",
+   "sha256": "9767b7f4453ef9e06c7a0a48ba97d883351faf34dea313adce1a918858f32a7a",
+   "st": 200
+  },
+  "ms/services/scissor-lifts/index.html": {
+   "url": "/ms/services/scissor-lifts/",
+   "sha256": "2116235ff36976ccfc1629403aa618b6ae1505c09ed10cf2f64c5205fa11024e",
+   "st": 200
+  },
+  "zh/services/scissor-lifts/index.html": {
+   "url": "/zh/services/scissor-lifts/",
+   "sha256": "02db07a13c240c9c67347799542152313493e800c66f5252265dc25d2ed0f829",
+   "st": 200
+  },
+  "services/motorcycle-lifts/index.html": {
+   "url": "/services/motorcycle-lifts/",
+   "sha256": "1341e0ef02a8501f2b4c8dabf5133c14649dd7dd2a785720df8812f8d57f7cf6",
+   "st": 200
+  },
+  "ms/services/motorcycle-lifts/index.html": {
+   "url": "/ms/services/motorcycle-lifts/",
+   "sha256": "f850ebaa4268edc023394e530f65722834bc81c2eb74c97b7dc520dfae260b56",
+   "st": 200
+  },
+  "zh/services/motorcycle-lifts/index.html": {
+   "url": "/zh/services/motorcycle-lifts/",
+   "sha256": "a7e55cd18a9843c4395953be9f7afd88942f59b5c26c4bc79c61dc6096c23ce0",
+   "st": 200
+  },
+  "services/wheel-alignment-equipment/index.html": {
+   "url": "/services/wheel-alignment-equipment/",
+   "sha256": "067a19591ab4d7b4b14e110578f9b0d37e2e6bf292239d29bd573382cfb5cc8b",
+   "st": 200
+  },
+  "ms/services/wheel-alignment-equipment/index.html": {
+   "url": "/ms/services/wheel-alignment-equipment/",
+   "sha256": "81b311b12263aadd5dfda51f38ca7c8f047749fb9c35fac95869892cbf7a9095",
+   "st": 200
+  },
+  "zh/services/wheel-alignment-equipment/index.html": {
+   "url": "/zh/services/wheel-alignment-equipment/",
+   "sha256": "410d137df5317af783d33f21a80977bd334a36c1a311fbacca307c6bf3a52e97",
+   "st": 200
+  },
+  "services/tyre-changers-wheel-balancers/index.html": {
+   "url": "/services/tyre-changers-wheel-balancers/",
+   "sha256": "5ab6124e1930c9554a382d6c8c246cbacbb04cbebf631bd44d8c48cdc33a7bd8",
+   "st": 200
+  },
+  "ms/services/tyre-changers-wheel-balancers/index.html": {
+   "url": "/ms/services/tyre-changers-wheel-balancers/",
+   "sha256": "a2d6fe0606c77309dd5a61f6a46b79c9fe6e95c6dd3e3c56e7884c023fe82a15",
+   "st": 200
+  },
+  "zh/services/tyre-changers-wheel-balancers/index.html": {
+   "url": "/zh/services/tyre-changers-wheel-balancers/",
+   "sha256": "4ac6f03323b1ca8ab11f6fb64c2490e43b5054c52c18fe95ede3e8e2bbbb9644",
+   "st": 200
+  },
+  "services/fluid-flushing-machines/index.html": {
+   "url": "/services/fluid-flushing-machines/",
+   "sha256": "8429ac84e238c1512ba2e78da2089bb39203fb6ec009906963a9ab9661359dae",
+   "st": 200
+  },
+  "ms/services/fluid-flushing-machines/index.html": {
+   "url": "/ms/services/fluid-flushing-machines/",
+   "sha256": "af83e2b961bb1298decd8ddfc208bc150b1c2d4ffc90836007bc8f7609aafbd3",
+   "st": 200
+  },
+  "zh/services/fluid-flushing-machines/index.html": {
+   "url": "/zh/services/fluid-flushing-machines/",
+   "sha256": "b4ef4927aefe8fd3e6feeee9a7e6deba864adce34a7ab8c39da864c7e6c59701",
+   "st": 200
+  },
+  "services/waste-oil-drainers/index.html": {
+   "url": "/services/waste-oil-drainers/",
+   "sha256": "bdb5086b954c2a20b9ec7dd18339008312c0713e7c87a836538c0671ac04e893",
+   "st": 200
+  },
+  "ms/services/waste-oil-drainers/index.html": {
+   "url": "/ms/services/waste-oil-drainers/",
+   "sha256": "91d86447cf33933effb4b1ddbc91f430193e5a4e52b2e7fb2a6f71c11dd74d81",
+   "st": 200
+  },
+  "zh/services/waste-oil-drainers/index.html": {
+   "url": "/zh/services/waste-oil-drainers/",
+   "sha256": "6669d9d76c5e4a23af7f09d5c3eb1d6eb3fd3a0c4fc605b7235729368f27ebe5",
+   "st": 200
+  },
+  "services/tool-sets-trolleys/index.html": {
+   "url": "/services/tool-sets-trolleys/",
+   "sha256": "3f0204cbb3628fe1e25a1e47f00c86c7dddac826089c56dca892ee1929065e43",
+   "st": 200
+  },
+  "ms/services/tool-sets-trolleys/index.html": {
+   "url": "/ms/services/tool-sets-trolleys/",
+   "sha256": "d41a8dfff1b5cc9947e92b50bd8be5bd83c6208e3388df647c4310d053f49bcf",
+   "st": 200
+  },
+  "zh/services/tool-sets-trolleys/index.html": {
+   "url": "/zh/services/tool-sets-trolleys/",
+   "sha256": "11ec20af300a8cae3a5b5406502563e91e277eb35af86465827ebf9f75a3b671",
+   "st": 200
+  },
+  "services/garage-equipment/index.html": {
+   "url": "/services/garage-equipment/",
+   "sha256": "5d1c27d311dea9e434f737dfa961ade090175623c61ffa94b358e5b98d8ae92f",
+   "st": 200
+  },
+  "ms/services/garage-equipment/index.html": {
+   "url": "/ms/services/garage-equipment/",
+   "sha256": "27756172c8086c478842814171d0820069c41c5fafd312957eba21c031e3af7c",
+   "st": 200
+  },
+  "zh/services/garage-equipment/index.html": {
+   "url": "/zh/services/garage-equipment/",
+   "sha256": "bfe2a3dccb4a938530d5606c78c20cb62e81d668824c9ca9822d138ea9866a3a",
+   "st": 200
+  },
+  "services/air-compressor-troubleshooting/index.html": {
+   "url": "/services/air-compressor-troubleshooting/",
+   "sha256": "59a96a262d14e90f3b64c5f1338179c81da00c4ec462f82a9c52b82316753556",
+   "st": 200
+  },
+  "ms/services/air-compressor-troubleshooting/index.html": {
+   "url": "/ms/services/air-compressor-troubleshooting/",
+   "sha256": "c825871178859bd8b0b8625cac9d91ca54f48bcf5470060e7d241b80c91d2031",
+   "st": 200
+  },
+  "zh/services/air-compressor-troubleshooting/index.html": {
+   "url": "/zh/services/air-compressor-troubleshooting/",
+   "sha256": "1a833f44e486c97baa29a88fe51185801a64f43750f38406df2d5052cefd7791",
+   "st": 200
+  },
+  "services/workshop-equipment-setup/index.html": {
+   "url": "/services/workshop-equipment-setup/",
+   "sha256": "a5a08292710be82d0f5973cc69e18a78b04e07d34be7693c4d8a04017139414c",
+   "st": 200
+  },
+  "ms/services/workshop-equipment-setup/index.html": {
+   "url": "/ms/services/workshop-equipment-setup/",
+   "sha256": "09b6375b833a6d3dd2d20f591fa22b994a4050e123964d60c73a2c0d439e4f88",
+   "st": 200
+  },
+  "zh/services/workshop-equipment-setup/index.html": {
+   "url": "/zh/services/workshop-equipment-setup/",
+   "sha256": "84ab6013bd2b9d1cc98b9990d0f2ec91c27ffcd48ee533d959ecef2cc14371ea",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "cf3227685872718572e33087cbd7b2867c5ab8306d61ce90fa8d7ff1543b83e7",
+   "st": 200
+  },
+  "ms/areas/index.html": {
+   "url": "/ms/areas/",
+   "sha256": "1b242fd0b395b08f6dacf2c01c9049ed761dabe8b9f37b2194d5aaa91be1c239",
+   "st": 200
+  },
+  "zh/areas/index.html": {
+   "url": "/zh/areas/",
+   "sha256": "b1afc7ad3ee16f2c352af33838e6b5472e42fa636dde3d2c41b9b6e3dff615d0",
+   "st": 200
+  },
+  "installs/index.html": {
+   "url": "/installs/",
+   "sha256": "f3d239b26175c7e242e5477bd0928330d0c416e18467d3e98041de7800dd9aa6",
+   "st": 200
+  },
+  "ms/installs/index.html": {
+   "url": "/ms/installs/",
+   "sha256": "d93aed63d40e47be4f3f39ca854fca76eedea357bfdac68efaff69bb761d759c",
+   "st": 200
+  },
+  "zh/installs/index.html": {
+   "url": "/zh/installs/",
+   "sha256": "e327478cfb65c46540a9fd44a2322eb6c5d1a218925c20f12a928daf8e394080",
+   "st": 200
+  },
+  "installs/clear-floor-two-post-lift/index.html": {
+   "url": "/installs/clear-floor-two-post-lift/",
+   "sha256": "5f422742313ae393fd2a18206934856f28565f54fc805dabbab165802c4609f5",
+   "st": 200
+  },
+  "ms/installs/clear-floor-two-post-lift/index.html": {
+   "url": "/ms/installs/clear-floor-two-post-lift/",
+   "sha256": "eed7a61ab7b7c65b168c3d753923f4cc7a2d1be777347e8d311c07612e41c5e7",
+   "st": 200
+  },
+  "zh/installs/clear-floor-two-post-lift/index.html": {
+   "url": "/zh/installs/clear-floor-two-post-lift/",
+   "sha256": "29c4faabaf5b02141157ce7642d6f1d25b211a6d1ce975276cdf1df5ba89811c",
+   "st": 200
+  },
+  "installs/two-post-lift-and-oil-drainer/index.html": {
+   "url": "/installs/two-post-lift-and-oil-drainer/",
+   "sha256": "93853e58dd2690d2e2330a664cee8f3ecc65c75832a069eeaa6b66a2ff7122fc",
+   "st": 200
+  },
+  "ms/installs/two-post-lift-and-oil-drainer/index.html": {
+   "url": "/ms/installs/two-post-lift-and-oil-drainer/",
+   "sha256": "331cbc9cab8fd3ef160ae6a92969434ff76310ef92c199f8d5dd85e6bdcd81a4",
+   "st": 200
+  },
+  "zh/installs/two-post-lift-and-oil-drainer/index.html": {
+   "url": "/zh/installs/two-post-lift-and-oil-drainer/",
+   "sha256": "3a805fca48f6cc2864bb9cc515a59f290c29252806f124a4a98e65802770154d",
+   "st": 200
+  },
+  "installs/mid-rise-scissor-lift-fluid-machines/index.html": {
+   "url": "/installs/mid-rise-scissor-lift-fluid-machines/",
+   "sha256": "ced69a100bac3bec2331ed14a0014d09f85cb83e06ce6138609bd49f35cc6a5a",
+   "st": 200
+  },
+  "ms/installs/mid-rise-scissor-lift-fluid-machines/index.html": {
+   "url": "/ms/installs/mid-rise-scissor-lift-fluid-machines/",
+   "sha256": "ce63bf1c2d843c151c973896cda101707945b0828eb01f8126fd32d06480c5bc",
+   "st": 200
+  },
+  "zh/installs/mid-rise-scissor-lift-fluid-machines/index.html": {
+   "url": "/zh/installs/mid-rise-scissor-lift-fluid-machines/",
+   "sha256": "532b2b40459ce27f165ebc62ac987479e407f3f5096fa92aa237594af1fc2201",
+   "st": 200
+  },
+  "installs/ultra-thin-scissor-lift/index.html": {
+   "url": "/installs/ultra-thin-scissor-lift/",
+   "sha256": "82611b46487a63edf06ff0f56c2232092db8ede61c608cb88df6227ad385e0d2",
+   "st": 200
+  },
+  "ms/installs/ultra-thin-scissor-lift/index.html": {
+   "url": "/ms/installs/ultra-thin-scissor-lift/",
+   "sha256": "1540db85c0ae0e883821975715cff73f2fd503a5290d9292cdf2b21b313e421a",
+   "st": 200
+  },
+  "zh/installs/ultra-thin-scissor-lift/index.html": {
+   "url": "/zh/installs/ultra-thin-scissor-lift/",
+   "sha256": "1e50cc30966de12072a074ece697016f5f3de1c7cb34a079d517673eea164f36",
+   "st": 200
+  },
+  "installs/alignment-bay-tyre-machines/index.html": {
+   "url": "/installs/alignment-bay-tyre-machines/",
+   "sha256": "2ecff3d5bf2d8ba438b2ced4d72898b28bf20b83e809ae48205349d65316f778",
+   "st": 200
+  },
+  "ms/installs/alignment-bay-tyre-machines/index.html": {
+   "url": "/ms/installs/alignment-bay-tyre-machines/",
+   "sha256": "70466aa6e27157bdcba13405766f605c664dc111a0e73d08c07ae8478034a095",
+   "st": 200
+  },
+  "zh/installs/alignment-bay-tyre-machines/index.html": {
+   "url": "/zh/installs/alignment-bay-tyre-machines/",
+   "sha256": "5b67efc8a00dcbd67d63f4bf3e18e52bf27328ab8192138b9d239fd0e569f29b",
+   "st": 200
+  },
+  "installs/two-post-lift-new-shed/index.html": {
+   "url": "/installs/two-post-lift-new-shed/",
+   "sha256": "8efa374a2cb7ab639b8ffae5ef1f1c1dba34614809a1d8d69b6db4bc67d24793",
+   "st": 200
+  },
+  "ms/installs/two-post-lift-new-shed/index.html": {
+   "url": "/ms/installs/two-post-lift-new-shed/",
+   "sha256": "3d12cd963d803790f17ed8d639323822db82c18718ffa37b05bded7fc8fe2f76",
+   "st": 200
+  },
+  "zh/installs/two-post-lift-new-shed/index.html": {
+   "url": "/zh/installs/two-post-lift-new-shed/",
+   "sha256": "b68ace15286474d3c0edc20728cecfbffce27c22723f18d8b42a2c62dfd12d06",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles/",
+   "sha256": "0455ae32cdfe43563012a05035af8e775df694511ae097181fe4adebb1107820",
+   "st": 200
+  },
+  "ms/articles/index.html": {
+   "url": "/ms/articles/",
+   "sha256": "9b249f994a3ca4c4fc22cb5a30e109ce7b49d80cf3b9926a9e24d6914f45e993",
+   "st": 200
+  },
+  "zh/articles/index.html": {
+   "url": "/zh/articles/",
+   "sha256": "0851526c89b1647402b3f7c0139db09561e926dc9a323fdce9e3255908b4e7a0",
+   "st": 200
+  },
+  "articles/base-plate-vs-clear-floor-two-post-lift/index.html": {
+   "url": "/articles/base-plate-vs-clear-floor-two-post-lift/",
+   "sha256": "211cfc5f04a304dbb8638abd9743a1be7f1dbeaea10d7f2c37f814d0988fc610",
+   "st": 200
+  },
+  "ms/articles/base-plate-vs-clear-floor-two-post-lift/index.html": {
+   "url": "/ms/articles/base-plate-vs-clear-floor-two-post-lift/",
+   "sha256": "1bfed2e0fb4326838841390dc6f94c17b027c86d46665ad18cf5b6e84ea023b4",
+   "st": 200
+  },
+  "zh/articles/base-plate-vs-clear-floor-two-post-lift/index.html": {
+   "url": "/zh/articles/base-plate-vs-clear-floor-two-post-lift/",
+   "sha256": "77c050c32b728b875e962e092252446daa815a967a9bf7b0df9cc05dadf833ed",
+   "st": 200
+  },
+  "articles/ultra-thin-vs-mid-rise-scissor-lift/index.html": {
+   "url": "/articles/ultra-thin-vs-mid-rise-scissor-lift/",
+   "sha256": "6931841b345a6cc10a8f28bc6e36823a19c0e66bbca0f6b764ba98d77d5d34df",
+   "st": 200
+  },
+  "ms/articles/ultra-thin-vs-mid-rise-scissor-lift/index.html": {
+   "url": "/ms/articles/ultra-thin-vs-mid-rise-scissor-lift/",
+   "sha256": "6e3830b6bddf7d1a116386b6c7ef3888624f6303ddb16fe4c9eb66aa6691217c",
+   "st": 200
+  },
+  "zh/articles/ultra-thin-vs-mid-rise-scissor-lift/index.html": {
+   "url": "/zh/articles/ultra-thin-vs-mid-rise-scissor-lift/",
+   "sha256": "e27c20182e4ba2a7874c0935dfac7363713577296acf757d2176b3089c705f71",
+   "st": 200
+  },
+  "articles/screw-air-compressor-alarm-first-checks/index.html": {
+   "url": "/articles/screw-air-compressor-alarm-first-checks/",
+   "sha256": "1e8c8be8d548717f1d9612daaa848d9c3cf4a146a75e26e6de105a3e2073cd26",
+   "st": 200
+  },
+  "ms/articles/screw-air-compressor-alarm-first-checks/index.html": {
+   "url": "/ms/articles/screw-air-compressor-alarm-first-checks/",
+   "sha256": "19964a5ac0cb010320b216225bfcc7b248d403ec13fea20d0cb1fb8446b4f4fc",
+   "st": 200
+  },
+  "zh/articles/screw-air-compressor-alarm-first-checks/index.html": {
+   "url": "/zh/articles/screw-air-compressor-alarm-first-checks/",
+   "sha256": "8a6d10ef9737b3259490d1c55ffc8148e62bf168c38950926742ec33f405c58f",
+   "st": 200
+  },
+  "about/index.html": {
+   "url": "/about/",
+   "sha256": "528fbd19667878e10a4ceda3afabc265a53e4987801eb3dcfe228f6d9b0b7db4",
+   "st": 200
+  },
+  "ms/about/index.html": {
+   "url": "/ms/about/",
+   "sha256": "610196c248c763f939d41b52e5a205129af83d37b13a15a254eea87212c148a3",
+   "st": 200
+  },
+  "zh/about/index.html": {
+   "url": "/zh/about/",
+   "sha256": "9ce3b16db044cc30f7e3371dfdbf3ead41e2d5fb03d224037221357871b0ab22",
+   "st": 200
+  },
+  "contact/index.html": {
+   "url": "/contact/",
+   "sha256": "dbb9a5a294e03493b6773639d0f648b0ae678c5141cfc37541140b208df28ab3",
+   "st": 200
+  },
+  "ms/contact/index.html": {
+   "url": "/ms/contact/",
+   "sha256": "90b47414bdc98437d638add410838cc15e62d321b12f425b9669caa226d8a1ec",
+   "st": 200
+  },
+  "zh/contact/index.html": {
+   "url": "/zh/contact/",
+   "sha256": "c06154857e20bf4fc1cb06e38b9fdd896be15e45a5a5a4c573aaad0c44837e2f",
+   "st": 200
+  },
+  "faq/index.html": {
+   "url": "/faq/",
+   "sha256": "7358e4cfafceb4516ff3d6cfbc63b58218c2864a9a6a5b9aa5dd111812338026",
+   "st": 200
+  },
+  "ms/faq/index.html": {
+   "url": "/ms/faq/",
+   "sha256": "8c94a0c26022e620c1b97058a8f06ed86e2cd5cc9dca8db087d5933dedd0ac16",
+   "st": 200
+  },
+  "zh/faq/index.html": {
+   "url": "/zh/faq/",
+   "sha256": "5563e6cd7ca8fb4b95ed0e63c96aaa3c8056bdd913242b1db4bbfc00f4da5301",
+   "st": 200
+  },
+  "privacy/index.html": {
+   "url": "/privacy/",
+   "sha256": "10da67b85136bbca7158f09ce1d2767ce724aeb43216410d99a5ccf089058577",
+   "st": 200
+  },
+  "ms/privacy/index.html": {
+   "url": "/ms/privacy/",
+   "sha256": "beb833b2311f9d49b8ef2cbff6dc6c05b050396d552c75536ac177ac583b93fc",
+   "st": 200
+  },
+  "zh/privacy/index.html": {
+   "url": "/zh/privacy/",
+   "sha256": "06027dd16fb4bdec8c7b9649abe29d8a1aab9b4513e88e5246decce0a79cbdc6",
+   "st": 200
+  },
+  "search/index.html": {
+   "url": "/search/",
+   "sha256": "d3cfdda86a8c980636a3ce07aa2801f9d391a006ee5a04e63612e903dd7cba2e",
+   "st": 200
+  },
+  "ms/search/index.html": {
+   "url": "/ms/search/",
+   "sha256": "7302afd18d3ff91a43e787a9bc4e132b0f2f6917848a824a739c36ffc16f0bc5",
+   "st": 200
+  },
+  "zh/search/index.html": {
+   "url": "/zh/search/",
+   "sha256": "ebfe7d266ebc5c7773bfcfedf1d36c9a8ffa80425039c0a1104bff510b721847",
+   "st": 200
+  }
+ }
+}

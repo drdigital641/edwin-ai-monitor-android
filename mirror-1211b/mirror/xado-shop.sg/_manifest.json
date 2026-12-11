@@ -1,0 +1,260 @@
+{
+ "host": "xado-shop.sg",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "709109d66487a51dd44efa9f7b6e1bf9fa174bf69c5d85132e257e135eaadd5a",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "73fc2b6caf9244746b731a70a728365a770cc495020f84ac4e67fe781123b0b6",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "86967a620df7b61461c9c0468d1e443935d0ee1aa3993bd7d441381ff9abebfc",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "e607c7964d06b640a28f6658e20b8f1f64e6cb87bc8244079e80955d2d0043c4",
+   "st": 200
+  },
+  "how-xado-works.html": {
+   "url": "/how-xado-works.html",
+   "sha256": "9e517ee58fff44a22e85f58a086bb1059912bf39a41fd6dc11c6b49bc31cb0d4",
+   "st": 200
+  },
+  "singapore-coe-engine-protection.html": {
+   "url": "/singapore-coe-engine-protection.html",
+   "sha256": "dfd8e13cbd0630c548f0f1d500e97b279398748f0b24a1b7910c808c75722161",
+   "st": 200
+  },
+  "xado-products-guide.html": {
+   "url": "/xado-products-guide.html",
+   "sha256": "c3ba868706c97bb105011148c857c7f582b0c873c45d46665aca3e8c5b03c862",
+   "st": 200
+  },
+  "find-a-xado-workshop.html": {
+   "url": "/find-a-xado-workshop.html",
+   "sha256": "4aff9a8dea9b7c749b8720b6a69ef0dcc786bf1f83e7e03fdb44a289373441a3",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles/",
+   "sha256": "3f07687688cc10446ef87713d4e78b62865cb721c67bbf753573486415799174",
+   "st": 200
+  },
+  "articles/turbo-engine-care-singapore-heat.html": {
+   "url": "/articles/turbo-engine-care-singapore-heat.html",
+   "sha256": "eca12879a06fc3f6a50c8ff79be6967e7e5eb6544f948702c002025da05c4e65",
+   "st": 200
+  },
+  "articles/manual-gearbox-hard-to-shift-notchy-singapore.html": {
+   "url": "/articles/manual-gearbox-hard-to-shift-notchy-singapore.html",
+   "sha256": "00d3e677e6760e2b2ab21d4ca614435410b2b540fc4656ab78d2bf5b664866fe",
+   "st": 200
+  },
+  "articles/how-to-use-less-fuel-in-stop-start-traffic-singapore.html": {
+   "url": "/articles/how-to-use-less-fuel-in-stop-start-traffic-singapore.html",
+   "sha256": "e6195663d5cf141f78220cca1088e72bb42c62f8c00d6598253e336722b44a1f",
+   "st": 200
+  },
+  "articles/does-xado-replace-an-oil-change-singapore.html": {
+   "url": "/articles/does-xado-replace-an-oil-change-singapore.html",
+   "sha256": "9527e2b4eff4413676c14b773d117c868a699f93fe12aa4dafaf39101494dbf5",
+   "st": 200
+  },
+  "articles/engine-noise-high-mileage-singapore.html": {
+   "url": "/articles/engine-noise-high-mileage-singapore.html",
+   "sha256": "ba49a6194c6c1ac4ecb1c630925a2bdff3cccd8f5bce5db23ed0a4f813fd97ae",
+   "st": 200
+  },
+  "articles/power-steering-whine-older-car-singapore.html": {
+   "url": "/articles/power-steering-whine-older-car-singapore.html",
+   "sha256": "4688e16b86a054c6bbc45046e5bebc9dcf19c84b7efdc7bbe1734f2ddb237c7a",
+   "st": 200
+  },
+  "articles/gearbox-additive-automatic-transmission-singapore.html": {
+   "url": "/articles/gearbox-additive-automatic-transmission-singapore.html",
+   "sha256": "0e7dcc8004c42c27c61c630f31f7da2af52aefcf0b11a35014f486a31aa342a8",
+   "st": 200
+  },
+  "articles/engine-oil-additive-singapore-does-it-work.html": {
+   "url": "/articles/engine-oil-additive-singapore-does-it-work.html",
+   "sha256": "8696a77d161986ac25e878994dd0ee031e3aae6e4733cc07447c4ec645841a51",
+   "st": 200
+  },
+  "articles/stop-go-traffic-engine-wear-singapore.html": {
+   "url": "/articles/stop-go-traffic-engine-wear-singapore.html",
+   "sha256": "037dc4ddce6dbd7478ec331cc532f94ce14d2d0896c9edeec0e7b654c5903718",
+   "st": 200
+  },
+  "articles/older-car-burning-oil-coe-renewal-singapore.html": {
+   "url": "/articles/older-car-burning-oil-coe-renewal-singapore.html",
+   "sha256": "c3dc9c066cb8a21a896e9b47175a66d09227bb07dc571e31b1a1796c9bc13972",
+   "st": 200
+  },
+  "for-workshops/index.html": {
+   "url": "/for-workshops/",
+   "sha256": "7af4c9a8df16d45fdee7aa5d3e9755ce19ed122ab6477bf86022f8331d163292",
+   "st": 200
+  },
+  "about-xado.html": {
+   "url": "/about-xado.html",
+   "sha256": "88cf51e819eb6a2d0daa253f9a945f786eb01ca5a31924dd5774fea6bb59df8e",
+   "st": 200
+  },
+  "privacy.html": {
+   "url": "/privacy.html",
+   "sha256": "28823c628b91a7d65d421489f063d5ddad86f8890c6c0bf77f0ab29b749ae4aa",
+   "st": 200
+  },
+  "articles/gas-treatment.html": {
+   "url": "/articles/gas-treatment.html",
+   "sha256": "2e7c69190aacfb9220f2ad09d3949af1fdccfe0d2012d02937534d9929ef3882",
+   "st": 200
+  },
+  "articles/5w40-engine-oil-singapore-guide.html": {
+   "url": "/articles/5w40-engine-oil-singapore-guide.html",
+   "sha256": "7c650fbfb80c859a6d847b1b496634c6c7a18027b39aaa646f8fe67b8179990f",
+   "st": 200
+  },
+  "articles/what-is-xado-atomic-oil-explained.html": {
+   "url": "/articles/what-is-xado-atomic-oil-explained.html",
+   "sha256": "8f05cbf38aa3587a0be0ca95fd553c8dc5a6032f07a50666a99dc767273a0bef",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "f87ef58add10e715467117869a693327ba964e83a3bdf7224624fbe64b219349",
+   "st": 200
+  },
+  "xado-ang-mo-kio.html": {
+   "url": "/xado-ang-mo-kio.html",
+   "sha256": "d4acbfe2969ce1440deacaa49f65a75607c66428d33c260054a798f97b137938",
+   "st": 200
+  },
+  "xado-bedok.html": {
+   "url": "/xado-bedok.html",
+   "sha256": "5eb52f5a968efa6a513a9d7d0424b1d771e2e6b3b30cd3ef5ed2e009b0f48b1d",
+   "st": 200
+  },
+  "xado-bishan.html": {
+   "url": "/xado-bishan.html",
+   "sha256": "8820a0f8df5f4850d04f2adc8eb03581da458e8eab99ae4acb8ff86f73b06264",
+   "st": 200
+  },
+  "xado-bukit-batok.html": {
+   "url": "/xado-bukit-batok.html",
+   "sha256": "84ae585f83f3241854a49e5a655fb68251408fe3fb15ca83019c08becf67b457",
+   "st": 200
+  },
+  "xado-choa-chu-kang.html": {
+   "url": "/xado-choa-chu-kang.html",
+   "sha256": "d15847c8091e21b8b3c3c3823bf111bd03599cf8132ca98eb2f8ae48eb829458",
+   "st": 200
+  },
+  "xado-clementi.html": {
+   "url": "/xado-clementi.html",
+   "sha256": "fce0c6890304f188e8b0497262233b2b25d28b6ab5d4dc7bf57e889d7d270854",
+   "st": 200
+  },
+  "xado-hougang.html": {
+   "url": "/xado-hougang.html",
+   "sha256": "756d692991f851dbbd16a06d885f7a6798865b807dfe245b5d9d989564b1a476",
+   "st": 200
+  },
+  "xado-jurong-east.html": {
+   "url": "/xado-jurong-east.html",
+   "sha256": "ecc9d13b80fc0ba9319d9561a0e7641473159fbbedacff5c9a146d040d2c9b9d",
+   "st": 200
+  },
+  "xado-kaki-bukit.html": {
+   "url": "/xado-kaki-bukit.html",
+   "sha256": "2dc2f492d7393c28f84fc32b30c8d4d285d7225fa87ea5add50ae4dad3bf169a",
+   "st": 200
+  },
+  "xado-sembawang.html": {
+   "url": "/xado-sembawang.html",
+   "sha256": "5ccdeab8cf922e9db75bac7a461280acf2e25978f4b41bb9bd85f20cac9a2113",
+   "st": 200
+  },
+  "xado-sengkang.html": {
+   "url": "/xado-sengkang.html",
+   "sha256": "837dfdd37163922537f7577b52a7719a3ed7662b31816a918ab8b55575eca502",
+   "st": 200
+  },
+  "xado-tampines.html": {
+   "url": "/xado-tampines.html",
+   "sha256": "c701f397f2dc9a38d754b893e374cb46df40f133a557a94a9869777c6bdab996",
+   "st": 200
+  },
+  "xado-ubi.html": {
+   "url": "/xado-ubi.html",
+   "sha256": "f0f3fcbb50938be8608ae86e08ecf88b35ebd0b82edc086a6c04a92cdc1457a2",
+   "st": 200
+  },
+  "xado-woodlands.html": {
+   "url": "/xado-woodlands.html",
+   "sha256": "4ccb91b4f4e0afafcff75aed8140dff4d3df4c621289276c27785c85daba955d",
+   "st": 200
+  },
+  "xado-yishun.html": {
+   "url": "/xado-yishun.html",
+   "sha256": "7f7e800bee154307ccf542305737ff6ecd54c6b6aaf29227c1e8f86031dbe7da",
+   "st": 200
+  },
+  "articles/what-is-xado-brand-meaning-origin.html": {
+   "url": "/articles/what-is-xado-brand-meaning-origin.html",
+   "sha256": "834bbdbd5770ad29d94fcb6db6a0726004e0c69acce15ee8886d438b02c66516",
+   "st": 200
+  },
+  "articles/can-you-use-xado-on-a-new-car-singapore.html": {
+   "url": "/articles/can-you-use-xado-on-a-new-car-singapore.html",
+   "sha256": "115fb89214de26546b361fb28debade77e9e5445cfaefa6a99668c5ddf0bb679",
+   "st": 200
+  },
+  "articles/how-often-change-engine-oil-singapore-driving.html": {
+   "url": "/articles/how-often-change-engine-oil-singapore-driving.html",
+   "sha256": "ef7593ba2b26611db005a05524cebb6ffa6223baae08c1598223d4c4af15c7b5",
+   "st": 200
+  },
+  "quieter-engine-singapore.html": {
+   "url": "/quieter-engine-singapore.html",
+   "sha256": "d033762194f635ee387fbbf84db8039234c68c7a7d83667bda4238a6bedddac0",
+   "st": 200
+  },
+  "articles/where-to-buy-xado-singapore-official-store.html": {
+   "url": "/articles/where-to-buy-xado-singapore-official-store.html",
+   "sha256": "373c1551e349e91f4eef70ac5134dd0128cf2d9397302bf7c7f9f5a5a155983d",
+   "st": 200
+  },
+  "articles/xado-maximum-vs-twin-turbo-which-to-choose.html": {
+   "url": "/articles/xado-maximum-vs-twin-turbo-which-to-choose.html",
+   "sha256": "ba75ddbf767b6504bd8817bad32e0fdb79cc455e0590632b874b97b678947410",
+   "st": 200
+  },
+  "articles/what-is-ceramic-metal-cermet-layer-in-engine.html": {
+   "url": "/articles/what-is-ceramic-metal-cermet-layer-in-engine.html",
+   "sha256": "413a2a04e9a13feddf036c9da49c4d0e42421552aabb3dfcd72a7ceb5498865a",
+   "st": 200
+  },
+  "articles/what-causes-low-engine-compression-older-car.html": {
+   "url": "/articles/what-causes-low-engine-compression-older-car.html",
+   "sha256": "cb808d27b90885c8a74ea43e1f0381f73a48b8b46a8d5dfacdbeac6a85843a0d",
+   "st": 200
+  },
+  "articles/signs-your-engine-is-wearing-out-singapore.html": {
+   "url": "/articles/signs-your-engine-is-wearing-out-singapore.html",
+   "sha256": "39ee87abaa7dc435eb3286903c317e0b19c54915b75830b454640681935d14c4",
+   "st": 200
+  },
+  "articles/my-workshop-does-not-offer-xado-what-to-do.html": {
+   "url": "/articles/my-workshop-does-not-offer-xado-what-to-do.html",
+   "sha256": "e3f3b26a12171f436a8a8cc5e1e637b9eff6725120509c777cad1d397b3fb10e",
+   "st": 200
+  }
+ }
+}

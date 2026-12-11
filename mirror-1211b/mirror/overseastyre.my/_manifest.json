@@ -1,0 +1,515 @@
+{
+ "host": "overseastyre.my",
+ "files": {
+  "sitemap.xml": {
+   "url": "/sitemap.xml",
+   "sha256": "e9353f708bf8f5ca42c92c0b1b35d4f744ca97e4dea49c0dcb0009d652d789e7",
+   "st": 200
+  },
+  "llms.txt": {
+   "url": "/llms.txt",
+   "sha256": "033ff4642e59916abdac79d224af663b260067b9243897fc86d76ceb1c56f118",
+   "st": 200
+  },
+  "robots.txt": {
+   "url": "/robots.txt",
+   "sha256": "287c38dc0670dce8f85b9302a087c073978ab7ede399e1326d4ff233c764543b",
+   "st": 200
+  },
+  "index.html": {
+   "url": "/",
+   "sha256": "2aa8f5f7fd8ed03fce86566a4081db4068c982afb5b8e849b6b10c17a944ff02",
+   "st": 200
+  },
+  "services/index.html": {
+   "url": "/services/",
+   "sha256": "a856ae0a1b9de423218bbc42bc71c52af5bfe400b4d2caddb6a3e096bc4a5d5c",
+   "st": 200
+  },
+  "services/tyres/index.html": {
+   "url": "/services/tyres/",
+   "sha256": "f72f3f68f47e1f42b8dc16b09b6cd9116ae6cff38290bb4056a5c102ada51de9",
+   "st": 200
+  },
+  "services/wheel-alignment/index.html": {
+   "url": "/services/wheel-alignment/",
+   "sha256": "de265155dae086143cbb201b859211128b7367f37af9d4f104f4acb8ba68b67a",
+   "st": 200
+  },
+  "services/car-servicing/index.html": {
+   "url": "/services/car-servicing/",
+   "sha256": "eb616f243236d7a2299b742e030dc7cadd75de40376b1f43894500273db22b65",
+   "st": 200
+  },
+  "services/brakes-suspension/index.html": {
+   "url": "/services/brakes-suspension/",
+   "sha256": "f8fda14ab8626a13b9d3ce6a08619de9847a672e30f0bb69e9e582767978669b",
+   "st": 200
+  },
+  "services/battery-aircond/index.html": {
+   "url": "/services/battery-aircond/",
+   "sha256": "d21b53ae1b7c358168a56e6d3afc988488b66c7b0d9e8ccf10913befa1b96a4c",
+   "st": 200
+  },
+  "services/diagnostics/index.html": {
+   "url": "/services/diagnostics/",
+   "sha256": "9cc3e970e4aae7c14a747ebabdbe8aba60be3752ffd1379df6cdba500a47dc6f",
+   "st": 200
+  },
+  "services/sport-rims/index.html": {
+   "url": "/services/sport-rims/",
+   "sha256": "3fe48b64dcfa63e8353dfc0fffbdbcffc0e6e3c0afd1d591eab2adda767ce41a",
+   "st": 200
+  },
+  "about/index.html": {
+   "url": "/about/",
+   "sha256": "eea7da13c7a4e07058a0e2a052d8c5ea73061070c637fe5006711612145b4e5b",
+   "st": 200
+  },
+  "contact/index.html": {
+   "url": "/contact/",
+   "sha256": "fcc7c2062afa866a1067f592976cb0a5c2de794330dd6290ad5809e518aed287",
+   "st": 200
+  },
+  "articles/index.html": {
+   "url": "/articles/",
+   "sha256": "46736fdf89ef639bdb14b99b51f1c02ea81fee0bcecbf61c231bb8ddbaf8084c",
+   "st": 200
+  },
+  "privacy/index.html": {
+   "url": "/privacy/",
+   "sha256": "80c6c76d10a24cd304c2e758580f2af1c03319496387393904e3c03709e12a24",
+   "st": 200
+  },
+  "ms/index.html": {
+   "url": "/ms/",
+   "sha256": "f4b0f9bcc5d285894d8a5cd0d5f1cfc1440b015e8a4875f7530c0578c695f619",
+   "st": 200
+  },
+  "ms/services/index.html": {
+   "url": "/ms/services/",
+   "sha256": "b979fe848ee523eeaffba24faa5fef2c41f99592f1b53d96419cfe87ad5efe06",
+   "st": 200
+  },
+  "ms/services/tyres/index.html": {
+   "url": "/ms/services/tyres/",
+   "sha256": "002dccb319598f2ad1a9bbdc0b680892777954ef9e3cd20b3989acbf5e4f789f",
+   "st": 200
+  },
+  "ms/services/wheel-alignment/index.html": {
+   "url": "/ms/services/wheel-alignment/",
+   "sha256": "1c63603f09c9ac88656b27d6f40d5d2ff5c8d1c69584c698bb700cf5ca79a186",
+   "st": 200
+  },
+  "ms/services/car-servicing/index.html": {
+   "url": "/ms/services/car-servicing/",
+   "sha256": "869edefe9ee130c3fa82a968a4b6d144a8173611c552f1d696e6456291318cb9",
+   "st": 200
+  },
+  "ms/services/brakes-suspension/index.html": {
+   "url": "/ms/services/brakes-suspension/",
+   "sha256": "374974c602fafee00138a28f5d55160840e57f2a7cb236a6765da224c01f804a",
+   "st": 200
+  },
+  "ms/services/battery-aircond/index.html": {
+   "url": "/ms/services/battery-aircond/",
+   "sha256": "e571b547a8012636eef855a2cc748f363d84f22739be4c4c42d92fb570e4a0ce",
+   "st": 200
+  },
+  "ms/services/diagnostics/index.html": {
+   "url": "/ms/services/diagnostics/",
+   "sha256": "43cd4258135298f2fab7f491f70df80652f19a8be4d1d556113afcf8906dba33",
+   "st": 200
+  },
+  "ms/about/index.html": {
+   "url": "/ms/about/",
+   "sha256": "33234c365fdeacca593dd6fdc125ae5b9ff7a11417f7d33d59172a1d84e4bb8d",
+   "st": 200
+  },
+  "ms/contact/index.html": {
+   "url": "/ms/contact/",
+   "sha256": "89076a77b0d4062854b6d99a65ab2e052cbb5a7cb0f58dd93105ecbad8b8a2e3",
+   "st": 200
+  },
+  "ms/articles/index.html": {
+   "url": "/ms/articles/",
+   "sha256": "f47ef241597c14df27b0d54fbbb9f1fa798b6233e052fa561a370040c5613865",
+   "st": 200
+  },
+  "ms/privacy/index.html": {
+   "url": "/ms/privacy/",
+   "sha256": "38c68daf36fefd1750ba79460e628edb016c84526de7df4a363a36064ace206f",
+   "st": 200
+  },
+  "zh/index.html": {
+   "url": "/zh/",
+   "sha256": "e9327f370aad32fe965e4d2311e3a29216204c9d219fad298df8f8778fc432d5",
+   "st": 200
+  },
+  "zh/services/index.html": {
+   "url": "/zh/services/",
+   "sha256": "567c652f83ebc4b760b302248f020e46609379a6a51272b73b2eca8fb690dc96",
+   "st": 200
+  },
+  "zh/services/tyres/index.html": {
+   "url": "/zh/services/tyres/",
+   "sha256": "66a98b937724003c244b11609b30094da32f3b6fab6773e7b99465b2af3a05dd",
+   "st": 200
+  },
+  "zh/services/wheel-alignment/index.html": {
+   "url": "/zh/services/wheel-alignment/",
+   "sha256": "eff45c58ad6e8455bdc814eaedbf4fe780f4b258d04cd2e5785eccc044e7af59",
+   "st": 200
+  },
+  "zh/services/car-servicing/index.html": {
+   "url": "/zh/services/car-servicing/",
+   "sha256": "2065dbc6e51aae561962aff7709c70ddc61192fc220f6cbbd9315ae52a11ac23",
+   "st": 200
+  },
+  "zh/services/brakes-suspension/index.html": {
+   "url": "/zh/services/brakes-suspension/",
+   "sha256": "cf7bca813b174f1e3f2fbb56428f573fda04e162e259047bd8a988a1ea7d5adf",
+   "st": 200
+  },
+  "zh/services/battery-aircond/index.html": {
+   "url": "/zh/services/battery-aircond/",
+   "sha256": "23e4804b519858ecbda99b6f68adda595131f9e334e56e30b0b028b57839d4a4",
+   "st": 200
+  },
+  "zh/services/diagnostics/index.html": {
+   "url": "/zh/services/diagnostics/",
+   "sha256": "9b57c407bfc4d7971cc0478e3142ab152aa12f1d6bdb0634606a7e4a4aad33b1",
+   "st": 200
+  },
+  "zh/about/index.html": {
+   "url": "/zh/about/",
+   "sha256": "b8705aa5609406365446a25ab405376ee26f0b45a26db3f484bd44df545f7f46",
+   "st": 200
+  },
+  "zh/contact/index.html": {
+   "url": "/zh/contact/",
+   "sha256": "8a4234977dd320d6270dd490459d31d33727bf06c2651c6e697851ab0b07fb35",
+   "st": 200
+  },
+  "zh/articles/index.html": {
+   "url": "/zh/articles/",
+   "sha256": "3fdbc7c11e36898a75446291dc95db1da0dc347450ef2792df0d62780b2081bd",
+   "st": 200
+  },
+  "zh/privacy/index.html": {
+   "url": "/zh/privacy/",
+   "sha256": "054954451f531420998087d80dc62ef0a86b68f000eb4b732f07c7a21011b0b1",
+   "st": 200
+  },
+  "areas/index.html": {
+   "url": "/areas/",
+   "sha256": "f4a87fd72cf70e460d45c59c25710ca34a9abf82ab9188e38f586f03b0a4de4c",
+   "st": 200
+  },
+  "tyre-shop-bukit-indah/index.html": {
+   "url": "/tyre-shop-bukit-indah/",
+   "sha256": "0922425c11a8dab001bfddf86a6e4c6857c97450075eec76d8b7d999699e9d3b",
+   "st": 200
+  },
+  "tyre-shop-danga-bay/index.html": {
+   "url": "/tyre-shop-danga-bay/",
+   "sha256": "d97cd24f10fad0a8986e030df8381e8cd0604f5ff632d3545660dfbb8791db18",
+   "st": 200
+  },
+  "tyre-shop-gelang-patah/index.html": {
+   "url": "/tyre-shop-gelang-patah/",
+   "sha256": "809bd174b794e0dbad90e5e025a4ce560e91dd76bcf91e6003903bfcfbc0bda2",
+   "st": 200
+  },
+  "tyre-shop-horizon-hills/index.html": {
+   "url": "/tyre-shop-horizon-hills/",
+   "sha256": "03b7be4629acae91679af9c9489e7b40ceca3b0752f5ba6c0fbc8f55f3fd8d48",
+   "st": 200
+  },
+  "tyre-shop-johor-bahru-city-centre/index.html": {
+   "url": "/tyre-shop-johor-bahru-city-centre/",
+   "sha256": "6ef7039305c0fb2f9ddc05f09fcc2d42a0477911aca6a5b8e0f6ed66e2258062",
+   "st": 200
+  },
+  "tyre-shop-kempas/index.html": {
+   "url": "/tyre-shop-kempas/",
+   "sha256": "19f9716ab4228da01ef2a1ab7a44ac5645c0be84fb7b66df750e1ce257d39584",
+   "st": 200
+  },
+  "tyre-shop-larkin/index.html": {
+   "url": "/tyre-shop-larkin/",
+   "sha256": "ec80fff0b96a78f54363c89f3b1a1e1a4945bfcefc39816a439e2103700343dc",
+   "st": 200
+  },
+  "tyre-shop-mutiara-rini/index.html": {
+   "url": "/tyre-shop-mutiara-rini/",
+   "sha256": "7ec867fa0d99367915643fc1c405cdd44ee13c8dc2cf510ccf35ad1d8317fb9f",
+   "st": 200
+  },
+  "tyre-shop-nusajaya-iskandar-puteri/index.html": {
+   "url": "/tyre-shop-nusajaya-iskandar-puteri/",
+   "sha256": "37d5237022a4971f5a2ef1949d894d0c8db78eb596f3424e0fe748e6f080a78f",
+   "st": 200
+  },
+  "tyre-shop-pontian-side-pulai/index.html": {
+   "url": "/tyre-shop-pontian-side-pulai/",
+   "sha256": "74cabf22b42efe82811da1ea156b9a26520d5d8db030e63a55ba4ad8609257ce",
+   "st": 200
+  },
+  "tyre-shop-skudai/index.html": {
+   "url": "/tyre-shop-skudai/",
+   "sha256": "fe5b29b3259d7dcc158555672d3f672400c7b52e869b8b21a6ba4d3bc6aee561",
+   "st": 200
+  },
+  "tyre-shop-taman-perling/index.html": {
+   "url": "/tyre-shop-taman-perling/",
+   "sha256": "d683d7b2991ea4f2afacaf5ae25509ba8b005395444d9c2cef592b4e7d4bc8ad",
+   "st": 200
+  },
+  "tyre-shop-taman-sutera-utama/index.html": {
+   "url": "/tyre-shop-taman-sutera-utama/",
+   "sha256": "886c988b6a90fe1b0509a1644212361af29347615546c840386265247a2f7945",
+   "st": 200
+  },
+  "tyre-shop-taman-universiti/index.html": {
+   "url": "/tyre-shop-taman-universiti/",
+   "sha256": "521ddf63eaddef5fd80967a5605f4ce0c9118f73de2a9786f0792fd6a7a96375",
+   "st": 200
+  },
+  "tyre-shop-tampoi/index.html": {
+   "url": "/tyre-shop-tampoi/",
+   "sha256": "9459fec59cf308a2cfa849b14b499f2afeadcf2c89bf209b4300da379cd7bd8b",
+   "st": 200
+  },
+  "ms/areas/index.html": {
+   "url": "/ms/areas/",
+   "sha256": "71e258dc45f861460069970741e34708053a541d04f8bb63c9582bd83f8315a6",
+   "st": 200
+  },
+  "ms/services/sport-rims/index.html": {
+   "url": "/ms/services/sport-rims/",
+   "sha256": "68d18ed4eae7cbd56c294c96982400e823b7e45f86c06eb422505a62a2361b01",
+   "st": 200
+  },
+  "ms/tyre-shop-bukit-indah/index.html": {
+   "url": "/ms/tyre-shop-bukit-indah/",
+   "sha256": "22ae2ad802f73e712e5aaac769785135f7aceb3c581c449d72a72b8db86ea4fa",
+   "st": 200
+  },
+  "ms/tyre-shop-danga-bay/index.html": {
+   "url": "/ms/tyre-shop-danga-bay/",
+   "sha256": "80c21b49fc769c3ce5d70e10d0bf4e864649d44b3f9cd4a4704aac05efda0d70",
+   "st": 200
+  },
+  "ms/tyre-shop-gelang-patah/index.html": {
+   "url": "/ms/tyre-shop-gelang-patah/",
+   "sha256": "4d92cc1938de743b607e8e847534a6fcb94937216e39456dca2b5e5b7acc633e",
+   "st": 200
+  },
+  "ms/tyre-shop-horizon-hills/index.html": {
+   "url": "/ms/tyre-shop-horizon-hills/",
+   "sha256": "570340d445f335b6a23908d699fd243b8843326e6371abf63befd76499a19044",
+   "st": 200
+  },
+  "ms/tyre-shop-johor-bahru-city-centre/index.html": {
+   "url": "/ms/tyre-shop-johor-bahru-city-centre/",
+   "sha256": "99cb14b7311f654e4f1533473c32c7317d3778408e01b3672765c2d4b0182da5",
+   "st": 200
+  },
+  "ms/tyre-shop-kempas/index.html": {
+   "url": "/ms/tyre-shop-kempas/",
+   "sha256": "e32da458287b8ba392223ca2ac76ef3d511d9f77a8221000c3fec3033681c05c",
+   "st": 200
+  },
+  "ms/tyre-shop-larkin/index.html": {
+   "url": "/ms/tyre-shop-larkin/",
+   "sha256": "d48fc7330d60a36ef78bc167ae4b87c70a539ba61da1645314915817a4d629c0",
+   "st": 200
+  },
+  "ms/tyre-shop-mutiara-rini/index.html": {
+   "url": "/ms/tyre-shop-mutiara-rini/",
+   "sha256": "f9fc0156c226b2c04c83121a6650cddb99784d8c873a399fc9039136ad488940",
+   "st": 200
+  },
+  "ms/tyre-shop-nusajaya-iskandar-puteri/index.html": {
+   "url": "/ms/tyre-shop-nusajaya-iskandar-puteri/",
+   "sha256": "8c1fe997bc127d7c9ccec042321c21a382a557cdc125b08f49d9ae3a26d56388",
+   "st": 200
+  },
+  "ms/tyre-shop-pontian-side-pulai/index.html": {
+   "url": "/ms/tyre-shop-pontian-side-pulai/",
+   "sha256": "09e4c9fc399a12d8ea56133d89725d5efd7e3ae68f1ab28303289cb1b235e80d",
+   "st": 200
+  },
+  "ms/tyre-shop-skudai/index.html": {
+   "url": "/ms/tyre-shop-skudai/",
+   "sha256": "ed19b4d30823bd74035c77f8ead9066ad3c66659cce47ed6f1c5012b93f3fca2",
+   "st": 200
+  },
+  "ms/tyre-shop-taman-perling/index.html": {
+   "url": "/ms/tyre-shop-taman-perling/",
+   "sha256": "4e493c4744deafc6b258695837aa922e1e56c3c6d70e58220990459b1a86d4d4",
+   "st": 200
+  },
+  "ms/tyre-shop-taman-sutera-utama/index.html": {
+   "url": "/ms/tyre-shop-taman-sutera-utama/",
+   "sha256": "e0e472d42cfb9c217e32d5485d79ac6fe9e39ad4dd1604259e1be6deff062e17",
+   "st": 200
+  },
+  "ms/tyre-shop-taman-universiti/index.html": {
+   "url": "/ms/tyre-shop-taman-universiti/",
+   "sha256": "4974e04116517c0ccfaa2ebc6452611b5ec81ed3f13fe9199ab7437164afddf8",
+   "st": 200
+  },
+  "ms/tyre-shop-tampoi/index.html": {
+   "url": "/ms/tyre-shop-tampoi/",
+   "sha256": "fd24de9b6890e7ee8d1bdb4c73e38b35b63d486fb6797a541e097fa3dd4ac068",
+   "st": 200
+  },
+  "zh/areas/index.html": {
+   "url": "/zh/areas/",
+   "sha256": "780bebef6961bedcabcd25bea8fc08eca92c43732844f600cb3c52b746e50bc4",
+   "st": 200
+  },
+  "zh/services/sport-rims/index.html": {
+   "url": "/zh/services/sport-rims/",
+   "sha256": "96f4e01bf948325119219f1cbf86f15319210a87e4f8c81fe2b5013cdaf81222",
+   "st": 200
+  },
+  "zh/tyre-shop-bukit-indah/index.html": {
+   "url": "/zh/tyre-shop-bukit-indah/",
+   "sha256": "445d82651cee957de9fb74023e32466cafe57ebf8ffc6325d893e7825238a1a2",
+   "st": 200
+  },
+  "zh/tyre-shop-danga-bay/index.html": {
+   "url": "/zh/tyre-shop-danga-bay/",
+   "sha256": "decd8fc4273bf3970ee83b45bf17f3abc2a1a3d24006d4e39f5ceb853ae05146",
+   "st": 200
+  },
+  "zh/tyre-shop-gelang-patah/index.html": {
+   "url": "/zh/tyre-shop-gelang-patah/",
+   "sha256": "d8882461ff5c8ad967ca16daa40482238466b60c9f3c37f6f08b35cad27882cc",
+   "st": 200
+  },
+  "zh/tyre-shop-horizon-hills/index.html": {
+   "url": "/zh/tyre-shop-horizon-hills/",
+   "sha256": "dd24b5d78108bdf4a674c1bf629a34db952d6bb37391c44369a1ee62e657b5fd",
+   "st": 200
+  },
+  "zh/tyre-shop-johor-bahru-city-centre/index.html": {
+   "url": "/zh/tyre-shop-johor-bahru-city-centre/",
+   "sha256": "d1d19bdd4f57fcce5d0e24ee9d364df8a172f7fa6d8e0abde67387c87f2ce4e6",
+   "st": 200
+  },
+  "zh/tyre-shop-kempas/index.html": {
+   "url": "/zh/tyre-shop-kempas/",
+   "sha256": "047b7215149907d88bb3ef86d207bf1b3ca379f1c6830d3b07f7a42584692500",
+   "st": 200
+  },
+  "zh/tyre-shop-larkin/index.html": {
+   "url": "/zh/tyre-shop-larkin/",
+   "sha256": "748736eeee15dc73cdee2f3c70ce141f49646a276cf900cc56ea619613cdc99f",
+   "st": 200
+  },
+  "zh/tyre-shop-mutiara-rini/index.html": {
+   "url": "/zh/tyre-shop-mutiara-rini/",
+   "sha256": "ec378cc382f1730c637f752c7b931787f03f0c7e23cf84452e42ac7256afaa2c",
+   "st": 200
+  },
+  "zh/tyre-shop-nusajaya-iskandar-puteri/index.html": {
+   "url": "/zh/tyre-shop-nusajaya-iskandar-puteri/",
+   "sha256": "5301786c6fb0cd86e381d9512747a447dda139231985183274709fa13479e31c",
+   "st": 200
+  },
+  "zh/tyre-shop-pontian-side-pulai/index.html": {
+   "url": "/zh/tyre-shop-pontian-side-pulai/",
+   "sha256": "e080340126758ea315646de011cebcb3394fb9543273f70e6dd2d1cf6d83fe4f",
+   "st": 200
+  },
+  "zh/tyre-shop-skudai/index.html": {
+   "url": "/zh/tyre-shop-skudai/",
+   "sha256": "b33bdc1b202bd90690ba2c743e19f69c4a20f184da256af66187c21a81d13bfd",
+   "st": 200
+  },
+  "zh/tyre-shop-taman-perling/index.html": {
+   "url": "/zh/tyre-shop-taman-perling/",
+   "sha256": "c0cb667acefe9cda79c5f6423a93cd326acc11a70cdbdff9402a55322ce38a8b",
+   "st": 200
+  },
+  "zh/tyre-shop-taman-sutera-utama/index.html": {
+   "url": "/zh/tyre-shop-taman-sutera-utama/",
+   "sha256": "9c04e3f8841e7c25f2a3e219db9728bb9722dba133e58ef4f14e58b064ae3ee2",
+   "st": 200
+  },
+  "zh/tyre-shop-taman-universiti/index.html": {
+   "url": "/zh/tyre-shop-taman-universiti/",
+   "sha256": "5bdd3b3f9f8d8b042a80e53d23d7dd09ba26dfc1fd53718413251bb8e2a48d91",
+   "st": 200
+  },
+  "zh/tyre-shop-tampoi/index.html": {
+   "url": "/zh/tyre-shop-tampoi/",
+   "sha256": "f1df968db158338855e79c79863639bd3d8fa2555669944052f27084ce05359c",
+   "st": 200
+  },
+  "articles/michelin-tyre-fitting-bukit-indah/index.html": {
+   "url": "/articles/michelin-tyre-fitting-bukit-indah/",
+   "sha256": "3600091e2569c7423d8e25fd5a9b23b83cb0cd3cff85cfc570635050876a3ce5",
+   "st": 200
+  },
+  "articles/tyre-puncture-repair-bukit-indah/index.html": {
+   "url": "/articles/tyre-puncture-repair-bukit-indah/",
+   "sha256": "5a89d099c105a10c839596c0238f7047899a4eaa7c768c4abd6c61363e4ebfd4",
+   "st": 200
+  },
+  "ms/articles/michelin-tyre-fitting-bukit-indah/index.html": {
+   "url": "/ms/articles/michelin-tyre-fitting-bukit-indah/",
+   "sha256": "b42164e8a9947501043f460489930a766b496b71ba8a4988b343bafb6115d595",
+   "st": 200
+  },
+  "zh/articles/michelin-tyre-fitting-bukit-indah/index.html": {
+   "url": "/zh/articles/michelin-tyre-fitting-bukit-indah/",
+   "sha256": "d7390e70c20f73e72e7d09ac0190dc7315acc6f02e6a3f60fe44cfd4b95c3e97",
+   "st": 200
+  },
+  "ms/articles/tyre-puncture-repair-bukit-indah/index.html": {
+   "url": "/ms/articles/tyre-puncture-repair-bukit-indah/",
+   "sha256": "a0651f9c7414fb8e0e2ae97c240ba09877c36f40e171b14a48e07d62c22adaed",
+   "st": 200
+  },
+  "zh/articles/tyre-puncture-repair-bukit-indah/index.html": {
+   "url": "/zh/articles/tyre-puncture-repair-bukit-indah/",
+   "sha256": "0ddb482567087f74069997edf005fec5078887b2c40c1754899ebadec84e01d3",
+   "st": 200
+  },
+  "articles/wheel-alignment-bukit-indah-johor-bahru/index.html": {
+   "url": "/articles/wheel-alignment-bukit-indah-johor-bahru/",
+   "sha256": "9b9f03350de3e0227ad53e844a34e7cdf294e615a20b2b0df78db68f439ad72a",
+   "st": 200
+  },
+  "articles/car-servicing-skudai-near-bukit-indah/index.html": {
+   "url": "/articles/car-servicing-skudai-near-bukit-indah/",
+   "sha256": "01db6e8ca4471874015fd00e28c7eacdb0dafea7c28c3ccddede615677e66ae7",
+   "st": 200
+  },
+  "articles/brakes-suspension-service-bukit-indah/index.html": {
+   "url": "/articles/brakes-suspension-service-bukit-indah/",
+   "sha256": "78e81a09c8eca840b06a5c289b8fef350e0e2510981049a3cce031a24c32894b",
+   "st": 200
+  },
+  "articles/car-battery-replacement-horizon-hills/index.html": {
+   "url": "/articles/car-battery-replacement-horizon-hills/",
+   "sha256": "5be3e3af2f258d17c2080ff208e729a92200d7f9a4baf51bb7461bb9811ed4f4",
+   "st": 200
+  },
+  "articles/car-aircond-service-nusa-bestari/index.html": {
+   "url": "/articles/car-aircond-service-nusa-bestari/",
+   "sha256": "1342b0a46c51631ab9ee5e4715b056bd97df3ae5de869000604c26e395c4c65e",
+   "st": 200
+  },
+  "articles/sport-rims-and-fitting-bukit-indah/index.html": {
+   "url": "/articles/sport-rims-and-fitting-bukit-indah/",
+   "sha256": "d84e9305281e0bbbae78880d97acb695632b0c8a44a727d9ae42c62b1b9da78f",
+   "st": 200
+  }
+ }
+}
