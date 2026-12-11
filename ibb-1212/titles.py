@@ -12,6 +12,7 @@ U=["https://www.sggarage.com/articles/car-aircon-servicing-cost-singapore.html",
 "https://mykar.my/articles/what-is-a-3s-car-centre/",
 "https://sgcarworkshop.sg/workshops/wei-s-alignment-specialist/",
 "https://xado-shop.sg/articles/gas-treatment.html"]
+import os; os.makedirs("ibb-1212/out",exist_ok=True)
 out={}
 for u in U:
     time.sleep(1)
