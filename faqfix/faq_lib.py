@@ -28,6 +28,16 @@ def visible_qa(page):
         ans = paras[0]
         if ans.endswith(':') and len(paras) > 1: ans = ans + ' ' + '; '.join(paras[1:6])
         out.append((q, ans[:1200]))
+    if len(out) < 2:  # explicit FAQ markup: .faq-q question (with or without '?') followed by its .faq-a answer
+        fq = list(re.finditer(r'<(\w+)[^>]*class="[^"]*faq-q[^"]*"[^>]*>(.*?)</\1>', body, re.S | re.I))
+        alt = []
+        for i, m in enumerate(fq):
+            end = fq[i + 1].start() if i + 1 < len(fq) else len(body)
+            seg = body[m.end():end]
+            am = re.search(r'<(\w+)[^>]*class="[^"]*faq-a[^"]*"[^>]*>(.*?)</\1>', seg, re.S | re.I) or re.search(r'<(p|dd|div)\b[^>]*>(.*?)</\1>', seg, re.S | re.I)
+            q = text(m.group(2)); a = text(am.group(2)) if am else ''
+            if q and a: alt.append((q if q.endswith('?') else q + '?', a[:1200]))
+        if len(alt) >= 2: out = alt
     return out
 
 def ld_blocks(page):
@@ -53,7 +63,7 @@ def check(page):
             if isinstance(ents, dict): ents = [ents]
             for e in ents:
                 q = norm(e.get('name', '')); a = norm((e.get('acceptedAnswer') or {}).get('text', ''))
-                if q not in vq and q not in alltext: probs.append(('question_not_visible', e.get('name', '')[:80])); continue
+                if q not in vq and q.rstrip(' ?') not in alltext: probs.append(('question_not_visible', e.get('name', '')[:80])); continue
                 under = norm(vq.get(q, ''))
                 if q in vq and a[:60] and a[:60] not in under and under[:60] not in a:
                     probs.append(('answer_not_under_question', e.get('name', '')[:80]))
