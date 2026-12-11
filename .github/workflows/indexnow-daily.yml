@@ -20,6 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Send
+        timeout-minutes: 50
         run: |
           S="${{ github.event.inputs.since }}"
           [ -z "$S" ] && [ -f indexnow-daily/run-now.txt ] && [ "${{ github.event_name }}" = push ] && S=$(head -1 indexnow-daily/run-now.txt)

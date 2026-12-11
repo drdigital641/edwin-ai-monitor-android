@@ -21,11 +21,14 @@ def get(u, t=25):
 def locs(x):
     return re.findall(r'<loc>\s*([^<\s]+)\s*</loc>(?:\s*<lastmod>\s*([^<\s]+)\s*</lastmod>)?', x)
 
+DD = 'dd3367dc2b806a38b2ddffdbd6605225'  # AutoSEO standard key (most .my preview-folder sites)
 def find_key(host, keys, hint):
-    for k in ([hint] if hint else []) + [k for k in keys if k != hint]:
+    first = [k for k in (hint, DD) if k]
+    for i, k in enumerate(first + [k for k in keys if k not in first]):
         try:
-            if get(f'https://{host}/{k}.txt', 10).strip() == k: return k
+            if get(f'https://{host}/{k}.txt', 6).strip() == k: return k
         except Exception: pass
+        if i >= 1 and i % 10 == 0 and not first: pass
     return None
 
 def main():
@@ -42,6 +45,7 @@ def main():
     os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
     stp = os.path.join(HERE, 'out', 'status.json')
     status = json.load(open(stp)) if os.path.exists(stp) else {}
+    hints = json.load(open(os.path.join(HERE, 'hosts.json')))
     today = sgt.strftime('%Y-%m-%d'); run = []
     for n, host in enumerate(hosts):
         st = status.setdefault(host, {})
@@ -55,7 +59,7 @@ def main():
             bare = host.replace('www.', '')
             urls = [u for u, lm in es if lm and lm[:10] >= since and bare in u]
             urls = list(dict.fromkeys([home, home + 'sitemap.xml'] + urls))[:10000]
-            key = find_key(host, keys, st.get('key'))
+            key = find_key(host, keys, st.get('key') or hints.get(host) or hints.get(host.replace('www.', '')))
             if not key: rec.update(result='no_key'); run.append(rec); st['last_result'] = 'no_key'; continue
             st['key'] = key; rec['urls'] = len(urls)
             if dry: rec['result'] = 'dry'; run.append(rec); continue
@@ -71,6 +75,7 @@ def main():
         if rec['result'] == 'ok': st['last_ok'] = today; st['fail_days'] = 0
         elif rec['result'] in ('fail', 'error'): st['fail_days'] = st.get('fail_days', 0) + 1
         run.append(rec); print(json.dumps(rec), flush=True)
+        json.dump(status, open(stp, 'w'), indent=1, sort_keys=True)
     json.dump(status, open(stp, 'w'), indent=1, sort_keys=True)
     json.dump({'date': today, 'since': since, 'hosts': run}, open(os.path.join(HERE, 'out', f'run-{today}.json'), 'w'), indent=1)
     sent = [r for r in run if r.get('result') in ('ok', 'fail')]
