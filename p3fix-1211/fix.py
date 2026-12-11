@@ -4,7 +4,8 @@
 import hashlib, json, os, re, sys, time, html as H, urllib.request
 from urllib.parse import urlparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from faq_lib import check, ld_blocks, faq_nodes
+from faq_lib import check, ld_blocks, faq_nodes, visible_qa, rebuild
+import shutil
 D = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(D, 'out')
 UA = 'Mozilla/5.0 (compatible; PageOneSiteCheck/1.0)'
 def get(u):
@@ -48,6 +49,7 @@ def run(job):
     sm = get(f'https://{host}/sitemap.xml').decode('utf-8', 'replace')
     urls = sorted(set(re.findall(r'<loc>\s*([^<\s]+)', sm)))
     if only: urls = [u for u in urls if re.search(only, urlparse(u).path)]
+    shutil.rmtree(os.path.join(OUT, host), ignore_errors=True)
     man = {}; rep = []
     for u in urls:
         p = urlparse(u).path
@@ -63,14 +65,31 @@ def run(job):
             new = UPL.sub(lambda m: m.group(1) + m.group(2) + 'T09:00:00+08:00' + m.group(3), new); did.append('uploadDate')
         if 'faq' in fixes:
             probs = check(new)
-            nv = [x for x in probs if x[0] == 'question_not_visible']
-            if nv and 'faq-visible' not in new:
-                blk = faq_block(new, p); n2 = insert(new, blk) if blk else None
-                if n2:
-                    after = [x for x in check(n2) if x[0] == 'question_not_visible']
-                    if not after: new = n2; did.append(f'faq+{len(nv)}')
-                    else: rep.append({'path': p, 'faq_still': after[:3]})
-                else: rep.append({'path': p, 'faq_noinsert': True})
+            if any(x[0] in ('question_not_visible', 'answer_not_visible') for x in probs):
+                vis = visible_qa(new); lg = lang_of(p, new)
+                if len(vis) >= 2:
+                    n2, _ = rebuild(new); new = n2; did.append(f'faq-schema-from-visible{len(vis)}')
+                else:
+                    blk = faq_block(new, p)
+                    same_lang = blk and (lg == 'en' or (lg == 'zh' and re.search(r'[\u4e00-\u9fff]', blk)) or
+                                         (lg == 'ms' and re.search(r'(?i)\b(anda|saya|adakah|bagaimana|berapa|boleh|kereta|apa)\b', blk)))
+                    n2 = insert(new, blk) if same_lang else None
+                    if n2 and not [x for x in check(n2) if x[0] == 'question_not_visible']: new = n2; did.append('faq-visible-added')
+                    else:
+                        n2, _ = rebuild(new); new = n2; did.append('faq-schema-dropped')
+                left = [x for x in check(new) if x[0] in ('question_not_visible', 'answer_not_visible')]
+                if left: rep.append({'path': p, 'faq_left': left[:3]})
+        if 'hreflang' in fixes and re.match(r'^/articles/[^/]+/$', p) and 'hreflang="ms"' not in new:
+            try: twin = get(f'https://{host}/ms{p}').decode('utf-8', 'replace'); get(f'https://{host}/zh{p}'); ok = True
+            except Exception: ok = False
+            if ok:
+                links = re.findall(r'<link[^>]*rel="alternate"[^>]*hreflang="[^"]+"[^>]*>', twin)
+                codes = ' '.join(links)
+                if all(f'/{lg}{p}' in codes for lg in ('ms', 'zh')) and f'{p}"' in codes:
+                    new = re.sub(r'<link[^>]*rel="alternate"[^>]*hreflang="[^"]+"[^>]*>\s*', '', new)
+                    m = re.search(r'<link rel="canonical"[^>]*>\n?', new)
+                    if m: new = new[:m.end()] + '\n'.join(links) + '\n' + new[m.end():]; did.append('hreflang')
+                else: rep.append({'path': p, 'hreflang_twin_block_incomplete': codes[:200]})
         if new != page:
             rel = p.lstrip('/')
             if rel == '' or rel.endswith('/'): rel += 'index.html'
