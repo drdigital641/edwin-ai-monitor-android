@@ -1,0 +1,36 @@
+{
+ "lede": "iBattery is a car battery service listed at 582 Serangoon Road; drivers on Google Maps describe on-site battery checks and replacement.",
+ "chips": [
+  "Car battery",
+  "On-site service"
+ ],
+ "services": [
+  "Car battery testing",
+  "Car battery replacement on site",
+  "Jump-start for a flat battery"
+ ],
+ "themes": "Customers on Google Maps mention quick on-site battery replacement, including late at night and early in the morning, prompt replies and reasonable prices.",
+ "faqs": [
+  [
+   "What does iBattery do?",
+   "Drivers on Google Maps describe on-site car battery testing and replacement."
+  ],
+  [
+   "Where is it?",
+   "Its Google Maps listing gives 582 Serangoon Road."
+  ],
+  [
+   "What are the opening hours?",
+   "Its Google Maps listing does not show opening hours yet. Please see Google Maps or message the workshop before you go."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Battery replacement"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From what drivers write on its Google Maps listing. Message the shop to confirm the battery and price for your car.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask about your car's battery size."
+}

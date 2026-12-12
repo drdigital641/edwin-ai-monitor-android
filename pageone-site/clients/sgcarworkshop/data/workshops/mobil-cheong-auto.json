@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "mobil-cheong-auto",
+ "place_id": "ChIJZaQjftwb2jERHZEFAD2GspA",
+ "place_id_checked_at": "2026-12-12",
+ "name": "Mobil Cheong Auto",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-12",
+ "address": {
+  "block": "",
+  "street": "262 Queensway, 262",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "149061",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-12",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6590253248",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-12"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-12"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-12",
+ "last_verified_at": "2026-12-12",
+ "collector_version": "agent-v5",
+ "estate": "commonwealth",
+ "planning_area": "Alexandra and Bukit Merah",
+ "region": "central",
+ "lat": 1.2912393,
+ "lng": 103.8012305,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-13",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": null,
+  "count": null,
+  "checked": "2026-12-13",
+  "source": "Google Places",
+  "source_date": "2026-12-13"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "lede": "Transport Battery is a car battery shop at Autobay @ Kaki Bukit, 1 Kaki Bukit Avenue 6, open on Sundays.",
+ "chips": [
+  "Car battery"
+ ],
+ "services": [
+  "Car battery testing and replacement"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Transport Battery do?",
+   "Google Maps lists it as a car repair business; its name and reviews point to car battery work."
+  ],
+  [
+   "Where is it?",
+   "Autobay @ Kaki Bukit, 1 Kaki Bukit Avenue 6."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing. Message the shop for the battery and price for your car.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask about your car's battery."
+}

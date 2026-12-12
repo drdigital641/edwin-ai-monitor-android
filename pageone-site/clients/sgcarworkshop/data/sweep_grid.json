@@ -796,6 +796,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -1830,6 +1836,12 @@
     "listings": 1,
     "new": 1,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 7,
+    "new": 2,
+    "paid": 1
    }
   }
  },
@@ -2342,6 +2354,12 @@
     "listings": 1,
     "new": 1,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 8,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -2406,6 +2424,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -2438,6 +2462,12 @@
     "listings": 4,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 13,
+    "new": 2,
+    "paid": 1
    }
   }
  },
@@ -2502,6 +2532,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 3,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -2566,6 +2602,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 5,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -2597,6 +2639,12 @@
     "swept": "2026-12-08",
     "listings": 1,
     "new": 1,
+    "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 10,
+    "new": 5,
     "paid": 1
    }
   }
@@ -3356,6 +3404,12 @@
     "listings": 2,
     "new": 1,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 14,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -3888,6 +3942,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 7,
+    "new": 3,
+    "paid": 1
    }
   }
  },
@@ -4016,6 +4076,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 7,
+    "new": 3,
+    "paid": 1
    }
   }
  },
@@ -5392,6 +5458,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 5,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -7542,6 +7614,12 @@
     "listings": 6,
     "new": 1,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 29,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -9082,6 +9160,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -9395,6 +9479,12 @@
     "swept": "2026-12-08",
     "listings": 2,
     "new": 1,
+    "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 9,
+    "new": 2,
     "paid": 1
    }
   }
@@ -9970,6 +10060,12 @@
     "listings": 1,
     "new": 1,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -10184,6 +10280,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 3,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -11282,6 +11384,12 @@
     "listings": 2,
     "new": 1,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 3,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -11576,6 +11684,12 @@
     "listings": 5,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 11,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -11895,6 +12009,12 @@
     "swept": "2026-12-08",
     "listings": 4,
     "new": 2,
+    "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 10,
+    "new": 1,
     "paid": 1
    }
   }
@@ -12486,6 +12606,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 5,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -12586,6 +12712,12 @@
    "car spray painting": {
     "swept": "2026-12-08",
     "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 3,
     "new": 0,
     "paid": 0
    }
@@ -12700,6 +12832,12 @@
     "listings": 1,
     "new": 1,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 2,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13176,6 +13314,12 @@
     "listings": 14,
     "new": 3,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 14,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -13244,6 +13388,12 @@
    "car spray painting": {
     "swept": "2026-12-09",
     "listings": 5,
+    "new": 1,
+    "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-12",
+    "listings": 6,
     "new": 1,
     "paid": 1
    }

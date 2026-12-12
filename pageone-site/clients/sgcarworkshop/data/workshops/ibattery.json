@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "ibattery",
+ "place_id": "ChIJ25ftoM8Z2jERhnEIeixaqdo",
+ "place_id_checked_at": "2026-12-12",
+ "name": "iBattery",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-12",
+ "address": {
+  "block": "",
+  "street": "582 Serangoon Rd",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "218196",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-12",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6591098066",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-12"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-12"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-12",
+ "last_verified_at": "2026-12-12",
+ "collector_version": "agent-v5",
+ "estate": "penhas-road-kallang",
+ "planning_area": "Jalan Besar and Kallang Bahru",
+ "region": "central",
+ "lat": 1.31484,
+ "lng": 103.85809,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-13",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 5,
+  "count": 8,
+  "checked": "2026-12-13",
+  "source": "Google Places",
+  "source_date": "2026-12-13"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "lede": "Battery Lab is a hybrid battery and gearbox specialist at unit #04-80, Carros Centre, 60 Jalan Lam Huat.",
+ "chips": [
+  "Hybrid battery",
+  "Gearbox overhaul",
+  "Car aircon"
+ ],
+ "services": [
+  "Hybrid battery repair and replacement",
+  "Automatic, CVT, DCT and hybrid eCVT gearbox repair and overhaul",
+  "Car aircon repair: compressor, condenser flush, evaporator clean and re-gas",
+  "Servicing and maintenance",
+  "Electrical repairs"
+ ],
+ "themes": "Customers on Google Maps mention careful diagnosis of hybrid and gearbox faults, clear explanations and transparent pricing.",
+ "faqs": [
+  [
+   "What does Battery Lab do?",
+   "Its website lists hybrid battery repair and replacement, gearbox repair and overhaul, car aircon repair, servicing and electrical repairs."
+  ],
+  [
+   "Where is it?",
+   "Unit #04-80, Carros Centre, 60 Jalan Lam Huat."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its own website and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Hybrid battery",
+  "Gearbox",
+  "Aircon"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website. Its website lists a 36-month warranty on hybrid batteries and a 2-year / 40,000 km gearbox warranty programme; ask the shop for the terms.",
+ "specialties": [
+  "Hybrid battery packs for Toyota, Lexus and Honda",
+  "Gearbox overhaul"
+ ],
+ "makes": [
+  "Toyota",
+  "Lexus",
+  "Honda",
+  "Audi",
+  "Volkswagen",
+  "BMW",
+  "Mercedes-Benz",
+  "Mazda",
+  "Nissan",
+  "Hyundai",
+  "Kia"
+ ],
+ "makes_note": "Makes listed on its own website."
+}

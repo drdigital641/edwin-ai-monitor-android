@@ -1,0 +1,33 @@
+{
+ "lede": "Mobil Cheong Auto is a car workshop at 262 Queensway listed on the Mobil workshop locator for oil change service.",
+ "chips": [
+  "Car repair",
+  "Oil change"
+ ],
+ "services": [
+  "Oil change service",
+  "General servicing and repair"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Mobil Cheong Auto do?",
+   "Its Mobil workshop page lists oil change service, and Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "Where is it?",
+   "262 Queensway."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Mobil workshop page and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Mobil workshop locator page and its Google Maps listing. The locator page lists cash, card and online payment and free parking on site.",
+ "makes": [],
+ "makes_note": "Its listings do not name car makes; ask the workshop about your car."
+}

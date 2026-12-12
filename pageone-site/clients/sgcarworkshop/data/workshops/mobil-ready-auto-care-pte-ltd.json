@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "mobil-ready-auto-care-pte-ltd",
+ "place_id": "ChIJz78yxTcX2jERTWRsglC6ajI",
+ "place_id_checked_at": "2026-12-12",
+ "name": "Mobil Ready Auto Care Pte. Ltd.",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-12",
+ "address": {
+  "block": "",
+  "street": "10 Ang Mo Kio Industrial Park 2A, #03 06, Autopoint 568047",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "568047",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-12",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6596606551",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-12"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-12"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-12",
+ "last_verified_at": "2026-12-12",
+ "collector_version": "agent-v5",
+ "hold": "Held: details in the private hold notes.",
+ "hold_code": "duplicate",
+ "held_on": "2026-12-13",
+ "estate": "amk-industrial-park-2",
+ "region": "north-east",
+ "planning_area": "Ang Mo Kio"
+}

@@ -13,6 +13,7 @@ https://sgcarworkshop.sg/areas/bukit-batok/
 https://sgcarworkshop.sg/areas/bukit-merah-lane-3/
 https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/
 https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/car-aircon-repair/
+https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/car-battery/
 https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/spray-painting-bodywork/
 https://sgcarworkshop.sg/areas/central/
 https://sgcarworkshop.sg/areas/corporation-drive-jurong-east/
@@ -175,6 +176,7 @@ https://sgcarworkshop.sg/workshops/autotex/
 https://sgcarworkshop.sg/workshops/autowheels-motorworks-bukit-batok-wcega-plaza/
 https://sgcarworkshop.sg/workshops/axwerkz-garage/
 https://sgcarworkshop.sg/workshops/b-motor-works/
+https://sgcarworkshop.sg/workshops/battery-lab/
 https://sgcarworkshop.sg/workshops/battery-rescue-sg/
 https://sgcarworkshop.sg/workshops/bavworks/
 https://sgcarworkshop.sg/workshops/beast-garage/
@@ -349,6 +351,7 @@ https://sgcarworkshop.sg/workshops/hw-auto-service-centre/
 https://sgcarworkshop.sg/workshops/hybrid-automotive/
 https://sgcarworkshop.sg/workshops/hyper-garage/
 https://sgcarworkshop.sg/workshops/i-motor-service/
+https://sgcarworkshop.sg/workshops/ibattery/
 https://sgcarworkshop.sg/workshops/ibrahim-auto/
 https://sgcarworkshop.sg/workshops/icar-motorwerkz/
 https://sgcarworkshop.sg/workshops/ignite-autowerkz/
