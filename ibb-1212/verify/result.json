@@ -1,0 +1,467 @@
+{
+ "pages": 235,
+ "pages_with_ibb": {},
+ "self_hosted_imgs": 115,
+ "bad_imgs": {
+  "https://www.sggarage.com/images/ibb/0pVJ08YH-wheel-alignment-signs-what-checked-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/1GnCt5P0-mazda-3-i-stop-not-working-singapore-inline.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/1Gthm6PJ-mazda-3-i-stop-not-working-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/1tW473GN-edwin-cx8-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/232G6SPF-edwin-hero-transmission.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/23rtbW2q-f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74031.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/35gvDZCd-car-belt-squeal-startup-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/4RKwh4V3-car-wiper-streaks-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/4RLvv04g-edwin-servicing-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/4RhwrxkQ-edwin-garage-coolant.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/4wtVnK39-edwin-merc-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/5W9M6Ysw-1000579978.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/5WbRY0Mb-edwin-hero-toyota-wish-aircon-not-cold-singapore.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/6Jtymb4F-soft-brake-pedal-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/6SQSdfv-1000582181.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/6cF4JV0M-car-fuel-smell-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/70fX2Dr-edwin-hero-third-party-insurance-claim.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/7dtSrjCf-bmw-x3-brake-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/7xYdKLkk-bmw-battery-registration-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/7xgnPFdB-1000410385.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/8RKN73y-1000568970.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/9knVC8Cf-mercedes-a180-gearbox-shudder-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/BHRVsm4G-edwin-hero-spark-plug-replacement-singapore.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/C5RZJTgh-1000568969.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/CKqWKPct-car-side-mirror-repair-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/CpxcmxkC-aircon-gas-leak-evaporator-repair.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/DD5mVKcD-edwin-garage-engine-overheat.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/DD9YfJGy-tesla-dashboard-stripped.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/FLgV8P2v-mazda3-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/FbCFJPGr-toyota-hybrid-engine-starts-parked-singapore-inline.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/FcNJDHy-1000592245.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/Fk2HvS0h-1000583204.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/G47Kgd0Q-kia-sportage-cvt-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/G4wqrSWf-mercedes-a180-gearbox-shudder-singapore-inline.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/GjppnYr-edwin-hero-aircon-diag.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/GvN32jLr-edwin-brake-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/HDmbKsS3-car-repair-warranty-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/HTFyHRmH-1000592243.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/HfK8fMPz-tyre-puncture-repair-or-replace-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/HffLz1w0-edwin-hero-mitsubishi-outlander.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/HpPH3zt9-edwin-hero-accident.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/JF0cG489-1000571256.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/JjJMR1gz-edwin-hero-hybrid-battery.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/Jjzw9Hw6-aircon-compressor-ready-stock.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/JwLZVGkp-bmw5-aircon-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/Kjcv70qL-1000405926.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/Kp0mKwZs-edwin-garage-compressor-article.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/KpyVbZN6-edwin-hero-altis.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/Kx1ZKxWz-edwin-hero-timingbelt.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/KxJhkWvz-engine-oil-pressure-warning-light-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/Kz9JNW05-1000563391.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/M5gBhBGx-edwin-hero-hrv-cvt.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/MkCYTW5r-minor-major-service-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/MkkkkVbn-tyre-sidewall-bulge-illustration.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/Q7Y9jRMz-edwin-hero-oil.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/Qx8WbdX-f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-73891.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/RpSwstcp-1000576042.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/RpWNsfwf-1000583009.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/S4k1CT1P-edwin-hero-hondajazz.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/S4pptZ0K-edwin-absorber-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/SDJ7BMnx-edwin-garage-aircon-guide.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/SXQ4PncM-edwin-alternator-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/TDZXsNZd-wheel-bearing-noise-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/TM5dxVG2-car-battery-drains-overnight-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/XfMSh3Ly-edwin-hero-harrier.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/XkWFX2XD-edwin-hyundai-avante-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/XrNHkp0v-car-fuel-smell-singapore-inline.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/XrdvzGhJ-car-sliding-door-wont-close-singapore-inline.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/XxKpFq91-1000587064.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/YTDNj2h4-dashboard-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/bj33gxKq-1000410340.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/cK6Vj1by-car-coolant-flush-or-top-up-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/cXYtrw9w-car-wont-go-into-gear-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/d4mrDmCz-honda-accord-power-steering-failure-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/dZmJxTh-edwin-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/fdczWjv2-edwin-hero-vios-brake.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/gMwjh985-car-wiper-streaks-singapore-inline.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/hJYh0C3v-tyre-puncture-repair-or-replace-singapore-inline.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/hJbkzTpQ-f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74303.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/hRpR5hj1-tesla-body-damage-edwin-garage.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/hx6MQBp2-bmw-battery-registration-singapore-inline.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/hxwc5b5J-edwin-hero-alternator-remanufacturing.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/kVx7zBPG-starter-motor-repair-replacement-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/ksDMYZBB-1000410385.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/ksDMYZBB-aircon-pressure-gauge-check.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/ksg3BC6N-automatic-gearbox-slipping-causes-symptoms-repair-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/m5NK4C0t-1000577112.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/mQvGVTz-car-diagnostic-fee-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/nNRYF0v3-alternator-ready-stock.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/nqqFxDDT-1000572338.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/ns2RnDm2-f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74093.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/nsCkv3MC-engine-oil-pressure-warning-light-singapore-inline.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/nsFKFM7W-bmw-3series-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/nsTCDPhW-soft-brake-pedal-singapore-inline.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/pBmdGf20-mazda-cx5-aircon-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/qM3ZKCDy-edwin-garage-og-image.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/rfFz4dFL-water-under-car-aircon-or-leak-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/s9d5YFZ5-f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74034.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/spCRhwYn-toyota-hybrid-engine-starts-parked-singapore-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/sps02c8y-edwin-hero-coil.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/tTTM43Nm-edwin-hero-suspension.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/v6SBQmKM-accident-claim-repair.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/vCNvR1N2-car-radiator-fan-not-working-singapore-illustration.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/vvZGKYhX-edwin-hero-e200.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/vxZNvYXq-edwin-garage-aircon-smell-article.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/vxySqJ9n-1000580452.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/whzFZh94-cvt-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/wrB23dpn-engine-misfire-diagnostic-repair.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/xKFc7Tcb-byd-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/ybW1sFR-edwin-hero-aircon-amk.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/ycJL4jHH-coolant-leak-overheat-radiator-repair.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/ymKcTt2R-subaru-at-oil-temp-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/ynHz1sPM-edwin-garage-aircon-cost.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/zVgCH1hB-f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74237.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ],
+  "https://www.sggarage.com/images/ibb/zVpcwLPw-subaru-coolant-hero.jpg": [
+   403,
+   "text/html; charset=iso-8859-1"
+  ]
+ }
+}
