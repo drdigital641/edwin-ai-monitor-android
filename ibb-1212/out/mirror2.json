@@ -1,0 +1,1281 @@
+{
+ "TEST https://www.sggarage.com/uploads/ibb/qM3ZKCDy-edwin-garage-og-image.jpg": {
+  "status": 200,
+  "ct": "image/jpeg"
+ },
+ "TEST https://www.sggarage.com/uploads/ibb/zVpcwLPw-subaru-coolant-hero.jpg": {
+  "status": 200,
+  "ct": "image/jpeg"
+ },
+ "TEST https://www.sggarage.com/images/ibb/zVpcwLPw-subaru-coolant-hero.jpg": {
+  "status": 403,
+  "ct": "text/html; charset=iso-8859-1"
+ },
+ "index.html": {
+  "url": "https://www.sggarage.com/",
+  "status": 200,
+  "sha256": "f0ecbea3bf59e9bc386990feb468609dbc7332a61f7ba61229ca643364e331d0",
+  "ibb": 0,
+  "cta": true
+ },
+ "about/index.html": {
+  "url": "https://www.sggarage.com/about/",
+  "status": 200,
+  "sha256": "f2dae08fa7c2090b2141127664cedf9ddf75e947a5c2f933d36004c440b27179",
+  "ibb": 0,
+  "cta": true
+ },
+ "areas/index.html": {
+  "url": "https://www.sggarage.com/areas/",
+  "status": 200,
+  "sha256": "86f7b3e636d064596586d7779e022a3a8394e9a8bc1195f319cccaf48cc8d525",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/index.html": {
+  "url": "https://www.sggarage.com/articles/",
+  "status": 200,
+  "sha256": "3a434dd29405e4277ea7bf4dd26369027059046211a6852374b694e8bd66b7d7",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/aircon-cooling-coil-replacement-singapore.html": {
+  "url": "https://www.sggarage.com/articles/aircon-cooling-coil-replacement-singapore.html",
+  "status": 200,
+  "sha256": "79a0d76037d4103465485b9155a1f15098382e895ad3bd430037d9726f6e53b2",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/alternator-failure-signs-car-battery-dying.html": {
+  "url": "https://www.sggarage.com/articles/alternator-failure-signs-car-battery-dying.html",
+  "status": 200,
+  "sha256": "53799cd5e94fda61b4693ae72343fabf118011c7c585c4cbd2d398004c2650cb",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/alternator-remanufacturing-singapore.html": {
+  "url": "https://www.sggarage.com/articles/alternator-remanufacturing-singapore.html",
+  "status": 200,
+  "sha256": "21e15da9721d4b217c987f479b904299e2856d5f7f187d5d610434fb15fa907e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/automatic-gearbox-slipping-causes-symptoms-repair-singapore.html": {
+  "url": "https://www.sggarage.com/articles/automatic-gearbox-slipping-causes-symptoms-repair-singapore.html",
+  "status": 200,
+  "sha256": "b41b0be125561c40badd49feec3f5e3f4f46dd759849359f7faa72ec4e947cde",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/battery-service-walk-in-ang-mo-kio.html": {
+  "url": "https://www.sggarage.com/articles/battery-service-walk-in-ang-mo-kio.html",
+  "status": 200,
+  "sha256": "ada5f0453912c9471d71ede3b40d6bebe3f541000115721cbf35efa8ff368817",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/bmw-1-series-water-pump-failure-singapore.html": {
+  "url": "https://www.sggarage.com/articles/bmw-1-series-water-pump-failure-singapore.html",
+  "status": 200,
+  "sha256": "f521f51edabc81af640adffc02ccf83927800412ae96fae45589cf64c2661466",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/bmw-3-series-common-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/bmw-3-series-common-problems-singapore.html",
+  "status": 200,
+  "sha256": "78c7b93c52f920ca2102bae40f002fb0cd767f47db812d93f726b1f7f1ce75f6",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/bmw-5-series-aircon-not-cold-singapore.html": {
+  "url": "https://www.sggarage.com/articles/bmw-5-series-aircon-not-cold-singapore.html",
+  "status": 200,
+  "sha256": "a4c47b7707447699a250beba1683a2040caa4f1bcf6ae08f8417e797338cbe7e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/bmw-battery-registration-singapore.html": {
+  "url": "https://www.sggarage.com/articles/bmw-battery-registration-singapore.html",
+  "status": 200,
+  "sha256": "cffdd666c55f109cb1dc1e6c7814914ecacbce475b72e009fcb43c4082f50389",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/bmw-low-coolant-warning-singapore.html": {
+  "url": "https://www.sggarage.com/articles/bmw-low-coolant-warning-singapore.html",
+  "status": 200,
+  "sha256": "446a6b27801805a32ae4555285004ddf204d000225913d0385985716c5a8f0ff",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/bmw-n20-engine-oil-leak-valve-cover-timing-chain-singapore.html": {
+  "url": "https://www.sggarage.com/articles/bmw-n20-engine-oil-leak-valve-cover-timing-chain-singapore.html",
+  "status": 200,
+  "sha256": "a2d5c15349a2cd241cfe8c73e8b529a37bb8f94c17931cda5f35ea29db8e2cb0",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/bmw-x3-brake-service-singapore.html": {
+  "url": "https://www.sggarage.com/articles/bmw-x3-brake-service-singapore.html",
+  "status": 200,
+  "sha256": "1a100a75c29b7927023deedc66cbeee37a69619cffc11342b9ffbbf6bec558aa",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/brake-rotor-replacement-both-sides-singapore.html": {
+  "url": "https://www.sggarage.com/articles/brake-rotor-replacement-both-sides-singapore.html",
+  "status": 200,
+  "sha256": "b94a2d349a5a66fdf5580635b267fd9383d89a39994ead514f7bbb23c605144d",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/brake-wear-replace-brake-pads-singapore.html": {
+  "url": "https://www.sggarage.com/articles/brake-wear-replace-brake-pads-singapore.html",
+  "status": 200,
+  "sha256": "5283a1d578774dfc72bdf7976773c3df4aa73e76c75a30a6a55e0c5a2561df0e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/breakdown-accident-towing-singapore.html": {
+  "url": "https://www.sggarage.com/articles/breakdown-accident-towing-singapore.html",
+  "status": 200,
+  "sha256": "716af0aa8f10b9bcf78ff90249db0cb073cd1ca8d18abe6ff5130b279057f53d",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/bring-your-own-car-parts-workshop-singapore.html": {
+  "url": "https://www.sggarage.com/articles/bring-your-own-car-parts-workshop-singapore.html",
+  "status": 200,
+  "sha256": "6a9909af752d8e5e9f6113a83fbeb4f6150b46bcc983eda65235133bbb0744a0",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/byd-atto-3-servicing-singapore.html": {
+  "url": "https://www.sggarage.com/articles/byd-atto-3-servicing-singapore.html",
+  "status": 200,
+  "sha256": "af07dbf3e692a039b33f7805c2900ee7e3f385d525d228eba738dc5733299c67",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-absorber-replacement-signs-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-absorber-replacement-signs-singapore.html",
+  "status": 200,
+  "sha256": "7db1a966bc2f2e09b1aeaf90dbe363018b169768600b303ed2cf5dc777dfbfd8",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-accident-first-24-hours-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-accident-first-24-hours-singapore.html",
+  "status": 200,
+  "sha256": "7a4a41dcc0423f5d6ae375107953031809cd0bee3942ff6e43fdf3904769c952",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-accident-insurance-claim-private-settlement-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-accident-insurance-claim-private-settlement-singapore.html",
+  "status": 200,
+  "sha256": "1c7ae0b78be2238b2ed33f13da6271de7128da45e8b305d6d99ffda45f425ebf",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-blowing-warm-air-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-blowing-warm-air-singapore.html",
+  "status": 200,
+  "sha256": "191741543a30c0dd51956501a9f170dbde58d6205def7ad3bd1d726e153bc433",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-compressor-failure-warning-signs-repair-costs.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-compressor-failure-warning-signs-repair-costs.html",
+  "status": 200,
+  "sha256": "cbb2971326d0193f47f60ab6289a883a354285ca499ea1b964925e9358b5705b",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-compressor-noise-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-compressor-noise-singapore.html",
+  "status": 200,
+  "sha256": "35182fa9edbf644d5257a03a6de87ba95e44c19b19fdc69afc696dc2a613e93e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-condenser-what-it-does-cleaning-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-condenser-what-it-does-cleaning-singapore.html",
+  "status": 200,
+  "sha256": "ffc7513e71d527ead18e1746041c0f98dd2660ec5dbc5b38d5138d6e7c43f31d",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-diagnostic-what-mechanics-check.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-diagnostic-what-mechanics-check.html",
+  "status": 200,
+  "sha256": "e0aaa22daa3a88997fb276d696cc01e0ed28d7e548735428f4c80a1ab2c511d3",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-expansion-valve-when-to-replace-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-expansion-valve-when-to-replace-singapore.html",
+  "status": 200,
+  "sha256": "3ce0d88144d46c614d9ce9a0cf59357ba2666bb0d75bbd8398e55af98beade2b",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-fan-not-working-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-fan-not-working-singapore.html",
+  "status": 200,
+  "sha256": "348c3e5c24ea9f5ff3473179ed91a25d7c8c8a3445e3efe4477d6eea1b62a559",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-gas-leak-signs-causes-what-to-do.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-gas-leak-signs-causes-what-to-do.html",
+  "status": 200,
+  "sha256": "85eb38b7ebaf25b98b452d521c1904f710b89918998479ae505406edd79358b1",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-only-works-high-fan-speed-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-only-works-high-fan-speed-singapore.html",
+  "status": 200,
+  "sha256": "4cbbf68d8e504453e86b6c4b62697a9dc754289933fd9a2733da07efa318536f",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-pressure-test-mechanics-check-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-pressure-test-mechanics-check-singapore.html",
+  "status": 200,
+  "sha256": "bc03dee3f1c76236b66a60d93ea19a0f210bf2334f937063c09c7a588cfbfcda",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-recirculation-fresh-air-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-recirculation-fresh-air-singapore.html",
+  "status": 200,
+  "sha256": "8353fdbb25268b4aeac706e8a0e6111d636ee74040259e933fcc83284d07ff26",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-repair-amk-yck-hougang-sengkang.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-repair-amk-yck-hougang-sengkang.html",
+  "status": 200,
+  "sha256": "0e39d156d8ba290e4647871371bc1dd461b147d9614904f5f3bde80712c33a90",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-aircon-servicing-cost-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-aircon-servicing-cost-singapore.html",
+  "status": 200,
+  "sha256": "4b0faee7762b921b6c6808b94eef6fd774c12cf0d9ad4482940d79dc128b381e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-battery-drains-overnight-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-battery-drains-overnight-singapore.html",
+  "status": 200,
+  "sha256": "33e063c719deba5c36f96d3da6c965bb0fd2ede13f84af8e8ef1ca0798a4ea4c",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-belt-squeal-startup-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-belt-squeal-startup-singapore.html",
+  "status": 200,
+  "sha256": "e77c8a7a858f9d96cbd8f542fdaf8f420a70b42abc14a3281ab218a1ad32d67e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-burning-smell-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-burning-smell-singapore.html",
+  "status": 200,
+  "sha256": "fa829c316eaac97bae1850fde6166edd6e52514cd0cd84b8348fd8e50bf21c79",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-cabin-filter-replacement-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-cabin-filter-replacement-singapore.html",
+  "status": 200,
+  "sha256": "f4b8389a930d4733443e274930b964ec2038cdb929d30c2a98d6b27040a8e255",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-coolant-flush-or-top-up-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-coolant-flush-or-top-up-singapore.html",
+  "status": 200,
+  "sha256": "2a78ffd902383e9e057e4f0e519d2493888ac28f4337f94c5af832c894f06ad6",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-coolant-leak-signs-risks-diagnosis.html": {
+  "url": "https://www.sggarage.com/articles/car-coolant-leak-signs-risks-diagnosis.html",
+  "status": 200,
+  "sha256": "ac880390b454494b6eac525ee2002b7f45b6673be4574a1bc3cc4f5b28d865ae",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-diagnosis-singapore-workshop-without-guessing.html": {
+  "url": "https://www.sggarage.com/articles/car-diagnosis-singapore-workshop-without-guessing.html",
+  "status": 200,
+  "sha256": "dbacdc36546e97eaab4d0d23494df27fc00e8242e08622783968de895369b987",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-diagnostic-fee-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-diagnostic-fee-singapore.html",
+  "status": 200,
+  "sha256": "be0db348f7f1e17904c19adf8bfb865b337e42d3d5a2de9ed77ed0e378f0cc00",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-engine-knocking-noise-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-engine-knocking-noise-singapore.html",
+  "status": 200,
+  "sha256": "5e9664d196cbf7584d2d3ee48fe86e6ef232c956f5cd91c201555914507bb4cc",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-engine-overheating-causes-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-engine-overheating-causes-singapore.html",
+  "status": 200,
+  "sha256": "3edb57de8b43f693427eb7fe727f99e2d1c7599aba53127c61ecf631502a6cc4",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-exhaust-smoke-colour-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-exhaust-smoke-colour-singapore.html",
+  "status": 200,
+  "sha256": "fa88daae79bb72ea6c60dc1c009880b0af042d2f6975cc55aa31556082012595",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-fuel-smell-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-fuel-smell-singapore.html",
+  "status": 200,
+  "sha256": "473427d6275bcb66aa59710bd36ed7a9cb73436668bcce3821f830aa356b9b84",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-power-window-repair-singapore-affordable-power-window-specialist.html": {
+  "url": "https://www.sggarage.com/articles/car-power-window-repair-singapore-affordable-power-window-specialist.html",
+  "status": 200,
+  "sha256": "d736d06e826e5a3188b5cf3b22030da5f94216bfda9da6051a3e1f64e13d39cd",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-problem-returns-after-repair-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-problem-returns-after-repair-singapore.html",
+  "status": 200,
+  "sha256": "bad0bbf4ddb1fcb1068e18b97d714bd43e48da4a6dcfd39cc6ead63d28590b76",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-radiator-fan-not-working-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-radiator-fan-not-working-singapore.html",
+  "status": 200,
+  "sha256": "186f0c28289462bc71fa3520481e4f8b55c777eee0d858f0682e9c5c092942f4",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-repair-authorisation-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-repair-authorisation-singapore.html",
+  "status": 200,
+  "sha256": "d9c5e07e58e2b7b4af1399a86eada755ef97e11fc88d36fa3b6c0e6e7364d87c",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-repair-cost-singapore-how-to-know-overcharged.html": {
+  "url": "https://www.sggarage.com/articles/car-repair-cost-singapore-how-to-know-overcharged.html",
+  "status": 200,
+  "sha256": "43c23feced0cebe6cfbb15a4957c4a7a130bfe614ef8a59e49f15c7477e3ef3c",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-repair-handover-checklist-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-repair-handover-checklist-singapore.html",
+  "status": 200,
+  "sha256": "ec31ad4b15d5a39fbde0676c755f5acb28ede71b44c76d23b4b79b07e4ad8149",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-repair-photos-evidence-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-repair-photos-evidence-singapore.html",
+  "status": 200,
+  "sha256": "2a49ca04ef36a16c9734e762a943bcf473830442f424ca0ffd9bdcca04d7a05e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-repair-priority-list-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-repair-priority-list-singapore.html",
+  "status": 200,
+  "sha256": "6a701f8a13e0d975167d06b014f40ce36b78258e4600f170f2fb22013067a28f",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-repair-second-opinion-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-repair-second-opinion-singapore.html",
+  "status": 200,
+  "sha256": "b49eb57486d9fa67a6c085515297c76b4aa34f583a77d4405a2d7618014aa002",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-repair-waiting-for-parts-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-repair-waiting-for-parts-singapore.html",
+  "status": 200,
+  "sha256": "b619a2071d00753cdb90d434d8a6588be525df6141e6c1ed2fb519ee9fcca541",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-repair-warranty-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-repair-warranty-singapore.html",
+  "status": 200,
+  "sha256": "70ffb0ca160b340b1a142d7cc639ad8c61616249d1c7c6fc6bf014dc049a100f",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-servicing-cost-singapore-2026.html": {
+  "url": "https://www.sggarage.com/articles/car-servicing-cost-singapore-2026.html",
+  "status": 200,
+  "sha256": "6e12838849bd803e63abbb163e5eb88d17abb3dc5139ada35f69d2d6b08c2461",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-servicing-singapore-complete-guide.html": {
+  "url": "https://www.sggarage.com/articles/car-servicing-singapore-complete-guide.html",
+  "status": 200,
+  "sha256": "2513f7bea4eba146076dc22ab5419a16ab3742578e4306e0677a152e5864358e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-side-mirror-repair-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-side-mirror-repair-singapore.html",
+  "status": 200,
+  "sha256": "701004b76a16ca07a6bbca01ae62da43595dfc88e22c4052ab4146c3973ff231",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-sits-lower-one-side-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-sits-lower-one-side-singapore.html",
+  "status": 200,
+  "sha256": "b2c81ac663f772b19ba7412d3c053e1a5d088ec3fed284fcfe4e85ec3b8b73e7",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-sliding-door-wont-close-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-sliding-door-wont-close-singapore.html",
+  "status": 200,
+  "sha256": "56192114c1015d74427a8ba120c3dae5b4813f835839bea6337d838d0fbcb58f",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-slow-to-start-when-engine-is-hot-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-slow-to-start-when-engine-is-hot-singapore.html",
+  "status": 200,
+  "sha256": "8cd98d7eb810ac9796e772d6876d665e227d0bbb22a5af143fe7f3d9fbd6915f",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-stalls-at-traffic-lights-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-stalls-at-traffic-lights-singapore.html",
+  "status": 200,
+  "sha256": "b397b4ac7c82c3f29d3f30a4da3822a387452f63b3c91df84242437288ae78d9",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-steering-wheel-heavy-hard-to-turn-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-steering-wheel-heavy-hard-to-turn-singapore.html",
+  "status": 200,
+  "sha256": "650a613d79b8f4e8d502d3c65429769b722153dc987dc52cd0c2724773a6aed5",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-suspension-noise-clunking-rattling-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-suspension-noise-clunking-rattling-singapore.html",
+  "status": 200,
+  "sha256": "b5c553462edb320be3f2d3c84d5a601a9aa09fb7f4da9b7e2d73c223af354af7",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-vibrates-at-idle-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-vibrates-at-idle-singapore.html",
+  "status": 200,
+  "sha256": "c6c9376626baeb3f4aeafceec83fdd2aa9e243bb35ba6d294b324c2ace9d1e0c",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-windscreen-fogging-up-inside-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-windscreen-fogging-up-inside-singapore.html",
+  "status": 200,
+  "sha256": "4859d210e3f62379b193a09b30e955af39410886892724edd6b2edcc6406d4ca",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-wiper-streaks-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-wiper-streaks-singapore.html",
+  "status": 200,
+  "sha256": "67cb9c3faae2e87cc76c1893c6ac422692889fa60356112bbff583e395120992",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-wont-go-into-gear-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-wont-go-into-gear-singapore.html",
+  "status": 200,
+  "sha256": "7684e6b4e46c4dae654d9c52276e49b973f99ee500b0494f86767143cfd32684",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-wont-start-mobile-battery-replacement-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-wont-start-mobile-battery-replacement-singapore.html",
+  "status": 200,
+  "sha256": "021c4cef0afc3084922a2db9bc0423392c07f159121f6402140a5c10ae649a83",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/car-wont-start-morning-battery-alternator-starter-singapore.html": {
+  "url": "https://www.sggarage.com/articles/car-wont-start-morning-battery-alternator-starter-singapore.html",
+  "status": 200,
+  "sha256": "9830f686a935b82657e81c5e93c7f1101e7cf495eb2bab185a083fe9081235a8",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/coe-car-maintenance-singapore-10-year-guide.html": {
+  "url": "https://www.sggarage.com/articles/coe-car-maintenance-singapore-10-year-guide.html",
+  "status": 200,
+  "sha256": "49ab3a672c5ba8ba90ee17403b01dd8e43d6023360599422955b8552244c34b2",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/compare-car-repair-quotes-singapore.html": {
+  "url": "https://www.sggarage.com/articles/compare-car-repair-quotes-singapore.html",
+  "status": 200,
+  "sha256": "5e0f13c31125dc2dd731f531f5b68030cd617e42fcf25f27cbc200379dd14db2",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/cvt-transmission-service-singapore.html": {
+  "url": "https://www.sggarage.com/articles/cvt-transmission-service-singapore.html",
+  "status": 200,
+  "sha256": "b8264351adcd5b3c0ad9332368608f4514903607781878a69dcc75aae1e2a405",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/dashboard-warning-lights-meaning-singapore.html": {
+  "url": "https://www.sggarage.com/articles/dashboard-warning-lights-meaning-singapore.html",
+  "status": 200,
+  "sha256": "00c291ee714678d05c54520998416c84d9ac36e7a8870bd602ba9a4281f1b3a3",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/edwin-garage-promise-honest-car-workshop-singapore.html": {
+  "url": "https://www.sggarage.com/articles/edwin-garage-promise-honest-car-workshop-singapore.html",
+  "status": 200,
+  "sha256": "adc1b52c71fad485f0fcc3ee15c742ce1e615f600189a8c1a2db09753627e224",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/engine-misfiring-car-jerking-causes-diagnosis-repair.html": {
+  "url": "https://www.sggarage.com/articles/engine-misfiring-car-jerking-causes-diagnosis-repair.html",
+  "status": 200,
+  "sha256": "5b97571e685478de42ca6b15deeb750da68a784c632635acfd3ea06c750a1d98",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/engine-oil-pressure-warning-light-singapore.html": {
+  "url": "https://www.sggarage.com/articles/engine-oil-pressure-warning-light-singapore.html",
+  "status": 200,
+  "sha256": "4c356929fc5a65e2b94eba81e1268fbe3877104d3aacb471e2fa1edd1f432151",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/engine-oil-servicing-packages-ang-mo-kio.html": {
+  "url": "https://www.sggarage.com/articles/engine-oil-servicing-packages-ang-mo-kio.html",
+  "status": 200,
+  "sha256": "881baa89042974516b537c5da5f5978be6109ac6270b2b00dfaf5e2010294f81",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/first-visit-edwin-garage-what-to-expect.html": {
+  "url": "https://www.sggarage.com/articles/first-visit-edwin-garage-what-to-expect.html",
+  "status": 200,
+  "sha256": "5a2de8bf60e776513add14410877a32112636fdb973978974b57a5ee16568b71",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/head-gasket-failure-warning-signs-singapore.html": {
+  "url": "https://www.sggarage.com/articles/head-gasket-failure-warning-signs-singapore.html",
+  "status": 200,
+  "sha256": "14da113427d45ae4586a9bde8ede34c5f3f87bdd44b068e0496383499d977390",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/honda-accord-power-steering-failure-singapore.html": {
+  "url": "https://www.sggarage.com/articles/honda-accord-power-steering-failure-singapore.html",
+  "status": 200,
+  "sha256": "53dd8aac5f42477a5e98e5ac77370e23ccb764f47b49af6a5f511ff1c50a89a7",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/honda-civic-engine-mount-worn-signs-singapore.html": {
+  "url": "https://www.sggarage.com/articles/honda-civic-engine-mount-worn-signs-singapore.html",
+  "status": 200,
+  "sha256": "052b963c46a945dad712190a2d2b83c168e6e46042c11e19b562cd6db2a4d7bc",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/honda-hrv-cvt-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/honda-hrv-cvt-problems-singapore.html",
+  "status": 200,
+  "sha256": "0120eb391da32e5ef268ba175bdbdc5cce17b50876b4942dca5733cd7bbf957f",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/honda-jazz-overheating-causes-repair.html": {
+  "url": "https://www.sggarage.com/articles/honda-jazz-overheating-causes-repair.html",
+  "status": 200,
+  "sha256": "762e6ecefdadd2a13dbc2f9c70f3f6d2c68dd78105812d2cfbebf52ddcf6ec83",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/honda-tyre-pressure-warning-singapore.html": {
+  "url": "https://www.sggarage.com/articles/honda-tyre-pressure-warning-singapore.html",
+  "status": 200,
+  "sha256": "3ef67b4bdd9ef7b7329c9ae8811b241b03b3637d599ad9714a2edfbf21e2f155",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/honda-vezel-aircon-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/honda-vezel-aircon-problems-singapore.html",
+  "status": 200,
+  "sha256": "11be97636a6e55cf11965549438ce8810f6e18b15ab2a022be8a9af60daeca54",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/honda-vezel-common-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/honda-vezel-common-problems-singapore.html",
+  "status": 200,
+  "sha256": "a3fba0313dbfd5a739d32583e0596f92a1503ee368c956061ed9869e85684caa",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/how-edwin-garage-got-found-on-google.html": {
+  "url": "https://www.sggarage.com/articles/how-edwin-garage-got-found-on-google.html",
+  "status": 200,
+  "sha256": "e8c9627012ae732946ed77f56d346e196a5c07964b78efaccd0e50c85c1d734d",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/how-long-accident-repair-takes-singapore.html": {
+  "url": "https://www.sggarage.com/articles/how-long-accident-repair-takes-singapore.html",
+  "status": 200,
+  "sha256": "7f4e6345f0d7e860d25cf7d9604548932fccd94b2b3a5395a5ed11787db83738",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/how-to-book-appointment-edwin-garage.html": {
+  "url": "https://www.sggarage.com/articles/how-to-book-appointment-edwin-garage.html",
+  "status": 200,
+  "sha256": "bcd7549b175e1f43a3fae5294e48dfe993560704403f54fde0674bf972e3f5c5",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/how-to-choose-an-honest-car-workshop-in-singapore.html": {
+  "url": "https://www.sggarage.com/articles/how-to-choose-an-honest-car-workshop-in-singapore.html",
+  "status": 200,
+  "sha256": "dbb156e8e58b1bf5c5b3a4198454a9f469b95523fc9ed464c66297dd44cf4cb4",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/how-to-diagnose-car-transmission-issues.html": {
+  "url": "https://www.sggarage.com/articles/how-to-diagnose-car-transmission-issues.html",
+  "status": 200,
+  "sha256": "4270d8004d5bd2d5144419d961826a83af1f8835e06412c87af39cfe44e3d73b",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/how-to-find-an-honest-car-workshop-ang-mo-kio.html": {
+  "url": "https://www.sggarage.com/articles/how-to-find-an-honest-car-workshop-ang-mo-kio.html",
+  "status": 200,
+  "sha256": "3e562d987dbced41f87a827352264145e13bae17a4b718486bc88e4a61ad311f",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/hybrid-car-battery-warning-signs-singapore.html": {
+  "url": "https://www.sggarage.com/articles/hybrid-car-battery-warning-signs-singapore.html",
+  "status": 200,
+  "sha256": "7526d85ed2e60483015dd708f1906b70abf9b42c89f72e79920d760af6a05605",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/hyundai-avante-aircon-not-cold-singapore.html": {
+  "url": "https://www.sggarage.com/articles/hyundai-avante-aircon-not-cold-singapore.html",
+  "status": 200,
+  "sha256": "c30fd3279aaa5b8147e0978f121aab0fd47c7db0704508210de5356cfbdfc03e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/hyundai-battery-light-on-singapore.html": {
+  "url": "https://www.sggarage.com/articles/hyundai-battery-light-on-singapore.html",
+  "status": 200,
+  "sha256": "436d1d43c890588f466ebeca46c597edd7a2a0f6b6db1d5a0754bc56ff0cdfae",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/hyundai-tucson-engine-oil-consumption-singapore.html": {
+  "url": "https://www.sggarage.com/articles/hyundai-tucson-engine-oil-consumption-singapore.html",
+  "status": 200,
+  "sha256": "5abf822fd121baa3535de2f1e64d0c7abaf1b04469e3a2b60ea7b1aee9d8c0f3",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/intermittent-car-fault-diagnosis-singapore.html": {
+  "url": "https://www.sggarage.com/articles/intermittent-car-fault-diagnosis-singapore.html",
+  "status": 200,
+  "sha256": "73bd507becebc3af0247c8301422b2420e8c1ada374f4e065d13d430219a2c23",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/kia-carnival-sliding-door-electrical-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/kia-carnival-sliding-door-electrical-problems-singapore.html",
+  "status": 200,
+  "sha256": "748d0c2568e2bbc9eb54585683c9c45825403f723e0c93a26d9f48c37b5aea3d",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/kia-seltos-common-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/kia-seltos-common-problems-singapore.html",
+  "status": 200,
+  "sha256": "5a4f288ed8f6a2424a31bc05f3bf2526979913da3a9c750b9d44f6a68747626d",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/kia-sportage-cvt-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/kia-sportage-cvt-problems-singapore.html",
+  "status": 200,
+  "sha256": "91b6d816bc822c36436a6bf0f41df413d145b4e1042d01e44a9e77ac44100565",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mazda-3-i-stop-not-working-singapore.html": {
+  "url": "https://www.sggarage.com/articles/mazda-3-i-stop-not-working-singapore.html",
+  "status": 200,
+  "sha256": "b091e4af68d72e8d5bcdb34dfe75734af70ccf309aaf579023fda36b1fec30bc",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mazda-3-skyactiv-engine-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/mazda-3-skyactiv-engine-problems-singapore.html",
+  "status": 200,
+  "sha256": "ce28711e3e6100e53a1409f266bdcbc6c3ff47e222561d6c60a475cbb741e730",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mazda-blue-red-temperature-light-singapore.html": {
+  "url": "https://www.sggarage.com/articles/mazda-blue-red-temperature-light-singapore.html",
+  "status": 200,
+  "sha256": "9fc13893f4f268e67ebbe54a51082f5177e73f7956308d4078d7f61fbf88d889",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mazda-cx5-aircon-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/mazda-cx5-aircon-problems-singapore.html",
+  "status": 200,
+  "sha256": "a58bdd3a26d60f479fb0c13066a61ab2c1288a118fdb4bcf2a82c026cf4f941e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mazda-cx8-suspension-noise-singapore.html": {
+  "url": "https://www.sggarage.com/articles/mazda-cx8-suspension-noise-singapore.html",
+  "status": 200,
+  "sha256": "2366e433f158ac62cd57f4fde8b464a6740ee80f8fd394668705cd10a8169f57",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mercedes-a180-gearbox-shudder-singapore.html": {
+  "url": "https://www.sggarage.com/articles/mercedes-a180-gearbox-shudder-singapore.html",
+  "status": 200,
+  "sha256": "ea65ed40548ddc0f0432304efb87a31052d91c36ff43f48c1bf979feababf48f",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mercedes-brake-pad-warning-singapore.html": {
+  "url": "https://www.sggarage.com/articles/mercedes-brake-pad-warning-singapore.html",
+  "status": 200,
+  "sha256": "9062e1189274245eb6f12fd514a3552924c67657ba93d72a0fed8d92706bdf8e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mercedes-c200-aircon-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/mercedes-c200-aircon-problems-singapore.html",
+  "status": 200,
+  "sha256": "c33413c931ee85c08078fd807ed774af1426e8967ec3bc6e94752b4b228e220e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mercedes-e200-engine-oil-leak.html": {
+  "url": "https://www.sggarage.com/articles/mercedes-e200-engine-oil-leak.html",
+  "status": 200,
+  "sha256": "9092a3b669572b9dd3a65160378327b3b85dde1f2e45bf02a16a45fb2cad55f8",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mercedes-glc-common-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/mercedes-glc-common-problems-singapore.html",
+  "status": 200,
+  "sha256": "15bd38f8e91ace7b22ee830d7902cb93c26e04c2c5c33018ba4ba7bb4fcb7408",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/minor-vs-major-car-service-singapore.html": {
+  "url": "https://www.sggarage.com/articles/minor-vs-major-car-service-singapore.html",
+  "status": 200,
+  "sha256": "fb47938773854608e98b79eb0141978f95f70c6befd379b9c1be520803db81b2",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mitsubishi-asx-cvt-oil-service-singapore.html": {
+  "url": "https://www.sggarage.com/articles/mitsubishi-asx-cvt-oil-service-singapore.html",
+  "status": 200,
+  "sha256": "d914a0505214eab89076331a433ed02269f8be109ce51d60b78669da85afbca4",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mitsubishi-eclipse-cross-common-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/mitsubishi-eclipse-cross-common-problems-singapore.html",
+  "status": 200,
+  "sha256": "944b0376b7586f184a08a33175ddd8b51e741e33a4c2f13425c64f5d8e37ba42",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/mitsubishi-outlander-aircon-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/mitsubishi-outlander-aircon-problems-singapore.html",
+  "status": 200,
+  "sha256": "9304c2d782670709fa480bde94a4e13cab87e70fb4071ca16e8037372cd6c28f",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/parallel-import-car-servicing-singapore.html": {
+  "url": "https://www.sggarage.com/articles/parallel-import-car-servicing-singapore.html",
+  "status": 200,
+  "sha256": "76c6e2ca4f20d783ea850754c327388dca889b8111b3eb488f992bb90a878b17",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/pre-purchase-inspection-singapore.html": {
+  "url": "https://www.sggarage.com/articles/pre-purchase-inspection-singapore.html",
+  "status": 200,
+  "sha256": "a2ef58e393e8c6b05dafdaf566d79bb53f3f12f2afe91748cb4247dd6289b006",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/remanufactured-vs-new-car-aircon-compressor-singapore.html": {
+  "url": "https://www.sggarage.com/articles/remanufactured-vs-new-car-aircon-compressor-singapore.html",
+  "status": 200,
+  "sha256": "8701fc49342075141117d4668a7d68f6058061dde33531397be702bd2f5d5db0",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/remanufactured-vs-second-hand-car-parts-singapore.html": {
+  "url": "https://www.sggarage.com/articles/remanufactured-vs-second-hand-car-parts-singapore.html",
+  "status": 200,
+  "sha256": "324cb52fe9ffc625c8b8a9ebd176c9ec540a29b3ae25e451e361b1d2b9654d03",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/soft-brake-pedal-singapore.html": {
+  "url": "https://www.sggarage.com/articles/soft-brake-pedal-singapore.html",
+  "status": 200,
+  "sha256": "23f6fccfb8f8f1dcb333d3b8f9c1401cc00b6b5ef3fb3ef1169daf9fda41ee4a",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/spark-plug-replacement-singapore.html": {
+  "url": "https://www.sggarage.com/articles/spark-plug-replacement-singapore.html",
+  "status": 200,
+  "sha256": "3ece6a0aa83bcea3cf4606381e6ab28dc01ff80efb0164158f515cb48b92f40a",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/spray-painting-car-ang-mo-kio.html": {
+  "url": "https://www.sggarage.com/articles/spray-painting-car-ang-mo-kio.html",
+  "status": 200,
+  "sha256": "3a8f9b3b971ab9d3efec1fcd888834e58d7945f098dad238126824def3401c3b",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/starter-motor-repair-replacement-singapore.html": {
+  "url": "https://www.sggarage.com/articles/starter-motor-repair-replacement-singapore.html",
+  "status": 200,
+  "sha256": "1ea96ddfed2e99f50b7b848193a2ba39240cc7198101bd2d4af4535facc59215",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/steering-clicking-knocking-clunking-noise-over-bumps-common-toyota-honda-mazda-eps-steering-motor-problem.html": {
+  "url": "https://www.sggarage.com/articles/steering-clicking-knocking-clunking-noise-over-bumps-common-toyota-honda-mazda-eps-steering-motor-problem.html",
+  "status": 200,
+  "sha256": "3a61071644d33602b3161ee6b0966b6efeaad17f52597338592cc820deb41fd2",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/steering-wheel-shaking-at-speed-singapore.html": {
+  "url": "https://www.sggarage.com/articles/steering-wheel-shaking-at-speed-singapore.html",
+  "status": 200,
+  "sha256": "981dbc1df7a4bb39c3f4fb1c5b1b9058a623c79218d7c2d98d9cf5804117ad87",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/subaru-at-oil-temp-light-singapore.html": {
+  "url": "https://www.sggarage.com/articles/subaru-at-oil-temp-light-singapore.html",
+  "status": 200,
+  "sha256": "d3844f55dd41321ac105a70cbf59fcd91ddc4c1e31a7600e09c7518a560fb508",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/subaru-forester-head-gasket-warning-signs-singapore.html": {
+  "url": "https://www.sggarage.com/articles/subaru-forester-head-gasket-warning-signs-singapore.html",
+  "status": 200,
+  "sha256": "b7f6ee2385a2f196ab5df287534bcf505473236fb19534d3243ec8f1730fab99",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/subaru-xv-forester-impreza-coolant-mixing-oil-singapore.html": {
+  "url": "https://www.sggarage.com/articles/subaru-xv-forester-impreza-coolant-mixing-oil-singapore.html",
+  "status": 200,
+  "sha256": "71889dac33a36011a190ba90d7adb301b5d9afb091e6939f193cc9f79a95f72a",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/subaru-xv-suspension-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/subaru-xv-suspension-problems-singapore.html",
+  "status": 200,
+  "sha256": "be45b41ad5eeda028c02baac33fd0e3ddb01db907d8deff8dd5e2a67d670a2b8",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/tesla-body-repair-singapore.html": {
+  "url": "https://www.sggarage.com/articles/tesla-body-repair-singapore.html",
+  "status": 200,
+  "sha256": "fa6852de33f090c615497b3d8076d630aced7c0216b658d7b26aca0769df55fc",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/tesla-maintenance-singapore-cabin-filter-wiper-control-arm-radiator.html": {
+  "url": "https://www.sggarage.com/articles/tesla-maintenance-singapore-cabin-filter-wiper-control-arm-radiator.html",
+  "status": 200,
+  "sha256": "2322f6c4893e8364ed8372f2fb56dc3451148719889b9b1390c71c1cb2abd9e9",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/tesla-radiator-cleaning-singapore.html": {
+  "url": "https://www.sggarage.com/articles/tesla-radiator-cleaning-singapore.html",
+  "status": 200,
+  "sha256": "fece7a953de9302c1b006ab9b65a45687c3697c623b385753a831aed17ccbf5f",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/tesla-repair-singapore-independent-workshop-edwin-garage.html": {
+  "url": "https://www.sggarage.com/articles/tesla-repair-singapore-independent-workshop-edwin-garage.html",
+  "status": 200,
+  "sha256": "d780e1e549adaf95460d1e4000e4d1aefdb0c4589db36295c8763578452e737f",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/third-party-insurance-claim-singapore-workshop.html": {
+  "url": "https://www.sggarage.com/articles/third-party-insurance-claim-singapore-workshop.html",
+  "status": 200,
+  "sha256": "a63ee31e92d19527b023f4eb61926478ef05c2c8c8b61b2277258d551649d48a",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/timing-belt-replacement-when-to-change-singapore.html": {
+  "url": "https://www.sggarage.com/articles/timing-belt-replacement-when-to-change-singapore.html",
+  "status": 200,
+  "sha256": "ae78a6d44c9ee6e27f1e8df30fdf49364d187b6f0d38af25218e4457cb0e0a96",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/toyota-altis-oil-leak.html": {
+  "url": "https://www.sggarage.com/articles/toyota-altis-oil-leak.html",
+  "status": 200,
+  "sha256": "13aff07c906bae89fde18440626f8e9a359c9f780e86ecfd58cd029e6a4e3d56",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/toyota-camry-transmission-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/toyota-camry-transmission-problems-singapore.html",
+  "status": 200,
+  "sha256": "45a814f902a19834d516da95d15bb7998a952a22bf171c20c65c937ebde8e84f",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/toyota-harrier-suspension-problems-singapore.html": {
+  "url": "https://www.sggarage.com/articles/toyota-harrier-suspension-problems-singapore.html",
+  "status": 200,
+  "sha256": "b5bd9209bab232e5b271f08837c41f0ee9e58cc65afe0a96a10d597672c0480b",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/toyota-hybrid-engine-starts-parked-singapore.html": {
+  "url": "https://www.sggarage.com/articles/toyota-hybrid-engine-starts-parked-singapore.html",
+  "status": 200,
+  "sha256": "0bc377d8697497f638d6e9af880997e93995db275f0aaf3e68e4cd33ddbc97da",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/toyota-prado-service-schedule-singapore.html": {
+  "url": "https://www.sggarage.com/articles/toyota-prado-service-schedule-singapore.html",
+  "status": 200,
+  "sha256": "b2e82676066ac7d56d0b16d061c5ee713e34700a9747f6c453033a2c727f4f4c",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/toyota-vios-brake-vibration.html": {
+  "url": "https://www.sggarage.com/articles/toyota-vios-brake-vibration.html",
+  "status": 200,
+  "sha256": "f9cdae8f3411a7078c7370da747638179b3f6f886f7be36b3ddf9337c70df637",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/toyota-wish-aircon-not-cold-causes-fixes-singapore.html": {
+  "url": "https://www.sggarage.com/articles/toyota-wish-aircon-not-cold-causes-fixes-singapore.html",
+  "status": 200,
+  "sha256": "7556654ebbadfdab7382863ad15944d0c5659266c8776046e08ad4e6c6c689e0",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/toyota-wish-aircon-not-cold-singapore.html": {
+  "url": "https://www.sggarage.com/articles/toyota-wish-aircon-not-cold-singapore.html",
+  "status": 200,
+  "sha256": "92fb4e7f158602498844b78fd6a18ff9bf8fd3955548961f7a18d0bb0e8e9ccf",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/toyota-wish-shock-absorber-life-singapore.html": {
+  "url": "https://www.sggarage.com/articles/toyota-wish-shock-absorber-life-singapore.html",
+  "status": 200,
+  "sha256": "f9547e27161b114863193d38298ed9e6e1a7885d42ccea29500845f65828588d",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/transmission-problems-warning-signs-singapore.html": {
+  "url": "https://www.sggarage.com/articles/transmission-problems-warning-signs-singapore.html",
+  "status": 200,
+  "sha256": "933df09e3ac832509de061fc9c0875068f3764631668f121d53d077afd8a9fea",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/tyre-puncture-repair-or-replace-singapore.html": {
+  "url": "https://www.sggarage.com/articles/tyre-puncture-repair-or-replace-singapore.html",
+  "status": 200,
+  "sha256": "e1f833f4f7a66f0f7e43fd29a89f9312e36663b4092c859545de9f76cca04cb6",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/tyre-sidewall-bulge-singapore-safe-driving.html": {
+  "url": "https://www.sggarage.com/articles/tyre-sidewall-bulge-singapore-safe-driving.html",
+  "status": 200,
+  "sha256": "52313880362890b9b36148b6446474375a07d6ae1c9dabc144c03bd265e6ceff",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/water-pump-failure-signs-diagnosis-repair-singapore.html": {
+  "url": "https://www.sggarage.com/articles/water-pump-failure-signs-diagnosis-repair-singapore.html",
+  "status": 200,
+  "sha256": "21ee8f9900ddda456f4836a48425785d42616b12c0420e41f8f59430b21882d0",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/water-under-car-aircon-or-leak-singapore.html": {
+  "url": "https://www.sggarage.com/articles/water-under-car-aircon-or-leak-singapore.html",
+  "status": 200,
+  "sha256": "133075c34c71cb7691fd1d7ff23ad2430ba6ed8596f9a2e85e008ef7db2fafdc",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/what-happens-skip-engine-oil-change-singapore.html": {
+  "url": "https://www.sggarage.com/articles/what-happens-skip-engine-oil-change-singapore.html",
+  "status": 200,
+  "sha256": "e7253f86c7b523bf63f18404e3daec3d64ba6d8c34c08db633d8eb5543278da9",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/wheel-alignment-signs-what-checked-singapore.html": {
+  "url": "https://www.sggarage.com/articles/wheel-alignment-signs-what-checked-singapore.html",
+  "status": 200,
+  "sha256": "8579f192ae0b71fdfe9b8b928e70429ff76609cc7f30f6ef27a995dd460ed59a",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/wheel-bearing-noise-singapore.html": {
+  "url": "https://www.sggarage.com/articles/wheel-bearing-noise-singapore.html",
+  "status": 200,
+  "sha256": "8f5595712bfe09a25296988d0392f06772d1abb810972384ab89987a348c098e",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/when-to-change-transmission-fluid-singapore.html": {
+  "url": "https://www.sggarage.com/articles/when-to-change-transmission-fluid-singapore.html",
+  "status": 200,
+  "sha256": "2f6018373bd8ea269c4f3a8c6b137152275c3d3ccfd3ed02bdd8001792952303",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/why-car-aircon-not-cold-singapore.html": {
+  "url": "https://www.sggarage.com/articles/why-car-aircon-not-cold-singapore.html",
+  "status": 200,
+  "sha256": "2f470c3ce55854c5dec277b63c728a0756581e0dfc024e21bb340d41dcb121df",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/why-car-aircon-smells-and-how-to-fix-it.html": {
+  "url": "https://www.sggarage.com/articles/why-car-aircon-smells-and-how-to-fix-it.html",
+  "status": 200,
+  "sha256": "7a36f99b582510c64417b2c439e7b4c9d411f93755f5bc9e0c7f27bdfc541f6c",
+  "ibb": 0,
+  "cta": true
+ },
+ "articles/why-edwin-garage-is-appointment-only-singapore.html": {
+  "url": "https://www.sggarage.com/articles/why-edwin-garage-is-appointment-only-singapore.html",
+  "status": 200,
+  "sha256": "c8c68907aed112275ee6853c489a19f42d9f67eb29a0f04a8804f0cd139390a7",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-aircon-compressor-replacement/index.html": {
+  "url": "https://www.sggarage.com/car-aircon-compressor-replacement/",
+  "status": 200,
+  "sha256": "7b8cec21da44f28951ce3c84908d3bbd5cff3e945e2989c41bb9d8d627e434e2",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-aircon-specialist-singapore/index.html": {
+  "url": "https://www.sggarage.com/car-aircon-specialist-singapore/",
+  "status": 200,
+  "sha256": "94a1e00fbc3a0d7f5477b08c48d22e49a40bcc265b0e7f4df4a9f45fd373b2c6",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-ang-mo-kio/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-ang-mo-kio/",
+  "status": 200,
+  "sha256": "ec05bb594f6e7a64cb80ea8341cfb7f4d687df20697352e0668f2abac4925c35",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-balestier/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-balestier/",
+  "status": 200,
+  "sha256": "7a834840e5bd65c40d8b232017f32c685e477f3f4f4db9abbd3ac1f1c5a1bb0a",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-bishan/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-bishan/",
+  "status": 200,
+  "sha256": "10ec02928522eae92816d9de489befb9e309d75b45abd588780271bc6c4a7e44",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-fernvale/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-fernvale/",
+  "status": 200,
+  "sha256": "e82f75d88cddc258d07f232d741110e77d61bd0654eb45e4ac4c2094177d59c6",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-hougang/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-hougang/",
+  "status": 200,
+  "sha256": "188996d741951db52fea3a2c841d50ac701826f327c8025fbc7c8aced3d1e848",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-kovan/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-kovan/",
+  "status": 200,
+  "sha256": "340ab0d529b72795f7741f67b02f82f2efc66752ff16aac1e21eb63fedafc263",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-macpherson/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-macpherson/",
+  "status": 200,
+  "sha256": "7cbdba497ced34e078a0c221f9df78529371a3f6c9cce7dca886c16bea973ca6",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-novena/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-novena/",
+  "status": 200,
+  "sha256": "71b0b65cdad6767a58df434c85102545a090583c9ee3d16eb62e77d9e9d62203",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-potong-pasir/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-potong-pasir/",
+  "status": 200,
+  "sha256": "cc2ac916bd76df7c82c55c5ba5f3cdaa303e6761d05b4e7ace453e18a5e7a08d",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-seletar/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-seletar/",
+  "status": 200,
+  "sha256": "a5d608d9f599d45e448876ed3fc02bb4f00a5e65db97b1c2ff4d52cadf4417df",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-sengkang/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-sengkang/",
+  "status": 200,
+  "sha256": "256edc9aa5de62761657a79779d763b272c3f3e766957d33c633ada7ace9770e",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-serangoon/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-serangoon/",
+  "status": 200,
+  "sha256": "69bad0b65f777b51817c67c3698ac536e792bdecdb654b7384d8742930c74d44",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-thomson/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-thomson/",
+  "status": 200,
+  "sha256": "60fd23f69f27d3c072cdeaeff5274d191a0290562c6ad3631f295e4295a8188b",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-toa-payoh/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-toa-payoh/",
+  "status": 200,
+  "sha256": "32f05315d908c6a8872391991882d451c602b7d689ec9e7b6498f1967a91d7b0",
+  "ibb": 0,
+  "cta": true
+ },
+ "car-workshop-yio-chu-kang/index.html": {
+  "url": "https://www.sggarage.com/car-workshop-yio-chu-kang/",
+  "status": 200,
+  "sha256": "404716724e27c0d10b71b3ef38cf8d32c786011a2151cddf747cbef244eaa109",
+  "ibb": 0,
+  "cta": true
+ },
+ "coe-renewal-loan/index.html": {
+  "url": "https://www.sggarage.com/coe-renewal-loan/",
+  "status": 200,
+  "sha256": "aeb3ce00ebc3f97020c051d8de1279e7e973b2a7962ac71280df14d77a728a21",
+  "ibb": 0,
+  "cta": true
+ },
+ "prices/index.html": {
+  "url": "https://www.sggarage.com/prices/",
+  "status": 200,
+  "sha256": "cc6c5758a2b8e310aab1a66df70abe9a85701b8ec7de30203a345031b230a67b",
+  "ibb": 0,
+  "cta": true
+ },
+ "privacy-policy/index.html": {
+  "url": "https://www.sggarage.com/privacy-policy/",
+  "status": 200,
+  "sha256": "6a754ea3e26f8d3fa180a964296b60ff4feb2c58438f49c1c848ee4819a1e0b7",
+  "ibb": 0,
+  "cta": true
+ }
+}
