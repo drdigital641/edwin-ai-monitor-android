@@ -1,7 +1,7 @@
 name: verify 1213 diag
 on:
   push:
-    branches: [claude/project-thread-iaxqut]
+    branches: [claude/project-thread-3y59vs]
     paths: ['verify-1213/diag.py']
 permissions:
   contents: write
@@ -20,4 +20,4 @@ jobs:
           git config user.name 'github-actions'; git config user.email 'github-actions@users.noreply.github.com'
           true
           git add verify-1213/keep; git commit -m 'verify-1213 results [skip ci]' || true
-          for i in 1 2 3; do git pull --rebase -q origin claude/project-thread-iaxqut && git push origin HEAD:claude/project-thread-iaxqut && break; sleep 5; done
+          for i in 1 2 3; do git pull --rebase -q origin claude/project-thread-3y59vs && git push origin HEAD:claude/project-thread-3y59vs && break; sleep 5; done
