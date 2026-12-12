@@ -7,9 +7,9 @@ def g(u, tries=1, **k):
     for i in range(tries):
         time.sleep(0.5)
         try:
-            r=S.get(u, timeout=45, **k); return r
+            r=S.get(u, timeout=25, **k); return r
         except Exception as e: err=e
-        time.sleep(3*(i+1))
+        time.sleep(2)
     return err
 def locs(sm):
     r=g(sm,2); 
@@ -33,7 +33,8 @@ for u in pages:
     r.encoding='utf-8'; t=r.text
     for c in re.findall(r'<link[^>]+href="([^"]+\.css[^"]*)"',t):
         css.add(urljoin(u,c))
-    pagemap[u]={"status":r.status_code,"ibb":sorted(set(m.rstrip('.;') for m in IBB.findall(t)))}
+    print("page",len(pagemap),u,flush=True); pagemap[u]={"status":r.status_code,"ibb":sorted(set(m.rstrip('.;') for m in IBB.findall(t)))}
+json.dump({"pagemap":pagemap},open(OUT+"/pages-partial.json","w"))
 cssmap={}
 for c in sorted(css):
     if 'sggarage.com' not in urlparse(c).netloc: continue
@@ -46,7 +47,7 @@ try:
 except Exception: Image=None
 for u in allibb:
     p=urlparse(u).path.lstrip('/')  # <id>/<name>
-    r=g(u,4)
+    r=g(u,2)
     rec={}
     if isinstance(r,Exception): rec={"status":"error","err":str(r)[:200]}
     else:
@@ -58,23 +59,18 @@ for u in allibb:
             if Image:
                 try: im=Image.open(io.BytesIO(r.content)); rec["wh"]=im.size
                 except Exception: pass
-    imgs[u]=rec
+    imgs[u]=rec; print("img",len(imgs),rec.get("status"),u,flush=True)
 res["sggarage"]={"pages":len(pages),"pages_with_ibb":sum(1 for v in pagemap.values() if v.get("ibb")),"pagemap":pagemap,"css":cssmap,"images":imgs}
-# other sites: pages that reference the broken items
+# donut only (alicia + gpro already fixed)
 other={}
-for key,sm,needle in [("alicia","https://aliciaongproperty.com/sitemap.xml","pgimgs.com"),
-                      ("gpro","https://gprocarservice.my/sitemap.xml","job-(?:altis|odyssey)"),
-                      ("donut","https://donutgrandhome.com/sitemap.xml","/areas/wongamat")]:
-    hits={}
-    for u in locs(sm):
-        r=g(u)
-        if isinstance(r,Exception): continue
-        r.encoding='utf-8'
-        m=sorted(set(re.findall(r'[^"\'\s<>]*'+needle+r'[^"\'\s<>]*',r.text)))
-        if m: hits[u]=m
-    other[key]=hits
-for u in ["https://gprocarservice.my/media/img/job-altis-960.jpg","https://gprocarservice.my/media/img/job-odyssey-960.jpg","https://gprocarservice.my/media/img/job-altis.jpg","https://gprocarservice.my/media/img/job-odyssey.jpg"]:
-    r=g(u); other.setdefault("gpro_img",{})[u]=getattr(r,'status_code',str(r))
+hits={}
+for u in locs("https://donutgrandhome.com/sitemap.xml"):
+    r=g(u)
+    if isinstance(r,Exception): continue
+    r.encoding='utf-8'
+    if 'areas/wongamat' in r.text:
+        hits[u]=sorted(set(re.findall(r'<a[^>]*areas/wongamat[^>]*>.*?</a>',r.text,re.S)))[:3]
+other["donut"]=hits
 res["other"]=other
 json.dump(res,open(OUT+"/inventory.json","w"),indent=1)
 bad=[u for u,v in imgs.items() if v.get("status")!=200]
