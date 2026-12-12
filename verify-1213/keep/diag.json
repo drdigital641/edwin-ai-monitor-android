@@ -1,0 +1,560 @@
+{
+ "390 https://ecumats.my/abs-module-repair/": {
+  "faq": [
+   {
+    "q": "What is the difference between an ABS module, an ABS control unit and a brake control module?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Can you repair a VW ABS module?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "How do I know if my ABS module can be repaired instead of replaced?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 7084,
+  "cjk": 2
+ },
+ "390 https://ecumats.my/ecu-ecm-repair/": {
+  "faq": [
+   {
+    "q": "How does ECU repair work?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Why repair an engine control module instead of replacing it?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Can I send an ECU from outside Johor Bahru?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 7138,
+  "cjk": 2
+ },
+ "390 https://ecumats.my/ms/abs-module-repair/": {
+  "faq": [
+   {
+    "q": "Apakah beza antara modul ABS, unit kawalan ABS dan modul kawalan brek?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Boleh baiki modul ABS VW?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Bagaimana saya tahu modul ABS boleh dibaiki dan tidak perlu diganti?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 7366,
+  "cjk": 2
+ },
+ "390 https://ecumats.my/ms/ecu-ecm-repair/": {
+  "faq": [
+   {
+    "q": "Bagaimana pembaikan ECU berfungsi?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Mengapa baiki modul kawalan enjin dan bukan ganti?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Boleh hantar ECU dari luar Johor Bahru?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 7320,
+  "cjk": 2
+ },
+ "390 https://ecumats.my/zh/abs-module-repair/": {
+  "faq": [
+   {
+    "q": "ABS 模块、ABS 控制单元和刹车控制模块有什么区别？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "你们可以修大众的 ABS 模块吗？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "我怎么知道 ABS 模块可以修，而不必更换？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 3929,
+  "cjk": 1267
+ },
+ "390 https://ecumats.my/zh/ecu-ecm-repair/": {
+  "faq": [
+   {
+    "q": "ECU 维修是怎么进行的？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "为什么修引擎控制模块，而不是更换？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "新山以外的地方可以寄 ECU 吗？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 3920,
+  "cjk": 1243
+ },
+ "390 https://mykar.my/zh/dealership-partnership/": {
+  "faq": [
+   {
+    "q": "我们可以使用哪些语言？",
+    "in_visible": false,
+    "in_textContent": false,
+    "in_visible_nopunct": false,
+    "in_details_closed": false
+   }
+  ],
+  "textlen": 3956,
+  "cjk": 1474
+ },
+ "390 https://studio87.com.my/services/hair-treatment-smoothing/": {
+  "faq": [
+   {
+    "q": "What is the difference between hair treatment and smoothing?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Is smoothing the same as rebonding?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Where can I get hair treatment in Kuantan?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 4024,
+  "cjk": 14
+ },
+ "390 https://studio87.com.my/zh/services/hair-treatment-smoothing/": {
+  "faq": [
+   {
+    "q": "头发护理和柔顺有什么差别？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "顺滑拉直就是 rebonding 吗？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "在关丹哪里可以做头发护理？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 1626,
+  "cjk": 984
+ },
+ "390 https://christinaprudential.my/zh/critical-illness/": {
+  "faq": [],
+  "textlen": 3031,
+  "cjk": 2020
+ },
+ "390 https://christinaprudential.my/zh/home-insurance/": {
+  "faq": [],
+  "textlen": 2778,
+  "cjk": 1803
+ },
+ "390 https://ltautomart.my/zh/services/car-audio/": {
+  "faq": [],
+  "textlen": 1935,
+  "cjk": 904
+ },
+ "390 https://mykar.my/zh/articles/what-is-a-3s-car-centre/": {
+  "faq": [],
+  "textlen": 1725,
+  "cjk": 926
+ },
+ "390 https://tkparts.my/zh/adas-calibration-johor-bahru/": {
+  "faq": [],
+  "textlen": 2926,
+  "cjk": 1909
+ },
+ "390 https://tkparts.my/zh/ecu-programming-coding-johor-bahru/": {
+  "faq": [],
+  "textlen": 3018,
+  "cjk": 1782
+ },
+ "390 https://sgcaraccident.sg/insurers/income/": {
+  "faq": [],
+  "textlen": 10535,
+  "cjk": 2
+ },
+ "390 https://mykar.my/contact/": {
+  "faq": [],
+  "textlen": 3229,
+  "cjk": 2
+ },
+ "390 https://aivs.sg/machines/topi-express/": {
+  "faq": [],
+  "textlen": 6984,
+  "cjk": 0
+ },
+ "390 https://ktech.my/zh/areas/": {
+  "faq": [],
+  "textlen": 2681,
+  "cjk": 993
+ },
+ "1280 https://ecumats.my/abs-module-repair/": {
+  "faq": [
+   {
+    "q": "What is the difference between an ABS module, an ABS control unit and a brake control module?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Can you repair a VW ABS module?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "How do I know if my ABS module can be repaired instead of replaced?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 7145,
+  "cjk": 2
+ },
+ "1280 https://ecumats.my/ecu-ecm-repair/": {
+  "faq": [
+   {
+    "q": "How does ECU repair work?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Why repair an engine control module instead of replacing it?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Can I send an ECU from outside Johor Bahru?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 7199,
+  "cjk": 2
+ },
+ "1280 https://ecumats.my/ms/abs-module-repair/": {
+  "faq": [
+   {
+    "q": "Apakah beza antara modul ABS, unit kawalan ABS dan modul kawalan brek?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Boleh baiki modul ABS VW?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Bagaimana saya tahu modul ABS boleh dibaiki dan tidak perlu diganti?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 7437,
+  "cjk": 2
+ },
+ "1280 https://ecumats.my/ms/ecu-ecm-repair/": {
+  "faq": [
+   {
+    "q": "Bagaimana pembaikan ECU berfungsi?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Mengapa baiki modul kawalan enjin dan bukan ganti?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Boleh hantar ECU dari luar Johor Bahru?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 7391,
+  "cjk": 2
+ },
+ "1280 https://ecumats.my/zh/abs-module-repair/": {
+  "faq": [
+   {
+    "q": "ABS 模块、ABS 控制单元和刹车控制模块有什么区别？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "你们可以修大众的 ABS 模块吗？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "我怎么知道 ABS 模块可以修，而不必更换？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 3962,
+  "cjk": 1283
+ },
+ "1280 https://ecumats.my/zh/ecu-ecm-repair/": {
+  "faq": [
+   {
+    "q": "ECU 维修是怎么进行的？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "为什么修引擎控制模块，而不是更换？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "新山以外的地方可以寄 ECU 吗？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 3953,
+  "cjk": 1259
+ },
+ "1280 https://mykar.my/zh/dealership-partnership/": {
+  "faq": [
+   {
+    "q": "我们可以使用哪些语言？",
+    "in_visible": false,
+    "in_textContent": false,
+    "in_visible_nopunct": false,
+    "in_details_closed": false
+   }
+  ],
+  "textlen": 4038,
+  "cjk": 1495
+ },
+ "1280 https://studio87.com.my/services/hair-treatment-smoothing/": {
+  "faq": [
+   {
+    "q": "What is the difference between hair treatment and smoothing?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Is smoothing the same as rebonding?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "Where can I get hair treatment in Kuantan?",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 4042,
+  "cjk": 14
+ },
+ "1280 https://studio87.com.my/zh/services/hair-treatment-smoothing/": {
+  "faq": [
+   {
+    "q": "头发护理和柔顺有什么差别？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "顺滑拉直就是 rebonding 吗？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   },
+   {
+    "q": "在关丹哪里可以做头发护理？",
+    "in_visible": false,
+    "in_textContent": true,
+    "in_visible_nopunct": false,
+    "in_details_closed": true
+   }
+  ],
+  "textlen": 1638,
+  "cjk": 994
+ },
+ "1280 https://christinaprudential.my/zh/critical-illness/": {
+  "faq": [],
+  "textlen": 3039,
+  "cjk": 2033
+ },
+ "1280 https://christinaprudential.my/zh/home-insurance/": {
+  "faq": [],
+  "textlen": 2786,
+  "cjk": 1816
+ },
+ "1280 https://ltautomart.my/zh/services/car-audio/": {
+  "faq": [],
+  "textlen": 1941,
+  "cjk": 908
+ },
+ "1280 https://mykar.my/zh/articles/what-is-a-3s-car-centre/": {
+  "faq": [],
+  "textlen": 1806,
+  "cjk": 938
+ },
+ "1280 https://tkparts.my/zh/adas-calibration-johor-bahru/": {
+  "faq": [],
+  "textlen": 2986,
+  "cjk": 1944
+ },
+ "1280 https://tkparts.my/zh/ecu-programming-coding-johor-bahru/": {
+  "faq": [],
+  "textlen": 3078,
+  "cjk": 1817
+ },
+ "1280 https://sgcaraccident.sg/insurers/income/": {
+  "faq": [],
+  "textlen": 10535,
+  "cjk": 2
+ },
+ "1280 https://mykar.my/contact/": {
+  "faq": [],
+  "textlen": 3314,
+  "cjk": 2
+ },
+ "1280 https://aivs.sg/machines/topi-express/": {
+  "faq": [],
+  "textlen": 7123,
+  "cjk": 0
+ },
+ "1280 https://ktech.my/zh/areas/": {
+  "faq": [],
+  "textlen": 2704,
+  "cjk": 1006
+ }
+}
