@@ -2,7 +2,7 @@ name: verify 1213 live pages
 on:
   push:
     branches: [claude/project-thread-iaxqut]
-    paths: ['verify-1213/**', '.github/workflows/verify-1213.yml']
+    paths: ['verify-1213/check.py', 'verify-1213/urls.txt']
 permissions:
   contents: write
 jobs:
