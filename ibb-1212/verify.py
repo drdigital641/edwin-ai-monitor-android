@@ -1,4 +1,4 @@
-# GET-only live check after the ImgBB move: no i.ibb.co left, every self-hosted image 200, screenshots at 390/1280.
+# run 2 (uploads/ibb). GET-only live check after the ImgBB move: no i.ibb.co left, every self-hosted image 200, screenshots at 390/1280.
 import json, re, os, time, requests
 from urllib.parse import urljoin
 S = requests.Session(); S.headers['User-Agent'] = 'Mozilla/5.0 (PageOne verify)'
@@ -11,8 +11,9 @@ for u in urls:
     except Exception as e:
         left[u] = 'ERR ' + str(e)[:80]; continue
     n = len(re.findall(r'i\.ibb\.co/', t))
+    n += len(re.findall(r'/images/ibb/', t))
     if n: left[u] = n
-    imgs.update(re.findall(r'https://www\.sggarage\.com/images/ibb/[^"\'\s)]+', t))
+    imgs.update(urljoin(u, x) for x in re.findall(r'(?:https://www\.sggarage\.com)?/uploads/ibb/[^"\'\s)]+', t))
     time.sleep(0.5)
 bad = {}
 for i in sorted(imgs):
