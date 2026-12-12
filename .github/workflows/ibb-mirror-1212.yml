@@ -1,0 +1,20 @@
+name: 12 Dec ibb mirror (GET-only)
+on:
+  push:
+    branches: [claude/project-thread-3h3axj]
+    paths: ['ibb-1212/mirror.py']
+permissions:
+  contents: write
+jobs:
+  inv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests==2.32.3 pillow && python ibb-1212/mirror.py
+      - run: |
+          git config user.name 'github-actions'; git config user.email 'github-actions@users.noreply.github.com'
+          git add ibb-1212/out ibb-1212/mirror; git commit -m 'ibb mirror 12 Dec [skip ci]' || true
+          for i in 1 2 3; do git pull --rebase -q origin claude/project-thread-3h3axj && git push origin HEAD:claude/project-thread-3h3axj && break; sleep 5; done
