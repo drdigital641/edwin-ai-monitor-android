@@ -1,0 +1,2209 @@
+{
+ "sggarage": {
+  "pages": 236,
+  "pages_with_ibb": 181,
+  "pagemap": {
+   "https://www.sggarage.com/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-aircon-repair/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/car-aircon-specialist-singapore/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-aircon-compressor-replacement/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Jjzw9Hw6/aircon-compressor-ready-stock.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-servicing-repair/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/accident-claim-repair/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/prices/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/about/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mercedes-brake-pad-warning-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/dw0T9c0p/mercedes-brake-pad-warning-singapore-hero.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/compare-car-repair-quotes-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Kjcv70qL/1000405926.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/subaru-at-oil-temp-light-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/ymKcTt2R/subaru-at-oil-temp-hero.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-repair-photos-evidence-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/hJbkzTpQ/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74303.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/hyundai-battery-light-on-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/nNRYF0v3/alternator-ready-stock.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mazda-blue-red-temperature-light-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/vxySqJ9n/1000580452.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-recirculation-fresh-air-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/s9d5YFZ5/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74034.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/honda-tyre-pressure-warning-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/ns2RnDm2/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74093.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-sits-lower-one-side-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/hJbkzTpQ/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74303.jpg",
+     "https://i.ibb.co/ns2RnDm2/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74093.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-only-works-high-fan-speed-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/CpxcmxkC/aircon-gas-leak-evaporator-repair.jpg",
+     "https://i.ibb.co/s9d5YFZ5/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74034.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-problem-returns-after-repair-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/JF0cG489/1000571256.jpg",
+     "https://i.ibb.co/wrB23dpn/engine-misfire-diagnostic-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/bmw-low-coolant-warning-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/vxySqJ9n/1000580452.jpg",
+     "https://i.ibb.co/ycJL4jHH/coolant-leak-overheat-radiator-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/bring-your-own-car-parts-workshop-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Jjzw9Hw6/aircon-compressor-ready-stock.jpg",
+     "https://i.ibb.co/nNRYF0v3/alternator-ready-stock.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-engine-knocking-noise-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/bj33gxKq/1000410340.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-windscreen-fogging-up-inside-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/s9d5YFZ5/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74034.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-slow-to-start-when-engine-is-hot-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-stalls-at-traffic-lights-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/steering-wheel-shaking-at-speed-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-exhaust-smoke-colour-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-burning-smell-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/water-under-car-aircon-or-leak-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/rfFz4dFL/water-under-car-aircon-or-leak-singapore-hero.png",
+     "https://i.ibb.co/vxySqJ9n/1000580452.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/toyota-hybrid-engine-starts-parked-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/FbCFJPGr/toyota-hybrid-engine-starts-parked-singapore-inline.png",
+     "https://i.ibb.co/spCRhwYn/toyota-hybrid-engine-starts-parked-singapore-hero.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-wont-start-mobile-battery-replacement-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-repair-warranty-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/HDmbKsS3/car-repair-warranty-singapore-hero.png",
+     "https://i.ibb.co/nNRYF0v3/alternator-ready-stock.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/bmw-battery-registration-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/7xYdKLkk/bmw-battery-registration-singapore-hero.png",
+     "https://i.ibb.co/hx6MQBp2/bmw-battery-registration-singapore-inline.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/tyre-puncture-repair-or-replace-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/HfK8fMPz/tyre-puncture-repair-or-replace-singapore-hero.png",
+     "https://i.ibb.co/hJYh0C3v/tyre-puncture-repair-or-replace-singapore-inline.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-fuel-smell-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/6cF4JV0M/car-fuel-smell-singapore-hero.png",
+     "https://i.ibb.co/XrNHkp0v/car-fuel-smell-singapore-inline.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-diagnostic-fee-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/HTFyHRmH/1000592243.jpg",
+     "https://i.ibb.co/mQvGVTz/car-diagnostic-fee-singapore-hero.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-battery-drains-overnight-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/TM5dxVG2/car-battery-drains-overnight-singapore-hero.png",
+     "https://i.ibb.co/nNRYF0v3/alternator-ready-stock.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/soft-brake-pedal-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/6Jtymb4F/soft-brake-pedal-singapore-hero.png",
+     "https://i.ibb.co/nsTCDPhW/soft-brake-pedal-singapore-inline.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-repair-waiting-for-parts-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Jjzw9Hw6/aircon-compressor-ready-stock.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mercedes-a180-gearbox-shudder-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/9knVC8Cf/mercedes-a180-gearbox-shudder-singapore-hero.png",
+     "https://i.ibb.co/G4wqrSWf/mercedes-a180-gearbox-shudder-singapore-inline.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/xado-engine-oil-treatment-ang-mo-kio.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/why-edwin-built-sg-car-workshop-directory.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/how-edwin-garage-got-found-on-google.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/bj33gxKq/1000410340.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-wiper-streaks-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/4RKwh4V3/car-wiper-streaks-singapore-hero.png",
+     "https://i.ibb.co/gMwjh985/car-wiper-streaks-singapore-inline.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-belt-squeal-startup-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/35gvDZCd/car-belt-squeal-startup-singapore-hero.png",
+     "https://i.ibb.co/nNRYF0v3/alternator-ready-stock.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-repair-priority-list-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/hJbkzTpQ/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74303.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-cabin-filter-replacement-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/HTFyHRmH/1000592243.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mazda-3-i-stop-not-working-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/1GnCt5P0/mazda-3-i-stop-not-working-singapore-inline.png",
+     "https://i.ibb.co/1Gthm6PJ/mazda-3-i-stop-not-working-singapore-hero.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/intermittent-car-fault-diagnosis-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/bj33gxKq/1000410340.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-wont-go-into-gear-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/cXYtrw9w/car-wont-go-into-gear-singapore-hero.png",
+     "https://i.ibb.co/ksg3BC6N/automatic-gearbox-slipping-causes-symptoms-repair-singapore-hero.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-coolant-flush-or-top-up-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/cK6Vj1by/car-coolant-flush-or-top-up-singapore-hero.png",
+     "https://i.ibb.co/ycJL4jHH/coolant-leak-overheat-radiator-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-repair-handover-checklist-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/m5NK4C0t/1000577112.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-compressor-noise-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/ksDMYZBB/aircon-pressure-gauge-check.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-vibrates-at-idle-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Kjcv70qL/1000405926.jpg",
+     "https://i.ibb.co/bj33gxKq/1000410340.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-sliding-door-wont-close-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/XrdvzGhJ/car-sliding-door-wont-close-singapore-inline.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-repair-authorisation-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Kjcv70qL/1000405926.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/wheel-bearing-noise-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/TDZXsNZd/wheel-bearing-noise-singapore-hero.png",
+     "https://i.ibb.co/ns2RnDm2/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74093.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/starter-motor-repair-replacement-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/kVx7zBPG/starter-motor-repair-replacement-singapore-hero.png",
+     "https://i.ibb.co/nNRYF0v3/alternator-ready-stock.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-repair-second-opinion-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Kjcv70qL/1000405926.jpg",
+     "https://i.ibb.co/s9d5YFZ5/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74034.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/engine-oil-pressure-warning-light-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/KxJhkWvz/engine-oil-pressure-warning-light-singapore-hero.png",
+     "https://i.ibb.co/nsCkv3MC/engine-oil-pressure-warning-light-singapore-inline.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-radiator-fan-not-working-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/vCNvR1N2/car-radiator-fan-not-working-singapore-illustration.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/abs-warning-light-on-understanding-abs-errors-and-why-you-shouldn-t-ignore-them.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/aircon-cooling-coil-replacement-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/sps02c8y/edwin-hero-coil.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/alternator-failure-signs-car-battery-dying.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/SXQ4PncM/edwin-alternator-hero.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/alternator-remanufacturing-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/hxwc5b5J/edwin-hero-alternator-remanufacturing.jpg",
+     "https://i.ibb.co/nNRYF0v3/alternator-ready-stock.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/automatic-gearbox-slipping-causes-symptoms-repair-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/ksg3BC6N/automatic-gearbox-slipping-causes-symptoms-repair-singapore-hero.png"
+    ]
+   },
+   "https://www.sggarage.com/articles/battery-service-walk-in-ang-mo-kio.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/best-car-workshop-in-ang-mo-kio.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/bmw-1-series-water-pump-failure-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/m5NK4C0t/1000577112.jpg",
+     "https://i.ibb.co/nqqFxDDT/1000572338.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/bmw-3-series-common-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/nsFKFM7W/bmw-3series-hero.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/bmw-5-series-aircon-not-cold-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/JwLZVGkp/bmw5-aircon-hero.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/bmw-n20-engine-oil-leak-valve-cover-timing-chain-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/bj33gxKq/1000410340.jpg",
+     "https://i.ibb.co/nNRYF0v3/alternator-ready-stock.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/ycJL4jHH/coolant-leak-overheat-radiator-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/bmw-x3-brake-service-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/7dtSrjCf/bmw-x3-brake-hero.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/brake-rotor-replacement-both-sides-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/5W9M6Ysw/1000579978.jpg",
+     "https://i.ibb.co/hJbkzTpQ/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74303.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/brake-wear-replace-brake-pads-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/GvN32jLr/edwin-brake-hero.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/breakdown-accident-towing-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/v6SBQmKM/accident-claim-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/byd-atto-3-servicing-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/xKFc7Tcb/byd-hero.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-absorber-replacement-signs-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/S4pptZ0K/edwin-absorber-hero.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-accident-first-24-hours-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/hRpR5hj1/tesla-body-damage-edwin-garage.jpg",
+     "https://i.ibb.co/v6SBQmKM/accident-claim-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-accident-insurance-claim-private-settlement-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/HpPH3zt9/edwin-hero-accident.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-blowing-warm-air-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/ksDMYZBB/aircon-pressure-gauge-check.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-compressor-failure-warning-signs-repair-costs.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Kp0mKwZs/edwin-garage-compressor-article.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-condenser-what-it-does-cleaning-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/RpSwstcp/1000576042.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/vxySqJ9n/1000580452.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-diagnostic-what-mechanics-check.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/GjppnYr/edwin-hero-aircon-diag.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-expansion-valve-when-to-replace-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/ksDMYZBB/aircon-pressure-gauge-check.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-fan-not-working-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Jjzw9Hw6/aircon-compressor-ready-stock.jpg",
+     "https://i.ibb.co/RpSwstcp/1000576042.jpg",
+     "https://i.ibb.co/ksDMYZBB/aircon-pressure-gauge-check.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-gas-leak-signs-causes-what-to-do.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/HTFyHRmH/1000592243.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-not-cold-singapore-causes-repair-options.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/car-aircon-pressure-test-mechanics-check-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/ksDMYZBB/aircon-pressure-gauge-check.jpg",
+     "https://i.ibb.co/zVgCH1hB/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74237.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-repair-amk-yck-hougang-sengkang.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/ybW1sFR/edwin-hero-aircon-amk.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-servicing-cost-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/ynHz1sPM/edwin-garage-aircon-cost.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-aircon-smell-solution-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/car-coolant-leak-signs-risks-diagnosis.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/4RhwrxkQ/edwin-garage-coolant.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/ycJL4jHH/coolant-leak-overheat-radiator-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-diagnosis-singapore-workshop-without-guessing.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/JF0cG489/1000571256.jpg",
+     "https://i.ibb.co/Qx8WbdX/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-73891.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-engine-overheating-causes-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/DD5mVKcD/edwin-garage-engine-overheat.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/ycJL4jHH/coolant-leak-overheat-radiator-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-interior-cleaning-fumigation-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/car-power-window-repair-singapore-affordable-power-window-specialist.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-repair-cost-singapore-how-to-know-overcharged.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/7xgnPFdB/1000410385.jpg",
+     "https://i.ibb.co/bj33gxKq/1000410340.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-repair-singapore-diagnosis-cost-timing.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/car-servicing-checklist-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/car-servicing-cost-singapore-2026.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/HTFyHRmH/1000592243.jpg",
+     "https://i.ibb.co/m5NK4C0t/1000577112.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-servicing-singapore-complete-guide.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/4RLvv04g/edwin-servicing-hero.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-side-mirror-repair-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/CKqWKPct/car-side-mirror-repair-singapore-hero.png",
+     "https://i.ibb.co/HTFyHRmH/1000592243.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-suspension-noise-clunking-rattling-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/tTTM43Nm/edwin-hero-suspension.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-wont-start-morning-battery-alternator-starter-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/6SQSdfv/1000582181.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-workshop-ang-mo-kio.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/coe-car-maintenance-singapore-10-year-guide.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/C5RZJTgh/1000568969.jpg",
+     "https://i.ibb.co/m5NK4C0t/1000577112.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/common-honda-earth-dreams-engine-problems-honda-vezel-shuttle-freed-jazz-odyssey-civic.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/cvt-transmission-service-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/whzFZh94/cvt-hero.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/dashboard-warning-lights-meaning-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/YTDNj2h4/dashboard-hero.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/edwin-garage-promise-honest-car-workshop-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Qx8WbdX/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-73891.jpg",
+     "https://i.ibb.co/m5NK4C0t/1000577112.jpg",
+     "https://i.ibb.co/ns2RnDm2/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74093.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/engine-misfiring-car-jerking-causes-diagnosis-repair.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/wrB23dpn/engine-misfire-diagnostic-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/engine-oil-servicing-packages-ang-mo-kio.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/first-car-servicing-singapore-new-owner-guide.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/first-visit-edwin-garage-what-to-expect.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/m5NK4C0t/1000577112.jpg",
+     "https://i.ibb.co/v6SBQmKM/accident-claim-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/head-gasket-failure-warning-signs-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/wrB23dpn/engine-misfire-diagnostic-repair.jpg",
+     "https://i.ibb.co/ycJL4jHH/coolant-leak-overheat-radiator-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/honda-accord-power-steering-failure-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/HTFyHRmH/1000592243.jpg",
+     "https://i.ibb.co/XxKpFq91/1000587064.jpg",
+     "https://i.ibb.co/d4mrDmCz/honda-accord-power-steering-failure-singapore-hero.png",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/honda-civic-engine-mount-worn-signs-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Kjcv70qL/1000405926.jpg",
+     "https://i.ibb.co/XxKpFq91/1000587064.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/ycJL4jHH/coolant-leak-overheat-radiator-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/honda-hrv-cvt-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/M5gBhBGx/edwin-hero-hrv-cvt.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/honda-jazz-overheating-causes-repair.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/S4k1CT1P/edwin-hero-hondajazz.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/honda-vezel-aircon-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Fk2HvS0h/1000583204.jpg",
+     "https://i.ibb.co/RpWNsfwf/1000583009.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/honda-vezel-common-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/wrB23dpn/engine-misfire-diagnostic-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/honda-vezel-specialist-singapore-11-years-of-dedicated-service-at-sg-garage.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/honest-quick-car-servicing-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/how-long-accident-repair-takes-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/hRpR5hj1/tesla-body-damage-edwin-garage.jpg",
+     "https://i.ibb.co/v6SBQmKM/accident-claim-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/how-new-car-owners-choose-reliable-workshop-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/how-to-book-appointment-edwin-garage.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/HTFyHRmH/1000592243.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/how-to-choose-an-honest-car-workshop-in-singapore-a-mechanic-s-guide.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/how-to-choose-an-honest-car-workshop-in-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Qx8WbdX/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-73891.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/how-to-find-an-honest-car-workshop-ang-mo-kio.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/FcNJDHy/1000592245.jpg",
+     "https://i.ibb.co/JF0cG489/1000571256.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/hybrid-car-battery-warning-signs-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/JjJMR1gz/edwin-hero-hybrid-battery.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/hyundai-avante-aircon-not-cold-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/XkWFX2XD/edwin-hyundai-avante-hero.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/hyundai-tucson-engine-oil-consumption-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/bj33gxKq/1000410340.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/wrB23dpn/engine-misfire-diagnostic-repair.jpg",
+     "https://i.ibb.co/ycJL4jHH/coolant-leak-overheat-radiator-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/kia-carnival-sliding-door-electrical-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/HTFyHRmH/1000592243.jpg",
+     "https://i.ibb.co/Qx8WbdX/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-73891.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/kia-seltos-common-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Kz9JNW05/1000563391.jpg",
+     "https://i.ibb.co/nNRYF0v3/alternator-ready-stock.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/kia-sportage-cvt-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/G47Kgd0Q/kia-sportage-cvt-hero.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mazda-3-skyactiv-engine-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/FLgV8P2v/mazda3-hero.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mazda-cx5-aircon-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/pBmdGf20/mazda-cx5-aircon-hero.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mazda-cx5-brake-noise-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/mazda-cx8-suspension-noise-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/1tW473GN/edwin-cx8-hero.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mercedes-c200-aircon-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/4wtVnK39/edwin-merc-hero.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mercedes-e200-engine-oil-leak.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/vvZGKYhX/edwin-hero-e200.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mercedes-glc-common-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/minor-vs-major-car-service-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/MkCYTW5r/minor-major-service-hero.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mitsubishi-asx-cvt-oil-service-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/m5NK4C0t/1000577112.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mitsubishi-eclipse-cross-common-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Kjcv70qL/1000405926.jpg",
+     "https://i.ibb.co/bj33gxKq/1000410340.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/mitsubishi-outlander-aircon-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/HffLz1w0/edwin-hero-mitsubishi-outlander.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/parallel-import-car-servicing-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/FcNJDHy/1000592245.jpg",
+     "https://i.ibb.co/JF0cG489/1000571256.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/pre-purchase-inspection-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/remanufactured-vs-new-car-aircon-compressor-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/23rtbW2q/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74031.jpg",
+     "https://i.ibb.co/Jjzw9Hw6/aircon-compressor-ready-stock.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/remanufactured-vs-second-hand-car-parts-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/nNRYF0v3/alternator-ready-stock.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/spark-plug-replacement-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/BHRVsm4G/edwin-hero-spark-plug-replacement-singapore.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/spray-painting-car-ang-mo-kio.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/steering-clicking-knocking-clunking-noise-over-bumps-common-toyota-honda-mazda-eps-steering-motor-problem.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/subaru-forester-head-gasket-warning-signs-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/ycJL4jHH/coolant-leak-overheat-radiator-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/subaru-xv-forester-impreza-coolant-mixing-oil-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/zVpcwLPw/subaru-coolant-hero.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/subaru-xv-suspension-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/hJbkzTpQ/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74303.jpg",
+     "https://i.ibb.co/ksDMYZBB/1000410385.jpg",
+     "https://i.ibb.co/ns2RnDm2/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74093.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/tesla-body-repair-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/hRpR5hj1/tesla-body-damage-edwin-garage.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/tesla-lower-control-arm-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/tesla-maintenance-singapore-cabin-filter-wiper-control-arm-radiator.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/tesla-radiator-cleaning-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/tesla-repair-singapore-independent-workshop-edwin-garage.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/DD9YfJGy/tesla-dashboard-stripped.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/tesla-repair-singapore-vs-authorised-service-centre.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/the-complete-guide-to-car-servicing-in-singapore-2026-edition.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/third-party-insurance-claim-singapore-workshop.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/70fX2Dr/edwin-hero-third-party-insurance-claim.jpg",
+     "https://i.ibb.co/v6SBQmKM/accident-claim-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/timing-belt-replacement-when-to-change-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Kx1ZKxWz/edwin-hero-timingbelt.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/toyota-altis-oil-leak.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/KpyVbZN6/edwin-hero-altis.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/toyota-camry-transmission-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/8RKN73y/1000568970.jpg",
+     "https://i.ibb.co/C5RZJTgh/1000568969.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/toyota-harrier-suspension-problems-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/XfMSh3Ly/edwin-hero-harrier.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/toyota-prado-service-schedule-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/23rtbW2q/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74031.jpg",
+     "https://i.ibb.co/Qx8WbdX/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-73891.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/toyota-vios-brake-vibration.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/fdczWjv2/edwin-hero-vios-brake.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/toyota-wish-aircon-not-cold-causes-fixes-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Fk2HvS0h/1000583204.jpg",
+     "https://i.ibb.co/RpWNsfwf/1000583009.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/toyota-wish-aircon-not-cold-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/5WbRY0Mb/edwin-hero-toyota-wish-aircon-not-cold-singapore.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/toyota-wish-shock-absorber-life-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/8RKN73y/1000568970.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/transmission-problems-warning-signs-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/232G6SPF/edwin-hero-transmission.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/water-pump-failure-signs-diagnosis-repair-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/HTFyHRmH/1000592243.jpg",
+     "https://i.ibb.co/XxKpFq91/1000587064.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/what-happens-skip-engine-oil-change-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Q7Y9jRMz/edwin-hero-oil.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/wheel-alignment-signs-what-checked-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/0pVJ08YH/wheel-alignment-signs-what-checked-singapore-hero.png",
+     "https://i.ibb.co/5W9M6Ysw/1000579978.jpg",
+     "https://i.ibb.co/hJbkzTpQ/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74303.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/when-to-change-brake-fluid-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/when-to-change-transmission-fluid-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/dZmJxTh/edwin-hero.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/why-car-aircon-not-cold-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/SDJ7BMnx/edwin-garage-aircon-guide.jpg",
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/why-car-aircon-smells-and-how-to-fix-it.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg",
+     "https://i.ibb.co/vxZNvYXq/edwin-garage-aircon-smell-article.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/why-customers-continue-choosing-edwin-garage-experience-honesty-and-trust.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/why-edwin-garage-is-appointment-only-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/wrB23dpn/engine-misfire-diagnostic-repair.jpg",
+     "https://i.ibb.co/ycJL4jHH/coolant-leak-overheat-radiator-repair.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/tyre-sidewall-bulge-singapore-safe-driving.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/MkkkkVbn/tyre-sidewall-bulge-illustration.png",
+     "https://i.ibb.co/ns2RnDm2/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74093.jpg"
+    ]
+   },
+   "https://www.sggarage.com/privacy-policy/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/coe-renewal-loan/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/car-steering-wheel-heavy-hard-to-turn-singapore.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/ns2RnDm2/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74093.jpg"
+    ]
+   },
+   "https://www.sggarage.com/articles/how-to-check-engine-oil-level-dipstick-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/protect-car-paint-after-servicing-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/tesla-still-needs-servicing-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/how-to-diagnose-car-transmission-issues.html": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/Kjcv70qL/1000405926.jpg"
+    ]
+   },
+   "https://www.sggarage.com/areas/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-ang-mo-kio/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-balestier/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-bishan/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-fernvale/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-hougang/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-kovan/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-macpherson/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-novena/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-potong-pasir/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-seletar/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-sengkang/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-serangoon/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-thomson/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-toa-payoh/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-workshop-yio-chu-kang/": {
+    "status": 200,
+    "ibb": [
+     "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg"
+    ]
+   },
+   "https://www.sggarage.com/car-battery-replacement/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/brake-suspension-repair/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/car-diagnostics/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/spray-painting-bodywork/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/breakdown-towing/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/car-workshop-yishun/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/car-workshop-punggol/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/car-workshop-paya-lebar/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/car-workshop-upper-thomson/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/car-battery-replacement-cost-singapore-factors.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/how-to-read-car-workshop-reviews-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/how-to-describe-car-problem-to-mechanic.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/prepare-car-before-servicing-appointment-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/coe-renewal-loan-singapore-what-to-know.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/car-maintenance-checklist.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/certified-cars/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/dealer-certified-ppi/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/certified-cars/kia-carnival-eg-2612-0001-ju/": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/change-car-battery-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/agm-battery-start-stop-car-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/car-polishing-vs-ceramic-coating-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/car-workshop-bukit-batok-what-to-check.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/lorry-servicing-singapore-what-to-check.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/just-opened-car-workshop-website-singapore.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/ev-phev-blue-licence-plates-singapore-what-owners-must-do.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/articles/panel-beating-vs-spray-painting-difference-car-repair.html": {
+    "status": 200,
+    "ibb": []
+   },
+   "https://www.sggarage.com/404.html": {
+    "status": 200,
+    "ibb": []
+   }
+  },
+  "css": {
+   "https://www.sggarage.com/assets/article-theme.css?v=1": [],
+   "https://www.sggarage.com/certified-cars/assets/cc.css?v=511a92988e": []
+  },
+  "images": {
+   "https://i.ibb.co/0pVJ08YH/wheel-alignment-signs-what-checked-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/1GnCt5P0/mazda-3-i-stop-not-working-singapore-inline.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/1Gthm6PJ/mazda-3-i-stop-not-working-singapore-hero.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2392901,
+    "saved": "ibb-1212/img/1Gthm6PJ/mazda-3-i-stop-not-working-singapore-hero.png",
+    "sha256": "c8e220568a2180687441566da95738830e185e1d046b52ea4cf834bd30cc4dc9",
+    "wh": [
+     1536,
+     1024
+    ]
+   },
+   "https://i.ibb.co/1tW473GN/edwin-cx8-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/232G6SPF/edwin-hero-transmission.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/23rtbW2q/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74031.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/35gvDZCd/car-belt-squeal-startup-singapore-hero.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2524130,
+    "saved": "ibb-1212/img/35gvDZCd/car-belt-squeal-startup-singapore-hero.png",
+    "sha256": "7b6a0a69d2226c83986f8e48c3bd066cd9666c2a116bb5150d0d510df391cf3e",
+    "wh": [
+     1536,
+     1024
+    ]
+   },
+   "https://i.ibb.co/4RKwh4V3/car-wiper-streaks-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/4RLvv04g/edwin-servicing-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/4RhwrxkQ/edwin-garage-coolant.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/4wtVnK39/edwin-merc-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/5W9M6Ysw/1000579978.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 3425399,
+    "saved": "ibb-1212/img/5W9M6Ysw/1000579978.jpg",
+    "sha256": "64898222a419901a4693bc82435fc04c6d24a1aecebda2827a855e766b446bd6",
+    "wh": [
+     3000,
+     4000
+    ]
+   },
+   "https://i.ibb.co/5WbRY0Mb/edwin-hero-toyota-wish-aircon-not-cold-singapore.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/6Jtymb4F/soft-brake-pedal-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/6SQSdfv/1000582181.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/6cF4JV0M/car-fuel-smell-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/70fX2Dr/edwin-hero-third-party-insurance-claim.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 196885,
+    "saved": "ibb-1212/img/70fX2Dr/edwin-hero-third-party-insurance-claim.jpg",
+    "sha256": "5f1d1dcdf47584dbc8cb6803e114bdf43de7ae919c269bf6223c4808bca6fa05",
+    "wh": [
+     1200,
+     628
+    ]
+   },
+   "https://i.ibb.co/7dtSrjCf/bmw-x3-brake-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/7xYdKLkk/bmw-battery-registration-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/7xgnPFdB/1000410385.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/8RKN73y/1000568970.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/9knVC8Cf/mercedes-a180-gearbox-shudder-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/BHRVsm4G/edwin-hero-spark-plug-replacement-singapore.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/C5RZJTgh/1000568969.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/CKqWKPct/car-side-mirror-repair-singapore-hero.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 1205239,
+    "saved": "ibb-1212/img/CKqWKPct/car-side-mirror-repair-singapore-hero.png",
+    "sha256": "98572c217732fe879b7c40474daa84f3bea0fe01958d0252b57d2b6237319421",
+    "wh": [
+     1200,
+     630
+    ]
+   },
+   "https://i.ibb.co/CpxcmxkC/aircon-gas-leak-evaporator-repair.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/DD5mVKcD/edwin-garage-engine-overheat.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 88063,
+    "saved": "ibb-1212/img/DD5mVKcD/edwin-garage-engine-overheat.jpg",
+    "sha256": "e1bb8bc35a07408121db6fa10b4f2c72cb1c73b27af860f6350271ef9d1cf044",
+    "wh": [
+     1200,
+     628
+    ]
+   },
+   "https://i.ibb.co/DD9YfJGy/tesla-dashboard-stripped.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 155087,
+    "saved": "ibb-1212/img/DD9YfJGy/tesla-dashboard-stripped.jpg",
+    "sha256": "2f60f5bf059ceb0e0bb81e7f19d2d90369166c4a6e699c365a6f425e3d48bfb8",
+    "wh": [
+     1280,
+     960
+    ]
+   },
+   "https://i.ibb.co/FLgV8P2v/mazda3-hero.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 90433,
+    "saved": "ibb-1212/img/FLgV8P2v/mazda3-hero.jpg",
+    "sha256": "64e257465525b9c58664f84368a05375ffec45462b862a5f5279036b22bc7710",
+    "wh": [
+     1061,
+     555
+    ]
+   },
+   "https://i.ibb.co/FbCFJPGr/toyota-hybrid-engine-starts-parked-singapore-inline.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2802719,
+    "saved": "ibb-1212/img/FbCFJPGr/toyota-hybrid-engine-starts-parked-singapore-inline.png",
+    "sha256": "d466290e9886b2c19710d9761ed3e14d0e1a38f95ca242a66c8f6a56efd7855c",
+    "wh": [
+     1536,
+     1024
+    ]
+   },
+   "https://i.ibb.co/FcNJDHy/1000592245.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 4983494,
+    "saved": "ibb-1212/img/FcNJDHy/1000592245.jpg",
+    "sha256": "5d5c4f033b970e32c7bb80083beedb86b159110ce32182466f099c943d5edaa4",
+    "wh": [
+     3000,
+     4000
+    ]
+   },
+   "https://i.ibb.co/Fk2HvS0h/1000583204.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 117552,
+    "saved": "ibb-1212/img/Fk2HvS0h/1000583204.jpg",
+    "sha256": "c83c461e4eb2bcd156e4d67cd3982147b9948d722be00b089394a9ae6423c3ed",
+    "wh": [
+     960,
+     1280
+    ]
+   },
+   "https://i.ibb.co/G47Kgd0Q/kia-sportage-cvt-hero.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 94869,
+    "saved": "ibb-1212/img/G47Kgd0Q/kia-sportage-cvt-hero.jpg",
+    "sha256": "ea428a98bd02c6377ca94a83c7557b18218c8d3c1df889002c7addea5ccb0760",
+    "wh": [
+     1061,
+     555
+    ]
+   },
+   "https://i.ibb.co/G4wqrSWf/mercedes-a180-gearbox-shudder-singapore-inline.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2398318,
+    "saved": "ibb-1212/img/G4wqrSWf/mercedes-a180-gearbox-shudder-singapore-inline.png",
+    "sha256": "d45c3333c818cb1c63e9b9c309d210406e86871496417d63a7be2d7c54ae04e0",
+    "wh": [
+     1536,
+     1024
+    ]
+   },
+   "https://i.ibb.co/GjppnYr/edwin-hero-aircon-diag.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/GvN32jLr/edwin-brake-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/HDmbKsS3/car-repair-warranty-singapore-hero.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2310178,
+    "saved": "ibb-1212/img/HDmbKsS3/car-repair-warranty-singapore-hero.png",
+    "sha256": "043f838d1adc5fac63d6c07ad32a9f5f27c1d24e4f6048cd3a36b1035e91ceb9",
+    "wh": [
+     1536,
+     1024
+    ]
+   },
+   "https://i.ibb.co/HTFyHRmH/1000592243.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 111191,
+    "saved": "ibb-1212/img/HTFyHRmH/1000592243.jpg",
+    "sha256": "ecbe37e52ceebb8fc2ce001248f4cc5bfa9856c83f32bae45755344069f5e7e8",
+    "wh": [
+     1280,
+     960
+    ]
+   },
+   "https://i.ibb.co/HfK8fMPz/tyre-puncture-repair-or-replace-singapore-hero.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2454988,
+    "saved": "ibb-1212/img/HfK8fMPz/tyre-puncture-repair-or-replace-singapore-hero.png",
+    "sha256": "64590c87b831733f10184af1aa48be2e64707686d31a72cc5bc6aba66057b80e",
+    "wh": [
+     1536,
+     1024
+    ]
+   },
+   "https://i.ibb.co/HffLz1w0/edwin-hero-mitsubishi-outlander.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 99000,
+    "saved": "ibb-1212/img/HffLz1w0/edwin-hero-mitsubishi-outlander.jpg",
+    "sha256": "90859621d4c58e4e8ffad9f5f83f95782959ae223246d3a132a8115b1596920c",
+    "wh": [
+     1061,
+     555
+    ]
+   },
+   "https://i.ibb.co/HpPH3zt9/edwin-hero-accident.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 44579,
+    "saved": "ibb-1212/img/HpPH3zt9/edwin-hero-accident.jpg",
+    "sha256": "a92e4bba6cd50d47da588da5c9520e92032788b13e28e0014ff8e6149763ba98",
+    "wh": [
+     1061,
+     555
+    ]
+   },
+   "https://i.ibb.co/JF0cG489/1000571256.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 5967571,
+    "saved": "ibb-1212/img/JF0cG489/1000571256.jpg",
+    "sha256": "dcbd2924a21a86c65140712b1824e5c0bb4ec10e090b4385afd3fb1b0cfcd741",
+    "wh": [
+     3000,
+     4000
+    ]
+   },
+   "https://i.ibb.co/JjJMR1gz/edwin-hero-hybrid-battery.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 47414,
+    "saved": "ibb-1212/img/JjJMR1gz/edwin-hero-hybrid-battery.jpg",
+    "sha256": "da51ba71b353de2d70ab81c55634f9265f7158e37984424e86fd08aa10f872f0",
+    "wh": [
+     1061,
+     555
+    ]
+   },
+   "https://i.ibb.co/Jjzw9Hw6/aircon-compressor-ready-stock.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/JwLZVGkp/bmw5-aircon-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/Kjcv70qL/1000405926.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/Kp0mKwZs/edwin-garage-compressor-article.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/KpyVbZN6/edwin-hero-altis.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/Kx1ZKxWz/edwin-hero-timingbelt.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/KxJhkWvz/engine-oil-pressure-warning-light-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/Kz9JNW05/1000563391.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/M5gBhBGx/edwin-hero-hrv-cvt.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/MkCYTW5r/minor-major-service-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/MkkkkVbn/tyre-sidewall-bulge-illustration.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2307156,
+    "saved": "ibb-1212/img/MkkkkVbn/tyre-sidewall-bulge-illustration.png",
+    "sha256": "a6791cb51afa17631a92adbe60e67aa47a0ea92daaa12733a9eca148128f67c2",
+    "wh": [
+     1448,
+     1086
+    ]
+   },
+   "https://i.ibb.co/Q7Y9jRMz/edwin-hero-oil.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/Qx8WbdX/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-73891.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/RpSwstcp/1000576042.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/RpWNsfwf/1000583009.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/S4k1CT1P/edwin-hero-hondajazz.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/S4pptZ0K/edwin-absorber-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/SDJ7BMnx/edwin-garage-aircon-guide.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/SXQ4PncM/edwin-alternator-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/TDZXsNZd/wheel-bearing-noise-singapore-hero.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2678542,
+    "saved": "ibb-1212/img/TDZXsNZd/wheel-bearing-noise-singapore-hero.png",
+    "sha256": "661651c33d98e945e9f00def01b9acfeeae6bb8ad6103324cb8e3a241ccf8719",
+    "wh": [
+     1312,
+     1199
+    ]
+   },
+   "https://i.ibb.co/TM5dxVG2/car-battery-drains-overnight-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/XfMSh3Ly/edwin-hero-harrier.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/XkWFX2XD/edwin-hyundai-avante-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/XrNHkp0v/car-fuel-smell-singapore-inline.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/XrdvzGhJ/car-sliding-door-wont-close-singapore-inline.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/XxKpFq91/1000587064.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/YTDNj2h4/dashboard-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/bj33gxKq/1000410340.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 3474994,
+    "saved": "ibb-1212/img/bj33gxKq/1000410340.jpg",
+    "sha256": "2f03366813bdcda12b851102f12f4b92da5cacd35115f577f023e06b1b6aaf63",
+    "wh": [
+     3000,
+     4000
+    ]
+   },
+   "https://i.ibb.co/cK6Vj1by/car-coolant-flush-or-top-up-singapore-hero.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2186841,
+    "saved": "ibb-1212/img/cK6Vj1by/car-coolant-flush-or-top-up-singapore-hero.png",
+    "sha256": "bcff11fc897fe86632403395f6ca562780295a07d28986b679622718c32de91d",
+    "wh": [
+     1312,
+     1199
+    ]
+   },
+   "https://i.ibb.co/cXYtrw9w/car-wont-go-into-gear-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/d4mrDmCz/honda-accord-power-steering-failure-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/dZmJxTh/edwin-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/dw0T9c0p/mercedes-brake-pad-warning-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/fdczWjv2/edwin-hero-vios-brake.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/gMwjh985/car-wiper-streaks-singapore-inline.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/hJYh0C3v/tyre-puncture-repair-or-replace-singapore-inline.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/hJbkzTpQ/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74303.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 1378315,
+    "saved": "ibb-1212/img/hJbkzTpQ/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74303.jpg",
+    "sha256": "16919f028f423f46da4dba847ffd05593a4a3438f5bd0585ddfd313bd39c234e",
+    "wh": [
+     3000,
+     4000
+    ]
+   },
+   "https://i.ibb.co/hRpR5hj1/tesla-body-damage-edwin-garage.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/hx6MQBp2/bmw-battery-registration-singapore-inline.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/hxwc5b5J/edwin-hero-alternator-remanufacturing.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/kVx7zBPG/starter-motor-repair-replacement-singapore-hero.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2609902,
+    "saved": "ibb-1212/img/kVx7zBPG/starter-motor-repair-replacement-singapore-hero.png",
+    "sha256": "d4f9066132df4ba36f665ed21e0557cfb662c3c186bd7978f5b48a4575895d60",
+    "wh": [
+     1536,
+     1024
+    ]
+   },
+   "https://i.ibb.co/ksDMYZBB/1000410385.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/ksDMYZBB/aircon-pressure-gauge-check.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/ksg3BC6N/automatic-gearbox-slipping-causes-symptoms-repair-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/m5NK4C0t/1000577112.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/mQvGVTz/car-diagnostic-fee-singapore-hero.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/nNRYF0v3/alternator-ready-stock.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/nqqFxDDT/1000572338.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/ns2RnDm2/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74093.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/nsCkv3MC/engine-oil-pressure-warning-light-singapore-inline.png": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/nsFKFM7W/bmw-3series-hero.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 101735,
+    "saved": "ibb-1212/img/nsFKFM7W/bmw-3series-hero.jpg",
+    "sha256": "166ab5090a5221cffaed64606c519ee35c5852c5e3a917de97d49552f733586d",
+    "wh": [
+     1061,
+     555
+    ]
+   },
+   "https://i.ibb.co/nsTCDPhW/soft-brake-pedal-singapore-inline.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2567503,
+    "saved": "ibb-1212/img/nsTCDPhW/soft-brake-pedal-singapore-inline.png",
+    "sha256": "25a35b9bae4a148ae43b36698494c6ff816f22fe737440e93b0d5936f9c23520",
+    "wh": [
+     1536,
+     1024
+    ]
+   },
+   "https://i.ibb.co/pBmdGf20/mazda-cx5-aircon-hero.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 101406,
+    "saved": "ibb-1212/img/pBmdGf20/mazda-cx5-aircon-hero.jpg",
+    "sha256": "9e02263287bbdeaabc0302543ee01054b432431efe09c8fb55993eb06f5854f8",
+    "wh": [
+     1061,
+     555
+    ]
+   },
+   "https://i.ibb.co/qM3ZKCDy/edwin-garage-og-image.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 96553,
+    "saved": "ibb-1212/img/qM3ZKCDy/edwin-garage-og-image.jpg",
+    "sha256": "7d4b59097e59f467def112b3b268961c62d9c7af1e2ef0afec9d78b3f45eddac",
+    "wh": [
+     1061,
+     555
+    ]
+   },
+   "https://i.ibb.co/rfFz4dFL/water-under-car-aircon-or-leak-singapore-hero.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2331639,
+    "saved": "ibb-1212/img/rfFz4dFL/water-under-car-aircon-or-leak-singapore-hero.png",
+    "sha256": "0c181daf83b92656e3fb97b7ebccac59bf26635209541278d7acdfc6304d7c43",
+    "wh": [
+     1536,
+     1024
+    ]
+   },
+   "https://i.ibb.co/s9d5YFZ5/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74034.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 1848201,
+    "saved": "ibb-1212/img/s9d5YFZ5/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74034.jpg",
+    "sha256": "7f86e980f52556335c9688dcd4a27e1e0e915724c2533fb1cdf7af1da8393ace",
+    "wh": [
+     3000,
+     4000
+    ]
+   },
+   "https://i.ibb.co/spCRhwYn/toyota-hybrid-engine-starts-parked-singapore-hero.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2569986,
+    "saved": "ibb-1212/img/spCRhwYn/toyota-hybrid-engine-starts-parked-singapore-hero.png",
+    "sha256": "0d324fd39e3bcb7a9b273747f73d88c0bf0193bbf129aaefaf597867573c3a0a",
+    "wh": [
+     1536,
+     1024
+    ]
+   },
+   "https://i.ibb.co/sps02c8y/edwin-hero-coil.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 97358,
+    "saved": "ibb-1212/img/sps02c8y/edwin-hero-coil.jpg",
+    "sha256": "84fa51ceb9f4d2d1b3bcc98675f6fa745b30770e7dbc01f06a744dc4d1cd9b94",
+    "wh": [
+     1061,
+     555
+    ]
+   },
+   "https://i.ibb.co/tTTM43Nm/edwin-hero-suspension.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 196692,
+    "saved": "ibb-1212/img/tTTM43Nm/edwin-hero-suspension.jpg",
+    "sha256": "2ad6f1624ea2ca1aece09b3d6de84263e881aba5f73ca0d077066fc056032372",
+    "wh": [
+     1200,
+     628
+    ]
+   },
+   "https://i.ibb.co/v6SBQmKM/accident-claim-repair.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 4629661,
+    "saved": "ibb-1212/img/v6SBQmKM/accident-claim-repair.jpg",
+    "sha256": "a5c8170bb1ff3c877fc7f65b69ad22128ffbb30d7f7f3b7c45449f30994f8a84",
+    "wh": [
+     4000,
+     3000
+    ]
+   },
+   "https://i.ibb.co/vCNvR1N2/car-radiator-fan-not-working-singapore-illustration.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2542365,
+    "saved": "ibb-1212/img/vCNvR1N2/car-radiator-fan-not-working-singapore-illustration.png",
+    "sha256": "df9e34c8bb6a6d9980f72531b732013bf98372e151bbd48b47a5426a1d0cec40",
+    "wh": [
+     1448,
+     1086
+    ]
+   },
+   "https://i.ibb.co/vvZGKYhX/edwin-hero-e200.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/vxZNvYXq/edwin-garage-aircon-smell-article.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/vxySqJ9n/1000580452.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/whzFZh94/cvt-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/wrB23dpn/engine-misfire-diagnostic-repair.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/xKFc7Tcb/byd-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/ybW1sFR/edwin-hero-aircon-amk.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/ycJL4jHH/coolant-leak-overheat-radiator-repair.jpg": {
+    "status": 200,
+    "ct": "image/jpeg",
+    "bytes": 4354960,
+    "saved": "ibb-1212/img/ycJL4jHH/coolant-leak-overheat-radiator-repair.jpg",
+    "sha256": "5fde69530e5484db2656074754ea980e259e654516a1b967fc0deacc26103134",
+    "wh": [
+     4000,
+     3000
+    ]
+   },
+   "https://i.ibb.co/ymKcTt2R/subaru-at-oil-temp-hero.png": {
+    "status": 200,
+    "ct": "image/png",
+    "bytes": 2729037,
+    "saved": "ibb-1212/img/ymKcTt2R/subaru-at-oil-temp-hero.png",
+    "sha256": "d9beec53df91e44810f139ecf65e73e86ba5cce642d7ee2b878a4a0b4210c234",
+    "wh": [
+     1536,
+     1024
+    ]
+   },
+   "https://i.ibb.co/ynHz1sPM/edwin-garage-aircon-cost.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/zVgCH1hB/f46230c7-6204-4ebf-a950-d1aee9471c74-1-all-74237.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   },
+   "https://i.ibb.co/zVpcwLPw/subaru-coolant-hero.jpg": {
+    "status": "error",
+    "err": "HTTPSConnectionPool(host='i.ibb.co', port=443): Read timed out. (read timeout=25)"
+   }
+  }
+ },
+ "other": {
+  "donut": {
+   "https://donutgrandhome.com/listing/the-sanctuary-condominium-penthouse-07/": [
+    "<a href=\"../../areas/wongamat/\">About Wongamat</a>"
+   ],
+   "https://donutgrandhome.com/listing/the-sanctuary-condominium-penthouse-06/": [
+    "<a href=\"../../areas/wongamat/\">About Wongamat</a>"
+   ],
+   "https://donutgrandhome.com/listing/the-sanctuary-condominium-penthouse-05/": [
+    "<a href=\"../../areas/wongamat/\">About Wongamat</a>"
+   ],
+   "https://donutgrandhome.com/listing/the-sanctuary-condominium-penthouse-104/": [
+    "<a href=\"../../areas/wongamat/\">About Wongamat</a>"
+   ],
+   "https://donutgrandhome.com/listing/the-sanctuary-condominium/": [
+    "<a href=\"../../areas/wongamat/\">About Wongamat</a>"
+   ],
+   "https://donutgrandhome.com/listing/the-sanctuary-wongamat-condo/": [
+    "<a href=\"../../areas/wongamat/\">About Wongamat</a>"
+   ],
+   "https://donutgrandhome.com/listing/northpoint-condo/": [
+    "<a href=\"../../areas/wongamat/\">About Wongamat</a>"
+   ]
+  }
+ }
+}
