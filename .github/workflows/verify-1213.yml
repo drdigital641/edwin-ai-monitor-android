@@ -1,0 +1,26 @@
+name: verify 1213 live pages
+on:
+  push:
+    branches: [claude/project-thread-iaxqut]
+    paths: ['verify-1213/**', '.github/workflows/verify-1213.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python verify-1213/check.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: verify-1213-out, path: verify-1213/out}
+      - run: |
+          git config user.name 'github-actions'; git config user.email 'github-actions@users.noreply.github.com'
+          rm -rf verify-1213/out/shots
+          git add verify-1213/out; git commit -m 'verify-1213 results [skip ci]' || true
+          for i in 1 2 3; do git pull --rebase -q origin claude/project-thread-iaxqut && git push origin HEAD:claude/project-thread-iaxqut && break; sleep 5; done
