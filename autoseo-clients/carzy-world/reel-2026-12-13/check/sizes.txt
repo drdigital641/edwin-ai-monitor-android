@@ -1,0 +1,9 @@
+total 5236
+drwxr-xr-x 2 runner runner    4096 Dec 13 14:51 .
+drwxr-xr-x 4 runner runner    4096 Dec 13 14:50 ..
+-rw-r--r-- 1 runner runner  769886 Dec 13 14:51 carzy-suit-reel-loop.mp4
+-rw-r--r-- 1 runner runner   48345 Dec 13 14:51 carzy-suit-reel-poster.jpg
+-rw-r--r-- 1 runner runner 4533922 Dec 13 14:51 carzy-suit-reel.mp4
+[FORMAT]
+duration=57.470998
+[/FORMAT]
