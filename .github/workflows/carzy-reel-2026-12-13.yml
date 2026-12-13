@@ -1,0 +1,38 @@
+name: Carzy reel encode 2026-12-13
+on:
+  push:
+    branches: [ "claude/project-thread-8itr58" ]
+    paths: [ "autoseo-clients/carzy-world/reel-2026-12-13/encode.env" ]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  encode:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Download and encode
+        run: |
+          set -euo pipefail
+          D=autoseo-clients/carzy-world/reel-2026-12-13
+          set -a; . $D/encode.env; set +a
+          mkdir -p $D/media $D/check
+          curl -sSfL -o /tmp/src.mp4 "$SRC_URL"
+          sha256sum /tmp/src.mp4 > $D/check/source.sha256
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of compact /tmp/src.mp4 > $D/check/source-probe.txt
+          VF="scale=540:960:force_original_aspect_ratio=decrease,pad=540:960:(ow-iw)/2:(oh-ih)/2"
+          ffmpeg -y -v error -i /tmp/src.mp4 -vf "$VF" -c:v libx264 -preset slow -crf 27 -profile:v high -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart $D/media/carzy-suit-reel.mp4
+          ffmpeg -y -v error -ss "$LOOP_START" -t "$LOOP_LEN" -i /tmp/src.mp4 -vf "$VF" -an -c:v libx264 -preset slow -crf 30 -pix_fmt yuv420p -movflags +faststart $D/media/carzy-suit-reel-loop.mp4
+          ffmpeg -y -v error -ss "$POSTER_AT" -i /tmp/src.mp4 -frames:v 1 -vf "$VF" -q:v 4 $D/media/carzy-suit-reel-poster.jpg
+          ffmpeg -y -v error -i /tmp/src.mp4 -vf "fps=1/4,scale=180:320,tile=5x3" -frames:v 1 -q:v 5 $D/check/contact-sheet.jpg
+          ls -la $D/media > $D/check/sizes.txt
+          ffprobe -v error -show_entries format=duration $D/media/carzy-suit-reel.mp4 >> $D/check/sizes.txt
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add autoseo-clients/carzy-world/reel-2026-12-13
+          git commit -m "Carzy reel encode outputs (Actions)" || echo nothing
+          git push
