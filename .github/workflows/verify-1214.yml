@@ -1,0 +1,22 @@
+name: verify 1214 live pages
+on:
+  push:
+    branches: [claude/project-thread-jz3bpq]
+    paths: ['verify-1214/check.py', 'verify-1214/urls.txt']
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python verify-1214/check.py
+      - run: |
+          git config user.name 'github-actions'; git config user.email 'github-actions@users.noreply.github.com'
+          git add verify-1214/out; git commit -m 'verify-1214 results [skip ci]' || true
+          for i in 1 2 3; do git pull --rebase -q origin claude/project-thread-jz3bpq && git push origin HEAD:claude/project-thread-jz3bpq && break; sleep 5; done
