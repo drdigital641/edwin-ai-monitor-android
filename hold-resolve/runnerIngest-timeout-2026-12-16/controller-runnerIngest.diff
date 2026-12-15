@@ -1,0 +1,63 @@
+diff -ru base44.orig/functions/runnerIngest/entry.ts base44/functions/runnerIngest/entry.ts
+--- base44.orig/functions/runnerIngest/entry.ts
++++ base44/functions/runnerIngest/entry.ts
+@@ -51,6 +51,16 @@
+   return { domain, patch };
+ }
+ 
++export const UPDATE_CONCURRENCY = 8;
++// Runs fn over items with at most `limit` calls in flight; results keep the input order.
++export async function mapLimit<T, R>(items: T[], limit: number, fn: (x: T) => Promise<R>): Promise<R[]> {
++  const out: R[] = new Array(items.length);
++  let next = 0;
++  const worker = async () => { while (next < items.length) { const i = next++; out[i] = await fn(items[i]); } };
++  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
++  return out;
++}
++
+ const bad = (status = 400, error = 'Bad request') => Response.json({ ok: false, error }, { status });
+ 
+ export default async function (req: Request) {
+@@ -96,14 +106,19 @@
+   const pick = (rs: any[]) => { const keys = new Set(rs.map((r) => r.key)); return keys.size === 1 ? [...rs].sort((a, b) => String(b.refreshed_at || '').localeCompare(String(a.refreshed_at || '')))[0] : null; };
+   const at = new Date().toISOString();
+   let updated = 0, unknown = 0, rejected = 0;
++  // Speed fix (16 Dec 2026): the nightly report carries ~80 sites and one-by-one updates took ~48 s (15 Dec run:
++  // runner_at 16:40:01Z -> AppConfig saved 16:40:48Z), so the runner's POST timed out although every write landed.
++  // Updates now run UPDATE_CONCURRENCY at a time (same rows, same fields, same counts); ~6 s for 80 sites.
++  const jobs: { id: string; patch: Record<string, unknown> }[] = [];
+   for (const e of entries) {
+     if (!e) { rejected++; continue; }
+     const rs = byDomain.get(e.domain) || [];
+     const row = rs.length ? pick(rs) : null;
+     if (!row) { unknown++; continue; }
+-    const ok = await E.PortfolioSite.update(row.id, { ...e.patch, runner_at: at }).then(() => true).catch(() => false);
+-    if (ok) updated++; else rejected++;
++    jobs.push({ id: row.id, patch: { ...e.patch, runner_at: at } });
+   }
++  const results = await mapLimit(jobs, UPDATE_CONCURRENCY, (j) => E.PortfolioSite.update(j.id, j.patch).then(() => true).catch(() => false));
++  for (const ok of results) { if (ok) updated++; else rejected++; }
+ 
+   let settings_saved = false, settings_skipped = 0;
+   if (burn !== undefined || creditNew) {
+diff -ru base44.orig/tests/portfolioArticleSchedule.test.ts base44/tests/portfolioArticleSchedule.test.ts
+--- base44.orig/tests/portfolioArticleSchedule.test.ts
++++ base44/tests/portfolioArticleSchedule.test.ts
+@@ -320,3 +320,17 @@
+   const old = syncStagger(st, [{ key: 'a.sg', lastDay: null }, { key: 'k.my', lastDay: '2026-12-07', start: '2026-11-15' }], 3, '2026-12-10');
+   assertEquals(old.stagger.firstDue['k.my'] >= '2026-12-10', true);
+ });
++
++Deno.test('runnerIngest speed fix: updates run at most UPDATE_CONCURRENCY at a time, order and counts kept', async () => {
++  const mod = await import('../functions/runnerIngest/entry.ts');
++  let live = 0, peak = 0;
++  const res = await mod.mapLimit(Array.from({ length: 80 }, (_, i) => i), mod.UPDATE_CONCURRENCY, async (i: number) => {
++    live++; peak = Math.max(peak, live);
++    await new Promise((r) => setTimeout(r, 5));
++    live--;
++    if (i === 3) return false;
++    return i;
++  });
++  assertEquals([res.length, res[0], res[3], res[79], peak <= mod.UPDATE_CONCURRENCY, peak > 1], [80, 0, false, 79, true, true]);
++  assertEquals(await mod.mapLimit([], 8, async () => 1), []);
++});
