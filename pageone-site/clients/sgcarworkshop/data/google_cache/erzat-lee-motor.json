@@ -1,0 +1,36 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "insurance_agency",
+  "auto_parts_store",
+  "point_of_interest",
+  "car_repair",
+  "store",
+  "service",
+  "establishment"
+ ],
+ "rating": 4.7,
+ "userRatingCount": 344,
+ "websiteUri": "https://sitelift.site/erzatleemotor/",
+ "paymentOptions": {
+  "acceptsDebitCards": true,
+  "acceptsCashOnly": false
+ },
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 9:30 AM – 8:30 PM",
+  "Tuesday: 9:30 AM – 8:30 PM",
+  "Wednesday: 9:30 AM – 8:30 PM",
+  "Thursday: 9:30 AM – 8:30 PM",
+  "Friday: 9:30 AM – 8:30 PM",
+  "Saturday: 9:30 AM – 8:30 PM",
+  "Sunday: 9:30 AM – 5:00 PM"
+ ],
+ "review_count_seen": 5,
+ "review_themes": null,
+ "fetched_at": "2026-12-16",
+ "place_id": "ChIJb00l7MMX2jERMtmp54UWQrU",
+ "source": "google_places"
+}

@@ -1,0 +1,30 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "point_of_interest",
+  "service",
+  "establishment"
+ ],
+ "rating": null,
+ "userRatingCount": null,
+ "websiteUri": "https://hsev.co/",
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 8:15 AM – 6:00 PM",
+  "Tuesday: 8:15 AM – 6:00 PM",
+  "Wednesday: 8:15 AM – 6:00 PM",
+  "Thursday: 8:15 AM – 6:00 PM",
+  "Friday: 8:15 AM – 6:00 PM",
+  "Saturday: Closed",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 0,
+ "review_themes": null,
+ "fetched_at": "2026-12-16",
+ "place_id": "ChIJHVjhi0oF2jERmZ0bbDrrr2E",
+ "source": "google_places"
+}

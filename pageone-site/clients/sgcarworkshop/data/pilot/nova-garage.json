@@ -1,0 +1,39 @@
+{
+ "lede": "Nova garage is a car workshop at unit #01-37, 25 Kaki Bukit Road 4.",
+ "chips": [
+  "Car servicing",
+  "Wheel alignment"
+ ],
+ "services": [
+  "Car servicing",
+  "Wheel alignment",
+  "Suspension parts fitting",
+  "General servicing and repair"
+ ],
+ "themes": "Customers on Google Maps mention meticulous work, honest advice on parts and oil, fair prices and a quick turnaround.",
+ "faqs": [
+  [
+   "What does Nova garage do?",
+   "It is listed on Google Maps as a car repair workshop, and drivers there describe servicing, wheel alignment and suspension work."
+  ],
+  [
+   "Where is it?",
+   "Unit #01-37, 25 Kaki Bukit Road 4."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Servicing",
+  "Wheel alignment",
+  "Suspension"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing and what drivers describe there; it has no website on Google, so ask the shop for its full service list.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask the workshop about your car."
+}

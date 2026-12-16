@@ -7855,5 +7855,68 @@
   "mobile": "+6591098066",
   "status": "built",
   "date": "2026-12-12"
+ },
+ {
+  "place_id": "ChIJHVjhi0oF2jERmZ0bbDrrr2E",
+  "slug": "hong-seh-evolution-ev-service-centre",
+  "name_norm": "hong seh evolution ev service centre",
+  "postal_code": "629707",
+  "mobile": "+6587216300",
+  "status": "built",
+  "date": "2026-12-16"
+ },
+ {
+  "place_id": "ChIJ_UvecEcX2jER8u6HkZd8CrU",
+  "slug": "sr-ev-automotive-pte-ltd",
+  "name_norm": "sr ev automotive",
+  "postal_code": "417800",
+  "mobile": "+6596971547",
+  "status": "built",
+  "date": "2026-12-16"
+ },
+ {
+  "place_id": "ChIJvZ3pbX4X2jERetAmmXd97LA",
+  "slug": "beyond-motor-trading",
+  "name_norm": "beyond motor trading",
+  "postal_code": "417800",
+  "mobile": "+6586080130",
+  "status": "built",
+  "date": "2026-12-16"
+ },
+ {
+  "place_id": "ChIJ3VZOeQAX2jERNPqtvrIeqlk",
+  "slug": "revive-motor",
+  "name_norm": "revive motor",
+  "postal_code": "417800",
+  "mobile": "+6581573281",
+  "status": "built",
+  "date": "2026-12-16"
+ },
+ {
+  "place_id": "ChIJb00l7MMX2jERMtmp54UWQrU",
+  "slug": "erzat-lee-motor",
+  "name_norm": "erzat lee motor",
+  "postal_code": "417800",
+  "mobile": "+6588147031",
+  "status": "built",
+  "date": "2026-12-16"
+ },
+ {
+  "place_id": "ChIJh2HVsPgX2jERgMw2U8XKa7Y",
+  "slug": "nova-garage",
+  "name_norm": "nova garage",
+  "postal_code": "417800",
+  "mobile": "+6582464080",
+  "status": "built",
+  "date": "2026-12-16"
+ },
+ {
+  "place_id": "ChIJIcEUCIQX2jERbuq1JR-cRtg",
+  "slug": "hybrid-shop",
+  "name_norm": "hybrid shop",
+  "postal_code": "575722",
+  "mobile": "+6590585866",
+  "status": "built",
+  "date": "2026-12-16"
  }
 ]

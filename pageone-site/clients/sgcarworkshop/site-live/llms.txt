@@ -2,7 +2,7 @@
 
 > A directory of car workshops and car services in Singapore, run by Page One Singapore. Entries use details from the business or its public listing. Estate pages rank workshops only where there are at least 8 with 20 or more Google ratings, by rating and number of ratings together; paid Featured workshops are never ranked. No rating or review markup.
 
-Last updated: 2026-12-12
+Last updated: 2026-12-16
 
 ## Services
 - [Spray painting and bodywork](https://sgcarworkshop.sg/services/spray-painting-bodywork/): Respray, colour change and body kit work in a spray booth.
@@ -36,8 +36,8 @@ Last updated: 2026-12-12
 
 ## Estates and industrial areas
 - [Ang Mo Kio Industrial Park 2](https://sgcarworkshop.sg/areas/amk-industrial-park-2/): Ang Mo Kio Industrial Park 2 is an industrial estate in Ang Mo Kio, including the AMK AutoPoint motor building, with workshops serving the north-east. 43 listings.
-- [Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/): Kaki Bukit is an industrial estate in the East region, around Kaki Bukit Avenue 4 and 6 and Kaki Bukit Road 2 and 4, with many workshops, trade units and parts suppliers. 179 listings.
-- [Sin Ming Industrial Estate](https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/): Sin Ming Industrial Estate, including Sin Ming Drive and the Sin Ming AutoCity and Autocare buildings, is in the middle of Singapore near Bishan. 55 listings.
+- [Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/): Kaki Bukit is an industrial estate in the East region, around Kaki Bukit Avenue 4 and 6 and Kaki Bukit Road 2 and 4, with many workshops, trade units and parts suppliers. 181 listings.
+- [Sin Ming Industrial Estate](https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/): Sin Ming Industrial Estate, including Sin Ming Drive and the Sin Ming AutoCity and Autocare buildings, is in the middle of Singapore near Bishan. 56 listings.
 - [Upper Thomson Road](https://sgcarworkshop.sg/areas/upper-thomson-road/): Upper Thomson Road runs north through Thomson past Sin Ming towards Lower Peirce, with car service centres at its petrol stations. 2 listings.
 - [Toh Guan Road East and Enterprise Hub](https://sgcarworkshop.sg/areas/toh-guan-enterprise-hub/): Toh Guan Road East and the Enterprise Hub industrial building are in the West region, near Jurong East. 44 listings.
 - [Corporation Drive, Jurong East](https://sgcarworkshop.sg/areas/corporation-drive-jurong-east/): Corporation Drive is an industrial road in Jurong East, in the West region. 16 listings.
@@ -329,6 +329,7 @@ Last updated: 2026-12-12
 - [Hup Ley Huat Motor Spray Painting Services](https://sgcarworkshop.sg/workshops/hup-ley-huat-motor-spray-painting-services/): Spray painting and bodywork, Basic listing, Kaki Bukit
 - [HW AUTO SERVICE CENTRE](https://sgcarworkshop.sg/workshops/hw-auto-service-centre/): General servicing and repair, Basic listing, Kaki Bukit
 - [Hybrid Automotive](https://sgcarworkshop.sg/workshops/hybrid-automotive/): General servicing and repair, Basic listing, Toh Guan and Jurong East
+- [Hybrid Shop](https://sgcarworkshop.sg/workshops/hybrid-shop/): General servicing and repair, Basic listing, Sin Ming and Bishan
 - [Hyper Garage](https://sgcarworkshop.sg/workshops/hyper-garage/): General servicing and repair, Basic listing, Sin Ming and Bishan
 - [I Motor Service](https://sgcarworkshop.sg/workshops/i-motor-service/): General servicing and repair, Basic listing, Woodlands
 - [iBattery](https://sgcarworkshop.sg/workshops/ibattery/): General servicing and repair, Basic listing, Jalan Besar and Kallang Bahru
@@ -458,6 +459,7 @@ Last updated: 2026-12-12
 - [NightzConcepts](https://sgcarworkshop.sg/workshops/nightzconcepts/): General servicing and repair, Basic listing, Ang Mo Kio
 - [Ninety90 Thebodykitshop](https://sgcarworkshop.sg/workshops/ninety90-thebodykitshop/): General servicing and repair, Basic listing, Sin Ming and Bishan
 - [Noir Autoworks](https://sgcarworkshop.sg/workshops/noir-autoworks/): General servicing and repair, Basic listing, Kaki Bukit
+- [Nova garage](https://sgcarworkshop.sg/workshops/nova-garage/): General servicing and repair, Basic listing, Kaki Bukit
 - [NSFW Autostyle](https://sgcarworkshop.sg/workshops/nsfw-autostyle/): Car wrap and PPF, Basic listing, Alexandra and Bukit Merah
 - [Nxpress Performance](https://sgcarworkshop.sg/workshops/nxpress-performance/): General servicing and repair, Basic listing, Kaki Bukit
 - [OBS PRESTIGE](https://sgcarworkshop.sg/workshops/obs-prestige/): General servicing and repair, Basic listing, Sin Ming and Bishan
@@ -493,6 +495,7 @@ Last updated: 2026-12-12
 - [Redline Autoworks](https://sgcarworkshop.sg/workshops/redline-autoworks/): General servicing and repair, Basic listing, Kaki Bukit
 - [Regnant Automotive](https://sgcarworkshop.sg/workshops/regnant-automotive/): Spray painting and bodywork, Basic listing, Ubi
 - [Rev District Autolutions](https://sgcarworkshop.sg/workshops/rev-district-autolutions/): General servicing and repair, Basic listing, Woodlands
+- [Revive Motor](https://sgcarworkshop.sg/workshops/revive-motor/): General servicing and repair, Basic listing, Kaki Bukit
 - [Revohaven](https://sgcarworkshop.sg/workshops/revohaven/): General servicing and repair, Basic listing, Bukit Batok
 - [Revol Carz Garage](https://sgcarworkshop.sg/workshops/revol-carz-garage/): General servicing and repair, Basic listing, Ang Mo Kio
 - [Revol Carz Makeover](https://sgcarworkshop.sg/workshops/revol-carz-makeover-toh-guan/): Spray painting and bodywork, Basic listing, Toh Guan and Jurong East
@@ -666,7 +669,7 @@ Limits: 5 claims per hour per connection, 3 per listing per day; codes expire af
 - [Privacy](https://sgcarworkshop.sg/privacy/)
 
 ## More pages
-- [Car workshop areas in Singapore | SG Car Workshop](https://sgcarworkshop.sg/areas/): 640 car workshops are listed on SG Car Workshop, grouped by region, town and industrial estate. Pick the area closest to you.
+- [Car workshop areas in Singapore | SG Car Workshop](https://sgcarworkshop.sg/areas/): 643 car workshops are listed on SG Car Workshop, grouped by region, town and industrial estate. Pick the area closest to you.
 - [Tyre shops in Bukit Batok Crescent (WCEGA Plaza)](https://sgcarworkshop.sg/areas/bukit-batok-crescent/car-tyres/): Tyre shops in Bukit Batok Crescent (WCEGA Plaza), West region: GT Auto Garage, Li Hong Auto Services, Majesty Autoworks, Motoserv Car Service Centre @Bukit.
 - [Car aircon repair in Jalan Lam Huat and Carros Centre](https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/car-aircon-repair/): Car aircon repair in Jalan Lam Huat and Carros Centre, North region: Ah Song Motor, Battery Lab, LX Motors, Major Autolution, Maximus Auto Services, MR.
 - [Car Workshops in Jurong West | SG Car Workshop](https://sgcarworkshop.sg/areas/jurong-west/): Car workshop areas in Jurong West, West region: Soon Lee Street (Pioneer Point) and Jurong West Avenue 5. Pick an industrial estate to compare workshops and.
