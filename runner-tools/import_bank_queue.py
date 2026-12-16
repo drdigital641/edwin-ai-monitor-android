@@ -14,7 +14,8 @@ Rules it follows (BANK-QUEUE.json, master 1.32.x):
 - Runner site id is matched by DOMAIN, not by master folder name (bbaeurocar = bba-eurocar,
   tlnmotorworld = tln-motor-world, cska = cska-auto ...). Mapping is read from the runner's
   own profile files; MAP_OVERRIDE below wins; unknown domains are logged and skipped.
-- Items with "status": "published" (already published by hand) are never imported.
+- Items with "status": "published", or listed in master BANK-PUBLISHED.json (drafts a Claude
+  thread already published by hand), are never imported.
 - Existing bank/<site-id>/<slug>/ is skipped. A slug listed in a published log is skipped.
 - If item.en_md_sha12 is set, the first 12 hex of sha256(en.md) must match, else skip.
 - Files are copied unchanged. Nothing is published here.
@@ -101,6 +102,11 @@ def main():
     dmap = domain_map(a.profiles)
     dmap.update(MAP_OVERRIDE)
     pub = published_slugs(a.bank)
+    try:
+        bp = json.loads(master_read("BANK-PUBLISHED.json")[0])
+        pub |= {x["slug"] for x in bp.get("items", [])}
+    except Exception as e:  # noqa  (file optional)
+        print(f"BANK-PUBLISHED.json not read ({e}); continuing")
     stats = {"imported": 0, "exists": 0, "published": 0, "no_site": 0, "sha_mismatch": 0, "error": 0}
     for it in q.get("items", []):
         dom, slug = it["domain"].lower(), it["slug"]
@@ -136,7 +142,7 @@ def main():
                     fh.write(c)
             print(f"imported {sid}/{slug}")
         stats["imported"] += 1
-    if not a.dry_run and sha and stats["error"] == 0:
+    if not a.dry_run and sha and stats["error"] == 0 and stats["no_site"] == 0 and stats["sha_mismatch"] == 0:
         open(state, "w").write(sha)
     print("BANK-QUEUE import:", json.dumps(stats))
     return 0
