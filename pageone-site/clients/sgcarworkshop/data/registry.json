@@ -7918,5 +7918,23 @@
   "mobile": "+6590585866",
   "status": "built",
   "date": "2026-12-16"
+ },
+ {
+  "place_id": "ChIJPXjRYkgF2jERCUE42XztB8k",
+  "slug": "otto",
+  "name_norm": "otto",
+  "postal_code": "629613",
+  "mobile": "+6585918542",
+  "status": "built",
+  "date": "2026-12-17"
+ },
+ {
+  "place_id": "ChIJB13P_RAX2jER0Am__VKKCzk",
+  "slug": "mobil-technic-automotive",
+  "name_norm": "mobil technic automotive",
+  "postal_code": "575721",
+  "mobile": "+6597394116",
+  "status": "built",
+  "date": "2026-12-17"
  }
 ]

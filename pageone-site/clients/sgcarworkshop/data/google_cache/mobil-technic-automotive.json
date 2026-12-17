@@ -1,0 +1,34 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "point_of_interest",
+  "service",
+  "establishment"
+ ],
+ "rating": 4.7,
+ "userRatingCount": 3,
+ "websiteUri": "https://workshop.sea.mobil.com/sg/mobil-technic-automotive-pte-ltd-oil-change-service-sin-ming-drive-singapore-537102/Home?utm_source=locator&utm_medium=googleplaces",
+ "paymentOptions": {
+  "acceptsCreditCards": true,
+  "acceptsDebitCards": true,
+  "acceptsNfc": true
+ },
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 9:00 AM – 6:00 PM",
+  "Tuesday: 9:00 AM – 6:00 PM",
+  "Wednesday: 9:00 AM – 6:00 PM",
+  "Thursday: 9:00 AM – 6:00 PM",
+  "Friday: 9:00 AM – 6:00 PM",
+  "Saturday: 9:00 AM – 3:00 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 3,
+ "review_themes": "fast, friendly and trustworthy service",
+ "fetched_at": "2026-12-17",
+ "place_id": "ChIJB13P_RAX2jER0Am__VKKCzk",
+ "source": "google_places"
+}

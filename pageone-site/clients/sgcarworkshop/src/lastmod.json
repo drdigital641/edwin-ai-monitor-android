@@ -1,8 +1,8 @@
 {
 "": {
-"d": "2026-12-12",
-"h": "0b92eeea52b5",
-"h2": "0b92eeea52b5"
+"d": "2026-12-16",
+"h": "d6b99d2d5140",
+"h2": "d6b99d2d5140"
 },
 "about/": {
 "d": "2026-11-10",
@@ -10,9 +10,9 @@
 "h2": "ddae2afd3699"
 },
 "areas/": {
-"d": "2026-12-12",
-"h": "8c59869d6ff6",
-"h2": "8c59869d6ff6"
+"d": "2026-12-16",
+"h": "23e98d8edae1",
+"h2": "23e98d8edae1"
 },
 "areas/admiralty-street/": {
 "d": "2026-12-11",
@@ -25,9 +25,9 @@
 "h2": "ab383173ef79"
 },
 "areas/amk-industrial-park-2/": {
-"d": "2026-12-12",
-"h": "1d177725ad1a",
-"h2": "1d177725ad1a"
+"d": "2026-12-16",
+"h": "2cfff30f7ce9",
+"h2": "2cfff30f7ce9"
 },
 "areas/amk-industrial-park-2/spray-painting-bodywork/": {
 "d": "2026-12-08",
@@ -45,9 +45,9 @@
 "h2": "60333f3fc605"
 },
 "areas/bukit-batok-crescent/": {
-"d": "2026-12-11",
-"h": "c94274e88a0a",
-"h2": "c94274e88a0a"
+"d": "2026-12-16",
+"h": "ca730c627e83",
+"h2": "ca730c627e83"
 },
 "areas/bukit-batok-crescent/car-tyres/": {
 "d": "2026-12-06",
@@ -85,14 +85,14 @@
 "h2": "6e3a86d3ece0"
 },
 "areas/central/": {
-"d": "2026-12-12",
-"h": "0e06146dae52",
-"h2": "0e06146dae52"
+"d": "2026-12-16",
+"h": "971a31ee0319",
+"h2": "971a31ee0319"
 },
 "areas/corporation-drive-jurong-east/": {
-"d": "2026-12-11",
-"h": "c7981e56e96f",
-"h2": "c7981e56e96f"
+"d": "2026-12-16",
+"h": "da8eef46b07d",
+"h2": "da8eef46b07d"
 },
 "areas/defu-industrial-estate/": {
 "d": "2026-12-08",
@@ -105,14 +105,14 @@
 "h2": "b488a40d9c51"
 },
 "areas/jurong-west-avenue-5/": {
-"d": "2026-12-11",
-"h": "c8428e70e664",
-"h2": "c8428e70e664"
+"d": "2026-12-16",
+"h": "451e3da4fbd1",
+"h2": "451e3da4fbd1"
 },
 "areas/jurong-west/": {
-"d": "2026-12-10",
-"h": "1eb498f7af0b",
-"h2": "1eb498f7af0b"
+"d": "2026-12-16",
+"h": "c256e277e6db",
+"h2": "c256e277e6db"
 },
 "areas/kaki-bukit-industrial-estate/": {
 "d": "2026-12-12",
@@ -195,19 +195,19 @@
 "h2": "ad0880150ede"
 },
 "areas/serangoon-garden-way/": {
-"d": "2026-12-12",
-"h": "4d5a5cca08e6",
-"h2": "4d5a5cca08e6"
+"d": "2026-12-16",
+"h": "c4c11aacbff2",
+"h2": "c4c11aacbff2"
 },
 "areas/sin-ming-bishan/": {
-"d": "2026-12-12",
-"h": "b7b7f3d25199",
-"h2": "b7b7f3d25199"
+"d": "2026-12-16",
+"h": "018bbfc2d82c",
+"h2": "018bbfc2d82c"
 },
 "areas/sin-ming-industrial-estate/": {
-"d": "2026-12-12",
-"h": "6b02fea372da",
-"h2": "6b02fea372da"
+"d": "2026-12-16",
+"h": "c6c65f3549b4",
+"h2": "c6c65f3549b4"
 },
 "areas/sin-ming-industrial-estate/car-detailing-coating/": {
 "d": "2026-12-12",
@@ -225,9 +225,9 @@
 "h2": "90ad2e8d797c"
 },
 "areas/soon-lee-street-pioneer/": {
-"d": "2026-12-11",
-"h": "5957d2deeaf1",
-"h2": "5957d2deeaf1"
+"d": "2026-12-16",
+"h": "4893cb0ca972",
+"h2": "4893cb0ca972"
 },
 "areas/soon-lee-street-pioneer/spray-painting-bodywork/": {
 "d": "2026-12-08",
@@ -250,14 +250,14 @@
 "h2": "e14f9ae6461c"
 },
 "areas/toa-payoh-industrial-park/": {
-"d": "2026-12-12",
-"h": "e2ea82649bb8",
-"h2": "e2ea82649bb8"
+"d": "2026-12-16",
+"h": "56d772a9072c",
+"h2": "56d772a9072c"
 },
 "areas/toh-guan-enterprise-hub/": {
-"d": "2026-12-11",
-"h": "a055309439c1",
-"h2": "a055309439c1"
+"d": "2026-12-16",
+"h": "185ef6d77d82",
+"h2": "185ef6d77d82"
 },
 "areas/toh-guan-enterprise-hub/gearbox-repair/": {
 "d": "2026-12-09",
@@ -275,9 +275,9 @@
 "h2": "1a995b31e37d"
 },
 "areas/tuas-industrial-area/": {
-"d": "2026-12-10",
-"h": "ec640fefc574",
-"h2": "ec640fefc574"
+"d": "2026-12-16",
+"h": "d910f004f711",
+"h2": "d910f004f711"
 },
 "areas/ubi-road-1/": {
 "d": "2026-12-12",
@@ -290,14 +290,14 @@
 "h2": "eabcf81b5f85"
 },
 "areas/upper-thomson-road/": {
-"d": "2026-12-12",
-"h": "349fc2e7c85a",
-"h2": "349fc2e7c85a"
+"d": "2026-12-16",
+"h": "0ede93fdeee0",
+"h2": "0ede93fdeee0"
 },
 "areas/west/": {
-"d": "2026-12-11",
-"h": "e20540808b30",
-"h2": "e20540808b30"
+"d": "2026-12-16",
+"h": "74141a45b0e9",
+"h2": "74141a45b0e9"
 },
 "areas/woodlands-avenue-12/": {
 "d": "2026-12-11",
@@ -385,9 +385,9 @@
 "h2": "52e994bad476"
 },
 "for-workshops/": {
-"d": "2026-12-12",
-"h": "c00981f998b9",
-"h2": "c00981f998b9"
+"d": "2026-12-16",
+"h": "526edbc1eaa9",
+"h2": "526edbc1eaa9"
 },
 "guides/": {
 "d": "2026-11-17",
@@ -430,9 +430,9 @@
 "h2": "1d821b6d8174"
 },
 "guides/car-servicing-cost-singapore/": {
-"d": "2026-12-12",
-"h": "8e8bf4def96d",
-"h2": "8e8bf4def96d"
+"d": "2026-12-16",
+"h": "3c3d7d5b1ba6",
+"h2": "3c3d7d5b1ba6"
 },
 "guides/car-spray-painting-singapore/": {
 "d": "2026-12-09",
@@ -485,9 +485,9 @@
 "h2": "d149f420e4eb"
 },
 "list-your-workshop/": {
-"d": "2026-12-12",
-"h": "4b59c5ac696b",
-"h2": "4b59c5ac696b"
+"d": "2026-12-16",
+"h": "b26a2bb0f5c9",
+"h2": "b26a2bb0f5c9"
 },
 "privacy/": {
 "d": "2026-11-03",
@@ -555,9 +555,9 @@
 "h2": "1418f076fdd6"
 },
 "services/general-servicing-repair/": {
-"d": "2026-12-12",
-"h": "5f4f83315399",
-"h2": "5f4f83315399"
+"d": "2026-12-16",
+"h": "02bbc3892a62",
+"h2": "02bbc3892a62"
 },
 "services/hybrid-ev-servicing/": {
 "d": "2026-12-02",
@@ -636,8 +636,8 @@
 },
 "workshops/833motorsports/": {
 "d": "2026-11-10",
-"h": "3e60212969bb",
-"h2": "3e60212969bb"
+"h": "efda7cc8283d",
+"h2": "efda7cc8283d"
 },
 "workshops/88-auto-garage-woodlands/": {
 "d": "2026-11-03",
@@ -801,8 +801,8 @@
 },
 "workshops/art-automotive-restoration-team/": {
 "d": "2026-12-07",
-"h": "faa9d48336dd",
-"h2": "faa9d48336dd"
+"h": "5eac6aaa71e9",
+"h2": "5eac6aaa71e9"
 },
 "workshops/asuroo-autocare/": {
 "d": "2026-11-25",
@@ -956,8 +956,8 @@
 },
 "workshops/boostzone-autosports/": {
 "d": "2026-12-02",
-"h": "187df79fe766",
-"h2": "187df79fe766"
+"h": "b01070c49972",
+"h2": "b01070c49972"
 },
 "workshops/bosz-autohaus/": {
 "d": "2026-11-06",
@@ -971,8 +971,8 @@
 },
 "workshops/braveries-garage/": {
 "d": "2026-11-03",
-"h": "99572a865ec6",
-"h2": "99572a865ec6"
+"h": "f01abbad5c3e",
+"h2": "f01abbad5c3e"
 },
 "workshops/btm-performance-sg/": {
 "d": "2026-11-06",
@@ -1041,8 +1041,8 @@
 },
 "workshops/carfeels/": {
 "d": "2026-11-10",
-"h": "2c32969ffbaa",
-"h2": "2c32969ffbaa"
+"h": "d27d2e24467f",
+"h2": "d27d2e24467f"
 },
 "workshops/carfield-motor-services/": {
 "d": "2026-11-03",
@@ -1161,8 +1161,8 @@
 },
 "workshops/colour-vibe/": {
 "d": "2026-12-07",
-"h": "8b82a449c12e",
-"h2": "8b82a449c12e"
+"h": "94dd8812d825",
+"h2": "94dd8812d825"
 },
 "workshops/colourkraze-spray-painting-specialist-singapore/": {
 "d": "2026-11-07",
@@ -1306,8 +1306,8 @@
 },
 "workshops/edge-tuning/": {
 "d": "2026-11-11",
-"h": "57e644096c24",
-"h2": "57e644096c24"
+"h": "9ca14555297a",
+"h2": "9ca14555297a"
 },
 "workshops/edwin-garage/": {
 "d": "2026-11-21",
@@ -1356,8 +1356,8 @@
 },
 "workshops/esteem-auto-medics/": {
 "d": "2026-12-10",
-"h": "ad800d8e54f2",
-"h2": "ad800d8e54f2"
+"h": "7e9aea8ca7e0",
+"h2": "7e9aea8ca7e0"
 },
 "workshops/eunos-motor-service/": {
 "d": "2026-11-05",
@@ -1536,8 +1536,8 @@
 },
 "workshops/global-auto-specialist-sin-ming/": {
 "d": "2026-12-05",
-"h": "23c1d861fa68",
-"h2": "23c1d861fa68"
+"h": "2ac2c4daaacd",
+"h2": "2ac2c4daaacd"
 },
 "workshops/global-auto-specialist/": {
 "d": "2026-11-07",
@@ -1761,8 +1761,8 @@
 },
 "workshops/hyper-garage/": {
 "d": "2026-11-10",
-"h": "b754886663ea",
-"h2": "b754886663ea"
+"h": "a86a099e9676",
+"h2": "a86a099e9676"
 },
 "workshops/i-motor-service/": {
 "d": "2026-11-29",
@@ -1891,8 +1891,8 @@
 },
 "workshops/joseph-auto-lab/": {
 "d": "2026-11-11",
-"h": "43a825438c9a",
-"h2": "43a825438c9a"
+"h": "84ff41422bbe",
+"h2": "84ff41422bbe"
 },
 "workshops/jss-motorworkz/": {
 "d": "2026-11-02",
@@ -1966,8 +1966,8 @@
 },
 "workshops/khy-motors/": {
 "d": "2026-11-11",
-"h": "98cbe054a5b5",
-"h2": "98cbe054a5b5"
+"h": "4f25bbcfe854",
+"h2": "4f25bbcfe854"
 },
 "workshops/kim-wah-seng-auto-services/": {
 "d": "2026-11-03",
@@ -2136,8 +2136,8 @@
 },
 "workshops/m-werkz/": {
 "d": "2026-11-03",
-"h": "a3537562c701",
-"h2": "a3537562c701"
+"h": "cab2d2dc897d",
+"h2": "cab2d2dc897d"
 },
 "workshops/m6-garage/": {
 "d": "2026-11-02",
@@ -2196,8 +2196,8 @@
 },
 "workshops/md-prime-auto-services/": {
 "d": "2026-11-05",
-"h": "21e28342cd4a",
-"h2": "21e28342cd4a"
+"h": "045d79ad80b2",
+"h2": "045d79ad80b2"
 },
 "workshops/meisterwerk-garage/": {
 "d": "2026-11-17",
@@ -2736,8 +2736,8 @@
 },
 "workshops/shi-fu-automobile/": {
 "d": "2026-11-03",
-"h": "2564ec7c560e",
-"h2": "2564ec7c560e"
+"h": "cca9cdda5d71",
+"h2": "cca9cdda5d71"
 },
 "workshops/sim-huat-tyre-battery/": {
 "d": "2026-12-10",
@@ -2881,8 +2881,8 @@
 },
 "workshops/sw-auto-transmission-solutions/": {
 "d": "2026-11-03",
-"h": "6e9327da8a29",
-"h2": "6e9327da8a29"
+"h": "bf5c5be08cc7",
+"h2": "bf5c5be08cc7"
 },
 "workshops/swift-tyre-specialist/": {
 "d": "2026-11-05",
@@ -3096,8 +3096,8 @@
 },
 "workshops/v-shine-auto-spray-painting/": {
 "d": "2026-11-11",
-"h": "9481894efa05",
-"h2": "9481894efa05"
+"h": "5e6d730995ea",
+"h2": "5e6d730995ea"
 },
 "workshops/v-tech-auto-service/": {
 "d": "2026-11-16",

@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "otto",
+ "place_id": "ChIJPXjRYkgF2jERCUE42XztB8k",
+ "place_id_checked_at": "2026-12-17",
+ "name": "Otto",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-17",
+ "address": {
+  "block": "",
+  "street": "156 Gul Cir",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "629613",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-17",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6585918542",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-17"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-17"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-17",
+ "last_verified_at": "2026-12-17",
+ "collector_version": "agent-v5",
+ "estate": "soon-lee-street-pioneer",
+ "planning_area": "Pioneer",
+ "region": "west",
+ "lat": 1.319735,
+ "lng": 103.6747687,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-17",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": null,
+  "count": null,
+  "checked": "2026-12-17",
+  "source": "Google Places",
+  "source_date": "2026-12-17"
+ }
+}
