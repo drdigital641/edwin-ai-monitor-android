@@ -1,0 +1,25 @@
+name: Page One SEO boost check 17 Dec (GET-only)
+on:
+  push:
+    branches: [claude/project-thread-9b1rsz]
+    paths: ['pageone-seo-1217/check.py', '.github/workflows/pageone-seo-1217.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests==2.32.3 playwright==1.49.0 && python -m playwright install --with-deps chromium
+      - run: python pageone-seo-1217/check.py
+      - run: |
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git add pageone-seo-1217/
+          git commit -m 'Page One check results [skip ci]' || echo nothing
+          git pull --rebase -q origin claude/project-thread-9b1rsz || true
+          git push origin HEAD:claude/project-thread-9b1rsz
