@@ -34,7 +34,7 @@ import registry as R  # noqa: E402
 S, N, W, E = 1.235, 1.475, 103.605, 104.045   # mainland + Jurong Island bounding box
 STEP = 0.02                                   # ~2.2 km squares
 QUERY = 'car workshop'
-EXTRA_QUERIES = ['car servicing', 'car aircon', 'car spray painting', 'car battery', 'tyre shop', 'auto electrical', 'gearbox repair']
+EXTRA_QUERIES = ['car servicing', 'car aircon', 'car spray painting', 'auto electrical', 'gearbox repair', 'tyre shop', 'car battery']   # 18 Dec 2026: car battery moved last (2 new shops from 34 paid searches)
 FULL_MASK = ('places.id,places.displayName,places.internationalPhoneNumber,places.primaryType,places.rating,'
              'places.userRatingCount,places.formattedAddress,places.businessStatus,nextPageToken')
 
