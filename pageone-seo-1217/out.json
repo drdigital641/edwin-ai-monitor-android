@@ -1,0 +1,137 @@
+{
+ "css_has_article_cta": true,
+ "seo-aeo-geo-singapore/": {
+  "status": 200,
+  "jsonld_ok": 5,
+  "jsonld_err": [],
+  "faq_schema_q": 8,
+  "visible_details": 2,
+  "wa_1217": 1,
+  "words": 1528,
+  "inline_style_new": 3,
+  "h1": 1,
+  "dateModified_1217": true,
+  "sw390": 390,
+  "cta_box": {
+   "x": 38,
+   "y": 394.46875,
+   "width": 314,
+   "height": 55.1875
+  }
+ },
+ "pricing/": {
+  "status": 200,
+  "jsonld_ok": 5,
+  "jsonld_err": [],
+  "faq_schema_q": 8,
+  "visible_details": 10,
+  "wa_1217": 1,
+  "words": 1864,
+  "inline_style_new": 12,
+  "h1": 1,
+  "dateModified_1217": true,
+  "sw390": 390,
+  "cta_box": {
+   "x": 40,
+   "y": 394.671875,
+   "width": 310,
+   "height": 55.1875
+  }
+ },
+ "results/": {
+  "status": 200,
+  "jsonld_ok": 5,
+  "jsonld_err": [],
+  "faq_schema_q": 6,
+  "visible_details": 8,
+  "wa_1217": 1,
+  "words": 2124,
+  "inline_style_new": 5,
+  "h1": 1,
+  "dateModified_1217": true,
+  "sw390": 390,
+  "cta_box": {
+   "x": 38,
+   "y": 394.53125,
+   "width": 314,
+   "height": 55.1875
+  }
+ },
+ "articles/seo-agency-vs-monthly-subscription-singapore/": {
+  "status": 200,
+  "jsonld_ok": 4,
+  "jsonld_err": [],
+  "faq_schema_q": 10,
+  "visible_details": 12,
+  "wa_1217": 1,
+  "words": 2585,
+  "inline_style_new": 0,
+  "h1": 1,
+  "dateModified_1217": true,
+  "sw390": 390,
+  "cta_box": {
+   "x": 38,
+   "y": 394.40625,
+   "width": 314,
+   "height": 55.1875
+  }
+ },
+ "articles/carousell-seller-need-website-singapore/": {
+  "status": 200,
+  "jsonld_ok": 4,
+  "jsonld_err": [],
+  "faq_schema_q": 9,
+  "visible_details": 11,
+  "wa_1217": 1,
+  "words": 2217,
+  "inline_style_new": 0,
+  "h1": 1,
+  "dateModified_1217": true,
+  "sw390": 390,
+  "cta_box": {
+   "x": 38,
+   "y": 394.84375,
+   "width": 314,
+   "height": 55.1875
+  }
+ },
+ "articles/what-happens-instagram-business-account-banned-singapore/": {
+  "status": 200,
+  "jsonld_ok": 4,
+  "jsonld_err": [],
+  "faq_schema_q": 9,
+  "visible_details": 11,
+  "wa_1217": 1,
+  "words": 2519,
+  "inline_style_new": 0,
+  "h1": 1,
+  "dateModified_1217": true,
+  "sw390": 390,
+  "cta_box": {
+   "x": 38,
+   "y": 395,
+   "width": 314,
+   "height": 55.1875
+  }
+ },
+ "articles/how-to-get-new-business-on-google-singapore/": {
+  "status": 200,
+  "jsonld_ok": 4,
+  "jsonld_err": [],
+  "faq_schema_q": 10,
+  "visible_details": 12,
+  "wa_1217": 1,
+  "words": 2997,
+  "inline_style_new": 0,
+  "h1": 1,
+  "dateModified_1217": true,
+  "sw390": 390,
+  "cta_box": {
+   "x": 38,
+   "y": 394.9375,
+   "width": 314,
+   "height": 55.1875
+  }
+ },
+ "llms_quick": true
+}
