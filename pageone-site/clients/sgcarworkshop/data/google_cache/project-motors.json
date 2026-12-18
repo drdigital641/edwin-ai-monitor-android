@@ -1,0 +1,30 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "point_of_interest",
+  "service",
+  "establishment"
+ ],
+ "rating": 4.1,
+ "userRatingCount": 17,
+ "websiteUri": "https://m.facebook.com/pages/category/Local-Business/PROJECT-MOTORS-1802982459949485/",
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 9:30 PM – 5:00 AM",
+  "Tuesday: 9:30 PM – 5:00 AM",
+  "Wednesday: 9:30 PM – 5:00 AM",
+  "Thursday: 9:30 PM – 5:00 AM",
+  "Friday: 9:30 PM – 5:00 AM",
+  "Saturday: 9:30 PM – 5:00 AM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 5,
+ "review_themes": null,
+ "fetched_at": "2026-12-18",
+ "place_id": "ChIJRxzE3_4V2jER2oVExjkZw5g",
+ "source": "google_places"
+}

@@ -1,0 +1,31 @@
+{
+ "lede": "WSS AUTO is a car repair workshop listed on Google Maps at 184 Woodlands Industrial Park E5.",
+ "chips": [
+  "Car repair"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does WSS AUTO do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "Where is it?",
+   "184 Woodlands Industrial Park E5."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing; it has no website on Google, so ask the shop what it does.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask the workshop about your car."
+}

@@ -1,0 +1,37 @@
+{
+ "lede": "Pintest Automotive is a car repair workshop listed on Google Maps at 160 Sin Ming Dr, #04-08, AutoCity 575722.",
+ "chips": [
+  "Diagnostics",
+  "Car repair"
+ ],
+ "services": [
+  "Computer scan diagnosis",
+  "ECU fault diagnosis",
+  "General servicing and repair"
+ ],
+ "themes": "Customers on Google Maps mention computer scan diagnosis, an engine control unit (ECU) fault found on a car that cranked but would not start, and a car shaking problem solved.",
+ "faqs": [
+  [
+   "What does Pintest Automotive do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "Where is it?",
+   "160 Sin Ming Dr, #04-08, AutoCity 575722."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Fault diagnosis",
+  "ECU diagnosis"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing and what drivers describe there; it has no own website on Google, so ask the shop for its full service list.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask the workshop about your car."
+}

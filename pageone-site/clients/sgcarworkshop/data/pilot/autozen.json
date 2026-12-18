@@ -1,0 +1,39 @@
+{
+ "lede": "AUTOZEN is a car repair workshop listed on Google Maps at 272 MacPherson Rd.",
+ "chips": [
+  "Car repair"
+ ],
+ "services": [
+  "General servicing and repair",
+  "Fault diagnosis",
+  "Wiring harness repair",
+  "Car detailing"
+ ],
+ "themes": "Customers on Google Maps mention thorough inspections during servicing, a worn wiring harness found and replaced, careful diagnosis before replacing parts, Audi servicing and car detailing done on time.",
+ "faqs": [
+  [
+   "What does AUTOZEN do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "Where is it?",
+   "272 MacPherson Rd."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Car servicing",
+  "Fault diagnosis",
+  "Wiring repair",
+  "Car detailing"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing and what drivers describe there; it has no website on Google, so ask the shop for its full service list.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask the workshop about your car."
+}

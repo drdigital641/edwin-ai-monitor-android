@@ -1,0 +1,30 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 4.9,
+ "userRatingCount": 78,
+ "websiteUri": "https://revu.website/155046/",
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 11:30 AM – 8:00 PM",
+  "Tuesday: 11:30 AM – 8:00 PM",
+  "Wednesday: 11:30 AM – 8:00 PM",
+  "Thursday: 11:30 AM – 8:00 PM",
+  "Friday: 11:30 AM – 8:00 PM",
+  "Saturday: 11:30 AM – 7:00 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 5,
+ "review_themes": null,
+ "fetched_at": "2026-12-18",
+ "place_id": "ChIJKXbbmPYP2jERfRaS8H5p7-o",
+ "source": "google_places"
+}

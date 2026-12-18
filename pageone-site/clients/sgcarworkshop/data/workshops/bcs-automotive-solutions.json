@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "bcs-automotive-solutions",
+ "place_id": "ChIJ685kIwUX2jER5FTzNWGRfAw",
+ "place_id_checked_at": "2026-12-18",
+ "name": "BCS AUTOMOTIVE SOLUTIONS",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-18",
+ "address": {
+  "block": "",
+  "street": "Toa Payoh Industrial Park, #01-1439/1441",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "319074",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-18",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6586474590",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-18"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-18"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-18",
+ "last_verified_at": "2026-12-18",
+ "collector_version": "agent-v5",
+ "estate": "toa-payoh-industrial-park",
+ "planning_area": "Toa Payoh",
+ "region": "central",
+ "lat": 1.3350692,
+ "lng": 103.8607036,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-18",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": null,
+  "count": null,
+  "checked": "2026-12-18",
+  "source": "Google Places",
+  "source_date": "2026-12-18"
+ }
+}

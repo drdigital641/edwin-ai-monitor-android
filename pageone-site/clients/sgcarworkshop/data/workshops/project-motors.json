@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "project-motors",
+ "place_id": "ChIJRxzE3_4V2jER2oVExjkZw5g",
+ "place_id_checked_at": "2026-12-18",
+ "name": "PROJECT MOTORS",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-18",
+ "address": {
+  "block": "",
+  "street": "6 Gambas Way, #07-08 Ascent @ Gambas",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "756939",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-18",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6596659647",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-18"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-18"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-18",
+ "last_verified_at": "2026-12-18",
+ "collector_version": "agent-v5",
+ "hold": "Held: details in the private hold notes.",
+ "hold_code": "complaints",
+ "held_on": "2026-12-19",
+ "estate": "woodlands-avenue-12",
+ "region": "north",
+ "planning_area": "Woodlands"
+}

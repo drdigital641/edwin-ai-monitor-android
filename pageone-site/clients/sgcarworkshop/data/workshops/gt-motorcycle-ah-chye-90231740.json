@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "gt-motorcycle-ah-chye-90231740",
+ "place_id": "ChIJAzfneawZ2jERPEoSp5f4z1I",
+ "place_id_checked_at": "2026-12-18",
+ "name": "GT Motorcycle (Ah Chye) 90231740",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-18",
+ "address": {
+  "block": "",
+  "street": "Serangoon Rd, Singapore 1100",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "339833",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-18",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6590231740",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-18"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-18"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-18",
+ "last_verified_at": "2026-12-18",
+ "collector_version": "agent-v5",
+ "hold": "Held: details in the private hold notes.",
+ "hold_code": "not_car_workshop",
+ "held_on": "2026-12-19",
+ "estate": "penhas-road-kallang",
+ "region": "central",
+ "planning_area": "Jalan Besar and Kallang Bahru"
+}

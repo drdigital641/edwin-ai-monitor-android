@@ -1,0 +1,30 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 5,
+ "userRatingCount": 4,
+ "websiteUri": "https://www.facebook.com/profile.php?id=100091169439823",
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 11:00 AM – 8:00 PM",
+  "Tuesday: 11:00 AM – 8:00 PM",
+  "Wednesday: 11:00 AM – 8:00 PM",
+  "Thursday: 11:00 AM – 8:00 PM",
+  "Friday: 11:00 AM – 8:00 PM",
+  "Saturday: 11:00 AM – 4:00 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 4,
+ "review_themes": "Customers on Google Maps mention computer scan diagnosis, an engine control unit (ECU) fault found on a car that cranked but would not start, and a car shaking problem solved.",
+ "fetched_at": "2026-12-18",
+ "place_id": "ChIJK_zgOpMX2jERyurI4nhNqTc",
+ "source": "google_places"
+}

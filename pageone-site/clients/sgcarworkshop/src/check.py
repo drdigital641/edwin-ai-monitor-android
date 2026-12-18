@@ -155,6 +155,7 @@ for e, r in rows:
 home_src = open(os.path.join(root, 'index.html'), encoding='utf-8').read()
 import urllib.parse as _up
 import data as _data
+PLACE_NAMES = ('North Star',)   # 19 Dec 2026: AMK building name tripped the stars? check
 ENDORSE = re.compile(r'\b(partner\w*|verified|recommended|recommends|trusted|confirmed|endorse\w*|official\w*|approved|authori[sz]ed|certified|best|top|leading|number one)\b', re.I)
 ENDORSE = _NameMasked(ENDORSE)
 CATPHRASE = {'general-servicing-repair': 'servicing or repair', 'spray-painting-bodywork': 'spray painting or bodywork', 'gearbox-repair': 'gearbox repair',
@@ -198,6 +199,7 @@ for e in ENTRIES:
             body = body.replace(fsec.group(0), '')
             faq_txt = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', fsec.group(0)))
             for _o in ENTRIES: faq_txt = faq_txt.replace(_o['name'], ' ')
+            for _pl in PLACE_NAMES: faq_txt = faq_txt.replace(_pl, ' ')   # building names such as 'North Star' are not ratings
             nq = fsec.group(0).count('<details')
             if not 5 <= nq <= 7: print('PILOT FAQ must have 5 to 7 questions, has', nq, e['slug']); bad += 1
             if re.search(r'\b(review|reviews|rated|stars?|rating|ratings)\b', faq_txt, re.I): print('PILOT FAQ mentions reviews/ratings', e['slug']); bad += 1
@@ -210,6 +212,7 @@ for e in ENTRIES:
         txt = txt.replace(e['name'], ' ')   # a workshop name such as 'Moon Star' must not trip the review/rating word check
         for _o in ENTRIES:                  # neighbours' names appear in the More-in block
             txt = txt.replace(_o['name'], ' ')
+        for _pl in PLACE_NAMES: txt = txt.replace(_pl, ' ')
         for needle in ('see Google Maps for current hours', 'maps/dir/?api=1&amp;destination=', 'google.com/maps/embed/v1/place?key=', 'Is this your workshop?', 'data-cta="whatsapp_dir_%s"' % e['slug'], 'data-cta="call_dir_%s"' % e['slug'], 'id="faqs"', 'data-cta="maps_%s"' % e['slug']):
             if needle not in pg: print('PILOT page missing', needle, e['slug']); bad += 1
         if '<img' in body or 'class="hoursbox"' in pg or 'livephone.js' in pg: print('PILOT page must have no photo and no hours box', e['slug']); bad += 1
