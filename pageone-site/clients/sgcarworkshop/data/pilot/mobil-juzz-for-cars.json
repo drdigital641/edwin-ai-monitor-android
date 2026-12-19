@@ -1,0 +1,37 @@
+{
+ "lede": "Mobil Juzz For Cars is a car workshop at unit #03-13, 176 Sin Ming Drive (Sin Ming AutoCare), listed on the Mobil workshop locator for oil change service.",
+ "chips": [
+  "Car repair",
+  "Oil change"
+ ],
+ "services": [
+  "Oil change service",
+  "General servicing and repair"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Mobil Juzz For Cars do?",
+   "Its Mobil workshop page lists oil change service, and Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "Where is it?",
+   "Unit #03-13, 176 Sin Ming Drive (Sin Ming AutoCare)."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Mobil workshop page and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Mobil workshop page and its Google Maps listing.",
+ "makes": [],
+ "makes_note": "Its listings do not name car makes; ask the workshop about your car.",
+ "good_to_know": [
+  "Free parking on site, according to its Mobil workshop page",
+  "Cash, card and online payment, according to its Mobil workshop page"
+ ]
+}

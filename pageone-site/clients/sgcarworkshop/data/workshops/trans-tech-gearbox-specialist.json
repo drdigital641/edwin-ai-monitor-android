@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "trans-tech-gearbox-specialist",
+ "place_id": "ChIJ1adT0AgX2jEREkyCP8H3K-A",
+ "place_id_checked_at": "2026-12-19",
+ "name": "Trans-Tech Gearbox Specialist",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-19",
+ "address": {
+  "block": "",
+  "street": "Singapore, Ang Mo Kio Ind Park 2, 5037号#01-397 邮政编码: 569540",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "569540",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-19",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6581550943",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-19"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-19"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-19",
+ "last_verified_at": "2026-12-19",
+ "collector_version": "agent-v5",
+ "estate": "amk-industrial-park-2",
+ "planning_area": "Ang Mo Kio",
+ "region": "north-east",
+ "lat": 1.3720709,
+ "lng": 103.8614711,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-19",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 5,
+  "count": 8,
+  "checked": "2026-12-19",
+  "source": "Google Places",
+  "source_date": "2026-12-19"
+ }
+}

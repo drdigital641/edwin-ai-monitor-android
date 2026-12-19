@@ -1,0 +1,47 @@
+{
+ "lede": "J & K Transmission Specialist is a gearbox and transmission workshop at unit #02-03, 1 Corporation Drive (REVV). Its own website lists gearbox overhaul, double-clutch (DCT) repair and TCU programming.",
+ "chips": [
+  "Gearbox overhaul",
+  "DCT repair",
+  "TCU programming"
+ ],
+ "services": [
+  "Gearbox overhaul and repair",
+  "Double-clutch (DCT) repair and replacement",
+  "Reconditioned mechatronics and solenoid replacement",
+  "TCU / TCM repair and programming",
+  "Valve body servicing",
+  "Torque converter repair",
+  "Flywheel and pulley chain replacement",
+  "Transmission fluid (ATF / DCTF) and engine oil servicing"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does J & K Transmission Specialist do?",
+   "Its own website lists gearbox overhaul and repair, double-clutch (DCT) repair, mechatronics and solenoid replacement, TCU programming, valve body servicing and torque converter repair."
+  ],
+  [
+   "Where is it?",
+   "Unit #02-03, 1 Corporation Drive (REVV)."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its own website (jktransmissionspecialist.com) and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "Services as listed on the workshop's own website, jktransmissionspecialist.com.",
+ "specialties": [
+  "Gearbox and transmission work",
+  "Hybrid, Japanese, Korean and Continental cars"
+ ],
+ "makes": [
+  "Honda",
+  "Audi"
+ ],
+ "makes_note": "Named in job examples on its own website, which says it works on hybrid, Japanese, Korean and Continental cars. Ask the workshop about your car."
+}

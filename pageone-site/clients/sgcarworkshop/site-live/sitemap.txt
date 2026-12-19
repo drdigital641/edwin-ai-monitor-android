@@ -366,6 +366,7 @@ https://sgcarworkshop.sg/workshops/initial-garage-performance/
 https://sgcarworkshop.sg/workshops/inspire-21/
 https://sgcarworkshop.sg/workshops/irent-garage/
 https://sgcarworkshop.sg/workshops/iv-autowerkz/
+https://sgcarworkshop.sg/workshops/j-k-transmission-specialist/
 https://sgcarworkshop.sg/workshops/j-one-car-spray-specialist/
 https://sgcarworkshop.sg/workshops/j-s-garage/
 https://sgcarworkshop.sg/workshops/j2-spec-automotive/
@@ -446,8 +447,11 @@ https://sgcarworkshop.sg/workshops/merlin-motor-engineering-works/
 https://sgcarworkshop.sg/workshops/mirage-motorwerkz/
 https://sgcarworkshop.sg/workshops/mirai-auto-performance/
 https://sgcarworkshop.sg/workshops/mk9-superspeed/
+https://sgcarworkshop.sg/workshops/mobil-apec-auto-clinic/
 https://sgcarworkshop.sg/workshops/mobil-autosoon/
 https://sgcarworkshop.sg/workshops/mobil-eika-automotive-accessories/
+https://sgcarworkshop.sg/workshops/mobil-juzz-for-cars/
+https://sgcarworkshop.sg/workshops/mobil-kim-transport-solutions/
 https://sgcarworkshop.sg/workshops/mobil-lim-joo-kim-service-centre/
 https://sgcarworkshop.sg/workshops/mobil-sunguan-auto-centre/
 https://sgcarworkshop.sg/workshops/mobil-yap-seng-motor-service-trading/
@@ -605,6 +609,7 @@ https://sgcarworkshop.sg/workshops/toren-technik/
 https://sgcarworkshop.sg/workshops/tos-auto-motorwerk/
 https://sgcarworkshop.sg/workshops/tos-auto-spraywerk/
 https://sgcarworkshop.sg/workshops/totachi-express-service-center/
+https://sgcarworkshop.sg/workshops/trans-tech-gearbox-specialist/
 https://sgcarworkshop.sg/workshops/trust-fellas-auto-service/
 https://sgcarworkshop.sg/workshops/tt-motorsport-jurong/
 https://sgcarworkshop.sg/workshops/tt-motorsport-ubi-car-service/
