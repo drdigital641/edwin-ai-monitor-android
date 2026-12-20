@@ -2,7 +2,7 @@
 
 > A directory of car workshops and car services in Singapore, run by Page One Singapore. Entries use details from the business or its public listing. Estate pages rank workshops only where there are at least 8 with 20 or more Google ratings, by rating and number of ratings together; paid Featured workshops are never ranked. No rating or review markup.
 
-Last updated: 2026-12-19
+Last updated: 2026-12-20
 
 ## Services
 - [Spray painting and bodywork](https://sgcarworkshop.sg/services/spray-painting-bodywork/): Respray, colour change and body kit work in a spray booth.
@@ -35,18 +35,18 @@ Last updated: 2026-12-19
 - [Mobile (island-wide)](https://sgcarworkshop.sg/areas/mobile/): Mobile car services that come to your car anywhere in Singapore. These listings have no single shopfront, so the work is done where your car is parked.
 
 ## Estates and industrial areas
-- [Ang Mo Kio Industrial Park 2](https://sgcarworkshop.sg/areas/amk-industrial-park-2/): Ang Mo Kio Industrial Park 2 is an industrial estate in Ang Mo Kio, including the AMK AutoPoint motor building, with workshops serving the north-east. 46 listings.
-- [Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/): Kaki Bukit is an industrial estate in the East region, around Kaki Bukit Avenue 4 and 6 and Kaki Bukit Road 2 and 4, with many workshops, trade units and parts suppliers. 182 listings.
-- [Sin Ming Industrial Estate](https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/): Sin Ming Industrial Estate, including Sin Ming Drive and the Sin Ming AutoCity and Autocare buildings, is in the middle of Singapore near Bishan. 59 listings.
-- [Upper Thomson Road](https://sgcarworkshop.sg/areas/upper-thomson-road/): Upper Thomson Road runs north through Thomson past Sin Ming towards Lower Peirce, with car service centres at its petrol stations. 2 listings.
+- [Ang Mo Kio Industrial Park 2](https://sgcarworkshop.sg/areas/amk-industrial-park-2/): Ang Mo Kio Industrial Park 2 is an industrial estate in Ang Mo Kio, including the AMK AutoPoint motor building, with workshops serving the north-east. 48 listings.
+- [Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/): Kaki Bukit is an industrial estate in the East region, around Kaki Bukit Avenue 4 and 6 and Kaki Bukit Road 2 and 4, with many workshops, trade units and parts suppliers. 183 listings.
+- [Sin Ming Industrial Estate](https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/): Sin Ming Industrial Estate, including Sin Ming Drive and the Sin Ming AutoCity and Autocare buildings, is in the middle of Singapore near Bishan. 60 listings.
+- [Upper Thomson Road](https://sgcarworkshop.sg/areas/upper-thomson-road/): Upper Thomson Road runs north through Thomson past Sin Ming towards Lower Peirce, with car service centres at its petrol stations. 3 listings.
 - [Toh Guan Road East and Enterprise Hub](https://sgcarworkshop.sg/areas/toh-guan-enterprise-hub/): Toh Guan Road East and the Enterprise Hub industrial building are in the West region, near Jurong East. 46 listings.
 - [Corporation Drive, Jurong East](https://sgcarworkshop.sg/areas/corporation-drive-jurong-east/): Corporation Drive is an industrial road in Jurong East, in the West region. 17 listings.
 - [Paya Ubi Industrial Park](https://sgcarworkshop.sg/areas/paya-ubi-industrial-park/): Paya Ubi Industrial Park is around Ubi Avenue 1, near Paya Lebar in the Geylang planning area (Central region), with motor workshops mixed in among light industry. 17 listings.
 - [Ubi Road 1](https://sgcarworkshop.sg/areas/ubi-road-1/): Ubi Road 1 is an industrial road in the Ubi area, near Paya Lebar in the Geylang planning area (Central region). 19 listings.
-- [Bedok Industrial Park E](https://sgcarworkshop.sg/areas/bedok-industrial-park-e/): Bedok Industrial Park E is a block of trade units along Bedok North Avenue 4 in the East region, near Bedok Reservoir and Tampines. 5 listings.
+- [Bedok Industrial Park E](https://sgcarworkshop.sg/areas/bedok-industrial-park-e/): Bedok Industrial Park E is a block of trade units along Bedok North Avenue 4 in the East region, near Bedok Reservoir and Tampines. 6 listings.
 - [Tampines Industrial Park A](https://sgcarworkshop.sg/areas/tampines-industrial-park-a/): Tampines Industrial Park A is a light industrial estate along Tampines Street 92 and 93 in the East region. 5 listings.
 - [Woodlands Industrial Park E9](https://sgcarworkshop.sg/areas/woodlands-industrial-park-e9/): Woodlands Industrial Park E9 is the main industrial park in the north-west, close to the Causeway. 13 listings.
-- [Jalan Lam Huat and Carros Centre](https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/): Jalan Lam Huat, where Carros Centre stands, is an industrial road in the north-west of Singapore. 56 listings.
+- [Jalan Lam Huat and Carros Centre](https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/): Jalan Lam Huat, where Carros Centre stands, is an industrial road in the north-west of Singapore. 58 listings.
 - [Woodlands Avenue 12 (Polaris@Woodlands)](https://sgcarworkshop.sg/areas/woodlands-avenue-12/): Woodlands Avenue 12 and the Polaris@Woodlands industrial building are in the Woodlands area in the north. 6 listings.
 - [Yishun Industrial Park A](https://sgcarworkshop.sg/areas/yishun-industrial-park-a/): Yishun Industrial Park A is one of the two main motor trade clusters in Yishun, in the North region. 11 listings.
 - [Yishun Industrial Street 1](https://sgcarworkshop.sg/areas/yishun-industrial-street-1/): Yishun Industrial Street 1, around North Spring Bizhub and Northpoint Bizhub, is the second motor trade cluster in Yishun. 13 listings.
@@ -286,6 +286,7 @@ Last updated: 2026-12-19
 - [Fantasy Garage](https://sgcarworkshop.sg/workshops/fantasy-garage/): General servicing and repair, Basic listing, Ang Mo Kio
 - [FC Auto Garage](https://sgcarworkshop.sg/workshops/fc-auto-garage/): General servicing and repair, Basic listing, Kaki Bukit
 - [Finzeo Car](https://sgcarworkshop.sg/workshops/finzeo-car/): General servicing and repair, Basic listing, Woodlands
+- [Five Star Auto Leather](https://sgcarworkshop.sg/workshops/five-star-auto-leather/): General servicing and repair, Basic listing, Ang Mo Kio
 - [FIX15 ENGINEERING](https://sgcarworkshop.sg/workshops/fix15-engineering/): General servicing and repair, Basic listing, Toh Guan and Jurong East
 - [Focus Auto](https://sgcarworkshop.sg/workshops/focus-auto/): General servicing and repair, Basic listing, Kaki Bukit
 - [Fong Motors](https://sgcarworkshop.sg/workshops/fong-motors/): General servicing and repair, Basic listing, Kaki Bukit
@@ -302,6 +303,8 @@ Last updated: 2026-12-19
 - [Garage Wai](https://sgcarworkshop.sg/workshops/garage-wai/): General servicing and repair, Basic listing, Toh Guan and Jurong East
 - [Gary's Engineering](https://sgcarworkshop.sg/workshops/gary-s-engineering/): General servicing and repair, Basic listing, Ubi
 - [GD Auto Detailing](https://sgcarworkshop.sg/workshops/gd-auto-detailing/): Car detailing and coating, Basic listing, Pasir Ris
+- [Gearbox King](https://sgcarworkshop.sg/workshops/gearbox-king/): General servicing and repair, Basic listing, Sin Ming and Bishan
+- [Gearbox Lab](https://sgcarworkshop.sg/workshops/gearbox-lab/): General servicing and repair, Basic listing, Woodlands
 - [Genus Lee SprayPainting and bodyworkz](https://sgcarworkshop.sg/workshops/genus-lee-spraypainting-and-bodyworkz/): Spray painting and bodywork, Basic listing, Woodlands
 - [Genus Performance](https://sgcarworkshop.sg/workshops/genus-performance/): General servicing and repair, Basic listing, Woodlands
 - [GFORCE Autotechnik](https://sgcarworkshop.sg/workshops/gforce-autotechnik/): General servicing and repair, Basic listing, Kaki Bukit
@@ -425,12 +428,15 @@ Last updated: 2026-12-19
 - [Mirage Motorwerkz](https://sgcarworkshop.sg/workshops/mirage-motorwerkz/): General servicing and repair, Basic listing, Kaki Bukit
 - [Mirai Auto Performance](https://sgcarworkshop.sg/workshops/mirai-auto-performance/): General servicing and repair, Basic listing, Changi and Loyang
 - [MK9 Superspeed](https://sgcarworkshop.sg/workshops/mk9-superspeed/): General servicing and repair, Basic listing, Sin Ming and Bishan
+- [Mkit](https://sgcarworkshop.sg/workshops/mkit/): General servicing and repair, Basic listing, Kaki Bukit
 - [Mobil Apec Auto Clinic](https://sgcarworkshop.sg/workshops/mobil-apec-auto-clinic/): General servicing and repair, Basic listing, Newton and Novena
 - [Mobil Autosoon](https://sgcarworkshop.sg/workshops/mobil-autosoon/): General servicing and repair, Basic listing, Sin Ming and Bishan
 - [Mobil Eika Automotive & Accessories](https://sgcarworkshop.sg/workshops/mobil-eika-automotive-accessories/): General servicing and repair, Basic listing, Jalan Buroh
+- [Mobil Hock Wah Motor Workshop](https://sgcarworkshop.sg/workshops/mobil-hock-wah-motor-workshop/): General servicing and repair, Basic listing, Bedok North
 - [Mobil Juzz For Cars](https://sgcarworkshop.sg/workshops/mobil-juzz-for-cars/): General servicing and repair, Basic listing, Sin Ming and Bishan
 - [Mobil Kim Transport Solutions](https://sgcarworkshop.sg/workshops/mobil-kim-transport-solutions/): General servicing and repair, Basic listing, Toh Guan and Jurong East
 - [Mobil Lim Joo Kim Service Centre](https://sgcarworkshop.sg/workshops/mobil-lim-joo-kim-service-centre/): General servicing and repair, Basic listing, Woodlands
+- [Mobil Siong Huat Service Centre](https://sgcarworkshop.sg/workshops/mobil-siong-huat-service-centre/): General servicing and repair, Basic listing, Sin Ming and Bishan
 - [Mobil Sunguan Auto Centre](https://sgcarworkshop.sg/workshops/mobil-sunguan-auto-centre/): General servicing and repair, Basic listing, MacPherson
 - [Mobil Yap Seng Motor Service & Trading](https://sgcarworkshop.sg/workshops/mobil-yap-seng-motor-service-trading/): General servicing and repair, Basic listing, Bukit Batok
 - [Modtronic](https://sgcarworkshop.sg/workshops/modtronic/): General servicing and repair, Basic listing, Kaki Bukit
@@ -617,6 +623,7 @@ Last updated: 2026-12-19
 - [WEI'S ALIGNMENT SPECIALIST](https://sgcarworkshop.sg/workshops/wei-s-alignment-specialist/): General servicing and repair, Basic listing, Sin Ming and Bishan
 - [Weng Kee Motor](https://sgcarworkshop.sg/workshops/weng-kee-motor/): Spray painting and bodywork, Basic listing, Yishun
 - [Wheelers](https://sgcarworkshop.sg/workshops/wheelers/): General servicing and repair, Basic listing, Kaki Bukit
+- [Wheelskinz](https://sgcarworkshop.sg/workshops/wheelskinz/): General servicing and repair, Basic listing, Ang Mo Kio
 - [Whitesnail Services](https://sgcarworkshop.sg/workshops/whitesnail-services/): General servicing and repair, Basic listing, Kaki Bukit
 - [WTC Auto Care](https://sgcarworkshop.sg/workshops/wtc-auto-care/): General servicing and repair, Basic listing, Alexandra and Bukit Merah
 - [X-SOLUT Autoworks 绝对方案 车身工坊](https://sgcarworkshop.sg/workshops/x-solut-autoworks/): General servicing and repair, Basic listing, Kaki Bukit
@@ -676,7 +683,7 @@ Limits: 5 claims per hour per connection, 3 per listing per day; codes expire af
 - [Privacy](https://sgcarworkshop.sg/privacy/)
 
 ## More pages
-- [Car workshop areas in Singapore | SG Car Workshop](https://sgcarworkshop.sg/areas/): 663 car workshops are listed on SG Car Workshop, grouped by region, town and industrial estate. Pick the area closest to you.
+- [Car workshop areas in Singapore | SG Car Workshop](https://sgcarworkshop.sg/areas/): 671 car workshops are listed on SG Car Workshop, grouped by region, town and industrial estate. Pick the area closest to you.
 - [Tyre shops in Bukit Batok Crescent (WCEGA Plaza)](https://sgcarworkshop.sg/areas/bukit-batok-crescent/car-tyres/): Tyre shops in Bukit Batok Crescent (WCEGA Plaza), West region: GT Auto Garage, Li Hong Auto Services, Majesty Autoworks, Motoserv Car Service Centre @Bukit.
 - [Car aircon repair in Jalan Lam Huat and Carros Centre](https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/car-aircon-repair/): Car aircon repair in Jalan Lam Huat and Carros Centre, North region: Ah Song Motor, Battery Lab, LX Motors, Major Autolution, Maximus Auto Services, MR.
 - [Car Workshops in Jurong West | SG Car Workshop](https://sgcarworkshop.sg/areas/jurong-west/): Car workshop areas in Jurong West, West region: Soon Lee Street (Pioneer Point) and Jurong West Avenue 5. Pick an industrial estate to compare workshops and.
@@ -684,7 +691,7 @@ Limits: 5 claims per hour per connection, 3 per listing per day; codes expire af
 - [Car battery replacement in Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/car-battery/): Car battery replacement in Kaki Bukit Industrial Estate, East region: New Zen Werkz, Antz Automobile, B Motor Works, CAS Garage, Forward Auto, Fung Sheng Tyre.
 - [Gearbox repair in Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/gearbox-repair/): Gearbox repair in Kaki Bukit Industrial Estate, East region: New Zen Werkz, 93 MotorSports, ARC Motorworks, CodeWerx, Doctor Gearbox, Empire Garage, Forward.
 - [Spray painting and bodywork in Kaki Bukit Industrial Estate](https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/spray-painting-bodywork/): Spray painting and bodywork in Kaki Bukit Industrial Estate, East region: Ace Chrome & Restorations, ACM Performance, Alps Auto, ArtisansAuto, Autobacs Car.
-- [Gearbox repair in Sin Ming Industrial Estate](https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/gearbox-repair/): Gearbox repair in Sin Ming Industrial Estate, Central region: Carfeels, Chin Nam Hup Kee Motor, Servo Autowerkz Continental Car Specialist, Star 9 Workshop.
+- [Gearbox repair in Sin Ming Industrial Estate](https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/gearbox-repair/): Gearbox repair in Sin Ming Industrial Estate, Central region: Carfeels, Chin Nam Hup Kee Motor, Gearbox King, Servo Autowerkz Continental Car Specialist, Star.
 - [Spray painting and bodywork in Sin Ming Industrial Estate](https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/spray-painting-bodywork/): Spray painting and bodywork in Sin Ming Industrial Estate, Central region: Alan's United Auto, ART ~ Automotive Restoration Team, Carworkz SG, Colour Vibe.
 - [Spray painting and bodywork in Toh Guan Road East and Enterp](https://sgcarworkshop.sg/areas/toh-guan-enterprise-hub/spray-painting-bodywork/): Spray painting and bodywork in Toh Guan Road East and Enterprise Hub, West region: Automotive Repair Centre [Jurong], Carlours Auto Aesthetics, Cartistry [Toh.
 - [Car Workshops in Toh Guan and Jurong East | SG Car Workshop](https://sgcarworkshop.sg/areas/toh-guan-jurong-east/): Car workshop areas in Toh Guan and Jurong East, West region: Toh Guan Road East and Enterprise Hub, Corporation Drive, Jurong East and Penjuru Road and Teban.

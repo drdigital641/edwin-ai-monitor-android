@@ -1,0 +1,34 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "point_of_interest",
+  "service",
+  "establishment"
+ ],
+ "rating": 4.7,
+ "userRatingCount": 96,
+ "websiteUri": null,
+ "paymentOptions": {
+  "acceptsDebitCards": true,
+  "acceptsCashOnly": false,
+  "acceptsNfc": true
+ },
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 10:00 AM – 8:00 PM",
+  "Tuesday: 10:00 AM – 8:00 PM",
+  "Wednesday: 10:00 AM – 8:00 PM",
+  "Thursday: 10:00 AM – 8:00 PM",
+  "Friday: 10:00 AM – 8:00 PM",
+  "Saturday: 10:00 AM – 7:00 PM",
+  "Sunday: 10:00 AM – 6:00 PM"
+ ],
+ "review_count_seen": 5,
+ "review_themes": null,
+ "fetched_at": "2026-12-20",
+ "place_id": "ChIJ4ZeSsnoX2jERp2G9-DEpVaU",
+ "source": "google_places"
+}

@@ -286,6 +286,7 @@ https://sgcarworkshop.sg/workshops/f9-motor/
 https://sgcarworkshop.sg/workshops/fantasy-garage/
 https://sgcarworkshop.sg/workshops/fc-auto-garage/
 https://sgcarworkshop.sg/workshops/finzeo-car/
+https://sgcarworkshop.sg/workshops/five-star-auto-leather/
 https://sgcarworkshop.sg/workshops/fix15-engineering/
 https://sgcarworkshop.sg/workshops/focus-auto/
 https://sgcarworkshop.sg/workshops/fong-motors/
@@ -302,6 +303,8 @@ https://sgcarworkshop.sg/workshops/garage-b/
 https://sgcarworkshop.sg/workshops/garage-wai/
 https://sgcarworkshop.sg/workshops/gary-s-engineering/
 https://sgcarworkshop.sg/workshops/gd-auto-detailing/
+https://sgcarworkshop.sg/workshops/gearbox-king/
+https://sgcarworkshop.sg/workshops/gearbox-lab/
 https://sgcarworkshop.sg/workshops/genus-lee-spraypainting-and-bodyworkz/
 https://sgcarworkshop.sg/workshops/genus-performance/
 https://sgcarworkshop.sg/workshops/gforce-autotechnik/
@@ -447,12 +450,15 @@ https://sgcarworkshop.sg/workshops/merlin-motor-engineering-works/
 https://sgcarworkshop.sg/workshops/mirage-motorwerkz/
 https://sgcarworkshop.sg/workshops/mirai-auto-performance/
 https://sgcarworkshop.sg/workshops/mk9-superspeed/
+https://sgcarworkshop.sg/workshops/mkit/
 https://sgcarworkshop.sg/workshops/mobil-apec-auto-clinic/
 https://sgcarworkshop.sg/workshops/mobil-autosoon/
 https://sgcarworkshop.sg/workshops/mobil-eika-automotive-accessories/
+https://sgcarworkshop.sg/workshops/mobil-hock-wah-motor-workshop/
 https://sgcarworkshop.sg/workshops/mobil-juzz-for-cars/
 https://sgcarworkshop.sg/workshops/mobil-kim-transport-solutions/
 https://sgcarworkshop.sg/workshops/mobil-lim-joo-kim-service-centre/
+https://sgcarworkshop.sg/workshops/mobil-siong-huat-service-centre/
 https://sgcarworkshop.sg/workshops/mobil-sunguan-auto-centre/
 https://sgcarworkshop.sg/workshops/mobil-yap-seng-motor-service-trading/
 https://sgcarworkshop.sg/workshops/modtronic/
@@ -642,6 +648,7 @@ https://sgcarworkshop.sg/workshops/wei-car-spray-painting/
 https://sgcarworkshop.sg/workshops/wei-s-alignment-specialist/
 https://sgcarworkshop.sg/workshops/weng-kee-motor/
 https://sgcarworkshop.sg/workshops/wheelers/
+https://sgcarworkshop.sg/workshops/wheelskinz/
 https://sgcarworkshop.sg/workshops/whitesnail-services/
 https://sgcarworkshop.sg/workshops/wrapstar-autostyle/
 https://sgcarworkshop.sg/workshops/wtc-auto-care/

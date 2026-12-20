@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "mobil-hock-wah-motor-workshop",
+ "place_id": "ChIJG6mS3Ds92jERZY5nbOxXdp4",
+ "place_id_checked_at": "2026-12-20",
+ "name": "Mobil Hock Wah Motor Workshop",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-20",
+ "address": {
+  "block": "",
+  "street": "3011 Bedok North Ave 4, Bedok Industrial Park E",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "489977",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-20",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6596663748",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-20"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-20"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-20",
+ "last_verified_at": "2026-12-20",
+ "collector_version": "agent-v5",
+ "estate": "bedok-industrial-park-e",
+ "planning_area": "Bedok",
+ "region": "east",
+ "lat": 1.3378212,
+ "lng": 103.9494745,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-20",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": null,
+  "count": null,
+  "checked": "2026-12-20",
+  "source": "Google Places",
+  "source_date": "2026-12-20"
+ }
+}

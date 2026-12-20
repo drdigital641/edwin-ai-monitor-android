@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "champion-motorsport-pte-ltd",
+ "place_id": "ChIJBWK33JMX2jERvv3pS9485FQ",
+ "place_id_checked_at": "2026-12-20",
+ "name": "Champion Motorsport Pte Ltd",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-20",
+ "address": {
+  "block": "",
+  "street": "143 Upper Paya Lebar Rd",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "534847",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-20",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6598079699",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-20"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-20"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-20",
+ "last_verified_at": "2026-12-20",
+ "collector_version": "agent-v5",
+ "hold": "Held: details in the private hold notes.",
+ "hold_code": "not_car_workshop",
+ "held_on": "2026-12-21",
+ "estate": "ubi-road-1",
+ "planning_area": "Geylang",
+ "region": "central"
+}

@@ -1,0 +1,55 @@
+{
+ "lede": "Gearbox Lab is a transmission workshop at unit #04-03, Carros Centre, 60 Jalan Lam Huat.",
+ "chips": [
+  "Gearbox repair",
+  "CVT and DSG",
+  "2-year overhaul warranty"
+ ],
+ "services": [
+  "Gearbox overhaul",
+  "CVT repair",
+  "DSG and dual-clutch repair",
+  "Transmission oil change",
+  "Torque converter rebuild",
+  "Gearbox diagnosis"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Gearbox Lab do?",
+   "Its website lists gearbox overhauls, CVT and DSG repair, transmission oil changes, torque converter rebuilds and diagnosis."
+  ],
+  [
+   "How long does a gearbox overhaul take?",
+   "Its website gives about 4 to 7 days for a full gearbox overhaul and 3 to 5 days for a CVT overhaul or DSG repair."
+  ],
+  [
+   "Where is it?",
+   "Unit #04-03, Carros Centre, 60 Jalan Lam Huat."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its own website and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website and its Google Maps listing.",
+ "makes": [
+  "Honda",
+  "Toyota",
+  "Nissan",
+  "Mazda",
+  "BMW",
+  "Audi",
+  "Volkswagen",
+  "Mercedes-Benz"
+ ],
+ "makes_note": "Its website names these makes and their gearboxes; for other models it asks you to message your car model.",
+ "good_to_know": [
+  "Gearbox overhauls carry a 2-year or 40,000 km warranty printed on the invoice, according to its website",
+  "Diagnosis is free with any repair, and you approve a fixed quote before work starts, according to its website"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "gearbox-king",
+ "place_id": "ChIJjTO21twX2jERJpsXjAd3_2I",
+ "place_id_checked_at": "2026-12-20",
+ "name": "Gearbox King",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-20",
+ "address": {
+  "block": "",
+  "street": "160 Sin Ming Dr, #03-15 Sin Ming AutoCity",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "575722",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-20",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6580634579",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-20"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-20"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-20",
+ "last_verified_at": "2026-12-20",
+ "collector_version": "agent-v5",
+ "estate": "sin-ming-industrial-estate",
+ "planning_area": "Bishan",
+ "region": "central",
+ "lat": 1.3600582,
+ "lng": 103.83816,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-20",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 4.9,
+  "count": 125,
+  "checked": "2026-12-20",
+  "source": "Google Places",
+  "source_date": "2026-12-20"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "store",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 4.9,
+ "userRatingCount": 23,
+ "websiteUri": "https://www.junegarage.com/",
+ "paymentOptions": {
+  "acceptsCreditCards": true,
+  "acceptsDebitCards": true,
+  "acceptsCashOnly": false,
+  "acceptsNfc": true
+ },
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: Closed",
+  "Tuesday: 12:00 – 8:00 PM",
+  "Wednesday: 12:00 – 8:00 PM",
+  "Thursday: 12:00 – 8:00 PM",
+  "Friday: 12:00 – 8:00 PM",
+  "Saturday: 12:00 – 8:00 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 5,
+ "review_themes": null,
+ "fetched_at": "2026-12-20",
+ "place_id": "ChIJz3Hn6nAT2jERYklKg5g8rTY",
+ "source": "google_places"
+}

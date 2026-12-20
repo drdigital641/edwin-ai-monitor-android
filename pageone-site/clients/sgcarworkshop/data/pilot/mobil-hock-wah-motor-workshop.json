@@ -1,0 +1,39 @@
+{
+ "lede": "Mobil Hock Wah Motor Workshop is a car workshop at 3011 Bedok North Avenue 4, Bedok Industrial Park E, listed on the Mobil workshop locator for oil change service.",
+ "chips": [
+  "Car repair",
+  "Oil change"
+ ],
+ "services": [
+  "Oil change service",
+  "Engine diagnostics",
+  "General servicing and repair",
+  "Car restoration"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Mobil Hock Wah Motor Workshop do?",
+   "Its Mobil workshop page lists oil change service, engine diagnostics, general maintenance and car restoration."
+  ],
+  [
+   "Where is it?",
+   "3011 Bedok North Avenue 4, Bedok Industrial Park E."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Mobil workshop page and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Mobil workshop page and its Google Maps listing.",
+ "makes": [],
+ "makes_note": "Its listings do not name car makes; ask the workshop about your car.",
+ "good_to_know": [
+  "Free parking on site, according to its Mobil workshop page",
+  "Cash, card and online payment, according to its Mobil workshop page"
+ ]
+}

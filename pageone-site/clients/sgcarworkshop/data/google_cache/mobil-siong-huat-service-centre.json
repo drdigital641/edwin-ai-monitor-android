@@ -1,0 +1,30 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "car_repair",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": null,
+ "userRatingCount": null,
+ "websiteUri": "https://workshop.sea.mobil.com/sg/mobil-siong-huat-service-centre-oil-change-service-upper-thomson-road-singapore-612645/Home?utm_source=locator&utm_medium=googleplaces",
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 10:00 AM – 6:00 PM",
+  "Tuesday: 10:00 AM – 6:00 PM",
+  "Wednesday: 10:00 AM – 6:00 PM",
+  "Thursday: 10:00 AM – 6:00 PM",
+  "Friday: 10:00 AM – 6:00 PM",
+  "Saturday: 10:00 AM – 1:00 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 0,
+ "review_themes": null,
+ "fetched_at": "2026-12-20",
+ "place_id": "ChIJS7SOD2oX2jERGfqYmEeic64",
+ "source": "google_places"
+}

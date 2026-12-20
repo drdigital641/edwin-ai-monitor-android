@@ -1,0 +1,32 @@
+{
+ "businessStatus": "OPERATIONAL",
+ "primaryType": "car_repair",
+ "types": [
+  "auto_parts_store",
+  "car_repair",
+  "store",
+  "service",
+  "point_of_interest",
+  "establishment"
+ ],
+ "rating": 4.7,
+ "userRatingCount": 42,
+ "websiteUri": "https://m.facebook.com/Champion-Motosport-216564575030038/",
+ "paymentOptions": null,
+ "parkingOptions": null,
+ "editorialSummary": null,
+ "weekdayDescriptions": [
+  "Monday: 12:00 – 8:30 PM",
+  "Tuesday: 12:00 – 8:30 PM",
+  "Wednesday: 12:00 – 8:30 PM",
+  "Thursday: 12:00 – 8:30 PM",
+  "Friday: 12:00 – 8:30 PM",
+  "Saturday: 12:00 – 7:30 PM",
+  "Sunday: Closed"
+ ],
+ "review_count_seen": 5,
+ "review_themes": null,
+ "fetched_at": "2026-12-20",
+ "place_id": "ChIJBWK33JMX2jERvv3pS9485FQ",
+ "source": "google_places"
+}

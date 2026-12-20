@@ -1,0 +1,34 @@
+{
+ "lede": "Castrol Service - LB Auto is a car workshop at unit #04-65, Carros Centre, 60 Jalan Lam Huat.",
+ "chips": [
+  "Car repair",
+  "Tyres"
+ ],
+ "services": [
+  "General servicing and repair",
+  "Tyres",
+  "Car parts"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Castrol Service - LB Auto do?",
+   "Google Maps lists it as a car repair workshop, tyre shop and auto parts store."
+  ],
+  [
+   "Where is it?",
+   "Unit #04-65, Carros Centre, 60 Jalan Lam Huat."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps categories (car repair, tyre shop, auto parts); ask the shop for the full list.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask the workshop about your car."
+}
