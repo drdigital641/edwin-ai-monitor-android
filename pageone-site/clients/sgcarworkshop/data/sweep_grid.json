@@ -2796,6 +2796,12 @@
     "listings": 8,
     "new": 1,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 9,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -2854,6 +2860,12 @@
    "gearbox repair": {
     "swept": "2026-12-20",
     "listings": 1,
+    "new": 0,
+    "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 6,
     "new": 0,
     "paid": 0
    }
@@ -3806,6 +3818,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 8,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -3904,6 +3922,12 @@
    "gearbox repair": {
     "swept": "2026-12-20",
     "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 3,
     "new": 0,
     "paid": 0
    }
@@ -4055,6 +4079,12 @@
     "swept": "2026-12-20",
     "listings": 9,
     "new": 4,
+    "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 20,
+    "new": 6,
     "paid": 1
    }
   }
@@ -4816,6 +4846,12 @@
     "listings": 1,
     "new": 1,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 8,
+    "new": 2,
+    "paid": 1
    }
   }
  },
@@ -4916,6 +4952,12 @@
     "listings": 3,
     "new": 1,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -5116,6 +5158,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 4,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -5215,6 +5263,12 @@
     "swept": "2026-12-20",
     "listings": 11,
     "new": 5,
+    "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 14,
+    "new": 2,
     "paid": 1
    }
   }
@@ -6236,6 +6290,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 8,
+    "new": 2,
+    "paid": 1
    }
   }
  },
@@ -6356,6 +6416,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 20,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -6405,6 +6471,12 @@
     "swept": "2026-12-20",
     "listings": 5,
     "new": 2,
+    "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 4,
+    "new": 1,
     "paid": 1
    }
   }
@@ -7326,6 +7398,12 @@
     "listings": 5,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 12,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -7425,6 +7503,12 @@
     "swept": "2026-12-20",
     "listings": 3,
     "new": 1,
+    "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 10,
+    "new": 2,
     "paid": 1
    }
   }
@@ -8636,6 +8720,12 @@
     "listings": 3,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 5,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -9236,6 +9326,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 7,
+    "new": 2,
+    "paid": 1
    }
   }
  },
@@ -10294,6 +10390,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -10332,6 +10434,12 @@
     "listings": 1,
     "new": 1,
     "paid": 1
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -10367,6 +10475,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -10458,6 +10572,12 @@
     "listings": 1,
     "new": 1,
     "paid": 1
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -10493,6 +10613,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -10534,6 +10660,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -10572,6 +10704,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -10607,6 +10745,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -10648,6 +10792,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -10683,6 +10833,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -10724,6 +10880,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -10759,6 +10921,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -10800,6 +10968,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -10835,6 +11009,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -10876,6 +11056,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -10914,6 +11100,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -10949,6 +11141,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -10990,6 +11188,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11025,6 +11229,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11066,6 +11276,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11101,6 +11317,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11142,6 +11364,12 @@
     "listings": 3,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11180,6 +11408,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -11280,6 +11514,12 @@
     "listings": 14,
     "new": 2,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 23,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -11328,6 +11568,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11363,6 +11609,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11404,6 +11656,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11442,6 +11700,12 @@
     "listings": 1,
     "new": 1,
     "paid": 1
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11480,6 +11744,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11515,6 +11785,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11556,6 +11832,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11591,6 +11873,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11632,6 +11920,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11667,6 +11961,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11708,6 +12008,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11746,6 +12052,12 @@
     "listings": 10,
     "new": 2,
     "paid": 1
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11782,6 +12094,12 @@
    "auto electrical": {
     "swept": "2026-12-19",
     "listings": 2,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
     "new": 0,
     "paid": 0
    }
@@ -11822,6 +12140,12 @@
     "listings": 6,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 5,
+    "new": 3,
+    "paid": 1
    }
   }
  },
@@ -11860,6 +12184,12 @@
     "listings": 4,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -11895,6 +12225,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11936,6 +12272,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11972,6 +12314,12 @@
    "auto electrical": {
     "swept": "2026-12-19",
     "listings": 2,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 3,
     "new": 0,
     "paid": 0
    }
@@ -12012,6 +12360,12 @@
     "listings": 2,
     "new": 1,
     "paid": 1
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 5,
+    "new": 4,
+    "paid": 1
    }
   }
  },
@@ -12050,6 +12404,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 1,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -12144,6 +12504,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 4,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -12179,6 +12545,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -12220,6 +12592,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12256,6 +12634,12 @@
    "auto electrical": {
     "swept": "2026-12-19",
     "listings": 3,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 1,
     "new": 0,
     "paid": 0
    }
@@ -12296,6 +12680,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12331,6 +12721,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 4,
+    "new": 1,
+    "paid": 1
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 4,
     "new": 1,
     "paid": 1
@@ -12372,6 +12768,12 @@
     "listings": 7,
     "new": 2,
     "paid": 1
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12410,6 +12812,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12445,6 +12853,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -12486,6 +12900,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12521,6 +12941,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -12562,6 +12988,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12597,6 +13029,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -12820,6 +13258,12 @@
     "listings": 6,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 21,
+    "new": 2,
+    "paid": 1
    }
   }
  },
@@ -13090,6 +13534,12 @@
     "listings": 12,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 9,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13290,6 +13740,12 @@
     "listings": 14,
     "new": 1,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 21,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13710,6 +14166,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 11,
+    "new": 4,
+    "paid": 1
    }
   }
  },
@@ -13760,6 +14222,12 @@
     "listings": 15,
     "new": 3,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 20,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13894,6 +14362,12 @@
    "auto electrical": {
     "swept": "2026-12-19",
     "listings": 2,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
     "new": 0,
     "paid": 0
    }
@@ -14136,6 +14610,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -14172,6 +14652,12 @@
    "auto electrical": {
     "swept": "2026-12-19",
     "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 1,
     "new": 0,
     "paid": 0
    }
@@ -14222,6 +14708,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -14260,6 +14752,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -14295,6 +14793,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -14446,6 +14950,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -14494,6 +15004,12 @@
    "gearbox repair": {
     "swept": "2026-12-20",
     "listings": 14,
+    "new": 1,
+    "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 22,
     "new": 1,
     "paid": 1
    }
@@ -14578,6 +15094,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 1,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -14628,6 +15150,12 @@
     "listings": 5,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 1,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -15112,6 +15640,12 @@
     "listings": 8,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 5,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -15212,6 +15746,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 5,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -15260,6 +15800,12 @@
    "gearbox repair": {
     "swept": "2026-12-20",
     "listings": 9,
+    "new": 0,
+    "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 4,
     "new": 0,
     "paid": 0
    }
@@ -15782,6 +16328,12 @@
     "listings": 14,
     "new": 1,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 6,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -15952,6 +16504,12 @@
     "listings": 13,
     "new": 5,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 8,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -16102,6 +16660,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -16152,6 +16716,12 @@
     "listings": 2,
     "new": 1,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 14,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -16202,6 +16772,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 8,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -16240,6 +16816,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -16275,6 +16857,12 @@
    },
    "auto electrical": {
     "swept": "2026-12-19",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "gearbox repair": {
+    "swept": "2026-12-21",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -16328,6 +16916,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 3,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -16498,6 +17092,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 4,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -16598,6 +17198,12 @@
     "listings": 6,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 12,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -16647,6 +17253,12 @@
     "swept": "2026-12-19",
     "listings": 10,
     "new": 1,
+    "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 18,
+    "new": 2,
     "paid": 1
    }
   }
@@ -17108,6 +17720,12 @@
     "listings": 7,
     "new": 1,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 15,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -17156,6 +17774,12 @@
    "gearbox repair": {
     "swept": "2026-12-20",
     "listings": 3,
+    "new": 0,
+    "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 4,
     "new": 0,
     "paid": 0
    }
@@ -17218,6 +17842,12 @@
     "listings": 4,
     "new": 1,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 5,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -18008,6 +18638,12 @@
     "listings": 6,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 4,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -18058,6 +18694,12 @@
     "listings": 7,
     "new": 1,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 2,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -18205,6 +18847,12 @@
    },
    "gearbox repair": {
     "swept": "2026-12-20",
+    "listings": 4,
+    "new": 0,
+    "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
     "listings": 4,
     "new": 0,
     "paid": 0
@@ -18366,6 +19014,12 @@
    "gearbox repair": {
     "swept": "2026-12-20",
     "listings": 1,
+    "new": 0,
+    "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 2,
     "new": 0,
     "paid": 0
    }
@@ -18728,6 +19382,12 @@
     "listings": 10,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 5,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -18778,6 +19438,12 @@
     "listings": 10,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 15,
+    "new": 3,
+    "paid": 1
    }
   }
  },
@@ -19078,6 +19744,12 @@
     "listings": 6,
     "new": 1,
     "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 8,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -19128,6 +19800,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 4,
+    "new": 2,
+    "paid": 1
    }
   }
  },
@@ -19178,6 +19856,12 @@
     "listings": 5,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 4,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -19226,6 +19910,12 @@
    "gearbox repair": {
     "swept": "2026-12-20",
     "listings": 1,
+    "new": 0,
+    "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-21",
+    "listings": 2,
     "new": 0,
     "paid": 0
    }

@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "mobiletyres-sg",
+ "place_id": "ChIJYb0BaUIX2jERAzWqT54f_iQ",
+ "place_id_checked_at": "2026-12-21",
+ "name": "Mobiletyres.sg",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-21",
+ "address": {
+  "block": "",
+  "street": "1 Kaki Bukit Ave 6, #02-10 Autobay@Kaki Bukit",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "417883",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-21",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6589441355",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-21"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-21"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-21",
+ "last_verified_at": "2026-12-21",
+ "collector_version": "agent-v5",
+ "estate": "kaki-bukit-industrial-estate",
+ "planning_area": "Bedok",
+ "region": "east",
+ "lat": 1.3407508,
+ "lng": 103.9126632,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-21",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 5,
+  "count": 14,
+  "checked": "2026-12-21",
+  "source": "Google Places",
+  "source_date": "2026-12-21"
+ }
+}

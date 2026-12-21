@@ -1,0 +1,47 @@
+{
+ "lede": "Mobiletyres.sg is a tyre shop at unit #02-10, Autobay@Kaki Bukit, 1 Kaki Bukit Avenue 6, and its website also offers on-site tyre and battery help.",
+ "chips": [
+  "Tyre shop",
+  "Battery replacement",
+  "On-site help"
+ ],
+ "services": [
+  "Tyre maintenance and replacement",
+  "Battery replacement",
+  "On-site emergency tyre and battery help"
+ ],
+ "themes": "Customers on Google Maps mention a responsive team that comes out quickly for punctured tyres, quick tyre changes even without an appointment, a choice of budget and name-brand tyres, and fair pricing.",
+ "faqs": [
+  [
+   "What does Mobiletyres.sg do?",
+   "Its website lists tyre maintenance, battery replacement and on-site emergency help, and Google Maps lists it as a car repair shop."
+  ],
+  [
+   "Where is it?",
+   "Unit #02-10, Autobay@Kaki Bukit, 1 Kaki Bukit Avenue 6."
+  ],
+  [
+   "Can it come to me?",
+   "Its website offers on-site emergency assistance; message the shop with your location."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its own website and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Tyre change",
+  "Puncture help",
+  "Battery replacement"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website and its Google Maps listing.",
+ "makes": [],
+ "makes_note": "Its website does not name car makes; ask the shop about your car and tyre size.",
+ "good_to_know": [
+  "Its website advertises a 24/7 emergency service",
+  "Payment by PayNow QR is mentioned by a customer on Google Maps"
+ ]
+}

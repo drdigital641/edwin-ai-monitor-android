@@ -1,0 +1,36 @@
+{
+ "lede": "123 PRO SERVICES & ALIGNMENT is a car workshop at unit #03-59, Synergy@KB, 25 Kaki Bukit Road 4.",
+ "chips": [
+  "Car repair",
+  "Wheel alignment"
+ ],
+ "services": [
+  "Wheel alignment",
+  "Absorber replacement",
+  "General servicing and repair"
+ ],
+ "themes": "Customers on Google Maps mention friendly, professional staff, fast and efficient work, fair pricing and patient, honest advice.",
+ "faqs": [
+  [
+   "What does 123 PRO SERVICES & ALIGNMENT do?",
+   "Google Maps lists it as a car repair workshop, and its name and customer comments point to wheel alignment and suspension work such as absorbers."
+  ],
+  [
+   "Where is it?",
+   "Unit #03-59, Synergy@KB, 25 Kaki Bukit Road 4."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Absorber replacement"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its name, its Google Maps listing and what customers mention there; it has no website on Google, so ask the shop for the full list.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask the workshop about your car."
+}

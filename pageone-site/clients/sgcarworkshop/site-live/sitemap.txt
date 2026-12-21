@@ -117,6 +117,7 @@ https://sgcarworkshop.sg/services/spray-painting-bodywork/
 https://sgcarworkshop.sg/services/wheel-alignment/
 https://sgcarworkshop.sg/terms/
 https://sgcarworkshop.sg/workshops/1-car-service/
+https://sgcarworkshop.sg/workshops/123-pro-services-alignment/
 https://sgcarworkshop.sg/workshops/1st-automotive-services/
 https://sgcarworkshop.sg/workshops/3k-autocare-taman-jurong/
 https://sgcarworkshop.sg/workshops/4forwheel-auto/
@@ -454,13 +455,16 @@ https://sgcarworkshop.sg/workshops/mkit/
 https://sgcarworkshop.sg/workshops/mobil-apec-auto-clinic/
 https://sgcarworkshop.sg/workshops/mobil-autosoon/
 https://sgcarworkshop.sg/workshops/mobil-eika-automotive-accessories/
+https://sgcarworkshop.sg/workshops/mobil-hlh-tyre/
 https://sgcarworkshop.sg/workshops/mobil-hock-wah-motor-workshop/
 https://sgcarworkshop.sg/workshops/mobil-juzz-for-cars/
 https://sgcarworkshop.sg/workshops/mobil-kim-transport-solutions/
 https://sgcarworkshop.sg/workshops/mobil-lim-joo-kim-service-centre/
 https://sgcarworkshop.sg/workshops/mobil-siong-huat-service-centre/
+https://sgcarworkshop.sg/workshops/mobil-soon-heng-lee-motor/
 https://sgcarworkshop.sg/workshops/mobil-sunguan-auto-centre/
 https://sgcarworkshop.sg/workshops/mobil-yap-seng-motor-service-trading/
+https://sgcarworkshop.sg/workshops/mobiletyres-sg/
 https://sgcarworkshop.sg/workshops/modtronic/
 https://sgcarworkshop.sg/workshops/mohamed-automobile/
 https://sgcarworkshop.sg/workshops/monster-tune/
