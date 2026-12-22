@@ -14,13 +14,10 @@
     "Pre-Purchase & Safety Inspections",
     "XADO Revitalizant & Atomic Oil",
     "Accident & Insurance Claim Repair",
-    "Brake & Suspension Repair"
+    "Brake & Suspension Repair",
+    "Car Diagnostics"
   ],
   "services_queue": [
-    {
-      "name": "Car diagnostics",
-      "source": "https://www.sggarage.com/car-diagnostics/"
-    },
     {
       "name": "Spray painting & bodywork",
       "source": "https://www.sggarage.com/spray-painting-bodywork/"
@@ -79,6 +76,51 @@
       "service_unlocked": {
         "name": "Brake & Suspension Repair",
         "source": "sggarage.com/llms.txt read live 22 Dec 2026: brakes, suspension and absorbers; brake pads from $120 Japanese, from $140 Continental"
+      }
+    },
+    {
+      "n": 3,
+      "date": "2026-12-22",
+      "by": "Claude",
+      "type": "aircon specialist photos (no XADO product)",
+      "jobs": [
+        {
+          "photo": "/assets/img/workshops/edwin-garage/aircon-dashboard-removed-1.webp"
+        },
+        {
+          "photo": "/assets/img/workshops/edwin-garage/aircon-dashboard-removed-2.webp"
+        },
+        {
+          "photo": "/assets/img/workshops/edwin-garage/aircon-dashboard-removed-3.webp"
+        },
+        {
+          "photo": "/assets/img/workshops/edwin-garage/aircon-dashboard-removed-4.webp"
+        },
+        {
+          "photo": "/assets/img/workshops/edwin-garage/aircon-dashboard-removed-5.webp"
+        },
+        {
+          "photo": "/assets/img/workshops/edwin-garage/aircon-dashboard-removed-6.webp"
+        },
+        {
+          "photo": "/assets/img/workshops/edwin-garage/aircon-dashboard-removed-7.webp"
+        },
+        {
+          "photo": "/assets/img/workshops/edwin-garage/aircon-dashboard-removed-8.webp"
+        },
+        {
+          "photo": "/assets/img/workshops/edwin-garage/aircon-dashboard-removed-9.webp"
+        }
+      ],
+      "placed_in": "new #aircon section above #gallery; neighbouring car plate blurred in photo 4",
+      "credentials_verbatim_from_edwin": [
+        "Voted Top 3 Best Car Aircon Repair in Singapore (Non-Paid Ad)",
+        "5 Star Review on Google Review (Non-Paid Ad)",
+        "Recommended Merchant by SG Car Mart"
+      ],
+      "service_unlocked": {
+        "name": "Car Diagnostics",
+        "source": "sggarage.com/llms.txt: diagnosis $30 if the customer does not go ahead with the repair"
       }
     }
   ]
