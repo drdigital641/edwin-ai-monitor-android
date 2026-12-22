@@ -7,7 +7,7 @@ Usage: python3 build.py <slug> [--base https://host/path/]   (base = public URL 
 Facts rule: only what the photos show, the can label says, and the garage's own live site states."""
 import json, sys, html, hashlib, os, re
 from datetime import datetime
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 E = html.escape
@@ -155,7 +155,7 @@ def build(slug, base):
 </main>
 <footer class="foot"><div class="in"><span>© {datetime.now().year} {E(d['legal_name'])}</span><a href="https://xado-shop.sg/find-a-xado-workshop.html" rel="noopener">XADO Singapore workshop finder</a><a href="{E(d['website'])}privacy-policy/" rel="noopener">Privacy</a></div></footer>
 <a class="float-wa" href="{wa_main}" data-ref="float" target="_blank" rel="noopener" aria-label="WhatsApp {E(name)}"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.1-1.6A12 12 0 0 0 16 28c6.6 0 12-5.4 12-12S22.6 3 16 3zm5.5 16.6c-.3-.2-1.8-.9-2-1-.3-.1-.5-.1-.7.2l-.9 1.2c-.2.2-.4.2-.7.1a8 8 0 0 1-4-3.6c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></svg></a>
-<script src="p1-cta.js?v={vj}" defer></script>
+<script src="{urlparse(base).path}p1-cta.js?v={vj}" defer></script>
 </body></html>'''
     open(os.path.join(out, 'index.html'), 'w').write(page)
     body = re.sub(r'<(script|style|header|footer)[\s\S]*?</\1>', ' ', page)
