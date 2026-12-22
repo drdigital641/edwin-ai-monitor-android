@@ -1,0 +1,95 @@
+{
+  "slug": "edwin-garage",
+  "name": "Edwin Garage",
+  "legal_name": "Edwin Garage Automotive Services Pte. Ltd.",
+  "dealer_tier": "XADO Authorised Dealer",
+  "area": "Ang Mo Kio",
+  "region": "North-East",
+  "address": "Blk 5032 Ang Mo Kio Industrial Park 2 #01-295",
+  "postal": "569535",
+  "lat_lng_note": "use Google Maps search link, no invented coordinates",
+  "whatsapp": "6597856612",
+  "whatsapp_note": "enquiries only, not bookings",
+  "booking_url": "https://sggarageedwin.as.me/",
+  "website": "https://www.sggarage.com/",
+  "hours": "Monday to Saturday, 10am to 8pm; closed Sunday",
+  "hours_schema": [
+    "Mo-Sa 10:00-20:00"
+  ],
+  "since": "2010",
+  "walk_in": "Servicing and repairs are by appointment. Walk-in only for battery replacement and emergencies (breakdown, overheating, accident).",
+  "facts_source": "sggarage.com/llms.txt read live 22 Dec 2026 + XADO finder dealer card",
+  "jobs": [
+    {
+      "date": "2026-12-22",
+      "photo": "img/mitsubishi-mivec-xado-5w40-red-boost.webp",
+      "w": 1200,
+      "h": 900,
+      "title": "Mitsubishi MIVEC petrol engine with XADO 5W-40 C3 Red Boost",
+      "car": "Mitsubishi with a MIVEC engine",
+      "product": "XADO Atomic Motor Oil 5W-40 C3 Red Boost, 4 L",
+      "label_says": [
+        "EPA additives",
+        "TBN boost",
+        "Mid-SAPS",
+        "RF 10.5 with Atomic Revitalizant"
+      ],
+      "alt": "Red 4 litre can of XADO 5W-40 C3 Red Boost engine oil resting on a Mitsubishi MIVEC engine cover in the Edwin Garage bay",
+      "note": "A 4 litre can of XADO 5W-40 C3 Red Boost sits on the MIVEC engine cover, bonnet up, in our bay."
+    },
+    {
+      "date": "2026-12-22",
+      "photo": "img/hybrid-xado-lx-0w20-sp.webp",
+      "w": 900,
+      "h": 1200,
+      "title": "Hybrid car with XADO LX 0W-20 SP full synthetic",
+      "car": "Petrol hybrid (orange high-voltage cables and inverter coolant tank in the engine bay)",
+      "product": "XADO LX 0W-20 SP Full Synthetic, Luxury Drive, 4 L",
+      "label_says": [
+        "Full synthetic",
+        "API SP",
+        "RF 15.5 MAX with 1 Stage Revitalizant"
+      ],
+      "alt": "White 4 litre can of XADO LX 0W-20 SP full synthetic oil in a hybrid engine bay with orange high-voltage cables at Edwin Garage",
+      "note": "Thin 0W-20 oil in a hybrid engine bay. You can see the orange high-voltage cables and the inverter coolant tank beside the can."
+    }
+  ],
+  "services_shown": [
+    {
+      "name": "Car servicing",
+      "url": "https://www.sggarage.com/car-servicing-repair/",
+      "text": "Engine oil and filter servicing, minor and major servicing, and servicing for COE-age and parallel-import cars. Starting prices on the garage's price list: from $128 for Japanese and Korean cars and from $148 for Continental cars, final price confirmed after inspection. Ask on WhatsApp what the same service costs with XADO oil for your car."
+    },
+    {
+      "name": "Car aircon repair",
+      "url": "https://www.sggarage.com/car-aircon-repair/",
+      "text": "Aircon work is done at the same unit: leak checks before any gas top-up, compressor, cooling coil, condenser and odour problems. Gas top-up from $20 after a leak check, compressor replacement from $550."
+    }
+  ],
+  "services_queue": [
+    {
+      "name": "Brake and suspension repair",
+      "url": "https://www.sggarage.com/brake-suspension-repair/"
+    },
+    {
+      "name": "Car battery replacement",
+      "url": "https://www.sggarage.com/car-battery-replacement/"
+    },
+    {
+      "name": "Car diagnostics",
+      "url": "https://www.sggarage.com/car-diagnostics/"
+    },
+    {
+      "name": "Accident claim repair",
+      "url": "https://www.sggarage.com/accident-claim-repair/"
+    },
+    {
+      "name": "Spray painting and bodywork",
+      "url": "https://www.sggarage.com/spray-painting-bodywork/"
+    },
+    {
+      "name": "COE renewal loan",
+      "url": "https://www.sggarage.com/coe-renewal-loan/"
+    }
+  ]
+}
