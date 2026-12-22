@@ -51,3 +51,4 @@ RedirectMatch 301 ^/workshops/sg\-garage/?$ /workshops/edwin-garage/
 RedirectMatch 301 ^/workshops/sg\-zoom\-garage\-pte\-ltd/?$ /workshops/sg-zoom-garage/
 RedirectMatch 301 ^/workshops/tts\-performance\-auto\-pte\-ltd/?$ /workshops/tts-performance-auto/
 RedirectMatch 301 ^/workshops/zenetics\-auto\-pte\-ltd/?$ /workshops/zenetics-auto/
+RedirectMatch 410 ^/workshops/inspire\-21/?$

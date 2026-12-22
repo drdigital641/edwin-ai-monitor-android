@@ -36,7 +36,7 @@
   "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
   "checked_at": "2026-11-03"
  },
- "status": "active",
+ "status": "removed",
  "tier": "basic",
  "first_seen_at": "2026-11-03",
  "last_verified_at": "2026-11-03",
@@ -69,5 +69,6 @@
   "checked": "2026-12-03",
   "source": "Google Places",
   "source_date": "2026-12-03"
- }
+ },
+ "removed_note": "Blacklisted by Edwin 22 Dec 2026: never list again."
 }
