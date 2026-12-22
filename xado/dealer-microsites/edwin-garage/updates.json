@@ -1,0 +1,26 @@
+{
+  "slug": "edwin-garage",
+  "live_url": "https://xado-shop.sg/workshops/edwin-garage/",
+  "bridge": {"site": "pageone", "page": "preview/xado/workshops/edwin-garage/index.html", "images": "preview/xado/assets/img/workshops/edwin-garage/"},
+  "services_unlocked": [
+    "Diagnosed-First Servicing & Repairs", "Car Aircon Servicing & Repairs", "EV & Tesla Maintenance",
+    "Emergency Battery & Breakdown Support", "Pre-Purchase & Safety Inspections", "XADO Revitalizant & Atomic Oil",
+    "Accident & Insurance Claim Repair"
+  ],
+  "services_queue": [
+    {"name": "Brake & suspension repair", "source": "https://www.sggarage.com/brake-suspension-repair/"},
+    {"name": "Car diagnostics", "source": "https://www.sggarage.com/car-diagnostics/"},
+    {"name": "Spray painting & bodywork", "source": "https://www.sggarage.com/spray-painting-bodywork/"},
+    {"name": "COE renewal loan", "source": "https://www.sggarage.com/coe-renewal-loan/"}
+  ],
+  "updates": [
+    {
+      "n": 1, "date": "2026-12-22", "by": "Claude",
+      "jobs": [
+        {"photo": "/assets/img/workshops/edwin-garage/mitsubishi-mivec-xado-5w40-red-boost.webp", "car": "Mitsubishi, MIVEC engine", "product": "XADO Atomic Motor Oil 5W-40 C3 Red Boost, 4 L", "label": ["EPA additives", "TBN boost", "Mid-SAPS", "RF 10.5 with Atomic Revitalizant"]},
+        {"photo": "/assets/img/workshops/edwin-garage/hybrid-xado-lx-0w20-sp.webp", "car": "Petrol hybrid (orange HV cables, inverter coolant tank)", "product": "XADO LX 0W-20 SP Full Synthetic, Luxury Drive, 4 L", "label": ["Full synthetic", "API SP", "RF 15.5 MAX with 1 Stage Revitalizant"]}
+      ],
+      "service_unlocked": {"name": "Accident & Insurance Claim Repair", "source": "sggarage.com/llms.txt (read live 22 Dec 2026): accident and insurance claim repair, spray painting quoted after inspection"}
+    }
+  ]
+}
