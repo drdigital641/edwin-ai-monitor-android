@@ -140,3 +140,6 @@ var h=box.querySelector('h2'),p=document.createElement('p'),a=document.createEle
 p.appendChild(document.createTextNode('Run this workshop? See how many drivers found this page on Google. '));
 a.href='../../for-workshops/?w='+m[1]+'#report';a.setAttribute('data-cta','owner_report_'+m[1]);a.setAttribute('data-tier','owner');a.textContent='Get your free monthly report \u2192';
 p.appendChild(a);if(h&&h.nextSibling)box.insertBefore(p,h.nextSibling);else box.appendChild(p)})();
+
+/* Owner upgrade invitation (Website Manager, 24 Dec 2026): loads assets/owner-premium.js, which adds the "Is this your workshop? Ask about a premium listing" invitation on Basic pages and Basic cards. */
+(function(){try{var m=document.querySelector('script[src*="assets/dir.js"]');var b=m?m.src.replace(/assets\/dir\.js.*$/,''):'/';var s=document.createElement('script');s.src=b+'assets/owner-premium.js?v=ec1f943d';s.defer=true;(document.head||document.documentElement).appendChild(s)}catch(x){}})();

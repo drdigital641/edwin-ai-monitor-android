@@ -188,7 +188,7 @@ V = _h.hexdigest()[:8]
 V_DIR = hashlib.sha256(open(os.path.join(HERE, 'dir.js'), 'rb').read()).hexdigest()[:8]
 # Edwin 4 Dec 2026: dir.js changed only for the homepage "Show all N <group>" button. The homepage gets the new token; every other page
 # keeps the token it already carries on live (same file, so it picks up the new copy when its cache expires) and is not republished.
-V_DIR_PAGES = '6e9bcbec'
+V_DIR_PAGES = '306c5a68'
 _h3 = hashlib.sha1()
 for _f in ('dir.css', 'livephone.js', 'ask.js'):
     _h3.update(open(os.path.join(HERE, _f), 'rb').read())
