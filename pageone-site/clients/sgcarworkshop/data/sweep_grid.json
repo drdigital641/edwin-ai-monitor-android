@@ -5393,7 +5393,8 @@
     "new": 2,
     "paid": 1
    }
-  }
+  },
+  "ne_checked": "2026-12-23"
  },
  "r04c06": {
   "bbox": [
@@ -10776,6 +10777,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -10823,6 +10830,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -10876,6 +10889,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -10923,6 +10942,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -10976,6 +11001,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11023,6 +11054,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11076,6 +11113,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11123,6 +11166,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11176,6 +11225,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11223,6 +11278,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11276,6 +11337,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11323,6 +11390,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11376,6 +11449,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11423,6 +11502,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11476,6 +11561,12 @@
     "listings": 1,
     "new": 1,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11536,6 +11627,12 @@
     "listings": 1,
     "new": 1,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -11586,6 +11683,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -11633,6 +11736,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11742,6 +11851,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 3,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -11789,6 +11904,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11842,6 +11963,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11892,6 +12019,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -11939,6 +12072,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -11992,6 +12131,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12039,6 +12184,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -12092,6 +12243,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12139,6 +12296,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -12192,6 +12355,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12239,6 +12408,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -12292,6 +12467,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12342,6 +12523,12 @@
     "listings": 3,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 2,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12389,6 +12576,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -12442,6 +12635,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12489,6 +12688,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -12542,6 +12747,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12589,6 +12800,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -12642,6 +12859,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 2,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12690,6 +12913,12 @@
    "tyre shop": {
     "swept": "2026-12-22",
     "listings": 2,
+    "new": 1,
+    "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 4,
     "new": 1,
     "paid": 1
    }
@@ -12864,6 +13093,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -12911,6 +13146,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -12964,6 +13205,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 2,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13014,6 +13261,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -13064,6 +13317,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13111,6 +13370,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -13164,6 +13429,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13211,6 +13482,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -13264,6 +13541,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13311,6 +13594,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -13364,6 +13653,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13412,6 +13707,12 @@
    "tyre shop": {
     "swept": "2026-12-22",
     "listings": 9,
+    "new": 2,
+    "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 14,
     "new": 2,
     "paid": 1
    }
@@ -13464,6 +13765,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 4,
+    "new": 2,
+    "paid": 1
    }
   }
  },
@@ -13514,6 +13821,12 @@
     "listings": 4,
     "new": 1,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 10,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13562,6 +13875,12 @@
    "tyre shop": {
     "swept": "2026-12-22",
     "listings": 5,
+    "new": 1,
+    "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 10,
     "new": 1,
     "paid": 1
    }
@@ -13614,6 +13933,12 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13661,6 +13986,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -13714,6 +14045,12 @@
     "listings": 3,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13764,6 +14101,12 @@
     "listings": 5,
     "new": 3,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 6,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -13814,6 +14157,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
    }
   }
  },
@@ -13856,6 +14205,18 @@
    "gearbox repair": {
     "swept": "2026-12-20",
     "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-23",
+    "listings": 2,
+    "new": 1,
+    "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 2,
     "new": 0,
     "paid": 0
    }
@@ -13964,6 +14325,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -14011,6 +14378,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -14064,6 +14437,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 4,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -14114,6 +14493,12 @@
     "listings": 6,
     "new": 4,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -14156,6 +14541,18 @@
    "gearbox repair": {
     "swept": "2026-12-21",
     "listings": 4,
+    "new": 1,
+    "paid": 1
+   },
+   "tyre shop": {
+    "swept": "2026-12-23",
+    "listings": 4,
+    "new": 4,
+    "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 3,
     "new": 1,
     "paid": 1
    }
@@ -14202,6 +14599,12 @@
     "listings": 3,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-23",
+    "listings": 4,
+    "new": 3,
+    "paid": 1
    }
   }
  },
@@ -14246,6 +14649,18 @@
     "listings": 1,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -14287,6 +14702,18 @@
    },
    "gearbox repair": {
     "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -14334,6 +14761,18 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -14375,6 +14814,18 @@
    },
    "gearbox repair": {
     "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -14422,6 +14873,18 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -14463,6 +14926,18 @@
    },
    "gearbox repair": {
     "swept": "2026-12-21",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "tyre shop": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -14711,7 +15186,8 @@
     "new": 2,
     "paid": 1
    }
-  }
+  },
+  "ne_checked": "2026-12-23"
  },
  "r05c15ac": {
   "bbox": [
@@ -15011,7 +15487,8 @@
     "new": 0,
     "paid": 0
    }
-  }
+  },
+  "ne_checked": "2026-12-23"
  },
  "r05c15aacb": {
   "bbox": [
@@ -15235,7 +15712,8 @@
     "new": 0,
     "paid": 0
    }
-  }
+  },
+  "ne_checked": "2026-12-23"
  },
  "r05c07b": {
   "bbox": [
@@ -15759,7 +16237,8 @@
     "new": 0,
     "paid": 0
    }
-  }
+  },
+  "ne_checked": "2026-12-23"
  },
  "r09c07a": {
   "bbox": [
@@ -15805,6 +16284,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -15855,6 +16340,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -15918,6 +16409,12 @@
     "listings": 1,
     "new": 1,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -15965,6 +16462,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -16018,6 +16521,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -16065,6 +16574,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -16135,7 +16650,8 @@
     "new": 0,
     "paid": 0
    }
-  }
+  },
+  "ne_checked": "2026-12-23"
  },
  "r09c07cdb": {
   "bbox": [
@@ -16194,6 +16710,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -16241,6 +16763,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -16304,6 +16832,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -16354,6 +16888,12 @@
     "listings": 2,
     "new": 1,
     "paid": 1
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 4,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -16401,6 +16941,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -16454,6 +17000,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -16501,6 +17053,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -16676,6 +17234,12 @@
     "listings": 5,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -16723,6 +17287,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 1,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 1,
     "new": 0,
     "paid": 0
@@ -17254,6 +17824,12 @@
     "listings": 2,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 3,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -17433,7 +18009,8 @@
     "new": 0,
     "paid": 0
    }
-  }
+  },
+  "ne_checked": "2026-12-23"
  },
  "r06c11badd": {
   "bbox": [
@@ -18069,7 +18646,8 @@
     "new": 1,
     "paid": 1
    }
-  }
+  },
+  "ne_checked": "2026-12-23"
  },
  "r05c15ada": {
   "bbox": [
@@ -18425,7 +19003,8 @@
     "new": 0,
     "paid": 0
    }
-  }
+  },
+  "ne_checked": "2026-12-23"
  },
  "r10c11a": {
   "bbox": [
@@ -18586,6 +19165,12 @@
     "listings": 0,
     "new": 0,
     "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
    }
   }
  },
@@ -18633,6 +19218,12 @@
    },
    "tyre shop": {
     "swept": "2026-12-22",
+    "listings": 0,
+    "new": 0,
+    "paid": 0
+   },
+   "car battery": {
+    "swept": "2026-12-23",
     "listings": 0,
     "new": 0,
     "paid": 0
@@ -19049,7 +19640,8 @@
     "new": 2,
     "paid": 1
    }
-  }
+  },
+  "ne_checked": "2026-12-23"
  },
  "r04c14db": {
   "bbox": [
@@ -20565,7 +21157,8 @@
     "new": 1,
     "paid": 1
    }
-  }
+  },
+  "ne_checked": "2026-12-23"
  },
  "r07c13aabdcb": {
   "bbox": [
@@ -21369,7 +21962,8 @@
     "new": 0,
     "paid": 0
    }
-  }
+  },
+  "ne_checked": "2026-12-23"
  },
  "r05c14bb": {
   "bbox": [

@@ -1,0 +1,44 @@
+{
+ "lede": "Renown Powerhaus is a car workshop at unit #03-43, 8 Kaki Bukit Avenue 4, and customers on Google Maps describe it as a BMW-focused workshop.",
+ "chips": [
+  "Car repair",
+  "BMW",
+  "Diagnosis"
+ ],
+ "services": [
+  "General servicing and repair",
+  "Fault diagnosis",
+  "Parts sourcing"
+ ],
+ "themes": "Customers on Google Maps mention careful diagnosis of hard-to-find faults, long-term BMW care, honest advice, good workmanship and before-and-after photos of the parts replaced.",
+ "faqs": [
+  [
+   "What does Renown Powerhaus do?",
+   "Google Maps lists it as a car repair workshop and parts store, and customers there mention BMW servicing, diagnosis and parts."
+  ],
+  [
+   "Where is it?",
+   "Unit #03-43, 8 Kaki Bukit Avenue 4."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Diagnosis",
+  "BMW servicing and repair",
+  "Parts sourcing"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing and what customers mention there; its Google website link is a social page (not used), so ask the workshop for the full list.",
+ "makes": [
+  "BMW"
+ ],
+ "makes_note": "Customers on Google Maps mention BMWs; ask the workshop about other makes.",
+ "good_to_know": [
+  "Customers mention being shown before-and-after photos of the parts replaced"
+ ]
+}

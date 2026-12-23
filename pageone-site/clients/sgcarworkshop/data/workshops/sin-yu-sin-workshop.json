@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "sin-yu-sin-workshop",
+ "place_id": "ChIJKU7zdN4X2jERu-_mXOooTdk",
+ "place_id_checked_at": "2026-12-23",
+ "name": "Sin Yu Sin Workshop",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-23",
+ "address": {
+  "block": "",
+  "street": "1 Kaki Bukit Ave 6, #01-52, Autobay 417883",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "417883",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-23",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6591993103",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-23"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-23"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-23",
+ "last_verified_at": "2026-12-23",
+ "collector_version": "agent-v5",
+ "estate": "kaki-bukit-industrial-estate",
+ "planning_area": "Bedok",
+ "region": "east",
+ "lat": 1.3413915,
+ "lng": 103.9124287,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-23",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": null,
+  "count": null,
+  "checked": "2026-12-23",
+  "source": "Google Places",
+  "source_date": "2026-12-23"
+ }
+}

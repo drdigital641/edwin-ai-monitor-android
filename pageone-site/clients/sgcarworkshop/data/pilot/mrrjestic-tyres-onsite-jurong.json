@@ -1,0 +1,48 @@
+{
+ "lede": "Mrrjestic Tyres ONSITE @ Jurong is a tyre service at 48 Toh Guan Road East, Enterprise Hub, and its website offers 24-hour on-site tyre and battery help across Singapore.",
+ "chips": [
+  "Tyre shop",
+  "On-site help",
+  "Battery replacement"
+ ],
+ "services": [
+  "Tyre replacement, fitted and balanced on site",
+  "Flat tyre and puncture repair",
+  "Battery jump-start and replacement on site",
+  "Van, lorry, bus and trailer tyres"
+ ],
+ "themes": "Customers on Google Maps mention a fast call-out for punctured tyres, often within about 30 minutes, friendly and polite technicians, and quick tyre changes from call to finish.",
+ "faqs": [
+  [
+   "What does Mrrjestic Tyres ONSITE @ Jurong do?",
+   "Its website lists on-site tyre replacement, puncture repair and battery jump-starts or replacement, and Google Maps lists it as a car repair shop."
+  ],
+  [
+   "Where is it?",
+   "48 Toh Guan Road East, Enterprise Hub."
+  ],
+  [
+   "Can it come to me?",
+   "Its website says its vans cover Singapore and come to you; message the shop with your location and tyre size."
+  ],
+  [
+   "What are the opening hours?",
+   "Its website advertises a 24/7 service. The hours on Google Maps are in the section above."
+  ]
+ ],
+ "sources": "its own website and its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [
+  "Puncture repair",
+  "Tyre change",
+  "Tyre pressure check"
+ ],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website and its Google Maps listing.",
+ "makes": [],
+ "makes_note": "Its website covers cars, SUVs and MPVs without naming car makes; message the shop with your tyre size.",
+ "good_to_know": [
+  "Its website advertises a 24/7 service, public holidays included",
+  "Its website lists Michelin, Bridgestone, Dunlop and Mastersteel tyres, plus quality-checked used tyres"
+ ]
+}

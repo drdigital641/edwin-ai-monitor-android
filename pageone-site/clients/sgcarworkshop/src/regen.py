@@ -47,10 +47,23 @@ def changed_cards():
     return [p.split('site-live/', 1)[1] for p in out if p.count('/') and p.endswith('/index.html') and p.split('site-live/', 1)[1].count('/') == 2]
 
 
+def no_literal_n(files, root):
+    """24 Dec 2026 (SgGarage brief): a literal {n} must never reach a live title, description, og:image:alt or other meta.
+    build.py fills {n} from page_seo.json; this guard also catches a {n} brought in by a hand merge of a live copy."""
+    bad = []
+    for p in files:
+        fp = os.path.join(root, p)
+        if p.endswith(('.html', '.json', '.txt')) and '{n}' in open(fp, encoding='utf-8', errors='replace').read():
+            bad.append(p)
+    if bad:
+        sys.exit('REFUSED: literal {n} in ' + ', '.join(bad[:20]) + ' (fill it with the real count before staging)')
+
+
 def stage(job, cards=False):
     base = os.path.join(ROOT, '_sync', job)
     shutil.rmtree(base, ignore_errors=True)
     files = scope() + (changed_cards() if cards else [])
+    no_literal_n(files, LIVE)
     for i, p in enumerate(files):
         dst = os.path.join(base, 'part-%d' % (i // PART + 1), p)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -95,5 +108,12 @@ def record(path):
     print('recorded %d shas' % len(known))
 
 
+def guard(folder):
+    """python3 src/regen.py guard <folder>: run the {n} check on any staged or merged folder before a sync."""
+    files = [os.path.relpath(os.path.join(r, f), folder) for r, _d, fs in os.walk(folder) for f in fs]
+    no_literal_n(files, folder)
+    print('no literal {n} in %d files' % len(files))
+
+
 if __name__ == '__main__':
-    {'stage': lambda: stage(sys.argv[2], '--with-changed-cards' in sys.argv), 'check': lambda: check(sys.argv[2]), 'record': lambda: record(sys.argv[2])}[sys.argv[1]]()
+    {'guard': lambda: guard(sys.argv[2]), 'stage': lambda: stage(sys.argv[2], '--with-changed-cards' in sys.argv), 'check': lambda: check(sys.argv[2]), 'record': lambda: record(sys.argv[2])}[sys.argv[1]]()
