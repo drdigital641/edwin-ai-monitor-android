@@ -5,14 +5,14 @@
   "tire_shop",
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
   "service",
+  "store",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 131,
- "websiteUri": "https://motoserv.sg/",
+ "userRatingCount": 160,
+ "websiteUri": "https://motoserv.sg/car-servicing-upper-thomson/",
  "paymentOptions": {
   "acceptsCreditCards": true,
   "acceptsDebitCards": true,
@@ -32,7 +32,8 @@
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-11",
+ "fetched_at": "2026-12-24",
  "place_id": "ChIJOYdJBc4X2jER2s8q85yV5-w",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri_card_source": "https://motoserv.sg/"
 }

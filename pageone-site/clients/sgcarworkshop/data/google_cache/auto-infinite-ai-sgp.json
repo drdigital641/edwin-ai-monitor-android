@@ -2,8 +2,8 @@
  "businessStatus": "OPERATIONAL",
  "primaryType": "car_repair",
  "types": [
-  "car_repair",
   "wholesaler",
+  "car_repair",
   "point_of_interest",
   "service",
   "establishment"
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention clear explanations without pushing extra repairs, routine maintenance by appointment, neatly written servicing records, friendly service and a comfortable waiting area.",
- "fetched_at": "2026-11-11",
+ "fetched_at": "2026-12-24",
  "place_id": "ChIJobyNUgET2jERM5NXpyZE_bE",
  "source": "google_places"
 }

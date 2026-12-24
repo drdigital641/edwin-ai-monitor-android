@@ -7,8 +7,8 @@
   "service",
   "establishment"
  ],
- "rating": 4.3,
- "userRatingCount": 10,
+ "rating": 4.4,
+ "userRatingCount": 12,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a DQ200 gearbox fault traced through live data to the mechatronic unit and clutch pack, continental car repairs and scratch repairs.",
- "fetched_at": "2026-11-12",
+ "fetched_at": "2026-12-24",
  "place_id": "ChIJB8chC-EX2jERvk5zldM6oSk",
  "source": "google_places"
 }

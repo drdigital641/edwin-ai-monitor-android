@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a stalling car traced and fixed on the same day, timely updates during repairs, honest advice, maintenance and servicing at reasonable prices.",
- "fetched_at": "2026-11-11",
+ "fetched_at": "2026-12-24",
  "place_id": "ChIJp5xjUCQX2jERodzCMb84TiA",
  "source": "google_places"
 }

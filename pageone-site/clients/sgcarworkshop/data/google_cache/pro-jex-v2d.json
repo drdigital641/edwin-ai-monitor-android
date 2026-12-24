@@ -5,13 +5,13 @@
   "market",
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
+  "store",
   "service",
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 208,
+ "userRatingCount": 215,
  "websiteUri": "https://www.v2d.com.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -32,7 +32,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a focus on Korean cars, a tyre noise found after another shop missed it, a Kia Cerato body roll and oil leak fixed, a Honda Civic RPM issue diagnosed and regular oil changes.",
- "fetched_at": "2026-11-11",
+ "fetched_at": "2026-12-24",
  "place_id": "ChIJVXKZfeEX2jERL1n11hqn2uY",
  "source": "google_places"
 }

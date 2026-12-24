@@ -9,7 +9,7 @@
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 33,
+ "userRatingCount": 34,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -25,7 +25,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention detailed paintwork and repairs, daily progress updates during jobs, repeat visits, advice against unnecessary spending and repairs finished on time.",
- "fetched_at": "2026-11-12",
+ "fetched_at": "2026-12-24",
  "place_id": "ChIJL9oKQBkY2jER28jznDR9cMs",
  "source": "google_places"
 }

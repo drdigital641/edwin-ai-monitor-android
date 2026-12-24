@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 133,
+ "userRatingCount": 135,
  "websiteUri": "https://www.mk9.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention an Audi Q2 mechatronic fault fixed in hours, a coolant warning checked without changing parts needlessly, pre-purchase inspections, regular servicing and a full engine overhaul.",
- "fetched_at": "2026-11-11",
+ "fetched_at": "2026-12-24",
  "place_id": "ChIJ7Th_QroP2jERuX-hlbDLNsQ",
  "source": "google_places"
 }

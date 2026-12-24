@@ -3,6 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
+  "restaurant",
+  "food",
   "point_of_interest",
   "service",
   "establishment"
@@ -26,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention Subaru tuning for torque and smooth running, cars that feel more responsive after a tune, major and minor servicing, complex diagnosis and help keeping time without the car short.",
- "fetched_at": "2026-11-11",
+ "fetched_at": "2026-12-24",
  "place_id": "ChIJnVNQNCEX2jERbNUwn1P7dzs",
  "source": "google_places"
 }

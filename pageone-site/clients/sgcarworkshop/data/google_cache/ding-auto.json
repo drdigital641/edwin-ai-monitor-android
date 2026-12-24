@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.7,
- "userRatingCount": 119,
+ "userRatingCount": 120,
  "websiteUri": "http://dingauto.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true
@@ -26,7 +26,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention accident and bumper repairs done within days, almost daily progress updates with photos, no hidden costs and help with extensive repair jobs.",
- "fetched_at": "2026-11-11",
+ "fetched_at": "2026-12-24",
  "place_id": "ChIJDxhoDSQX2jERCQZcEF180AA",
  "source": "google_places"
 }

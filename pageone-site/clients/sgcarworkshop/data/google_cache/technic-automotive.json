@@ -7,8 +7,8 @@
   "service",
   "establishment"
  ],
- "rating": 3.9,
- "userRatingCount": 18,
+ "rating": 3.8,
+ "userRatingCount": 19,
  "websiteUri": "https://www.facebook.com/p/Technicautomotive-100066643222571/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention care of a Porsche Macan, a squeaking noise sorted during major maintenance, a check engine light fixed after other workshops could not, follow-up calls after repairs and BMW know-how.",
- "fetched_at": "2026-11-11",
+ "fetched_at": "2026-12-24",
  "place_id": "ChIJucjD4T8Q2jERDpSHSo3K9Kw",
  "source": "google_places"
 }

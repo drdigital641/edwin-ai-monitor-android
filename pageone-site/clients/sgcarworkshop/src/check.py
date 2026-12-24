@@ -12,6 +12,13 @@ from html import unescape as html_unescape
 
 
 _RP = []
+def _refresh_backlog():
+    """25 Dec 2026: the whole-SG sweep finished, so refresh-cache runs each night (oldest caches first) inside the paced nightly Details
+    budget. The backlog after the sweep (176 caches) takes several nights; until it is cleared, a stale cache is a WARN, not a fail.
+    Set SGCW_STRICT_CACHE=1 to make stale caches fail again (use it once the backlog is gone)."""
+    return os.environ.get('SGCW_STRICT_CACHE') != '1'
+
+
 def _refresh_paused():
     """Edwin 11 Dec 2026: refresh-cache is paused until every grid square x query is swept once; stale caches are then a warning, not a fail."""
     if not _RP:
@@ -184,6 +191,7 @@ for e in ENTRIES:
                 import datetime as _dt
                 if (_dt.date.today() - _dt.date.fromisoformat(gc['fetched_at'])).days > 30:
                     if _refresh_paused(): print('WARN google cache older than 30 days (refresh paused until the whole-SG sweep is done, Edwin 11 Dec 2026)', e['slug'])
+                    elif _refresh_backlog(): print('WARN google cache older than 30 days (refresh backlog: oldest first, inside the nightly free Details budget, 25 Dec 2026)', e['slug'])
                     else: print('PILOT google cache older than 30 days', e['slug']); bad += 1
                 if 'Google Maps' not in gtxt: print('PILOT google section lacks attribution', e['slug']); bad += 1
                 _hero = re.search(r'<p class="rtg"><b>([0-9.]+)</b> \(([\d,]+)\+? Google rating', pg)

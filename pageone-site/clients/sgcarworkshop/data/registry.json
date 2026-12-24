@@ -8404,5 +8404,41 @@
   "mobile": "+6591993103",
   "status": "built",
   "date": "2026-12-23"
+ },
+ {
+  "place_id": "ChIJ8StTNqIP2jERhOfF-Pzh56Y",
+  "slug": "euroteamz-autotecknik",
+  "name_norm": "euroteamz autotecknik",
+  "postal_code": "628070",
+  "mobile": "+6590989119",
+  "status": "built",
+  "date": "2026-12-24"
+ },
+ {
+  "place_id": "ChIJHZ6xHIcT2jERH8jEqQjkpj4",
+  "slug": "nineteen-autowerks",
+  "name_norm": "nineteen autowerks",
+  "postal_code": "737856",
+  "mobile": "+6596741991",
+  "status": "built",
+  "date": "2026-12-24"
+ },
+ {
+  "place_id": "ChIJS62ifwAP2jEREN5hN_FLW_0",
+  "slug": "re-garage",
+  "name_norm": "re garage",
+  "postal_code": "751365",
+  "mobile": "+6588431659",
+  "status": "built",
+  "date": "2026-12-24"
+ },
+ {
+  "place_id": "ChIJ-RgeZq4T2jERJ_FZOG7HWnU",
+  "slug": "cool-plus-air-conditioning",
+  "name_norm": "cool plus air conditioning",
+  "postal_code": "757516",
+  "mobile": "+6590771451",
+  "status": "built",
+  "date": "2026-12-24"
  }
 ]
