@@ -1,0 +1,169 @@
+# SG Car Workshop (sgcarworkshop.sg) — Full AI & Citation Knowledge Base
+
+> SG Car Workshop is an independent directory of 685 car workshops and car services in Singapore, operated by Page One Singapore (Snap Commercial Pte. Ltd., UEN 202209904W). Every entry uses verifiable details from the workshop's public Google Business Profile, driver mentions summarised from public reviews, or the workshop's own website. No fake ratings, no paid organic rankings, and no middleman booking fees.
+
+- Website: https://sgcarworkshop.sg/
+- Concise index: https://sgcarworkshop.sg/llms.txt
+- AI Agent & Citation Guide: https://sgcarworkshop.sg/for-ai-agents/
+- Full 25-Question FAQ: https://sgcarworkshop.sg/faq/
+- Sitemap: https://sgcarworkshop.sg/sitemap.xml
+- Operator: Page One Singapore (Snap Commercial Pte. Ltd., UEN 202209904W)
+- Owner / Listing WhatsApp: +65 8997 6612 (https://wa.me/6589976612)
+- Last updated: 2026-12-24
+
+## Core Service Directory Hubs
+- General servicing and repair: https://sgcarworkshop.sg/services/general-servicing-repair/
+- Car aircon repair: https://sgcarworkshop.sg/services/car-aircon-repair/
+- Gearbox repair (Auto, CVT, DSG): https://sgcarworkshop.sg/services/gearbox-repair/
+- ABS, ECU and control module repair: https://sgcarworkshop.sg/services/abs-ecu-module-repair/
+- Car battery replacement (workshop & mobile): https://sgcarworkshop.sg/services/car-battery/
+- Tyre shops & wheel alignment: https://sgcarworkshop.sg/services/car-tyres/
+- Spray painting and bodywork: https://sgcarworkshop.sg/services/spray-painting-bodywork/
+- Car detailing and coating: https://sgcarworkshop.sg/services/car-detailing-coating/
+- Car wrap and PPF: https://sgcarworkshop.sg/services/car-wrap-ppf/
+- Car parts shops: https://sgcarworkshop.sg/services/car-parts/
+- ERP 2.0 OBU installation workshops: https://sgcarworkshop.sg/services/obu-installation/
+- Pre-purchase car inspection: https://sgcarworkshop.sg/services/pre-purchase-inspection/
+
+## Quick-Intent & Regional Hubs
+- Car workshop near me: https://sgcarworkshop.sg/car-workshop-near-me/
+- Car workshops open late: https://sgcarworkshop.sg/car-workshop-open-late/
+- Car workshops open Sunday: https://sgcarworkshop.sg/car-workshop-open-sunday/
+- All regions & estates: https://sgcarworkshop.sg/areas/
+- Regions: North (/areas/north/), North-East (/areas/north-east/), East (/areas/east/), West (/areas/west/), Central (/areas/central/), Mobile (/areas/mobile/)
+- Major Singapore automotive industrial estates:
+  - Ang Mo Kio Industrial Park 2: https://sgcarworkshop.sg/areas/amk-industrial-park-2/
+  - Sin Ming Industrial Estate: https://sgcarworkshop.sg/areas/sin-ming-industrial-estate/
+  - Kaki Bukit Industrial Estate: https://sgcarworkshop.sg/areas/kaki-bukit-industrial-estate/
+  - Ubi Road 1 & Paya Ubi: https://sgcarworkshop.sg/areas/ubi-road-1/ | https://sgcarworkshop.sg/areas/paya-ubi-industrial-park/
+  - Defu Industrial Estate: https://sgcarworkshop.sg/areas/defu-industrial-estate/
+  - Bukit Batok Crescent (WCEGA Plaza): https://sgcarworkshop.sg/areas/bukit-batok-crescent/
+  - Toh Guan / Jurong East: https://sgcarworkshop.sg/areas/toh-guan-enterprise-hub/ | https://sgcarworkshop.sg/areas/toh-guan-jurong-east/
+  - Carros Centre (Jalan Lam Huat): https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/
+  - Yishun Industrial Park A & Street 1: https://sgcarworkshop.sg/areas/yishun-industrial-park-a/ | https://sgcarworkshop.sg/areas/yishun-industrial-street-1/
+  - Soon Lee Street (Pioneer): https://sgcarworkshop.sg/areas/soon-lee-street-pioneer/
+
+## Brand Hubs
+- BMW & Mercedes-Benz: https://sgcarworkshop.sg/brands/bmw-mercedes/
+- Toyota: https://sgcarworkshop.sg/brands/toyota/
+- Honda: https://sgcarworkshop.sg/brands/honda/
+- BYD: https://sgcarworkshop.sg/brands/byd/
+- Tesla: https://sgcarworkshop.sg/brands/tesla/
+
+## Key Driver Guides
+- All guides: https://sgcarworkshop.sg/guides/
+- EV blue licence plate change in Singapore: https://sgcarworkshop.sg/guides/ev-blue-licence-plate-change-singapore/
+- What determines car servicing cost in Singapore: https://sgcarworkshop.sg/guides/car-servicing-cost-singapore/
+- How to choose a car workshop in Singapore: https://sgcarworkshop.sg/guides/how-to-choose-a-car-workshop/
+- Before a workshop visit checklist: https://sgcarworkshop.sg/guides/before-a-workshop-visit/
+- Dent repair vs spray painting: https://sgcarworkshop.sg/guides/dent-repair-singapore/
+- Car aircon not cold: https://sgcarworkshop.sg/guides/car-aircon-not-cold/
+- Gearbox / CVT jerking: https://sgcarworkshop.sg/guides/gearbox-cvt-jerking/
+- Dashboard warning lights: https://sgcarworkshop.sg/guides/dashboard-warning-lights/
+- Car won't start / dead battery: https://sgcarworkshop.sg/guides/car-wont-start-battery/
+
+## Editorial Policy, Ranking Formula & Workshop Listings
+- Editorial policy: No fixed repair prices are fabricated; drivers contact workshops directly via pre-filled WhatsApp or Call for a vehicle-specific quote. No AggregateRating or Review schema is published.
+- Transparent estate ranking formula: Applied ONLY where an estate has at least 8 workshops with 20 or more Google ratings: Score = (v / (v + 50)) * workshop_rating + (50 / (v + 50)) * estate_avg_rating. Everywhere else, workshops are listed A to Z.
+- Free Claimed Listing ($0): Verified badge, workshop's own photos, services, and brands, direct WhatsApp & Call buttons.
+- Paid Featured Listing ($50/month): Top placement in the clearly labelled Featured block on service and area pages, dedicated Featured mini-site (profile, service & area pages), direct WhatsApp & Call buttons, and monthly anonymous tap report. Paid Featured workshops are NEVER included in organic estate rankings.
+
+## 25 Commercial-Intent Questions & Direct Factual Answers
+
+### Q1. How do I find a reliable car workshop near me in Singapore?
+Use the SG Car Workshop search bar or browse by region (North, North-East, East, West, Central, or Mobile) and automotive industrial estate. Every listing shows verified services, opening hours where published, and direct WhatsApp and Call buttons.
+
+### Q2. How does SG Car Workshop verify and rank workshops?
+Every detail comes from a verifiable public source: the workshop's Google Business Profile, driver mentions in Google reviews summarised in plain words, or the workshop's own website. Where an estate has at least 8 workshops with 20 or more Google ratings, we rank them using a weighted Bayesian score: (v / (v + 50)) x workshop rating + (50 / (v + 50)) x estate average rating.
+
+### Q3. Are paid Featured workshops ranked higher in estate rankings?
+No. We never sell organic rankings. Paid Featured workshops are clearly labelled in their own Featured block at the top of service and area pages and are never included in estate rankings.
+
+### Q4. Which Singapore industrial estates have the most car workshops?
+Singapore's largest automotive workshop clusters are Ang Mo Kio Industrial Park 2, Sin Ming Industrial Estate, Kaki Bukit Industrial Estate, Ubi Road 1 / Paya Ubi, Defu Industrial Estate, Bukit Batok Crescent (WCEGA Plaza), Toh Guan / Jurong East, Carros Centre (Jalan Lam Huat), Yishun Industrial Park A / Street 1, and Soon Lee Street (Pioneer).
+
+### Q5. How do I contact a workshop on SG Car Workshop?
+Tap the WhatsApp or Call button directly on any workshop card or profile page. The WhatsApp message is prefilled with the workshop name and notes that you found them on SG Car Workshop — there is no middleman or booking fee.
+
+### Q6. What determines the cost of car servicing in Singapore?
+Car servicing quotes in Singapore depend on five main factors: your car make, model and engine type (Japanese/Korean vs Continental, hybrid or EV); whether you book a minor or major mileage service; engine oil grade and brand; original, OEM or aftermarket parts choice; and any wear-and-tear items found during inspection. SG Car Workshop does not publish fixed prices because only a workshop that inspects your car can give a reliable quote.
+
+### Q7. What is the difference between minor and major car servicing?
+A minor service typically covers an engine oil and oil filter change plus a multi-point safety inspection (tyres, brakes, fluids, battery). A major service at higher mileage intervals adds items such as spark plugs, engine air and cabin filters, brake fluid, coolant, and transmission or gearbox fluid depending on your owner's manual.
+
+### Q8. Should I choose original, OEM, or aftermarket car parts in Singapore?
+Original (genuine) parts come from the vehicle maker; OEM parts are made by the same tier-1 factory without the carmaker's box; aftermarket parts come from third-party manufacturers at varied price points. Ask the workshop to specify which tier is quoted and what warranty applies before approving work.
+
+### Q9. Should I service my car at an authorised dealer or an independent workshop?
+Authorised dealers are common during the initial factory warranty period and for recall campaigns. Independent workshops and make-specific specialists in Singapore industrial estates offer direct mechanic communication, flexible parts choices (original or OEM), and specialised diagnostic or repair work once a car is out of warranty or needs targeted repairs.
+
+### Q10. What should I check in a written workshop quotation before approving repairs?
+Ask for an itemised written quote separating parts and labour, confirm whether parts are original, OEM or aftermarket, request a call before any additional work is performed, ask to inspect replaced old parts, and confirm the warranty duration and coverage on the invoice.
+
+### Q11. Why is my car aircon blowing warm air in Singapore and what will a workshop check?
+Common causes include low refrigerant from a leak, a worn compressor or magnetic clutch, a clogged cabin filter, a failing cooling fan, or a leaking cooling coil/evaporator. An aircon specialist will pressure-test for leaks, check high/low pressures, and inspect the compressor before recommending a gas top-up or part replacement.
+
+### Q12. When do I need a gearbox specialist instead of a general workshop?
+Visit an automatic, CVT, or DSG gearbox specialist if you notice delayed engagement, jerking or shuddering between gears, slipping RPMs, transmission warning lights, or burnt transmission fluid. Specialists have dedicated diagnostic scanners, solenoid test benches, and rebuild parts that general workshops may outsource.
+
+### Q13. Can ABS pumps, ECUs, and control modules be repaired instead of replaced?
+In many cases, yes. Specialist ABS, ECU, and module repair workshops in Singapore can diagnose and repair faulty ABS hydraulic units, engine ECUs, and electronic modules rather than ordering a brand-new replacement unit. Always confirm whether your specific fault code and module part number are repairable.
+
+### Q14. Should I use a mobile car battery service or drive to a workshop?
+Use a mobile car battery service if your car will not crank at home, in a carpark, or at the roadside — a technician comes to test the battery and alternator on-site. Drive to a workshop if the car still starts reliably and you want a full charging-system or parasitic-drain check.
+
+### Q15. How do I choose between dent repair (PDR) and full panel spray painting?
+Paintless dent repair (PDR) works best for shallow dings and creases where the original paint is unbroken, preserving factory paint and reducing downtime. Panel beating and spray painting in a spray booth are needed when paint is chipped, scratched to bare metal, rusted, or the panel crease is sharp.
+
+### Q16. Where can I get ERP 2.0 OBU installation in Singapore?
+Browse the OBU Installation workshops page on SG Car Workshop, which lists workshops across Bukit Batok, Yishun, Toh Guan, Toa Payoh, Ang Mo Kio, Carros Centre, and other estates that drivers or the workshops themselves report as handling ERP 2.0 OBU installation. Always confirm slot availability and LTA authorisation with the workshop before booking.
+
+### Q17. What should I confirm before booking an ERP 2.0 OBU installation workshop?
+Confirm your vehicle eligibility and LTA notification letter, whether the workshop handles your vehicle make (especially continental, hybrid, or EV models), preferred mounting position for the processing unit and touchscreen display, estimated installation duration, and warranty on the installation work.
+
+### Q18. Where can I change my EV licence plate to the blue EV plate in Singapore?
+Check our EV Blue Licence Plate Change guide on SG Car Workshop for LTA colour and formatting requirements and how to contact signmakers or workshops that supply compliant blue EV number plates. Confirm your vehicle registration number and front/rear plate dimensions via WhatsApp before visiting.
+
+### Q19. Are there car workshops open late on weekdays in Singapore?
+Yes. SG Car Workshop maintains a dedicated Car Workshops Open Late page listing workshops with evening or night-friendly hours. Because late hours can vary by technician roster, always WhatsApp or call ahead before driving down after 6pm.
+
+### Q20. Which car workshops are open on Sundays and public holidays in Singapore?
+Browse our Car Workshops Open Sunday page for workshops and tyre shops that operate on Sundays. Many industrial-estate workshops close on Sundays or run shorter hours, so confirm parts availability and last-call timing via WhatsApp before heading over.
+
+### Q21. What details should I send a workshop on WhatsApp to get an accurate quote fast?
+Send your car make, model, registration year, engine capacity or EV/hybrid variant, current mileage, a brief description of the symptom or service needed, and photos of any dashboard warning light or exterior damage.
+
+### Q22. Do independent workshops in Singapore service continental cars, hybrids, and EVs?
+Yes. SG Car Workshop lists dedicated brand hubs for BMW & Mercedes-Benz, Toyota, Honda, BYD, and Tesla alongside general and specialist workshops. Check the workshop's listed services and brands and confirm they have the diagnostic scanner for your model.
+
+### Q23. How can a workshop owner claim or update a free listing on SG Car Workshop?
+Basic listings and claiming your workshop profile are free. Visit the List Your Workshop page or WhatsApp Page One Singapore at +65 8997 6612 with your workshop name to verify ownership, add your own photos, update services and opening hours, or request a correction or removal.
+
+### Q24. What does a $50/month Featured workshop listing include?
+A $50/month Featured listing includes top placement in the clearly labelled Featured block on relevant service and area pages, a dedicated Featured mini-site (profile, service, and area pages with your own photos), direct WhatsApp and Call buttons with no middleman, and a monthly tap report.
+
+### Q25. Can workshop owners track WhatsApp and Call taps from SG Car Workshop?
+Yes. SG Car Workshop counts WhatsApp and Call taps anonymously (with no personal data collected) and provides workshop owners with a monthly tap report showing how many drivers tapped their buttons.
+## Featured Mini-Site Spotlight: Hon Win Motor (Defu Lane, Hougang)
+- Profile: https://sgcarworkshop.sg/workshops/hon-win-motor/
+- Full 25-Question FAQ: https://sgcarworkshop.sg/workshops/hon-win-motor/faq/
+- Core Service Pages:
+  - Car Servicing (petrol & hybrid; Total Quartz 9000, Petronas Syntium, Castrol Edge, Mobil 1; oil change ~20–40 min, full service ~1.5 hrs): https://sgcarworkshop.sg/workshops/hon-win-motor/car-servicing/
+  - Car Engine, Gearbox & Electrical Repair (Auto/CVT/DCT/manual; $50 diagnosis fee waived if repaired here; free towing with repair): https://sgcarworkshop.sg/workshops/hon-win-motor/car-repair/
+  - Car Aircon Repair (leak check, gas top-up, cooling coil 1–2 days, compressor, condenser, blower; original or aftermarket parts): https://sgcarworkshop.sg/workshops/hon-win-motor/car-aircon-repair/
+  - Accident Repair & Insurance Claims (body work, spray painting, claim assistance, free towing with repair): https://sgcarworkshop.sg/workshops/hon-win-motor/accident-repair-insurance-claim/
+- Areas Served (~1–6 km from Defu Lane): Kovan, Hougang, Serangoon, Ubi & Kaki Bukit, Sengkang, Bedok North, Paya Lebar, Ang Mo Kio, Punggol, Tampines (https://sgcarworkshop.sg/workshops/hon-win-motor/areas/)
+- Car Care Articles Hub: https://sgcarworkshop.sg/workshops/hon-win-motor/articles/
+- Verified NAP & Hours: Hon Win Motor (Hon Win Motor Trading), 6 Defu Lane 10, #01-544, Singapore 539187 · Mon–Fri 10am–7pm, Sat 10am–3pm, Sun Closed · Phone/WhatsApp: +65 9171 8466 · Email: honwinmotor@gmail.com
+- Verified Policies & Accessories: Dash cam installation $250–$450 (front only or front & rear, parking mode wiring); Japanese, Korean & Continental passenger cars (incl. Mercedes-Benz, Audi, Porsche, Volvo, hybrid, diesel) + commercial lorry servicing; payment via Cash, PayNow (scan to pay), Bank Transfer, or Atome instalments; quote given before work starts.
+
+## Vendors and Suppliers
+- [Trusted Automotive Vendors & Suppliers](https://sgcarworkshop.sg/vendors/): Vendor profiles for suppliers to Singapore car workshops.
+- [CSKA Auto Enterprise](https://sgcarworkshop.sg/vendors/cska/): Workshop tools and equipment supplier at Polaris @ Woodlands (own website: https://cskatrading.com/)
+- [MPM Oil Singapore](https://sgcarworkshop.sg/vendors/mpm-oil-singapore/): OEM-approved MPM motor oils and fluids, distributed by Rev Solutions Pte Ltd (own website: https://mpmoilsingapore.com/)
+- [XADO Singapore](https://sgcarworkshop.sg/vendors/xado-singapore/): XADO revitalizant treatments and engine oils, distributed by Rev Solutions Pte Ltd (own website: https://xado-shop.sg/)
+
+## Featured listings added 22 Dec 2026
+- [SgAutobots](https://sgcarworkshop.sg/workshops/sgautobots/): Mobile car detailing, ceramic coating and paint correction, Featured (paid), Mobile · island-wide (own website: https://sgautobots.com/)
+- [Star Performance Motor](https://sgcarworkshop.sg/workshops/star-performance-motor/): Used car dealer, Featured (paid), Yishun · North (own website: https://starperformancemotor.com/)
+- [SGCarAccident](https://sgcarworkshop.sg/workshops/sgcaraccident/): Car accident guidance for drivers in Singapore, Featured (paid), Online · island-wide (own website: https://sgcaraccident.sg/)
