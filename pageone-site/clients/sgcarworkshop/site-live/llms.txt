@@ -2,7 +2,7 @@
 
 > A directory of car workshops and car services in Singapore, run by Page One Singapore. Entries use details from the business or its public listing. Estate pages rank workshops only where there are at least 8 with 20 or more Google ratings, by rating and number of ratings together; paid Featured workshops are never ranked. No rating or review markup.
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 ## Services
 - [Spray painting and bodywork](https://sgcarworkshop.sg/services/spray-painting-bodywork/): Respray, colour change and body kit work in a spray booth.
@@ -52,7 +52,7 @@ Last updated: 2026-12-23
 - [Yishun Industrial Street 1](https://sgcarworkshop.sg/areas/yishun-industrial-street-1/): Yishun Industrial Street 1, around North Spring Bizhub and Northpoint Bizhub, is the second motor trade cluster in Yishun. 13 listings.
 - [Bukit Batok Crescent (WCEGA Plaza)](https://sgcarworkshop.sg/areas/bukit-batok-crescent/): Bukit Batok Crescent, home to the WCEGA Plaza and WCEGA Tower industrial buildings, is a light industrial area in the West region. 36 listings.
 - [Woodlands Close (MEGA@Woodlands)](https://sgcarworkshop.sg/areas/woodlands-close/): Woodlands Close, where the MEGA@Woodlands industrial building stands, is a light industrial area in the north, near Woodlands Avenue 12. 6 listings.
-- [Defu Industrial Estate (Defu Lane)](https://sgcarworkshop.sg/areas/defu-industrial-estate/): Defu Industrial Estate, laid out along the Defu Lane roads near Hougang, is one of the older light industrial estates in the north-east, with many motor workshops. 7 listings.
+- [Defu Industrial Estate (Defu Lane)](https://sgcarworkshop.sg/areas/defu-industrial-estate/): Defu Industrial Estate, laid out along the Defu Lane roads near Hougang, is one of the older light industrial estates in the north-east, with many motor workshops. 8 listings.
 - [MacPherson Road](https://sgcarworkshop.sg/areas/macpherson-road/): MacPherson Road runs through the MacPherson area in the central region, with a row of shophouse car workshops and service centres along it. 12 listings.
 - [Woodlands Avenue 10 (Woodlands Industrial Xchange)](https://sgcarworkshop.sg/areas/woodlands-industrial-xchange/): Woodlands Avenue 10, home to the Woodlands Industrial Xchange building, is a light industrial area in Woodlands in the North region. 6 listings.
 - [Admiralty Street (Northlink Building)](https://sgcarworkshop.sg/areas/admiralty-street/): Admiralty Street, with the Northlink Building and nearby industrial blocks, is a light industrial area on the Woodlands and Admiralty side of the North region. 2 listings.
@@ -61,16 +61,16 @@ Last updated: 2026-12-23
 - [Mandai Estate](https://sgcarworkshop.sg/areas/mandai-estate/): Mandai Estate is a light industrial area off Mandai Road in the north of Singapore, between Kranji and Woodlands, with workshops in its terrace blocks. 4 listings.
 - [Tampines North Drive 1 (T-Space)](https://sgcarworkshop.sg/areas/tampines-north-drive-1/): Tampines North Drive 1, home to the T-Space industrial building, is a light industrial area in the north of Tampines in the East region. 10 listings.
 - [Yishun Ring Road](https://sgcarworkshop.sg/areas/yishun-ring-road/): Yishun Ring Road loops around the Yishun town centre in the North region; car service points here sit at petrol stations along the road. 1 listing.
-- [Soon Lee Street (Pioneer Point)](https://sgcarworkshop.sg/areas/soon-lee-street-pioneer/): Soon Lee Street, with the Pioneer Point and Pioneer Centre industrial buildings, is a motor trade cluster in Pioneer, in the far west of Singapore. 31 listings.
+- [Soon Lee Street (Pioneer Point)](https://sgcarworkshop.sg/areas/soon-lee-street-pioneer/): Soon Lee Street, with the Pioneer Point and Pioneer Centre industrial buildings, is a motor trade cluster in Pioneer, in the far west of Singapore. 32 listings.
 - [Jurong West Avenue 5](https://sgcarworkshop.sg/areas/jurong-west-avenue-5/): Jurong West Avenue 5 runs through the Jurong West housing estate in the West region, with car service points along it. 1 listing.
-- [Bukit Merah Lane 3](https://sgcarworkshop.sg/areas/bukit-merah-lane-3/): Bukit Merah Lane 3 is a row of older light industrial blocks in Bukit Merah, in the central region, with several car workshops on its ground floors. 15 listings.
+- [Bukit Merah Lane 3](https://sgcarworkshop.sg/areas/bukit-merah-lane-3/): Bukit Merah Lane 3 is a row of older light industrial blocks in Bukit Merah, in the central region, with several car workshops on its ground floors. 18 listings.
 - [Loyang Way and Loyang Drive](https://sgcarworkshop.sg/areas/loyang-way/): Loyang Way and Loyang Drive form the Loyang industrial estate in the far east of Singapore, near Pasir Ris and Changi, with motor workshops in its multi-storey factory blocks. 5 listings.
 - [Tuas (Tuas Avenues and Tuas South)](https://sgcarworkshop.sg/areas/tuas-industrial-area/): Tuas is the large industrial area at the western tip of Singapore, around the Tuas Avenue and Tuas South roads, with motor workshops among its factories and warehouses. 2 listings.
 - [Bukit Timah Road (Newton)](https://sgcarworkshop.sg/areas/bukit-timah-road-newton/): Bukit Timah Road at Newton Circus is a busy central road between Orchard and Novena, close to Newton MRT and the Central Expressway. 3 listings.
-- [Pandan Loop (Pandan Light Industries Park)](https://sgcarworkshop.sg/areas/pandan-light-industries-park/): Pandan Loop, with the Pandan Light Industries Park blocks, is a light industrial area in the west, near the Pandan Reservoir and the Ayer Rajah Expressway. 2 listings.
+- [Pandan Loop (Pandan Light Industries Park)](https://sgcarworkshop.sg/areas/pandan-light-industries-park/): Pandan Loop, with the Pandan Light Industries Park blocks, is a light industrial area in the west, near the Pandan Reservoir and the Ayer Rajah Expressway. 4 listings.
 - [Penjuru Road and Teban Gardens](https://sgcarworkshop.sg/areas/penjuru-road/): Penjuru Road runs along the Jurong waterfront between Jurong East and the West Coast, with Teban Gardens Crescent next to it, and has workshops and vehicle service centres among its industrial units. 2 listings.
-- [Commonwealth](https://sgcarworkshop.sg/areas/commonwealth/): Commonwealth, around Commonwealth Avenue and One Commonwealth on Commonwealth Lane, is in Queenstown in the middle-west of Singapore. 3 listings.
-- [Geylang Road](https://sgcarworkshop.sg/areas/geylang-road/): Geylang Road runs east from Kallang through Geylang towards Paya Lebar, with small car service shops along it. 1 listing.
+- [Commonwealth](https://sgcarworkshop.sg/areas/commonwealth/): Commonwealth, around Commonwealth Avenue and One Commonwealth on Commonwealth Lane, is in Queenstown in the middle-west of Singapore. 4 listings.
+- [Geylang Road](https://sgcarworkshop.sg/areas/geylang-road/): Geylang Road runs east from Kallang through Geylang towards Paya Lebar, with small car service shops along it. 2 listings.
 - [Penhas Road, Kallang](https://sgcarworkshop.sg/areas/penhas-road-kallang/): Penhas Road is a short street of light industrial buildings in Kallang, off Kallang Bahru and close to Lavender. 2 listings.
 - [Tiong Bahru](https://sgcarworkshop.sg/areas/tiong-bahru/): Tiong Bahru, around Boon Tiong Road and Tiong Bahru Road, is an older estate just west of the city centre. 1 listing.
 - [Tagore Lane and Tagore Industrial Avenue](https://sgcarworkshop.sg/areas/tagore-lane/): Tagore Lane and Tagore Industrial Avenue form a small light industrial area off Yio Chu Kang Road, north of Ang Mo Kio. 2 listings.
@@ -687,7 +687,7 @@ Limits: 5 claims per hour per connection, 3 per listing per day; codes expire af
 - [Privacy](https://sgcarworkshop.sg/privacy/)
 
 ## More pages
-- [Car workshop areas in Singapore | SG Car Workshop](https://sgcarworkshop.sg/areas/): 682 car workshops are listed on SG Car Workshop, grouped by region, town and industrial estate. Pick the area closest to you.
+- [Car workshop areas in Singapore | SG Car Workshop](https://sgcarworkshop.sg/areas/): 691 car workshops are listed on SG Car Workshop, grouped by region, town and industrial estate. Pick the area closest to you.
 - [Tyre shops in Bukit Batok Crescent (WCEGA Plaza)](https://sgcarworkshop.sg/areas/bukit-batok-crescent/car-tyres/): Tyre shops in Bukit Batok Crescent (WCEGA Plaza), West region: GT Auto Garage, Li Hong Auto Services, Majesty Autoworks, Motoserv Car Service Centre @Bukit.
 - [Car aircon repair in Jalan Lam Huat and Carros Centre](https://sgcarworkshop.sg/areas/carros-centre-jalan-lam-huat/car-aircon-repair/): Car aircon repair in Jalan Lam Huat and Carros Centre, North region: Ah Song Motor, Battery Lab, LX Motors, Major Autolution, Maximus Auto Services, MR.
 - [Car Workshops in Jurong West | SG Car Workshop](https://sgcarworkshop.sg/areas/jurong-west/): Car workshop areas in Jurong West, West region: Soon Lee Street (Pioneer Point) and Jurong West Avenue 5. Pick an industrial estate to compare workshops and.

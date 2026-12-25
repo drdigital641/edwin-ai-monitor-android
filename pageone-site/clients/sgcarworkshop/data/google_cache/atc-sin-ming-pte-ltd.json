@@ -7,8 +7,8 @@
   "service",
   "establishment"
  ],
- "rating": 3.6,
- "userRatingCount": 7,
+ "rating": 3.8,
+ "userRatingCount": 8,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-11",
+ "fetched_at": "2026-12-25",
  "place_id": "ChIJucjD4T8Q2jERaL5ZXLhX6A8",
  "source": "google_places"
 }

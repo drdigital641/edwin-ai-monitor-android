@@ -1,0 +1,33 @@
+{
+ "lede": "Supreme Auto Shine is a car repair workshop at Block 921 Hougang Street 91.",
+ "chips": [
+  "Car repair",
+  "Car wash"
+ ],
+ "services": [
+  "General servicing and repair",
+  "Car wash"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Supreme Auto Shine do?",
+   "Google Maps lists it as a car repair workshop and car wash."
+  ],
+  [
+   "Where is it?",
+   "Block 921 Hougang Street 91."
+  ],
+  [
+   "What are the opening hours?",
+   "Its Google Maps listing does not show opening hours yet. Please see Google Maps or message the workshop before you go."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing; it has no website on Google, so ask the workshop for the full list.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask the workshop about your car."
+}

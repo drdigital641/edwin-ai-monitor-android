@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
- "rating": 4.6,
- "userRatingCount": 47,
+ "rating": 4.5,
+ "userRatingCount": 61,
  "websiteUri": "https://www.facebook.com/torentechnik/",
  "paymentOptions": {
   "acceptsCashOnly": false
@@ -26,7 +26,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention an ECU remap on an Audi TT, a body kit fixed, a persistent fault found after other workshops could not, help with Mercedes-AMG cars, and spray work and tyres.",
- "fetched_at": "2026-11-12",
+ "fetched_at": "2026-12-25",
  "place_id": "ChIJZ0yK0t8X2jERz2n8AUv9elI",
  "source": "google_places"
 }

@@ -1,0 +1,31 @@
+{
+ "lede": "Nick & Vin Autoshine is a car repair workshop at 2 Telok Blangah Way.",
+ "chips": [
+  "Car repair"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Nick & Vin Autoshine do?",
+   "Google Maps lists it as a car repair workshop."
+  ],
+  [
+   "Where is it?",
+   "2 Telok Blangah Way."
+  ],
+  [
+   "What are the opening hours?",
+   "Its Google Maps listing does not show opening hours yet. Please see Google Maps or message the workshop before you go."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing; it has no website on Google, so ask the workshop for the full list.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask the workshop about your car."
+}

@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "autopoint-performance-pte-ltd",
+ "place_id": "ChIJ8yumLdsF2jERY4A6IYEjE-M",
+ "place_id_checked_at": "2026-12-25",
+ "name": "Autopoint Performance Pte Ltd",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-25",
+ "address": {
+  "block": "",
+  "street": "2 Buroh Cres, #02-06 Ace@Buroh",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "627546",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-25",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6581284661",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-25"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-25"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-25",
+ "last_verified_at": "2026-12-25",
+ "collector_version": "agent-v5",
+ "hold": "Held: details in the private hold notes.",
+ "hold_code": "not_car_workshop",
+ "held_on": "2026-12-26",
+ "estate": "soon-lee-street-pioneer",
+ "planning_area": "Pioneer",
+ "region": "west"
+}

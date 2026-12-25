@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.3,
- "userRatingCount": 56,
+ "userRatingCount": 58,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-13",
+ "fetched_at": "2026-12-25",
  "place_id": "ChIJAYb0eIgU2jERBs98kVZdAh0",
  "source": "google_places"
 }

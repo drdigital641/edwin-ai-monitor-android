@@ -10,7 +10,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 348,
+ "userRatingCount": 350,
  "websiteUri": "https://www.pickandgowerkz.com.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -31,7 +31,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention clear explanations before any repair starts, fender bender repairs sped up on request, a continental car's oil-in-coolant problem properly checked, no hidden charges and jobs done within the quoted time.",
- "fetched_at": "2026-11-12",
+ "fetched_at": "2026-12-25",
  "place_id": "ChIJn__CBGUX2jERMzawreh1lDQ",
  "source": "google_places"
 }
