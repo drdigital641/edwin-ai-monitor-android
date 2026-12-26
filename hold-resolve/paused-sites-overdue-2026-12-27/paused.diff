@@ -1,0 +1,107 @@
+diff -ruN pp-base/base44/functions/portfolio/entry.ts pp/base44/functions/portfolio/entry.ts
+--- pp-base/base44/functions/portfolio/entry.ts
++++ pp/base44/functions/portfolio/entry.ts
+@@ -11,6 +11,7 @@
+ import { DEFAULT_ARTICLE_INTERVAL, readArticleConfig, saveArticleSettings, saveStagger, pickSettings, burnWindow, creditShown, type ArticleConfig } from '../../shared/articleInterval.ts';
+ import { addDays, daysBetween, dueDay, slotKey, slotCounts, staggerBase, syncStagger, OVERDUE_AFTER_DAYS, type Stagger } from '../../shared/articleSlots.ts';
+ import { pausedReason } from '../../shared/pausedSites.ts';
++import { articlePausedReason } from '../../shared/articlePaused.ts';
+ import { siteScope, sameHost, inScope, articleMatcher, type SiteScope } from '../../shared/siteScope.ts';
+
+ // Portfolio overview for the controller dashboard: the six websites Page One runs.
+@@ -375,6 +376,11 @@
+ function schedule(site: Site, latestPublished: string, refreshedAt?: string, historyDay = '') {
+   if (!site.writer) return { next_run: null, last_run: null, run_status: null as string | null, writer: site.noArticles ? 'No articles' : 'Manual', on_track: null as boolean | null, note: site.noArticles || site.writerNote || '', needs_check: false, missed: 0, slot: null as number | null, next_due: null as string | null };
+   const w = site.writer;
++  // Articles paused on purpose (shared/articlePaused.ts, 27 Dec 2026): no due night, no missed run, never Overdue. Ends by
++  // itself once the live read or the writer's record shows an article on/after the pause start.
++  const artPaused = articlePausedReason(site.domain, sgtDate(Date.now()), latestPublished ? sgtDate(pubMs(latestPublished) || 0) : '', historyDay);
++  if (artPaused) return { next_run: null, last_run: null, run_status: 'paused' as string | null, writer: `${w.label}, paused`, on_track: null as boolean | null,
++    note: artPaused, needs_check: false, missed: 0, slot: null as number | null, next_due: null as string | null, missed_at: null, first_due: null };
+   const h = w.hour;
+   const every = site.cad?.every ?? DEFAULT_ARTICLE_INTERVAL;
+   const grace = (w.graceH ?? 2) * 3600e3;
+@@ -448,6 +454,8 @@
+     text: `Checker blocked, site up: the article writer published ${row._writer_up.url} on ${row._writer_up.published}. Our cloud checker is refused by the host firewall, so there is no fresh score.` };
+   if (row && !row.health_ok && row.checker_blocked) return { level: 'warn', text: BLOCKED_TEXT };
+   if (row && !row.health_ok) return { level: 'urgent', text: `Website not loading for the check: ${row.health_error}` };
++  // Articles paused on purpose (shared/articlePaused.ts): health problems above still show; the article line is info only.
++  if (sch.run_status === 'paused') return { level: 'info', text: sch.note };
+   // Whole Singapore calendar days since the newest article (same day = 0), the same dates the missed check uses.
+   const days = row?.latest_published && !Number.isNaN(pubMs(row.latest_published))
+     ? Math.max(0, Math.round((Date.parse(sgtDate(Date.now())) - Date.parse(sgtDate(pubMs(row.latest_published)))) / 864e5)) : null;
+@@ -1188,7 +1196,7 @@
+       }
+       // Firewall-blocked site with no article data at all and no writer record inside the window: we cannot see its
+       // articles, so the run is unknown, never "failed" (12 Nov 2026).
+-      if (row?.checker_blocked && !fromRecord && !row?.latest_published && sch.run_status && sch.run_status !== 'first')
++      if (row?.checker_blocked && !fromRecord && !row?.latest_published && sch.run_status && sch.run_status !== 'first' && sch.run_status !== 'paused')
+         sch = { ...sch, run_status: 'unknown', on_track: null, missed: 0, needs_check: false,
+           note: 'Articles not visible: the host firewall blocks our checker, and no site feed or writer record covers this run.' };
+       let issues: any[] = []; try { issues = JSON.parse(row?.issues || '[]'); } catch { /* ignore */ }
+@@ -1210,8 +1218,9 @@
+           const bank = Number.isInteger(raw?.runner_bank_count) ? raw.runner_bank_count : null;
+           // Due/overdue = an active site whose next due is on or before the next night run (due tonight, or late).
+           const due_now = !!s.slotKey && !!sch.next_due && sch.next_due <= staggerBase(Date.now(), s.writer?.hour ?? 1);
+-          const paused_reason = pausedReason(s.domain) || ROSTER_SKIP[s.key] || '';
+-          return { article_active: !!s.slotKey, article_paused: !!paused_reason, paused_reason, due_now,
++          const paused_reason = pausedReason(s.domain) || ROSTER_SKIP[s.key] || (sch.run_status === 'paused' ? sch.note : '') || '';
++          // An article-paused site keeps its stagger slot (it resumes on it) but is not counted as active.
++          return { article_active: !!s.slotKey && sch.run_status !== 'paused', article_paused: !!paused_reason, paused_reason, due_now,
+             bank_count: bank, bank_topup_due: bank != null && bank < artCfg.bank_min,
+             runner: raw?.runner_at ? { at: raw.runner_at, last_article_date: raw.runner_last_article_date || null,
+               last_run_status: raw.runner_last_run_status || null, held_reason: raw.runner_held_reason || '' } : null };
+diff -ruN pp-base/base44/shared/articlePaused.ts pp/base44/shared/articlePaused.ts
+--- pp-base/base44/shared/articlePaused.ts
++++ pp/base44/shared/articlePaused.ts
+@@ -0,0 +1,21 @@
++// Sites whose ARTICLES are paused on purpose while every other check keeps running (Edwin, 27 Dec 2026 sweep).
++// Use this list, not pausedSites.ts, when only the article writer is stopped (for example the external runner's
++// recovery-paused roster): the health score, monitors and outage alerts stay on, but the dashboard shows the site as
++// "Articles paused" (info) instead of Overdue, and it is not counted as an active article site.
++// `since` = the first due night the pause covers (YYYY-MM-DD, SGT). The pause stops counting by itself as soon as the
++// site shows an article dated on or after `since` (the writer is back), so a line left here can never hide a real
++// miss later. Remove the line when the runner lifts the pause.
++export const ARTICLE_PAUSED: Record<string, { since: string; reason: string }> = {
++  'contiexpert.sg': { since: '2026-12-25', reason: 'Articles paused: on the article runner\'s recovery-paused list (25 Dec 2026 run failed, bank 0). Not overdue; the writer resumes when the runner lifts the pause.' },
++  'aliciaongproperty.com': { since: '2026-12-25', reason: 'Articles paused: on the article runner\'s recovery-paused list (25 Dec 2026 run failed, bank 0). Not overdue; the writer resumes when the runner lifts the pause.' },
++  'cleanicdetailing.com': { since: '2026-12-25', reason: 'Articles paused: on the article runner\'s recovery-paused list (25 Dec 2026 run failed, bank 0). Not overdue; the writer resumes when the runner lifts the pause.' },
++};
++const bareHost = (d: string) => String(d || '').toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/[/:].*$/, '');
++// today = SGT day (YYYY-MM-DD); the pause only counts from `since`. newestDays = the site's newest article dates known
++// (live read, writer record); any on/after `since` ends the pause.
++export function articlePausedReason(domain: string, today: string, ...newestDays: (string | null | undefined)[]): string {
++  const p = ARTICLE_PAUSED[bareHost(domain)];
++  if (!p || !(String(today || '') >= p.since)) return '';
++  const resumed = newestDays.some((d) => /^\d{4}-\d{2}-\d{2}/.test(String(d || '')) && String(d).slice(0, 10) >= p.since);
++  return resumed ? '' : p.reason;
++}
+diff -ruN pp-base/src/components/client/PortfolioOverview.jsx pp/src/components/client/PortfolioOverview.jsx
+--- pp-base/src/components/client/PortfolioOverview.jsx
++++ pp/src/components/client/PortfolioOverview.jsx
+@@ -63,6 +63,7 @@
+   first: ["bg-slate-100 text-slate-600", "First run soon"],
+   late: ["bg-amber-50 text-amber-800", "Due, catching up"],
+   unknown: ["bg-amber-50 text-amber-800", "? Can't see"],
++  paused: ["bg-slate-100 text-slate-600", "Paused"],
+ };
+ function runTitle(s) {
+   const st = s.run_status;
+@@ -73,6 +74,7 @@
+     : st === "running" ? `Run started ${last}; waiting for the article to appear on the site.`
+     : st === "checking" ? `Run ${last} finished; re-checking the site.`
+     : st === "unknown" ? (s.note || "The checker can't read this site's articles.")
++    : st === "paused" ? (s.note || "Articles paused on purpose.")
+     : st === "late" ? `Article was due ${s.next_due}; not on the site yet. Tonight's run catches it up (overdue after 1 day).`
+     : "Client went live after the last run, so the first run is the next one.";
+   return `${s.writer}. ${msg}`;
+@@ -88,7 +90,7 @@
+       {compact && <span className="text-muted-foreground">Articles:</span>}
+       <span className={`rounded px-1 py-0.5 text-[10px] font-bold ${cls}`}>{label}</span>
+       {s.last_run && <span className="text-muted-foreground">{when(s.last_run)}</span>}
+-      <span className="text-muted-foreground">· next {countdown(s.next_run, now)}</span>
++      {s.next_run && <span className="text-muted-foreground">· next {countdown(s.next_run, now)}</span>}
+       {s.next_due && <span className="text-muted-foreground">· due {format(new Date(`${s.next_due}T12:00:00+08:00`), "d MMM")}{s.slot != null ? ` · slot ${s.slot}` : ""}{s.bank_count != null ? ` · bank ${s.bank_count}` : ""}</span>}
+       {s.bank_topup_due && <span className="rounded bg-sky-50 px-1 text-[10px] font-semibold text-sky-800">top-up due</span>}
+       {s.run_status !== "unknown" && s.note && <span className="w-full text-[10px] text-muted-foreground">{s.note}</span>}
+(test files omitted here: base44/tests/portfolioArticlePaused.test.ts new, base44/tests/portfolioArticleSchedule.test.ts +1 test)
