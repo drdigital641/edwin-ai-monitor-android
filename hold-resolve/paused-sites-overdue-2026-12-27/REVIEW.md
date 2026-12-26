@@ -40,3 +40,15 @@ run_status paused, info "Articles paused:", not active, not due; d4 unchanged). 
 Delete the three lines in ARTICLE_PAUSED (or the file + import) to restore the old behaviour.
 
 The full diff is in `paused.diff` next to this file.
+
+## SPO review (27 Dec 2026, 2:30am SGT): PASS, findings addressed before save
+- Medium (a forgotten line could hide a real miss): added `until: '2027-01-10'`; after that day the pause lapses
+  and the normal Overdue alert comes back. Test added.
+- Low (early info return skipped later warnings): the paused line now sits after the "Fix: <issue>" health-score
+  warning, so site-down, checker-blocked and Fix warnings all still show.
+- Low (article_paused consumers): only src/lib/articleSummary.js reads it (Paused count/list). Nothing else.
+Tests after the fixes: 36 passed, 1 failed (same pre-existing failure).
+
+## Saved
+Controller git a109930, checkpoint 6b3007f56c6ab40171cbdb1f. Backend (status/refresh) is live on save; the grey
+"Paused" label in the Articles cell needs Edwin's Publish (until then the cell shows "Checking..." with the reason).
