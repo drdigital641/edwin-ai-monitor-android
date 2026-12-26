@@ -1,0 +1,31 @@
+{
+ "lede": "Castrol Auto Service - Wish Autocare is a car repair workshop at unit #01/02, 1 Corporation Drive.",
+ "chips": [
+  "Car repair"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Castrol Auto Service - Wish Autocare do?",
+   "Google Maps lists it as a car repair business."
+  ],
+  [
+   "Where is it?",
+   "Unit #01/02, 1 Corporation Drive."
+  ],
+  [
+   "What are the opening hours?",
+   "The hours are listed in the Google Maps section above. Please see Google Maps for current hours."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing; its Google website link is a Castrol shop finder, so ask the workshop for the full list.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask the workshop about your car."
+}

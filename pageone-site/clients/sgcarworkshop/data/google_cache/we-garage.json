@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 5,
+ "userRatingCount": 6,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention one-stop help after accidents, from towing and the insurance reporting centre to repairs, a replacement car arranged, and each repair checked before handover.",
- "fetched_at": "2026-11-13",
+ "fetched_at": "2026-12-26",
  "place_id": "ChIJQUgzCXMX2jERq5-CX7v9KU4",
  "source": "google_places"
 }

@@ -4,13 +4,13 @@
  "types": [
   "car_wash",
   "car_repair",
-  "service",
-  "point_of_interest",
   "store",
+  "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 296,
+ "userRatingCount": 303,
  "websiteUri": "https://www.imperialautostyle.com/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -35,7 +35,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention wraps planned together with the team, careful explanations, clean finishing and quick turnaround.",
- "fetched_at": "2026-11-15",
+ "fetched_at": "2026-12-26",
  "place_id": "ChIJPTeqiKEZ2jERyx6jiCpveC0",
  "source": "google_places"
 }

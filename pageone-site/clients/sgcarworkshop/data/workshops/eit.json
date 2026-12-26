@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "eit",
+ "place_id": "ChIJt07h68ER2jERsIDNXBRD-V4",
+ "place_id_checked_at": "2026-12-26",
+ "name": "EIT",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-26",
+ "address": {
+  "block": "",
+  "street": "Block 212 Choa Chu Kang Central, Block 212",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "680212",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-26",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6584811183",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-26"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-26"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-26",
+ "last_verified_at": "2026-12-26",
+ "collector_version": "agent-v5",
+ "estate": "choa-chu-kang",
+ "planning_area": "Choa Chu Kang",
+ "region": "west",
+ "hold": "Held: details in the private hold notes.",
+ "hold_code": "not_enough_facts",
+ "held_on": "2026-12-27"
+}

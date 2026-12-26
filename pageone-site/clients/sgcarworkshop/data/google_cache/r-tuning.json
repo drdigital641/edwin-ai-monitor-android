@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.6,
@@ -26,7 +26,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention tuning on a dyno followed by a road tune, clear explanations of the tuning options, and careful engine work.",
- "fetched_at": "2026-11-15",
+ "fetched_at": "2026-12-26",
  "place_id": "ChIJz2srOwY92jERALb_wGaLcbE",
  "source": "google_places"
 }

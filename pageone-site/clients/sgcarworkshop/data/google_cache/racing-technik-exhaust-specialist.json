@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.4,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention exhaust repairs and changes, help with cabin resonance, coilover setup and tyre alignment.",
- "fetched_at": "2026-11-15",
+ "fetched_at": "2026-12-26",
  "place_id": "ChIJI1meCx4Y2jERNDPFfxMJeU8",
  "source": "google_places"
 }

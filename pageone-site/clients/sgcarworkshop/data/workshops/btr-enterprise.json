@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "btr-enterprise",
+ "place_id": "ChIJhagRgA4G2jER8xVr0PZ_W7k",
+ "place_id_checked_at": "2026-12-26",
+ "name": "BTR Enterprise",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-26",
+ "address": {
+  "block": "",
+  "street": "69C Tuas South Ave 1",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "637500",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-26",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6598308886",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-26"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-26"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-26",
+ "last_verified_at": "2026-12-26",
+ "collector_version": "agent-v5",
+ "estate": "tuas-industrial-area",
+ "planning_area": "Tuas",
+ "region": "west",
+ "lat": 1.313767,
+ "lng": 103.627659,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-26",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": null,
+  "count": null,
+  "checked": "2026-12-26",
+  "source": "Google Places",
+  "source_date": "2026-12-26"
+ }
+}

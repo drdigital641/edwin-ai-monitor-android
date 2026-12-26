@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.8,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention quick turnaround, updates and photos during repairs, and staff who explain the work before parts are changed.",
- "fetched_at": "2026-11-15",
+ "fetched_at": "2026-12-26",
  "place_id": "ChIJNW7IQfQX2jERUhTRMgULLBg",
  "source": "google_places"
 }

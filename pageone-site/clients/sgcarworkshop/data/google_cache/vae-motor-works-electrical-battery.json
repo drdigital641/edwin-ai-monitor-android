@@ -4,8 +4,8 @@
  "types": [
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
+  "store",
   "service",
   "establishment"
  ],
@@ -31,7 +31,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention rear wheel bearing checks on a Suzuki Swift, quick urgent jobs, car number plates and accessories, and staff who explain the work clearly.",
- "fetched_at": "2026-11-13",
+ "fetched_at": "2026-12-26",
  "place_id": "ChIJZ5j1i0EU2jERqwQnDsyqCxo",
  "source": "google_places"
 }

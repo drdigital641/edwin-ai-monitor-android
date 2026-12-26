@@ -4,8 +4,8 @@
  "types": [
   "auto_parts_store",
   "car_repair",
-  "service",
   "store",
+  "service",
   "point_of_interest",
   "establishment"
  ],
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 1,
  "review_themes": null,
- "fetched_at": "2026-11-16",
+ "fetched_at": "2026-12-26",
  "place_id": "ChIJo6cazNYP2jERIlRGC5BHSMY",
  "source": "google_places"
 }

@@ -4,12 +4,12 @@
  "types": [
   "car_wash",
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 2184,
+ "userRatingCount": 2339,
  "websiteUri": "https://lambencydetailing.com/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention detailed explanations, careful detailing and ceramic coating work, and a lounge to wait in.",
- "fetched_at": "2026-11-15",
+ "fetched_at": "2026-12-26",
  "place_id": "ChIJv9BCjj492jERpyEhXKTHvq0",
  "source": "google_places"
 }
