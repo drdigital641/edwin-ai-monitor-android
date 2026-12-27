@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 30,
+ "userRatingCount": 31,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention Subaru work such as fault diagnosis and hub bearing replacement, done quickly by a small team.",
- "fetched_at": "2026-11-17",
+ "fetched_at": "2026-12-27",
  "place_id": "ChIJQfH6vFgW2jERam8HCM-c7Ek",
  "source": "google_places"
 }

@@ -3,10 +3,10 @@
  "primaryType": "car_repair",
  "types": [
   "chauffeur_service",
-  "car_repair",
-  "service",
-  "point_of_interest",
   "transportation_service",
+  "car_repair",
+  "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 5,
@@ -26,7 +26,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention long-standing customers, clear explanations of the work needed and servicing for Audi and VW cars.",
- "fetched_at": "2026-11-16",
+ "fetched_at": "2026-12-27",
  "place_id": "ChIJA41oQmYP2jERu81U567zkWA",
  "source": "google_places"
 }

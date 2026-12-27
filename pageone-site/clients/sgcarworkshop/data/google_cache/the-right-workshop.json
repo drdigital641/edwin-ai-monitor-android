@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 105,
+ "userRatingCount": 133,
  "websiteUri": "https://www.therightworkshop.com/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention transparent explanations of what is needed, no upselling, quick appointment slots and friendly staff in a relaxed workshop.",
- "fetched_at": "2026-11-16",
+ "fetched_at": "2026-12-27",
  "place_id": "ChIJFawnEoUX2jERj4fjBQUAAzM",
  "source": "google_places"
 }

@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.8,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a friendly owner and small team who explain which parts need replacing and take on jobs such as headlight ballast replacement.",
- "fetched_at": "2026-11-16",
+ "fetched_at": "2026-12-27",
  "place_id": "ChIJb6EskI4P2jERjqkdQ-2_bOE",
  "source": "google_places"
 }

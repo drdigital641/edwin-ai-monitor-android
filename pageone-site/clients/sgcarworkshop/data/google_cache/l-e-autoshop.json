@@ -9,7 +9,7 @@
  ],
  "rating": 4.7,
  "userRatingCount": 14,
- "websiteUri": "https://www.facebook.com/profile.php?id=100091547900296&mibextid=ZbWKwL",
+ "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
  "editorialSummary": null,
@@ -24,7 +24,8 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention long-running customer relationships, straightforward dealing, quick help with an engine light and cars being driven back to them.",
- "fetched_at": "2026-11-16",
+ "fetched_at": "2026-12-27",
  "place_id": "ChIJl1KcLkgX2jERu6kLjml7T4A",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri_card_source": "https://www.facebook.com/profile.php?id=100091547900296&mibextid=ZbWKwL"
 }

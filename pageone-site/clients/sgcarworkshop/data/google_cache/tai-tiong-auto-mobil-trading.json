@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 4,
  "review_themes": "Customers on Google Maps mention an owner who is easy to deal with for servicing and repairs.",
- "fetched_at": "2026-11-16",
+ "fetched_at": "2026-12-27",
  "place_id": "ChIJxYv0ArkP2jERG7y0DR92-dM",
  "source": "google_places"
 }

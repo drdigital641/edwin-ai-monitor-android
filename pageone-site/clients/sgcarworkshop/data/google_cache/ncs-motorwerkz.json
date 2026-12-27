@@ -3,13 +3,13 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
+  "point_of_interest",
   "service",
   "store",
-  "point_of_interest",
   "establishment"
  ],
- "rating": 4.3,
- "userRatingCount": 55,
+ "rating": 4.4,
+ "userRatingCount": 60,
  "websiteUri": "https://www.ncsmotorwerkz.com/",
  "paymentOptions": {
   "acceptsCreditCards": false
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention clear explanations, no pressure to do unneeded work, quick fault finding on items such as ABS and wheel sensors, and fast battery checks.",
- "fetched_at": "2026-11-16",
+ "fetched_at": "2026-12-27",
  "place_id": "ChIJR_-wt2oX2jERqLXW-_V2jf8",
  "source": "google_places"
 }

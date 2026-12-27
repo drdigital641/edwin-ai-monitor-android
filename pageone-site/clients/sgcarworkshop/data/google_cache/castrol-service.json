@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.6,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention Porsche repairs and inspections, with detailed explanations and photos or video of the work.",
- "fetched_at": "2026-11-17",
+ "fetched_at": "2026-12-27",
  "place_id": "ChIJVZcDseUX2jERuEo_lFv52jE",
  "source": "google_places"
 }

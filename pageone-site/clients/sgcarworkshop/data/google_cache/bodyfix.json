@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 89,
+ "userRatingCount": 92,
  "websiteUri": "https://www.bodyfixautomotive.com/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention quick replies with quotes, clear updates during repairs and paintwork that matches the original colour.",
- "fetched_at": "2026-11-17",
+ "fetched_at": "2026-12-27",
  "place_id": "ChIJVVVVuVgW2jER2_AnOycOaG4",
  "source": "google_places"
 }

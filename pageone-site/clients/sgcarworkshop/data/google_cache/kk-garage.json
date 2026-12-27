@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 23,
+ "userRatingCount": 24,
  "websiteUri": "https://www.kkgarage.com.sg/",
  "paymentOptions": {
   "acceptsDebitCards": true,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention clear communication, advice on what can wait, careful work on continental cars such as Audi and Mercedes-Benz, and easy WhatsApp enquiries.",
- "fetched_at": "2026-11-16",
+ "fetched_at": "2026-12-27",
  "place_id": "ChIJP0JM0pcX2jERom091X7TgoA",
  "source": "google_places"
 }

@@ -2,9 +2,9 @@
  "businessStatus": "OPERATIONAL",
  "primaryType": "car_repair",
  "types": [
-  "car_repair",
   "medical_clinic",
   "health",
+  "car_repair",
   "point_of_interest",
   "service",
   "establishment"
@@ -31,7 +31,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention regular servicing and a minor spray job, with a friendly owner and helpful technicians.",
- "fetched_at": "2026-11-17",
+ "fetched_at": "2026-12-27",
  "place_id": "ChIJ42HkzBMT2jERH7EqbWwTckM",
  "source": "google_places"
 }

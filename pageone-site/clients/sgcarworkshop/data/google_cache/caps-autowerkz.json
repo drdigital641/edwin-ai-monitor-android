@@ -2,14 +2,14 @@
  "businessStatus": "OPERATIONAL",
  "primaryType": "car_repair",
  "types": [
-  "car_repair",
   "manufacturer",
+  "car_repair",
   "point_of_interest",
   "service",
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 692,
+ "userRatingCount": 704,
  "websiteUri": "https://www.carautopartsstore.com.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention friendly technicians, a clean waiting lounge, coilover suspension work, aircon flushing and follow-up help after installation.",
- "fetched_at": "2026-11-16",
+ "fetched_at": "2026-12-27",
  "place_id": "ChIJg-Oh7bQX2jERMQ_K6hR_Dlo",
  "source": "google_places"
 }
