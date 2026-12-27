@@ -1,0 +1,31 @@
+{
+ "lede": "Botak Motortiam is a car repair workshop at 16 Shaw Road.",
+ "chips": [
+  "Car repair"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Botak Motortiam do?",
+   "Google Maps lists it as a car repair business."
+  ],
+  [
+   "Where is it?",
+   "16 Shaw Road."
+  ],
+  [
+   "What are the opening hours?",
+   "Google Maps lists evening hours, Monday to Friday 6pm to midnight, closed on weekends. Please check before you go."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing; ask the workshop for the full list.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask the workshop about your car."
+}

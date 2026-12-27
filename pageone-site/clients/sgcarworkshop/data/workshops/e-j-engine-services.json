@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "e-j-engine-services",
+ "place_id": "ChIJEc2ry54R2jERZk1lGZqP04A",
+ "place_id_checked_at": "2026-12-27",
+ "name": "E.J Engine Services",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-27",
+ "address": {
+  "block": "",
+  "street": "Home office",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "670440",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-27",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6583803958",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-27"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-27"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-27",
+ "last_verified_at": "2026-12-27",
+ "collector_version": "agent-v5",
+ "hold": "Held: details in the private hold notes.",
+ "hold_code": "no_estate",
+ "held_on": "2026-12-28",
+ "estate": "upper-bukit-timah-road",
+ "region": "west",
+ "planning_area": "Bukit Panjang"
+}

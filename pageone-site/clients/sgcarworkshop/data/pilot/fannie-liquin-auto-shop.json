@@ -1,0 +1,31 @@
+{
+ "lede": "Fannie Liquin Auto Shop is a car repair workshop at 7 Jurong West Street 41.",
+ "chips": [
+  "Car repair"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does Fannie Liquin Auto Shop do?",
+   "Google Maps lists it as a car repair business."
+  ],
+  [
+   "Where is it?",
+   "7 Jurong West Street 41."
+  ],
+  [
+   "What are the opening hours?",
+   "Google Maps lists it as open Monday to Saturday, 7am to 7.30pm, and closed on Sunday. Please check before you go."
+  ]
+ ],
+ "sources": "its Google Maps listing",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its Google Maps listing; it has no website on Google, so ask the workshop for the full list.",
+ "makes": [],
+ "makes_note": "Its Google Maps listing does not list car makes; ask the workshop about your car."
+}

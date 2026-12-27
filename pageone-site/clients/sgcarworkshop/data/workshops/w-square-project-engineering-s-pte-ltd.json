@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "w-square-project-engineering-s-pte-ltd",
+ "place_id": "ChIJaeZMwB8X2jERBI8_vKTPdV4",
+ "place_id_checked_at": "2026-12-27",
+ "name": "W-Square Project Engineering (S) Pte. Ltd.",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-27",
+ "address": {
+  "block": "",
+  "street": "32 Defu Lane 10, #04-08 Defu Industrial Estate",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "539213",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-27",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6589683196",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-27"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-27"
+ },
+ "status": "pending",
+ "tier": "basic",
+ "first_seen_at": "2026-12-27",
+ "last_verified_at": "2026-12-27",
+ "collector_version": "agent-v5",
+ "hold": "Held: details in the private hold notes.",
+ "hold_code": "not_car_workshop",
+ "held_on": "2026-12-28",
+ "estate": "defu-industrial-estate",
+ "region": "north-east",
+ "planning_area": "Hougang"
+}
