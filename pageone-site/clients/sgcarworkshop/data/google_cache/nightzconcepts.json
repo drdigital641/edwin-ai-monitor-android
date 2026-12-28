@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 138,
+ "userRatingCount": 139,
  "websiteUri": "https://www.facebook.com/Nightzconcepts-110200563033423/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention patient help choosing wrap colours, quick replies, and OBU installation and accessories.",
- "fetched_at": "2026-11-17",
+ "fetched_at": "2026-12-28",
  "place_id": "ChIJqXIWU1oW2jERo5KgR5fLsNI",
  "source": "google_places"
 }

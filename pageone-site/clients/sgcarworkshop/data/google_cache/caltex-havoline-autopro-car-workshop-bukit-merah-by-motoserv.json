@@ -8,8 +8,8 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 216,
- "websiteUri": "http://www.autozacs.com/",
+ "userRatingCount": 265,
+ "websiteUri": "https://motoserv.sg/car-servicing-bukit-merah/",
  "paymentOptions": {
   "acceptsCreditCards": true,
   "acceptsDebitCards": true,
@@ -29,7 +29,8 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention friendly staff, clear explanations of the work needed, jobs finished when promised, and help arranging a tow.",
- "fetched_at": "2026-11-18",
+ "fetched_at": "2026-12-28",
  "place_id": "ChIJCYNUJ44b2jERSp94MPJWmh4",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri_card_source": "http://www.autozacs.com/"
 }

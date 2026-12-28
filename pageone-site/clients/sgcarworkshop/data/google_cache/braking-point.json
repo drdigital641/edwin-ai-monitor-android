@@ -2,20 +2,20 @@
  "businessStatus": "OPERATIONAL",
  "primaryType": "car_repair",
  "types": [
-  "sporting_goods_store",
   "auto_parts_store",
-  "car_repair",
   "race_course",
+  "car_repair",
   "event_venue",
-  "association_or_organization",
   "sports_activity_location",
-  "point_of_interest",
-  "service",
+  "sporting_goods_store",
   "store",
+  "point_of_interest",
+  "association_or_organization",
+  "service",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 129,
+ "userRatingCount": 127,
  "websiteUri": "https://brakingpoint.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -36,7 +36,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention clear explanations of brake kit options, no pushy selling, and smooth, neat installation of big brake kits.",
- "fetched_at": "2026-11-18",
+ "fetched_at": "2026-12-28",
  "place_id": "ChIJTZN9G88X2jERl_hGCgPyrSQ",
  "source": "google_places"
 }

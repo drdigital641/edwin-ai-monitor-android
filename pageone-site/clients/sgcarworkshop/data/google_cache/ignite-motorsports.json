@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 18,
+ "userRatingCount": 16,
  "websiteUri": "https://www.ignitemotorsports.com.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention clear explanations from the mechanic, gearbox and DSG mechatronic work, clutch replacement and a no-pressure approach.",
- "fetched_at": "2026-11-19",
+ "fetched_at": "2026-12-28",
  "place_id": "ChIJXexlEQAF2jER1e0ASUYrK1c",
  "source": "google_places"
 }

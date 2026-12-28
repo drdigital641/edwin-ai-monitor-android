@@ -7,8 +7,8 @@
   "service",
   "establishment"
  ],
- "rating": 4.9,
- "userRatingCount": 180,
+ "rating": 5,
+ "userRatingCount": 190,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention smooth paint finishes, help with colour choice and accident claims, and a workshop that stays open into the evening and on Sundays.",
- "fetched_at": "2026-11-19",
+ "fetched_at": "2026-12-28",
  "place_id": "ChIJ65fHBiAT2jER-NlAL82gZnY",
  "source": "google_places"
 }

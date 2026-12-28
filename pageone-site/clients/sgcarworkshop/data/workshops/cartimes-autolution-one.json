@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "slug": "cartimes-autolution-one",
+ "place_id": "ChIJUe-39mUT2jER2-CjITdIMXA",
+ "place_id_checked_at": "2026-12-28",
+ "name": "CarTimes Autolution @ ONE",
+ "name_source_url": "google_profile",
+ "name_checked_at": "2026-12-28",
+ "address": {
+  "block": "",
+  "street": "1 Jln Lam Huat, #03-01",
+  "unit": "",
+  "building": ""
+ },
+ "postal_code": "737659",
+ "address_source_url": "google_profile",
+ "address_checked_at": "2026-12-28",
+ "categories": [
+  "SERV"
+ ],
+ "services": [
+  "General servicing and repair"
+ ],
+ "services_source_url": "google_profile",
+ "phones": [
+  {
+   "e164": "+6580814191",
+   "kind": "mobile",
+   "whatsapp": true,
+   "source": "google_profile",
+   "checked_at": "2026-12-28"
+  }
+ ],
+ "google_screen": {
+  "passed": true,
+  "reason": "OPERATIONAL, car repair, SG mobile on Google profile",
+  "checked_at": "2026-12-28"
+ },
+ "status": "active",
+ "tier": "basic",
+ "first_seen_at": "2026-12-28",
+ "last_verified_at": "2026-12-28",
+ "collector_version": "agent-v5",
+ "estate": "carros-centre-jalan-lam-huat",
+ "planning_area": "Woodlands",
+ "region": "north",
+ "lat": 1.4308437,
+ "lng": 103.755071,
+ "geo_source": "google_places",
+ "geo_checked": "2026-12-28",
+ "blocks": [
+  "hero",
+  "contact",
+  "services",
+  "good_for",
+  "problems",
+  "reviews",
+  "comparison",
+  "hours",
+  "stories",
+  "location",
+  "tips",
+  "faq",
+  "claim",
+  "sources"
+ ],
+ "google_rating": {
+  "rating": 5,
+  "count": 1,
+  "checked": "2026-12-28",
+  "source": "Google Places",
+  "source_date": "2026-12-28"
+ }
+}

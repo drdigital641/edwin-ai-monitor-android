@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 49,
+ "userRatingCount": 52,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention quick replies, clear explanations and fast diagnosis on servicing, suspension and electrical faults.",
- "fetched_at": "2026-11-17",
+ "fetched_at": "2026-12-28",
  "place_id": "ChIJqY17AM4X2jERqRaENBvrNiM",
  "source": "google_places"
 }

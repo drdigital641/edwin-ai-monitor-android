@@ -4,13 +4,13 @@
  "types": [
   "auto_parts_store",
   "car_repair",
-  "point_of_interest",
-  "service",
   "store",
+  "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.7,
- "userRatingCount": 40,
+ "userRatingCount": 41,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -26,7 +26,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention hand-finished leather work, a wide choice of materials and colour matching on seat repairs.",
- "fetched_at": "2026-11-18",
+ "fetched_at": "2026-12-28",
  "place_id": "ChIJIy306I4P2jERAXH9KIK1-j4",
  "source": "google_places"
 }

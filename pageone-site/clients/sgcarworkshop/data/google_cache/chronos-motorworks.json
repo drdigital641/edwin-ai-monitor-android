@@ -7,9 +7,9 @@
   "service",
   "establishment"
  ],
- "rating": 4.7,
- "userRatingCount": 7,
- "websiteUri": "https://chronosmw.com.sg/",
+ "rating": 4.8,
+ "userRatingCount": 8,
+ "websiteUri": "https://sitelift.site/chronosmotorworks/",
  "paymentOptions": {
   "acceptsDebitCards": true,
   "acceptsCashOnly": false,
@@ -28,7 +28,8 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention friendly mechanics, a clean workshop, clear explanations of the work and a step-by-step diagnostic approach.",
- "fetched_at": "2026-11-19",
+ "fetched_at": "2026-12-28",
  "place_id": "ChIJi_-vNrkF2jERr5duKDo8A_8",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri_card_source": "https://chronosmw.com.sg/"
 }

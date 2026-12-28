@@ -1,0 +1,41 @@
+{
+ "lede": "CarTimes Autolution @ ONE is a car servicing and repair workshop at 1 Jalan Lam Huat, #03-01 (Carros Centre), one of CarTimes Autolution's workshops.",
+ "chips": [
+  "Servicing and repair",
+  "Accident claims",
+  "Pre-purchase check",
+  "Grooming and detailing"
+ ],
+ "services": [
+  "Servicing and repair",
+  "Pre-purchase warranty check",
+  "Accident claims and repairs",
+  "Grooming and detailing"
+ ],
+ "themes": "",
+ "faqs": [
+  [
+   "What does CarTimes Autolution @ ONE do?",
+   "Its website lists servicing and repair, pre-purchase warranty checks, accident claims and repairs, and grooming and detailing."
+  ],
+  [
+   "Is there a warranty?",
+   "Its website says servicing and repair work comes with a warranty of up to 12 months. Ask the workshop what applies to your job."
+  ],
+  [
+   "Where is it?",
+   "1 Jalan Lam Huat, #03-01, Singapore 737659."
+  ],
+  [
+   "What are the opening hours?",
+   "Google Maps lists Monday to Friday 9am to 6pm, Saturday 9am to 5pm, closed on Sunday. Please check before you go."
+  ]
+ ],
+ "sources": "its Google Maps listing and its own website",
+ "stories": [],
+ "mentioned_services": [],
+ "card_rules": "2026-11-05",
+ "services_note": "From its own website (cartimes.com.sg) as of 29 Dec 2026; ask the workshop for the full list.",
+ "makes": [],
+ "makes_note": "Its website says it services any make and model; ask the workshop about your car."
+}

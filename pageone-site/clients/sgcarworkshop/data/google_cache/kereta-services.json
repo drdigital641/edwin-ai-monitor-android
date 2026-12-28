@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "chauffeur_service",
   "insurance_agency",
+  "chauffeur_service",
   "transportation_service",
   "point_of_interest",
   "service",
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 4,
  "review_themes": "Customers on Google Maps mention friendly staff, a basic servicing done within an hour, and a bodykit fitted with paintwork.",
- "fetched_at": "2026-11-17",
+ "fetched_at": "2026-12-28",
  "place_id": "ChIJfTttsFgW2jEROupwAaYZYIM",
  "source": "google_places"
 }

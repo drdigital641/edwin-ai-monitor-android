@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 3,
  "review_themes": "Customers on Google Maps mention spray painting and scratch repairs on fenders and bumpers, done within a day or two by a friendly team.",
- "fetched_at": "2026-11-17",
+ "fetched_at": "2026-12-28",
  "place_id": "ChIJU-4x1m0X2jER8DtDm80Ri4E",
  "source": "google_places"
 }

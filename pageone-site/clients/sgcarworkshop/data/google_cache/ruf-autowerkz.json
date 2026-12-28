@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention knowledgeable and friendly staff who explain the problem in detail and fix it efficiently.",
- "fetched_at": "2026-11-18",
+ "fetched_at": "2026-12-28",
  "place_id": "ChIJeTh5R9gb2jERChMr_zXKyik",
  "source": "google_places"
 }

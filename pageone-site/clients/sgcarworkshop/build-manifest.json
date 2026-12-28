@@ -1,12 +1,12 @@
 {
  "counts": {
-  "directory": 700,
+  "directory": 701,
   "groups": {
-   "basic": 684,
+   "basic": 685,
    "featured": 14,
    "verified": 2
   },
-  "held_noindex": 160,
+  "held_noindex": 161,
   "published": 540
  },
  "free_count": {
@@ -32,7 +32,7 @@
   "areas/bukit-merah-lane-3/spray-painting-bodywork/": 3,
   "areas/bukit-timah-road-newton/": 2,
   "areas/bukit-timah-road-newton/car-aircon-repair/": 1,
-  "areas/carros-centre-jalan-lam-huat/": 58,
+  "areas/carros-centre-jalan-lam-huat/": 59,
   "areas/carros-centre-jalan-lam-huat/car-aircon-repair/": 8,
   "areas/carros-centre-jalan-lam-huat/car-battery/": 5,
   "areas/carros-centre-jalan-lam-huat/gearbox-repair/": 4,
@@ -66,7 +66,7 @@
   "areas/mandai-estate/": 4,
   "areas/mobile/": 0,
   "areas/north-east/": 58,
-  "areas/north/": 121,
+  "areas/north/": 122,
   "areas/pandan-light-industries-park/": 4,
   "areas/pasir-ris-central/": 1,
   "areas/paya-ubi-industrial-park/": 17,
@@ -138,7 +138,7 @@
   "services/engine-carbon-cleaning/": 10,
   "services/engine-overhaul/": 13,
   "services/gearbox-repair/": 51,
-  "services/general-servicing-repair/": 684,
+  "services/general-servicing-repair/": 685,
   "services/hybrid-ev-servicing/": 13,
   "services/obu-installation/": 9,
   "services/pre-purchase-inspection/": 24,
@@ -166,7 +166,7 @@
   "areas/toh-guan-jurong-east/": 68,
   "areas/tuas/": 3,
   "areas/ubi/": 36,
-  "areas/woodlands/": 98,
+  "areas/woodlands/": 99,
   "areas/yishun/": 25
  },
  "index_exceptions": [
@@ -291,6 +291,7 @@
   "workshops/btr-enterprise/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/buddies-and-cars/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/car-solutions/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
+  "workshops/cartimes-autolution-one/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/carz-care/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/castrol-auto-nine-performance-garage/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
   "workshops/castrol-auto-service-wish-autocare/": "thin workshop page: under 5 Google ratings and under 40 workshop-specific words",
@@ -480,7 +481,7 @@
   "areas/east/": 211,
   "areas/mobile/": 4,
   "areas/north-east/": 58,
-  "areas/north/": 121,
+  "areas/north/": 122,
   "areas/west/": 149,
   "services/abs-ecu-module-repair/": 13,
   "services/car-aircon-flushing/": 9,
@@ -493,7 +494,7 @@
   "services/engine-carbon-cleaning/": 10,
   "services/engine-overhaul/": 14,
   "services/gearbox-repair/": 51,
-  "services/general-servicing-repair/": 684,
+  "services/general-servicing-repair/": 685,
   "services/hybrid-ev-servicing/": 16,
   "services/obu-installation/": 9,
   "services/pre-purchase-inspection/": 25,
