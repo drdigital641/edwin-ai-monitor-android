@@ -1,0 +1,150 @@
+import json, re, html as H
+t = open('/tmp/maa/tpl.html', encoding='utf-8').read()
+URL = "https://maisoninteriordesign.sg/services/landed-aa-works/"
+TITLE = "Landed A&A Singapore: URA 50% Rules, Process & Timeline | Maison"
+DESC = "What counts as landed A&A in Singapore: URA's 50% limits on floor area, external walls and structure, when it becomes a rebuild, and how Maison runs it."
+H1 = 'Landed A&amp;A in Singapore: <em>what counts, and how it runs</em>'
+WA = "https://wa.me/6593391185?text=Hi%20Maison%2C%20I%27d%20like%20to%20discuss%20A%26A%20works%20for%20my%20landed%20house."
+def cta(label, cls="btn dark-b"):
+    return f'<a class="{cls}" href="{WA}" data-cta="whatsapp" data-ref="landed-aa-works" target="_blank" rel="noopener">{label}</a>'
+
+faqs = [
+ ("What counts as A&A on a landed house in Singapore?",
+  "URA's plan lodgment guidelines treat works as additions and alterations (A&A) when they stay within set limits: added gross floor area of not more than 50% of the existing approved floor area, new external walls replacing not more than 50% of the existing approved external walls, and structural changes to not more than 50% of the existing approved floor area. A full roof replacement can count as A&A if it does not add a storey. Works beyond these limits are lodged as a new erection or reconstruction instead."),
+ ("Can I replace the whole roof under A&A?",
+  "Yes, under URA's A&A guidelines the entire roof can be changed or replaced, even if its height increases, as long as the change does not add a storey. An attic can also be added, provided the extra floor area stays within the 50% gross floor area limit."),
+ ("Who submits the plans for landed A&A works?",
+  "A Qualified Person, meaning a registered architect or professional engineer, is appointed for the works and lodges the plans with URA. After URA issues its acknowledgement letter, the Qualified Person applies for BCA approval where BCA approval is required. Maison coordinates the design, the build programme and the interior around those submissions."),
+ ("How long is a URA lodgment valid?",
+  "URA's page states the authorisation is valid for two years from the date of its acknowledgement letter. If works are not completed in that time, the lodgment can be extended up to two times, after which a fresh lodgment is needed."),
+ ("How long do landed A&A works take?",
+  "On our landed renovation page we note that additions and alterations that need approvals usually take 6 to 12 months, against about 3 to 4 months for interior-only work. Your scope and the approval timeline set the real figure, which we confirm after a site survey."),
+ ("Is my house in a Good Class Bungalow Area or Conservation Area a problem?",
+  "Houses in a Conservation Area, Good Class Bungalow Area or Special Control Area are outside URA's plan lodgment route for A&A, so they follow a different application route with their own rules. URA SPACE shows whether a site falls in one of these areas, and the Qualified Person confirms the route before design is fixed."),
+]
+
+def esc(s): return H.escape(s, quote=False)
+faq_html = "".join(f'<details class="qa"><summary><h3>{esc(q)}</h3><span class="pm" aria-hidden="true"></span></summary><p>{esc(a)}</p></details>' for q,a in faqs)
+
+ld1 = {"@context":"https://schema.org","@graph":[
+ {"@type":"HomeAndConstructionBusiness","@id":"https://maisoninteriordesign.sg/#business","name":"Maison Interior Design","url":"https://maisoninteriordesign.sg/","telephone":"+65 9339 1185","email":"maisoninteriordesignsg@gmail.com","foundingDate":"2018","areaServed":{"@type":"Country","name":"Singapore"},"image":"https://maisoninteriordesign.sg/wp-content/uploads/Jimmy-Monkey-Completed-6.jpg","founder":{"@type":"Person","name":"Roland Ng","jobTitle":"Managing Director"},"sameAs":["https://www.instagram.com/maison_interiordesign/","https://www.facebook.com/MaisonInteriorDesignSG"]},
+ {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://maisoninteriordesign.sg/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://maisoninteriordesign.sg/services/"},{"@type":"ListItem","position":3,"name":"Landed A&A works","item":URL}]},
+ {"@type":"Service","name":"Landed house additions and alterations (A&A)","provider":{"@id":"https://maisoninteriordesign.sg/#business"},"areaServed":{"@type":"Country","name":"Singapore"},"serviceType":"Additions and alterations to landed houses: extensions, roof replacement, attics, structural changes and interior","description":DESC},
+ {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]}]}
+ld1s = json.dumps(ld1, ensure_ascii=False, separators=(",",":"))
+
+body = f'''<main id="main"><section class="phead"><div class="wrap narrow"><p class="eyebrow"><a href="/services/">Services</a> · Landed A&amp;A works</p>
+<h1 class="display">{H1}</h1>
+<p class="ph-p">Additions and alterations (A&amp;A) let you extend or rework a landed house without taking it down. In Singapore, URA sets clear limits on how much can change before the job stops being A&amp;A and becomes a rebuild. This page sets out those limits, how the approvals run, and how Maison plans the building work and the interior as one job.</p>
+<div class="btns">{cta("WhatsApp Maison")}<a class="btn ghost-d" href="/services/landed-project-management/">Landed project management</a></div></div></section>
+<section class="sec tight nl-s"><div class="wrap narrow nl-body">
+<figure class="pm-shot">
+<img src="/img/landed/landed-angle.jpg" alt="A landed house in Singapore built by Maison, seen from the street at an angle" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+<figcaption>A landed house by Maison. Our builder team mainly builds landed houses, and the same team designs the interior.</figcaption>
+</figure>
+
+<section class="nl-sec">
+<h2 class="display">What counts as A&amp;A: URA's 50% limits</h2>
+<p>URA's plan lodgment guidelines for additions and alterations to a landed house (last updated 13 July 2026) set out what A&amp;A can include. In plain terms, the works stay A&amp;A when they keep within these limits:</p>
+<ul class="ticks">
+<li><b>Extra floor area.</b> Added gross floor area of not more than 50% of the existing, approved gross floor area of the house.</li>
+<li><b>External walls.</b> Removing and replacing external walls, where the new walls are not more than 50% of the existing, approved external walls.</li>
+<li><b>Structure.</b> Structural changes to existing floor area, such as new or replaced columns and beams, or reconstructed floor slabs, on not more than 50% of the existing, approved floor area.</li>
+<li><b>Roof.</b> Changing or replacing the entire roof, even if it gets higher, as long as it does not add a storey.</li>
+<li><b>Attic.</b> Adding an attic, provided the extra floor area still fits within the 50% limit above.</li>
+</ul>
+<p>If a design goes past these limits, URA's page is direct about it: the proposal should be lodged as a new erection or reconstruction instead. That is why we look at the brief against these numbers early. A wish list that adds a whole floor to a two-storey terrace, rebuilds most of the facade and re-slabs the ground floor may already be a reconstruction, with a different scope, cost and programme.</p>
+</section>
+
+<section class="nl-sec">
+<h2 class="display">Other conditions that apply to every A&amp;A lodgment</h2>
+<p>The 50% limits are not the only test. URA's A&amp;A lodgment criteria also include, among others:</p>
+<ul class="ticks">
+<li>The land is zoned Residential and is not in a Conservation Area, Good Class Bungalow Area or Special Control Area. URA SPACE shows this for each address.</li>
+<li>The house type stays the same (a terrace stays a terrace, a semi-detached stays semi-detached), and there is still only one house on the plot.</li>
+<li>No change to the existing vehicular access, and the plot is not affected by road or drain widening.</li>
+<li>Envelope Control guidelines are met, with no more than one full mezzanine floor within the permitted envelope.</li>
+<li>Earth fill does not raise any point of the plot by more than 1m, or more than 1m above the neighbouring land along the boundary.</li>
+<li>No part of the house being kept is unauthorised work.</li>
+<li>On a newly subdivided lot, floor area cannot grow by more than 20 sqm in the first three years after TOP.</li>
+</ul>
+<p>Older houses sometimes have approved parts that no longer meet today's rules, such as a front setback that is now too shallow. URA allows these to be kept only with conditions: at least 25% of the existing floor plate retained as one integrated wing, a Professional Engineer's certification that the retained structure is sound, and a minimum 2.4m front setback where the existing one is deficient. This often decides whether a design keeps or replaces the front of the house.</p>
+<p>{cta("Send us photos of your house", "btn ghost-d")}</p>
+</section>
+
+<section class="nl-sec">
+<h2 class="display">Typical landed A&amp;A jobs</h2>
+<p>Within those limits there is a lot you can change. The A&amp;A work we discuss most with owners includes:</p>
+<ul class="ticks">
+<li><b>Extending a floor</b> at the rear or side, where setbacks and site coverage allow.</li>
+<li><b>A new roof, attic or roof terrace</b>, often combined with waterproofing of flat roofs that have leaked for years.</li>
+<li><b>A reworked staircase or reconfigured rooms</b>, such as opening up the ground floor or adding an en-suite bathroom upstairs.</li>
+<li><b>Facade, gates, fencing and car porch</b> updates, planned with the structure so they are not added as an afterthought.</li>
+<li><b>New wiring, water pipes and drainage</b>, which are cheaper to replace while walls and floors are open than after the interior is done.</li>
+</ul>
+<p>For interior-only work on a sound house, see <a href="/services/landed-renovation/">landed renovation</a>. If the survey points to reconstruction or a full rebuild, our <a href="/services/landed-project-management/">landed project management</a> service covers the larger job end to end.</p>
+</section>
+
+<section class="nl-sec">
+<h2 class="display">How a landed A&amp;A project runs</h2>
+<ol class="tl">
+<li><span class="sn">01</span><div><h3>Survey and brief check</h3><p>We visit the house, take your wish list, and test it against the A&amp;A limits and site conditions, so you know early whether it is A&amp;A or reconstruction.</p></div></li>
+<li><span class="sn">02</span><div><h3>Design in 3D</h3><p>Layout, perspective 3D drawings and a colour proposal, with an itemised quotation. Structure, services and interior are drawn together.</p></div></li>
+<li><span class="sn">03</span><div><h3>URA lodgment and BCA</h3><p>A Qualified Person (registered architect or engineer) lodges the plans with URA. After URA's acknowledgement letter, the Qualified Person applies to BCA where BCA approval is required. URA states the authorisation is valid for two years, and can be extended up to two times.</p></div></li>
+<li><span class="sn">04</span><div><h3>Building and wet works</h3><p>Demolition of the agreed parts, structure, roofing, waterproofing, wiring and plumbing, in one programme.</p></div></li>
+<li><span class="sn">05</span><div><h3>Interior and handover</h3><p>Carpentry, kitchen, bathrooms, flooring and painting, then a walkthrough, snagging and handover, with a 2-year workmanship warranty.</p></div></li>
+</ol>
+<p class="tl-note">Additions and alterations that need approvals usually take 6 to 12 months, against about 3 to 4 months for interior-only landed work, as set out on our <a href="/services/landed-renovation/">landed renovation</a> page. We confirm your programme after the survey, not as a promise up front.</p>
+</section>
+
+<section class="nl-sec">
+<h2 class="display">Why one team for the building and the interior</h2>
+<p>On an A&amp;A job the building work decides where the interior can go: where a new beam sits, how high a ceiling can be, where air-conditioning pipes and drainage can run. When the builder and the interior designer are separate firms, these clashes are often found on site, after something has been built. Maison's builder team mainly builds landed houses, and the same company designs the interior, so these points are settled in the 3D drawings before work starts. You have one point of contact from survey to handover.</p>
+<p>See finished landed work in <a href="/portfolio/layered-volumes/">Layered Volumes</a> and <a href="/portfolio/light-and-stone/">Light &amp; Stone</a>, or read <a href="/articles/landed-house-renovation-or-rebuild-guide/">renovation or rebuild: what to consider first</a>.</p>
+<p class="nl-src">Updated 28 December 2026. URA rules summarised from URA's own pages; the Qualified Person confirms what applies to your plot.</p>
+</section>
+<p class="nl-src"><b>Sources:</b> <a href="https://www.ura.gov.sg/guidelines/development-control/planning-permission/plan-lodgment-application/additions-and-alterations-landed-house/" target="_blank" rel="noopener">URA, additions and alterations to a landed house</a> · <a href="https://www.ura.gov.sg/guidelines/development-control/planning-permission/plan-lodgment-application/new-erection-of-landed-house/" target="_blank" rel="noopener">URA, new erection of a landed house</a></p>
+</div></section>
+
+<section class="sec faq"><div class="wrap narrow"><p class="eyebrow">Good to know</p>
+<h2 class="display">Questions owners ask about A&amp;A</h2>
+{faq_html}
+</div></section>
+
+<section class="cta dark"><div class="wrap cta-in">
+<p class="eyebrow">Talk to Maison</p><h2 class="display">Planning an A&amp;A?<br><em>WhatsApp Maison</em></h2>
+<p class="cta-p">Send photos of the house, the address area and what you want to add or change. Roland and the team will reply with first questions, whether it looks like A&amp;A or a rebuild, and after a survey, an itemised quote.</p>
+<div class="btns">{cta("WhatsApp +65 9339 1185", "btn light")}<a class="btn ghost-l" href="/contact/">Send your plans</a></div>
+</div></section></main>'''
+
+# head
+head_end = t.index('</head>')
+head = t[:head_end]
+head = re.sub(r'<title>.*?</title><meta name="description" content="[^"]*">',
+  f'<title>{esc(TITLE)}</title><meta name="description" content="{esc(DESC)}">', head, count=1, flags=re.S)
+head = head.replace('https://maisoninteriordesign.sg/services/landed-project-management/', URL)
+head = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{esc(TITLE)}">', head)
+head = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{esc(DESC)}">', head)
+# first ld+json block
+s = head.index('<script type="application/ld+json">'); e = head.index('</script>', s)
+head = head[:s] + '<script type="application/ld+json">' + ld1s + head[e:]
+# webpage block name/desc
+head = head.replace('"name":"Landed Rebuild & A&A Project Management Singapore | Maison"', '"name":' + json.dumps(TITLE))
+head = re.sub(r'("@type":"WebPage".*?"description":)"[^"]*"', lambda m: m.group(1) + json.dumps(DESC), head, flags=re.S)
+
+rest = t[head_end:]
+ms = rest.index('<main id="main">'); me = rest.index('</main>') + len('</main>')
+rest = rest[:ms] + body + rest[me:]
+rest = rest.replace('<a href="/services/landed-project-management/" aria-current="page">Project management</a>', '<a href="/services/landed-project-management/">Project management</a>')
+out = head + rest
+open('/tmp/maa/index.html','w',encoding='utf-8').write(out)
+
+# checks
+txt = re.sub(r'<script.*?</script>|<style.*?</style>','',body,flags=re.S)
+txt = H.unescape(re.sub(r'<[^>]+>',' ',txt))
+print('body words', len(txt.split()))
+print('title len', len(TITLE), 'desc len', len(DESC))
+print('landed-project-management mentions', out.count('landed-project-management'))
+print('wa ctas', out.count('data-cta="whatsapp"'))
+for blk in re.findall(r'<script type="application/ld\+json">(.*?)</script>', out, re.S): json.loads(blk)
+print('ld ok; noindex' , 'noindex' in out.lower())
