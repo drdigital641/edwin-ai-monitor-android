@@ -7,8 +7,8 @@
   "service",
   "establishment"
  ],
- "rating": 4.1,
- "userRatingCount": 22,
+ "rating": 4,
+ "userRatingCount": 24,
  "websiteUri": "https://www.facebook.com/pages/Gyrate-Tech-Engineering/154105844647939",
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-18",
+ "fetched_at": "2026-12-29",
  "place_id": "ChIJRz6JdskX2jERpcLwSOqvp9o",
  "source": "google_places"
 }

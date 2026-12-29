@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 54,
+ "userRatingCount": 59,
  "websiteUri": "http://www.starvans.com.sg/",
  "paymentOptions": {
   "acceptsDebitCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-15",
+ "fetched_at": "2026-12-29",
  "place_id": "ChIJaxz4GtUF2jER4EsObcGllfY",
  "source": "google_places"
 }

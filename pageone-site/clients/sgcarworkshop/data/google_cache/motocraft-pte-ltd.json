@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.7,
- "userRatingCount": 52,
+ "userRatingCount": 53,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-18",
+ "fetched_at": "2026-12-29",
  "place_id": "ChIJOY4Trx0P2jERXe1XQfjTCRg",
  "source": "google_places"
 }

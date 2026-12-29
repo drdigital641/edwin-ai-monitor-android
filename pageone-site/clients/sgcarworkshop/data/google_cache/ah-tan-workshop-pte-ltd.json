@@ -4,9 +4,9 @@
  "types": [
   "auto_parts_store",
   "car_repair",
-  "store",
-  "service",
   "point_of_interest",
+  "service",
+  "store",
   "establishment"
  ],
  "rating": 4.2,
@@ -22,11 +22,11 @@
   "Thursday: 10:00 AM – 10:00 PM",
   "Friday: 10:00 AM – 10:00 PM",
   "Saturday: 10:00 AM – 10:00 PM",
-  "Sunday: 10:00 AM – 10:00 PM"
+  "Sunday: 11:00 AM – 7:00 PM"
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-17",
+ "fetched_at": "2026-12-29",
  "place_id": "ChIJr7ItPIkP2jERqjz2C2D3aDI",
  "source": "google_places"
 }

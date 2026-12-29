@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 43,
+ "userRatingCount": 49,
  "websiteUri": "https://www.motorclaimsrepair.sg/",
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-13",
+ "fetched_at": "2026-12-29",
  "place_id": "ChIJk9tgTiYb2jERxshS9Scx_QQ",
  "source": "google_places"
 }

@@ -7,8 +7,8 @@
   "service",
   "establishment"
  ],
- "rating": 3.4,
- "userRatingCount": 5,
+ "rating": 3.7,
+ "userRatingCount": 6,
  "websiteUri": "https://www.carousell.sg/u/utrsingapore/",
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-18",
+ "fetched_at": "2026-12-29",
  "place_id": "ChIJ88pQWAAP2jERvL_aiMhFDxQ",
  "source": "google_places"
 }

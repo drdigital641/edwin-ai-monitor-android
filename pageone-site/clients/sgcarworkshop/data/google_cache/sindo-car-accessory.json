@@ -7,8 +7,8 @@
   "service",
   "establishment"
  ],
- "rating": 4.1,
- "userRatingCount": 17,
+ "rating": 4.2,
+ "userRatingCount": 18,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -20,7 +20,7 @@
  "weekdayDescriptions": null,
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-13",
+ "fetched_at": "2026-12-29",
  "place_id": "ChIJj9FA-GAU2jERY2qlMGl3xvo",
  "source": "google_places"
 }

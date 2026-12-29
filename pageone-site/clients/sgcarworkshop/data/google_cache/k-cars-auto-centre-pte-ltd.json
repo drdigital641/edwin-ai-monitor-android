@@ -2,16 +2,14 @@
  "businessStatus": "OPERATIONAL",
  "primaryType": "car_repair",
  "types": [
-  "auto_parts_store",
   "car_repair",
-  "service",
   "point_of_interest",
-  "store",
+  "service",
   "establishment"
  ],
- "rating": 3.9,
- "userRatingCount": 48,
- "websiteUri": "https://tr.ee/K-Cars",
+ "rating": 4.4,
+ "userRatingCount": 90,
+ "websiteUri": "https://kcars.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
   "acceptsDebitCards": true,
@@ -31,7 +29,8 @@
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-15",
+ "fetched_at": "2026-12-29",
  "place_id": "ChIJVyk39asX2jER22dZOQGfnZU",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri_card_source": "https://tr.ee/K-Cars"
 }
