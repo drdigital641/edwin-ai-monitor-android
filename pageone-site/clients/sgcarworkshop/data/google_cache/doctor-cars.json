@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 124,
+ "userRatingCount": 125,
  "websiteUri": "https://doctorcars.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": null,
- "fetched_at": "2026-11-21",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJ29K0_UAX2jERbfOfnkLPdNc",
  "source": "google_places"
 }

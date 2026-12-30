@@ -5,12 +5,12 @@
   "auto_parts_store",
   "car_repair",
   "point_of_interest",
-  "service",
   "store",
+  "service",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 41,
+ "userRatingCount": 45,
  "websiteUri": "https://sitelift.site/evsgaragepteltd/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention detailed explanations, photos of replaced parts, pre-purchase inspections and Mercedes-Benz experience.",
- "fetched_at": "2026-11-21",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJM-PGgGwX2jERBdWl0ZANzGQ",
  "source": "google_places"
 }

@@ -5,13 +5,13 @@
   "car_dealer",
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
+  "store",
   "service",
   "establishment"
  ],
  "rating": 4.7,
- "userRatingCount": 110,
+ "userRatingCount": 112,
  "websiteUri": "http://www.mcsgarage.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -32,7 +32,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention friendly staff, a wide range of jobs from small faults to a full restoration of a Maserati, and help with a late-evening electrical problem.",
- "fetched_at": "2026-11-21",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJh_xO5-4X2jERYQB-_L1qLLU",
  "source": "google_places"
 }

@@ -5,8 +5,8 @@
   "car_wash",
   "auto_parts_store",
   "car_repair",
-  "store",
   "point_of_interest",
+  "store",
   "service",
   "establishment"
  ],
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention full engine carbon cleaning with walnut blasting, throttle body and fuel injector cleaning, a body kit fitted and sprayed on a Mercedes-Benz CLA45, a respray, and modifications and repairs.",
- "fetched_at": "2026-11-23",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJIc_Hbq0X2jERa-5cjVQY9_E",
  "source": "google_places"
 }

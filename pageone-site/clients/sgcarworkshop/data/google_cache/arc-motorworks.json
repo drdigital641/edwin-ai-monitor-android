@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 194,
+ "userRatingCount": 196,
  "websiteUri": "https://arcmotorworks.com.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -26,12 +26,12 @@
   "Wednesday: 9:00 AM – 6:00 PM",
   "Thursday: 9:00 AM – 6:00 PM",
   "Friday: 9:00 AM – 6:00 PM",
-  "Saturday: 9:00 AM – 4:00 PM",
+  "Saturday: 9:00 AM – 12:30 PM",
   "Sunday: Closed"
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention an oil leak shown on the car and explained before parts were replaced, diagnosis of faults on a used Mercedes-Benz GLA, a rear absorber issue, and a transmission oil change.",
- "fetched_at": "2026-11-23",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJ9yWuM7UX2jERML9885-LKQw",
  "source": "google_places"
 }

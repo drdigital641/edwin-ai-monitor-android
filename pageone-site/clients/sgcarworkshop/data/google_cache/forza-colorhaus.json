@@ -2,12 +2,12 @@
  "businessStatus": "OPERATIONAL",
  "primaryType": "car_repair",
  "types": [
-  "building_materials_store",
   "home_goods_store",
+  "building_materials_store",
   "car_repair",
-  "store",
-  "service",
   "point_of_interest",
+  "service",
+  "store",
   "establishment"
  ],
  "rating": 5,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention dent and bumper respray work matched to the car's colour code, full colour changes, and cars that came back looking new.",
- "fetched_at": "2026-11-22",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJHzpiEhET2jER4m0RYsQRSBE",
  "source": "google_places"
 }

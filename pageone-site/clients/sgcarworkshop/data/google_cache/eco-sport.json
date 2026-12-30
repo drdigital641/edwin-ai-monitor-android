@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 44,
+ "userRatingCount": 47,
  "websiteUri": "https://www.ecosport.com.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention aircon cooling coil replacements done within a day, a one-year warranty on the aircon work, clear quotes, and photo updates from diagnosis to the finished job.",
- "fetched_at": "2026-11-22",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJn6H6KgAX2jERqmB6-4_GGIo",
  "source": "google_places"
 }

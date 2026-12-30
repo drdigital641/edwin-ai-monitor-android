@@ -3,9 +3,9 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "store",
-  "service",
   "point_of_interest",
+  "service",
+  "store",
   "establishment"
  ],
  "rating": 5,
@@ -30,7 +30,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a pre-purchase inspection, brake and battery replacement, servicing on Porsches, an engine power loss on a Macan fixed, and before and after photos of the work.",
- "fetched_at": "2026-11-23",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJd5mgiPkX2jER_-fJt-MW9dM",
  "source": "google_places"
 }

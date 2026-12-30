@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.3,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention long-time regulars over many years, sensible pricing, headlight installation, and experience with European cars, manual and automatic cars and vans.",
- "fetched_at": "2026-11-22",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJSSQTO_oW2jERNsYMAZFvtUI",
  "source": "google_places"
 }

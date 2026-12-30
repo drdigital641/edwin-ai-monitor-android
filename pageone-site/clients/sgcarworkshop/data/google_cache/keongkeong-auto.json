@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.7,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention reasonable prices, regular servicing, aircon compressor and condenser replacement, brake pad and automatic transmission fluid changes, and jobs finished on time.",
- "fetched_at": "2026-11-22",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJ_9DLzL8T2jERyh7_ZQG-t7A",
  "source": "google_places"
 }

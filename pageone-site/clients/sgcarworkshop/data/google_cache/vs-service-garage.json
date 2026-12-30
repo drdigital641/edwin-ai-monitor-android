@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
@@ -16,7 +16,7 @@
  "weekdayDescriptions": null,
  "review_count_seen": 2,
  "review_themes": "Customers on Google Maps mention quick, professional standard servicing and a friendly mechanic.",
- "fetched_at": "2026-11-21",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJ7Sdw7-4X2jERMPl28JXPCuk",
  "source": "google_places"
 }

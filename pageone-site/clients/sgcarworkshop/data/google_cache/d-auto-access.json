@@ -5,13 +5,13 @@
   "car_repair",
   "car_dealer",
   "auto_parts_store",
-  "point_of_interest",
-  "service",
   "store",
+  "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 62,
+ "userRatingCount": 71,
  "websiteUri": "https://www.dautoaccess.com/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -32,7 +32,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention clear costs explained up front, photos and videos sent on WhatsApp, an oil leak found and fixed with a valve cover and water pump replacement, and turbo pipe advice on a BMW.",
- "fetched_at": "2026-11-23",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJXUCvgG8X2jERjUcf4Hc-62Y",
  "source": "google_places"
 }

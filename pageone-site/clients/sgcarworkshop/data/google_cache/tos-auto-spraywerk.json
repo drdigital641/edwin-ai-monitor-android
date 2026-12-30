@@ -3,15 +3,15 @@
  "primaryType": "car_repair",
  "types": [
   "home_goods_store",
-  "car_repair",
   "building_materials_store",
+  "car_repair",
   "point_of_interest",
-  "service",
   "store",
+  "service",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 174,
+ "userRatingCount": 177,
  "websiteUri": "https://www.tosautospraywerk.com/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -31,7 +31,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention paint matching, clear progress updates, quotes by WhatsApp from photos and quick turnaround on resprays and dent repairs.",
- "fetched_at": "2026-11-19",
+ "fetched_at": "2026-12-30",
  "place_id": "ChIJOwz2LCYT2jERf_l9mlnbcC4",
  "source": "google_places"
 }
