@@ -4,12 +4,12 @@
  "types": [
   "car_wash",
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 100,
+ "userRatingCount": 101,
  "websiteUri": "http://www.red-marque.com/",
  "paymentOptions": {
   "acceptsCreditCards": false,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention CARPRO ceramic coating, car washes with clean wheels, removing swirl marks left after dealer delivery, and advice given without pressure to buy extras.",
- "fetched_at": "2026-11-26",
+ "fetched_at": "2026-12-31",
  "place_id": "ChIJsWdq4gUZ2jERfkkCkOy-O84",
  "source": "google_places"
 }

@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
- "rating": 5,
- "userRatingCount": 21,
+ "rating": 4.8,
+ "userRatingCount": 22,
  "websiteUri": null,
  "paymentOptions": {
   "acceptsDebitCards": true,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention minor fixes on a recently bought car, advice on what needs changing and what does not, and used car sales.",
- "fetched_at": "2026-11-25",
+ "fetched_at": "2026-12-31",
  "place_id": "ChIJjWLTJUcX2jERyWCMnmBKjYE",
  "source": "google_places"
 }

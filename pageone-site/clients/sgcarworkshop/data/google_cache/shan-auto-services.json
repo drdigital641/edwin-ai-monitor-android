@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 25,
+ "userRatingCount": 27,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention servicing on an Audi A3 and a private-hire rental car, genuine parts and Liquid Moly lubricants, and no extra work done without consulting the customer first.",
- "fetched_at": "2026-11-23",
+ "fetched_at": "2026-12-31",
  "place_id": "ChIJBy0r5rQX2jERag6QoQsm8iE",
  "source": "google_places"
 }

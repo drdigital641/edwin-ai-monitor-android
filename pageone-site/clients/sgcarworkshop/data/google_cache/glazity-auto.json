@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 496,
+ "userRatingCount": 504,
  "websiteUri": "http://www.glazity.sg/",
  "paymentOptions": {
   "acceptsCreditCards": true,
@@ -31,7 +31,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention windscreen replacement under insurance claims, quick follow-up and updates, solar film fitted before the windscreen went in, and a doorstep replacement option for a small fee.",
- "fetched_at": "2026-11-24",
+ "fetched_at": "2026-12-31",
  "place_id": "ChIJtyyCoOgR2jER_15MVAJ-sR4",
  "source": "google_places"
 }

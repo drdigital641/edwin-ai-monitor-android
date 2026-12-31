@@ -65,11 +65,11 @@
   "sources"
  ],
  "google_rating": {
-  "rating": 4.9,
-  "count": 149,
-  "checked": "2026-11-26",
+  "rating": 5,
+  "count": 161,
+  "checked": "2026-12-31",
   "source": "Google Places",
-  "source_date": "2026-11-26"
+  "source_date": "2026-12-31"
  },
  "hold_exception": "one-time exception, Edwin 27 Nov 2026 7:23am SGT (see data/hold_exceptions.json); hold rule unchanged"
 }

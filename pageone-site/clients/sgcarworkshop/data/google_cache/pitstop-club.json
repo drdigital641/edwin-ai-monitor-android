@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 5,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention servicing, aircon flushing treatment, an engine problem fixed, and technicians who found the issue quickly.",
- "fetched_at": "2026-11-26",
+ "fetched_at": "2026-12-31",
  "place_id": "ChIJ-bHSsnUb2jERjna8d7qxzIw",
  "source": "google_places"
 }

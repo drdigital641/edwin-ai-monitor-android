@@ -8,8 +8,8 @@
   "establishment"
  ],
  "rating": 4.8,
- "userRatingCount": 121,
- "websiteUri": "https://www.facebook.com/Hupleyhuatmotor/",
+ "userRatingCount": 123,
+ "websiteUri": "http://hupleyhuat.com/",
  "paymentOptions": null,
  "parkingOptions": null,
  "editorialSummary": null,
@@ -24,7 +24,8 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention side skirting repair and a bonnet re-spray on a Toyota Wish done in one day, scratch touch-ups, touch-up and spray work finished within 6 hours, and quick replies on WhatsApp.",
- "fetched_at": "2026-11-24",
+ "fetched_at": "2026-12-31",
  "place_id": "ChIJd40R7hsY2jER8TVcvLOrV94",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri_card_source": "https://www.facebook.com/Hupleyhuatmotor/"
 }

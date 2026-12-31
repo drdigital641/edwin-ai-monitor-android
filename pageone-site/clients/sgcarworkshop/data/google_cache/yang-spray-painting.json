@@ -8,7 +8,7 @@
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 48,
+ "userRatingCount": 54,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention scratch touch-ups done the same day, motorcycle spray painting, help choosing colours, clear pricing explained upfront, and the car being washed after the work.",
- "fetched_at": "2026-11-24",
+ "fetched_at": "2026-12-31",
  "place_id": "ChIJZfI1J3IX2jERid30-8nkWyI",
  "source": "google_places"
 }

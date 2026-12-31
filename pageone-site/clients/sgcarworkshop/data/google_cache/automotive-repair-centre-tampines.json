@@ -3,12 +3,12 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 5,
- "userRatingCount": 27,
+ "userRatingCount": 34,
  "websiteUri": "http://automotiverepaircentre.com.sg/",
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention accident repair with claims handling and progress updates, advice on follow-up steps, a tyre pumped up for a visitor, and a worn valve gasket found when the engine oil was low.",
- "fetched_at": "2026-11-25",
+ "fetched_at": "2026-12-31",
  "place_id": "ChIJXcPFDQA92jERUMEODhnedJc",
  "source": "google_places"
 }

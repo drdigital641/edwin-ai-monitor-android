@@ -7,8 +7,8 @@
   "point_of_interest",
   "establishment"
  ],
- "rating": 4.7,
- "userRatingCount": 15,
+ "rating": 4.8,
+ "userRatingCount": 16,
  "websiteUri": null,
  "paymentOptions": null,
  "parkingOptions": null,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a quick front number plate installation, prompt replies and fuss-free service.",
- "fetched_at": "2026-11-23",
+ "fetched_at": "2026-12-31",
  "place_id": "ChIJE2LOO_oW2jERwjSfpRUQK6M",
  "source": "google_places"
 }
