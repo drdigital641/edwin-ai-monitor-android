@@ -1003,5 +1003,20 @@
     "alt": "Stationery and gift shop with white pegboard walls, hanging notebooks and wrapping paper rolls, shelves of gift boxes, a long white display table and a terrazzo floor (AI design concept)",
     "image": "daily/2027-01-01",
     "asset_sha": "86cc095"
+  },
+  {
+    "date": "2027-01-02",
+    "space": "F&B",
+    "title": "Black metal kopi and toast corner cafe",
+    "summary": "A compact void-deck cafe with a long black counter and white stone top, facing a wall of charcoal tiles. Brass pendant lights hang over open brass shelves of jars and cups, with a toast display case and espresso machine on the counter. Bentwood chairs with cane seats sit at small black tables by the open doorway.",
+    "ideas": [
+      "Black counter base with open shelves for plates and kettles",
+      "Charcoal wall tiles behind the coffee and toast station",
+      "Brass pendants and brass shelving with under-shelf lighting",
+      "Bentwood cane chairs at narrow two-seat tables"
+    ],
+    "alt": "Compact cafe with a black counter and white stone top, charcoal wall tiles, brass pendant lights and shelves, a toast display case, espresso machine and bentwood chairs at small black tables (AI design concept)",
+    "image": "daily/2027-01-02",
+    "asset_sha": "fb8be82"
   }
 ]
