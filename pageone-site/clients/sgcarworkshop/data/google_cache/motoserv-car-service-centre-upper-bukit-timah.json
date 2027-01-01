@@ -5,9 +5,9 @@
   "tire_shop",
   "auto_parts_store",
   "car_repair",
-  "service",
   "point_of_interest",
   "store",
+  "service",
   "establishment"
  ],
  "rating": 5,
@@ -32,7 +32,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention tyre rotation with the wheels torqued properly, friendly staff and clear pricing.",
- "fetched_at": "2026-11-27",
+ "fetched_at": "2027-01-01",
  "place_id": "ChIJsSlwdK8R2jER2vbDFDnmRv8",
  "source": "google_places"
 }

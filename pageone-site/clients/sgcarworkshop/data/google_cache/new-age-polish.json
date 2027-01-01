@@ -4,8 +4,8 @@
  "types": [
   "car_wash",
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.7,
@@ -29,7 +29,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention STEK paint protection film, solar film tint and ceramic coating, installs done in about three days, and photo and video updates during the job.",
- "fetched_at": "2026-11-28",
+ "fetched_at": "2027-01-01",
  "place_id": "ChIJqciBPWAU2jERjf1h2-S-A3Y",
  "source": "google_places"
 }

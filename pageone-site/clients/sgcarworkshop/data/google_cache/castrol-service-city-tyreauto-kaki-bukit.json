@@ -5,9 +5,9 @@
   "car_repair",
   "tire_shop",
   "auto_parts_store",
-  "service",
-  "point_of_interest",
   "store",
+  "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": null,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 0,
  "review_themes": null,
- "fetched_at": "2026-11-28",
+ "fetched_at": "2027-01-01",
  "place_id": "ChIJlV--KgIX2jEReZIzL3Vy0A4",
  "source": "google_places"
 }

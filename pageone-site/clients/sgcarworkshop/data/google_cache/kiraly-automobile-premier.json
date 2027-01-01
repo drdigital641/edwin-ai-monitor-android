@@ -8,8 +8,8 @@
   "establishment"
  ],
  "rating": 4.4,
- "userRatingCount": 27,
- "websiteUri": "https://m.facebook.com/kiraly.sg/",
+ "userRatingCount": 28,
+ "websiteUri": null,
  "paymentOptions": {
   "acceptsCreditCards": true,
   "acceptsDebitCards": true,
@@ -29,7 +29,8 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a check engine light on a Mercedes traced and fixed, an ECU fault found, a water pump repair, rough idling on a BMW F10 sorted, and a job finished a day early with clear pricing.",
- "fetched_at": "2026-11-27",
+ "fetched_at": "2027-01-01",
  "place_id": "ChIJA3TQHvUX2jERAFTPKwF1b0o",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri_card_source": "https://m.facebook.com/kiraly.sg/"
 }

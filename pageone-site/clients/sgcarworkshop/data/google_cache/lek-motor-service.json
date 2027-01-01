@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 5,
@@ -24,7 +24,7 @@
  ],
  "review_count_seen": 3,
  "review_themes": "Customers on Google Maps mention a dented door repaired and resprayed by the next day, minor body and bumper fixes, regular servicing and insurance claims, and practical advice with no upselling.",
- "fetched_at": "2026-11-28",
+ "fetched_at": "2027-01-01",
  "place_id": "ChIJjZT3rFBXYkQRh8mxehc-3_Q",
  "source": "google_places"
 }

@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 5,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention supercar and sports car work, a repair-before-replace approach, a Porsche engine overhaul, a sticky Ferrari 458 button fixed without a new panel, and reasonable prices.",
- "fetched_at": "2026-11-28",
+ "fetched_at": "2027-01-01",
  "place_id": "ChIJ40-6ASoT2jERWrFriZ1IavQ",
  "source": "google_places"
 }

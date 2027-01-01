@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "point_of_interest",
   "service",
+  "point_of_interest",
   "establishment"
  ],
  "rating": 4.7,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention a turbo upgrade on a Volkswagen Golf, brake kit and brake pad upgrades, a gearbox chain repair, and frank advice on what needs fixing.",
- "fetched_at": "2026-11-27",
+ "fetched_at": "2027-01-01",
  "place_id": "ChIJn579CuEX2jERttjsPMg9-0M",
  "source": "google_places"
 }

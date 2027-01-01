@@ -4,13 +4,13 @@
  "types": [
   "car_wash",
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 4.9,
- "userRatingCount": 21,
- "websiteUri": "https://linktr.ee/unicarcosmetic?fbclid=PAY2xjawL8huNleHRuA2FlbQIxMQABp2d2hqhq8k2miHTM1QVVcWpTTMzqCWHWvnJt1AX6RSEFIdfdDvKMgXUwL6DH_aem_TWMl6SglJ_lLGMtAauQxpQ",
+ "userRatingCount": 26,
+ "websiteUri": "https://take.app/unicarcosmetic",
  "paymentOptions": {
   "acceptsCreditCards": true,
   "acceptsDebitCards": true,
@@ -29,7 +29,8 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention coating and detailing done at the customer's home, inside and out, regular cleaning for pet owners, and no hard selling.",
- "fetched_at": "2026-11-27",
+ "fetched_at": "2027-01-01",
  "place_id": "ChIJk859Z3UQ2jERJp72EHr6Mdg",
- "source": "google_places"
+ "source": "google_places",
+ "websiteUri_card_source": "https://linktr.ee/unicarcosmetic?fbclid=PAY2xjawL8huNleHRuA2FlbQIxMQABp2d2hqhq8k2miHTM1QVVcWpTTMzqCWHWvnJt1AX6RSEFIdfdDvKMgXUwL6DH_aem_TWMl6SglJ_lLGMtAauQxpQ"
 }

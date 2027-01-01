@@ -3,8 +3,8 @@
  "primaryType": "car_repair",
  "types": [
   "car_repair",
-  "service",
   "point_of_interest",
+  "service",
   "establishment"
  ],
  "rating": 5,
@@ -28,7 +28,7 @@
  ],
  "review_count_seen": 5,
  "review_themes": "Customers on Google Maps mention fast service, reasonable prices, friendly service, and advice on keeping the car performing well.",
- "fetched_at": "2026-11-26",
+ "fetched_at": "2027-01-01",
  "place_id": "ChIJry4zJaMb2jER6PK_Z0Pgo_k",
  "source": "google_places"
 }

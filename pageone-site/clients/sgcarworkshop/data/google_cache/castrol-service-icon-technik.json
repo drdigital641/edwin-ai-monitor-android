@@ -5,9 +5,9 @@
   "car_repair",
   "tire_shop",
   "auto_parts_store",
-  "store",
-  "service",
   "point_of_interest",
+  "service",
+  "store",
   "establishment"
  ],
  "rating": 5,
@@ -27,7 +27,7 @@
  ],
  "review_count_seen": 2,
  "review_themes": "Customers on Google Maps mention skilled technicians and servicing on a Mercedes-Benz.",
- "fetched_at": "2026-11-28",
+ "fetched_at": "2027-01-01",
  "place_id": "ChIJY8NGQAAR2jERX5fbgd5P07Y",
  "source": "google_places"
 }
